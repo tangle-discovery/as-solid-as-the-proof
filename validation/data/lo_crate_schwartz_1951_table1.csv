@@ -1,0 +1,10 @@
+# NACA Report 1027 (Lo, Crate, Schwartz), Table 1, printed page 3, https://ntrs.nasa.gov/citations/19930090955
+# 24S-T cylinder, inside radius 15 in, wall 0.0249 in, length 32 in. pbar=(p/E)(R/t)^2, sbar=(sigma/E)(R/t). First test at pbar 0.1028; later ones on a cylinder that had already buckled
+pbar,sbar
+0,0.1936
+0.01715,0.252
+0.03425,0.277
+0.0514,0.309
+0.0685,0.350
+0.0856,0.363
+0.1028,0.407

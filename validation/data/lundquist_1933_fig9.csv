@@ -1,0 +1,37 @@
+# NACA Report 473 (Lundquist 1933), figure 9, printed page 11: failure stress / modulus against radius/thickness, duralumin cylinders in compression
+# https://ntrs.nasa.gov/citations/19930091547 . 34 of the plotted points read by eye from a log-log scan, about 3 percent error each
+r_over_t,S_over_E
+1269,1.269e-04
+1416,1.224e-04
+1416,1.019e-04
+1392,1.010e-04
+1416,1.005e-04
+1281,1.990e-04
+918,2.283e-04
+931,2.094e-04
+700,2.989e-04
+681,3.339e-04
+705,3.307e-04
+764,3.413e-04
+777,4.137e-04
+734,4.248e-04
+734,3.830e-04
+669,5.657e-04
+681,5.522e-04
+648,5.352e-04
+648,3.924e-04
+661,3.849e-04
+683,3.821e-04
+708,3.803e-04
+654,4.757e-04
+665,4.666e-04
+665,5.200e-04
+479,7.162e-04
+479,6.583e-04
+478,5.767e-04
+473,5.576e-04
+375,7.461e-04
+362,8.274e-04
+372,9.001e-04
+379,9.045e-04
+378,8.314e-04

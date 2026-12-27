@@ -1,0 +1,506 @@
+{
+ "liftoff_mass_published_t": {
+  "value": 5533.0,
+  "unit": "t",
+  "label": "input",
+  "inputs": "SpaceX EU prospectus",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "tw_liftoff": {
+  "value": 1.4892463401409723,
+  "unit": "-",
+  "label": "computed",
+  "inputs": "published thrust / published mass",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "dry_plus_payload_published_t": {
+  "value": 283,
+  "unit": "t",
+  "label": "computed",
+  "inputs": "5,533 less 3,650 less 1,600; light for two stages and a payload",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "tw_ship_ignition": {
+  "value": 0.940669667560655,
+  "unit": "-",
+  "label": "computed",
+  "inputs": "ship mass: published total split by our build-up",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "tw_ship_ignition_published_1614tf": {
+  "value": 0.9327222879260295,
+  "unit": "-",
+  "label": "computed",
+  "inputs": "thrust from the vehicle page",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "tw_ship_engine_out": {
+  "value": 0.8767571989803031,
+  "unit": "-",
+  "label": "computed",
+  "inputs": "flight/vehicle.py",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "booster_throttle_level": {
+  "value": 0.9644393391286524,
+  "unit": "-",
+  "label": "fitted",
+  "inputs": "the clear readings, 1 to 43 s",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "booster_throttle_level_sd": {
+  "value": 0.002520823342382166,
+  "unit": "-",
+  "label": "computed",
+  "inputs": "spread from the readings alone",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "throttle_dip": {
+  "value": 0.21363978672104966,
+  "unit": "-",
+  "label": "fitted",
+  "inputs": "speed at 1:03; shape and times assumed",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "maxq_kPa": {
+  "value": 26.624928348468135,
+  "unit": "kPa",
+  "label": "computed",
+  "inputs": "from the fitted climb",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "maxq_time_s": {
+  "value": 56.0,
+  "unit": "s",
+  "label": "computed",
+  "inputs": "no reading between 43 and 63 s; planned 45 s",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "meco_s": {
+  "value": 151.5,
+  "unit": "s",
+  "label": "assumed",
+  "inputs": "a second before the ship lights, itself assumed; planned 142, seen between 63 and 153",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "booster_prop_left_t": {
+  "value": 544.2610020067734,
+  "unit": "t",
+  "label": "computed",
+  "inputs": "what the fitted climb leaves, 15% of a full load; the ring reads 13%",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "height_lag_s": {
+  "value": 2.6374746223413594,
+  "unit": "s",
+  "label": "fitted",
+  "inputs": "the height on screen trails the speed on screen by this much",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "sep_speed_mps": {
+  "value": 1619.0615874991656,
+  "unit": "m/s",
+  "label": "computed",
+  "inputs": "flight/vehicle.py",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "sep_alt_km": {
+  "value": 60.63188492695056,
+  "unit": "km",
+  "label": "computed",
+  "inputs": "flight/vehicle.py",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "sep_angle_deg": {
+  "value": 23.98223609028813,
+  "unit": "deg",
+  "label": "fitted",
+  "inputs": "readings to 43 s and where the booster was at 370 s; Flight 6 had 33",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "sep_downrange_km": {
+  "value": 69.4519375864128,
+  "unit": "km",
+  "label": "computed",
+  "inputs": "flight/vehicle.py",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "ascent_peak_g": {
+  "value": 2.1788081189292194,
+  "unit": "g",
+  "label": "fitted",
+  "inputs": "set by the speed at 2:33 and the assumed booster cutoff",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "nominal_ship_throttle_for_811": {
+  "value": 0.9702243035977592,
+  "unit": "-",
+  "label": "fitted",
+  "inputs": "six engines, cutoff fixed at the published 8:11",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "ship_throttle_level": {
+  "value": 0.9091039979931578,
+  "unit": "-",
+  "label": "fitted",
+  "inputs": "speeds at 370 and 588 s, published masses",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "nominal_ship_prop_left_t": {
+  "value": 166.8895683719461,
+  "unit": "t",
+  "label": "computed",
+  "inputs": "flight/vehicle.py",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "engine_out_seco_s": {
+  "value": 575.4583643774038,
+  "unit": "s",
+  "label": "fitted",
+  "inputs": "speeds at 370 and 588 s; five engines from 40 s after parting",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "engine_out_seco_low_s": {
+  "value": 540.0,
+  "unit": "s",
+  "label": "computed",
+  "inputs": "if the nose did not come down smoothly: frontier/edge/weigh/steer.json and steer_check.json",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "engine_out_seco_high_s": {
+  "value": 580.0,
+  "unit": "s",
+  "label": "computed",
+  "inputs": "smooth steering, other choices changed: fit12.json, seco_if",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "ship_prop_over_ring_at_370_t": {
+  "value": 95.92383431100029,
+  "unit": "t",
+  "label": "computed",
+  "inputs": "ours less 46% of 1,600 t; about 40 t of it is there from the start, as the full ring reads 0.96",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "miss_at_390_s_kmh": {
+  "value": 146.14574958041703,
+  "unit": "km/h",
+  "label": "computed",
+  "inputs": "ours is slow; not used in the fit",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "engine_out_ship_prop_left_t": {
+  "value": 142.9007974629891,
+  "unit": "t",
+  "label": "computed",
+  "inputs": "flight/vehicle.py",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "seco_speed_mps": {
+  "value": 7361.531156958836,
+  "unit": "m/s",
+  "label": "computed",
+  "inputs": "from the reading at 588 s, 26,495 km/h at 149 km",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "seco_alt_km": {
+  "value": 147.5764064904675,
+  "unit": "km",
+  "label": "fitted",
+  "inputs": "height at 588 s and Flight 6 peak height",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "alt_at_published_entry_km": {
+  "value": 72.07877467526905,
+  "unit": "km",
+  "label": "computed",
+  "inputs": "flight/vehicle.py",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "transonic_s": {
+  "value": 3856.458364377404,
+  "unit": "s",
+  "label": "computed",
+  "inputs": "planned 3749; entry scaled to meet the landing; not seen",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "subsonic_s": {
+  "value": 3873.958364377404,
+  "unit": "s",
+  "label": "computed",
+  "inputs": "planned 3788; entry scaled to meet the landing; not seen",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "splash_s": {
+  "value": 3984.5,
+  "unit": "s",
+  "label": "measured",
+  "inputs": "broadcast, 3 s either way; planned 3926",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "entry_ld_scale_vs_flight6": {
+  "value": 1.6003753422393205,
+  "unit": "-",
+  "label": "fitted",
+  "inputs": "lift scaled to be at landing height at the measured relight",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "entry_weight_over_drag_vs_flight6": {
+  "value": 1.443345924896696,
+  "unit": "-",
+  "label": "fitted",
+  "inputs": "falling speed read at 3,968 to 3,971 s, 356 km/h",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "entry_fit6_rms_alt_km": {
+  "value": 0.6229767239401135,
+  "unit": "km",
+  "label": "fitted",
+  "inputs": "residual of the Flight 6 fit",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "entry_fit6_rms_speed_mps": {
+  "value": 16.798739903458955,
+  "unit": "m/s",
+  "label": "fitted",
+  "inputs": "same",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "splash_downrange_km": {
+  "value": 21938.441603181687,
+  "unit": "km",
+  "label": "computed",
+  "inputs": "flight/vehicle.py",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "peak_heatflux_kWm2": {
+  "value": 211.6251289403331,
+  "unit": "kW/m2",
+  "label": "computed",
+  "inputs": "Sutton-Graves, 4.5 m cylinder",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "peak_heat_alt_km": {
+  "value": 68.62223325480934,
+  "unit": "km",
+  "label": "computed",
+  "inputs": "flight/vehicle.py",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "peak_tile_surface_K": {
+  "value": 1410.3379437804886,
+  "unit": "K",
+  "label": "computed",
+  "inputs": "LI-900 stand-in",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "peak_tile_back_K": {
+  "value": 367.1903983617117,
+  "unit": "K",
+  "label": "computed",
+  "inputs": "LI-900 stand-in, 50 mm assumed",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "booster_apogee_km": {
+  "value": 84.0559138033148,
+  "unit": "km",
+  "label": "computed",
+  "inputs": "8 engines for 15 s assumed",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "booster_splash_s": {
+  "value": 375.0,
+  "unit": "s",
+  "label": "computed",
+  "inputs": "same",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "booster_impact_speed_kmh": {
+  "value": 1267.291444185563,
+  "unit": "km/h",
+  "label": "computed",
+  "inputs": "Wikipedia gives 1,450; not used in the fit",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "speed_at_relight_kmh": {
+  "value": 354.5533338496044,
+  "unit": "km/h",
+  "label": "fitted",
+  "inputs": "367 read at 3966 s",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "booster_fall_cda_m2": {
+  "value": 165.56365778650806,
+  "unit": "m2",
+  "label": "fitted",
+  "inputs": "drag area that gives the speed read at 370 s; a drag coefficient of 2.6 on the 9 m circle is high",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "own_buildup_liftoff_mass_t": {
+  "value": 5720.0,
+  "unit": "t",
+  "label": "assumed",
+  "inputs": "270 t booster, 160 t ship, 40 t payload",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "own_buildup_tw_liftoff": {
+  "value": 1.4405594405594406,
+  "unit": "-",
+  "label": "computed",
+  "inputs": "same",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "own_buildup_gap_t": {
+  "value": 187.0,
+  "unit": "t",
+  "label": "computed",
+  "inputs": "ours minus published",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "own_buildup_tw_ship_ignition": {
+  "value": 0.9043068297655453,
+  "unit": "-",
+  "label": "computed",
+  "inputs": "same",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "own_buildup_sep_speed_mps": {
+  "value": 1618.7831180035332,
+  "unit": "m/s",
+  "label": "computed",
+  "inputs": "same",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "own_buildup_seco_s": {
+  "value": 575.404180935277,
+  "unit": "s",
+  "label": "computed",
+  "inputs": "same",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "own_buildup_booster_throttle": {
+  "value": 0.996966820383345,
+  "unit": "-",
+  "label": "fitted",
+  "inputs": "same",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "own_buildup_ship_throttle": {
+  "value": 0.9460112142121395,
+  "unit": "-",
+  "label": "fitted",
+  "inputs": "same",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "own_buildup_ship_prop_left_t": {
+  "value": 84.32546654494718,
+  "unit": "t",
+  "label": "computed",
+  "inputs": "same",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "miss_fitted_climb_to_43_s_speed_kmh": {
+  "value": 5.16104288263173,
+  "unit": "km/h",
+  "label": "computed",
+  "inputs": "root mean square, telemetry_f12.json, clear readings",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "miss_fitted_climb_to_43_s_height_km": {
+  "value": 0.03240370349203933,
+  "unit": "km",
+  "label": "computed",
+  "inputs": "same",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "miss_fitted_landing_speed_kmh": {
+  "value": 7.54983443527075,
+  "unit": "km/h",
+  "label": "computed",
+  "inputs": "root mean square, telemetry_f12.json, clear readings",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "miss_fitted_landing_height_km": {
+  "value": 0.03146426544510456,
+  "unit": "km",
+  "label": "computed",
+  "inputs": "same",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "miss_held_back_climb_to_43_s_speed_kmh": {
+  "value": 5.988083404324196,
+  "unit": "km/h",
+  "label": "computed",
+  "inputs": "root mean square, telemetry_f12.json, clear readings; each is within two seconds of one that was fitted, so this tests our reading more than the flight",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "miss_held_back_climb_to_43_s_height_km": {
+  "value": 0.03229329872987802,
+  "unit": "km",
+  "label": "computed",
+  "inputs": "same",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "miss_held_back_landing_speed_kmh": {
+  "value": 11.916375287812984,
+  "unit": "km/h",
+  "label": "computed",
+  "inputs": "root mean square, telemetry_f12.json, clear readings; each is within two seconds of one that was fitted, so this tests our reading more than the flight",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "miss_held_back_landing_height_km": {
+  "value": 0.03696845502136474,
+  "unit": "km",
+  "label": "computed",
+  "inputs": "same",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "miss_arrived_later_climb_speed_kmh": {
+  "value": 11.348545002960094,
+  "unit": "km/h",
+  "label": "computed",
+  "inputs": "19 readings that came in after the split; the fit does not use them",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "miss_arrived_later_climb_height_km": {
+  "value": 0.06782329983125261,
+  "unit": "km",
+  "label": "computed",
+  "inputs": "same",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "miss_arrived_later_ship_160_to_170_s_kmh": {
+  "value": 55.0,
+  "unit": "km/h",
+  "label": "computed",
+  "inputs": "readings that came in after the split; ours is slow every time",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "miss_arrived_later_landing_speed_kmh": {
+  "value": 12.20070255588353,
+  "unit": "km/h",
+  "label": "computed",
+  "inputs": "readings that came in after the split",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "ring_fall_per_s": {
+  "value": 0.006760975011581323,
+  "unit": "1/s",
+  "label": "measured",
+  "inputs": "booster ring, 18 to 43 s, 12 readings",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "ring_implied_booster_load_t": {
+  "value": 3594.55427095966,
+  "unit": "t",
+  "label": "computed",
+  "inputs": "propellant flow at the fitted throttle over the ring's fall; good to about 3%, so it cannot tell 3,650 from 3,557",
+  "script": "analysis/flight/trajectory.py"
+ },
+ "ring_implied_booster_load_own_masses_t": {
+  "value": 3715.7871903605333,
+  "unit": "t",
+  "label": "computed",
+  "inputs": "same, on our heavier masses",
+  "script": "analysis/flight/trajectory.py"
+ }
+}

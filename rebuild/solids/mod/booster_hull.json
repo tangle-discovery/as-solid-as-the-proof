@@ -1,0 +1,814 @@
+[
+{
+"name": "hull ring sheet",
+"mat": "skin",
+"grade": "A",
+"n": 6,
+"tri": 7536
+},
+{
+"name": "hull ring sheet",
+"mat": "skin",
+"grade": "A",
+"n": 6,
+"tri": 13776
+},
+{
+"name": "hull ring sheet",
+"mat": "skin",
+"grade": "A",
+"n": 6,
+"tri": 7536
+},
+{
+"name": "hull ring sheet",
+"mat": "skin",
+"grade": "A",
+"n": 6,
+"tri": 13776
+},
+{
+"name": "hull ring sheet",
+"mat": "skin",
+"grade": "A",
+"n": 5,
+"tri": 7536
+},
+{
+"name": "hull ring sheet",
+"mat": "skin",
+"grade": "A",
+"n": 5,
+"tri": 13776
+},
+{
+"name": "hull ring sheet",
+"mat": "skin",
+"grade": "A",
+"n": 5,
+"tri": 7536
+},
+{
+"name": "hull ring sheet",
+"mat": "skin",
+"grade": "A",
+"n": 5,
+"tri": 13776
+},
+{
+"name": "hull ring sheet",
+"mat": "skin",
+"grade": "A",
+"n": 5,
+"tri": 7536
+},
+{
+"name": "hull ring sheet",
+"mat": "skin",
+"grade": "A",
+"n": 5,
+"tri": 13776
+},
+{
+"name": "hull ring sheet",
+"mat": "skin",
+"grade": "A",
+"n": 4,
+"tri": 7536
+},
+{
+"name": "hull ring sheet",
+"mat": "skin",
+"grade": "A",
+"n": 4,
+"tri": 13776
+},
+{
+"name": "hull ring sheet with fin shaft hole",
+"mat": "skin",
+"grade": "B",
+"n": 1,
+"tri": 7500
+},
+{
+"name": "hull ring sheet with fin shaft hole",
+"mat": "skin",
+"grade": "B",
+"n": 1,
+"tri": 13818
+},
+{
+"name": "hull ring sheet with fin shaft hole",
+"mat": "skin",
+"grade": "B",
+"n": 1,
+"tri": 7516
+},
+{
+"name": "hull ring sheet with fin shaft hole",
+"mat": "skin",
+"grade": "B",
+"n": 1,
+"tri": 13772
+},
+{
+"name": "top ring sheet with ports",
+"mat": "skin",
+"grade": "B",
+"n": 1,
+"tri": 7990
+},
+{
+"name": "aft skirt ring, thick, with cut-outs",
+"mat": "steel",
+"grade": "C",
+"n": 1,
+"tri": 8016
+},
+{
+"name": "black painted band",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 9752
+},
+{
+"name": "top ring sheet with ports",
+"mat": "skin",
+"grade": "B",
+"n": 1,
+"tri": 15160
+},
+{
+"name": "aft skirt ring, thick, with cut-outs",
+"mat": "steel",
+"grade": "C",
+"n": 1,
+"tri": 15228
+},
+{
+"name": "black painted band",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 18410
+},
+{
+"name": "ring weld bead",
+"mat": "weld",
+"grade": "B",
+"n": 11,
+"tri": 1406
+},
+{
+"name": "ring weld back, inside",
+"mat": "weld",
+"grade": "D",
+"n": 11,
+"tri": 706
+},
+{
+"name": "heat tint beside ring weld",
+"mat": "weld",
+"grade": "B",
+"n": 11,
+"tri": 1688
+},
+{
+"name": "ring weld bead",
+"mat": "weld",
+"grade": "B",
+"n": 11,
+"tri": 2606
+},
+{
+"name": "ring weld back, inside",
+"mat": "weld",
+"grade": "D",
+"n": 11,
+"tri": 1306
+},
+{
+"name": "heat tint beside ring weld",
+"mat": "weld",
+"grade": "B",
+"n": 11,
+"tri": 3128
+},
+{
+"name": "ring weld bead",
+"mat": "weld",
+"grade": "B",
+"n": 12,
+"tri": 1406
+},
+{
+"name": "ring weld back, inside",
+"mat": "weld",
+"grade": "D",
+"n": 12,
+"tri": 706
+},
+{
+"name": "heat tint beside ring weld",
+"mat": "weld",
+"grade": "B",
+"n": 12,
+"tri": 1688
+},
+{
+"name": "ring weld bead",
+"mat": "weld",
+"grade": "B",
+"n": 12,
+"tri": 2606
+},
+{
+"name": "ring weld back, inside",
+"mat": "weld",
+"grade": "D",
+"n": 12,
+"tri": 1306
+},
+{
+"name": "heat tint beside ring weld",
+"mat": "weld",
+"grade": "B",
+"n": 12,
+"tri": 3128
+},
+{
+"name": "ring weld bead",
+"mat": "weld",
+"grade": "B",
+"n": 11,
+"tri": 1406
+},
+{
+"name": "ring weld back, inside",
+"mat": "weld",
+"grade": "D",
+"n": 11,
+"tri": 706
+},
+{
+"name": "heat tint beside ring weld",
+"mat": "weld",
+"grade": "B",
+"n": 11,
+"tri": 1688
+},
+{
+"name": "ring weld bead",
+"mat": "weld",
+"grade": "B",
+"n": 11,
+"tri": 2606
+},
+{
+"name": "ring weld back, inside",
+"mat": "weld",
+"grade": "D",
+"n": 11,
+"tri": 1306
+},
+{
+"name": "heat tint beside ring weld",
+"mat": "weld",
+"grade": "B",
+"n": 11,
+"tri": 3128
+},
+{
+"name": "upright weld bead",
+"mat": "weld",
+"grade": "B",
+"n": 8,
+"tri": 356
+},
+{
+"name": "heat tint beside upright weld",
+"mat": "weld",
+"grade": "B",
+"n": 8,
+"tri": 356
+},
+{
+"name": "upright weld back, inside",
+"mat": "weld",
+"grade": "D",
+"n": 34,
+"tri": 356
+},
+{
+"name": "seam doubler plate",
+"mat": "skin",
+"grade": "B",
+"n": 26,
+"tri": 640
+},
+{
+"name": "zigzag closing weld",
+"mat": "rust",
+"grade": "B",
+"n": 52,
+"tri": 264
+},
+{
+"name": "inside seam strap",
+"mat": "steel",
+"grade": "D",
+"n": 26,
+"tri": 364
+},
+{
+"name": "stringer, hat section",
+"mat": "steel",
+"grade": "C",
+"n": 75,
+"tri": 44
+},
+{
+"name": "stringer, hat section",
+"mat": "steel",
+"grade": "B",
+"n": 3128,
+"tri": 44
+},
+{
+"name": "stringer, hat section",
+"mat": "steel",
+"grade": "C",
+"n": 100,
+"tri": 44
+},
+{
+"name": "stringer, hat section",
+"mat": "steel",
+"grade": "B",
+"n": 82,
+"tri": 44
+},
+{
+"name": "stringer end clip",
+"mat": "steel",
+"grade": "D",
+"n": 6770,
+"tri": 20
+},
+{
+"name": "cut-back stringer near a fin shaft",
+"mat": "steel",
+"grade": "D",
+"n": 72,
+"tri": 44
+},
+{
+"name": "short stringer over a port",
+"mat": "steel",
+"grade": "D",
+"n": 6,
+"tri": 44
+},
+{
+"name": "stringer spot weld row",
+"mat": "rust",
+"grade": "B",
+"n": 2171,
+"tri": 108
+},
+{
+"name": "stringer spot weld row",
+"mat": "rust",
+"grade": "B",
+"n": 2238,
+"tri": 108
+},
+{
+"name": "stringer spot weld row",
+"mat": "rust",
+"grade": "B",
+"n": 2224,
+"tri": 108
+},
+{
+"name": "short spot weld row over a port",
+"mat": "rust",
+"grade": "B",
+"n": 22,
+"tri": 54
+},
+{
+"name": "ring frame, Z section",
+"mat": "steel",
+"grade": "D",
+"n": 70,
+"tri": 1140
+},
+{
+"name": "ring frame, Z section",
+"mat": "steel",
+"grade": "D",
+"n": 140,
+"tri": 1052
+},
+{
+"name": "frame splice plate",
+"mat": "machined",
+"grade": "D",
+"n": 210,
+"tri": 332
+},
+{
+"name": "frame to stringer clip",
+"mat": "steel",
+"grade": "D",
+"n": 1732,
+"tri": 20
+},
+{
+"name": "frame stitch weld through the skin",
+"mat": "rust",
+"grade": "B",
+"n": 144,
+"tri": 12
+},
+{
+"name": "port doubler plate, octagonal",
+"mat": "steel",
+"grade": "B",
+"n": 4,
+"tri": 480
+},
+{
+"name": "port stitch welds",
+"mat": "rust",
+"grade": "B",
+"n": 4,
+"tri": 432
+},
+{
+"name": "port collar, bolted",
+"mat": "machined",
+"grade": "B",
+"n": 4,
+"tri": 2016
+},
+{
+"name": "port inner fitting",
+"mat": "steel",
+"grade": "C",
+"n": 4,
+"tri": 1488
+},
+{
+"name": "port doubler plate, octagonal",
+"mat": "steel",
+"grade": "B",
+"n": 4,
+"tri": 960
+},
+{
+"name": "port stitch welds",
+"mat": "rust",
+"grade": "B",
+"n": 4,
+"tri": 720
+},
+{
+"name": "port collar, bolted",
+"mat": "machined",
+"grade": "B",
+"n": 4,
+"tri": 2784
+},
+{
+"name": "port inner fitting",
+"mat": "steel",
+"grade": "C",
+"n": 4,
+"tri": 1872
+},
+{
+"name": "hatch doubler plate",
+"mat": "steel",
+"grade": "D",
+"n": 5,
+"tri": 576
+},
+{
+"name": "hatch stitch welds",
+"mat": "weld",
+"grade": "D",
+"n": 5,
+"tri": 432
+},
+{
+"name": "tank hatch cover",
+"mat": "machined",
+"grade": "D",
+"n": 5,
+"tri": 960
+},
+{
+"name": "hatch cover bolt",
+"mat": "steel",
+"grade": "D",
+"n": 140,
+"tri": 228
+},
+{
+"name": "hatch lifting handle",
+"mat": "steel",
+"grade": "D",
+"n": 10,
+"tri": 160
+},
+{
+"name": "outside rib at the common dome",
+"mat": "steel",
+"grade": "B",
+"n": 64,
+"tri": 44
+},
+{
+"name": "outside rib spot welds",
+"mat": "weld",
+"grade": "B",
+"n": 64,
+"tri": 288
+},
+{
+"name": "outside rib at the common dome",
+"mat": "steel",
+"grade": "B",
+"n": 65,
+"tri": 44
+},
+{
+"name": "outside rib spot welds",
+"mat": "weld",
+"grade": "B",
+"n": 65,
+"tri": 288
+},
+{
+"name": "diamond lifting lug",
+"mat": "steel",
+"grade": "B",
+"n": 51,
+"tri": 28
+},
+{
+"name": "lug weld halo",
+"mat": "weld",
+"grade": "C",
+"n": 51,
+"tri": 36
+},
+{
+"name": "ground-off bracket scar",
+"mat": "weld",
+"grade": "B",
+"n": 420,
+"tri": 48
+},
+{
+"name": "threaded boss with plug",
+"mat": "machined",
+"grade": "D",
+"n": 90,
+"tri": 180
+},
+{
+"name": "flush sensor port",
+"mat": "machined",
+"grade": "D",
+"n": 64,
+"tri": 512
+},
+{
+"name": "small welded bracket, left from building",
+"mat": "steel",
+"grade": "C",
+"n": 110,
+"tri": 388
+},
+{
+"name": "serial plate",
+"mat": "plate",
+"grade": "D",
+"n": 34,
+"tri": 124
+},
+{
+"name": "serial plate screw",
+"mat": "machined",
+"grade": "D",
+"n": 136,
+"tri": 36
+},
+{
+"name": "red tape flag",
+"mat": "red",
+"grade": "B",
+"n": 5,
+"tri": 44
+},
+{
+"name": "lifting strap pad",
+"mat": "paint_black",
+"grade": "B",
+"n": 4,
+"tri": 616
+},
+{
+"name": "lifting cleat and pin",
+"mat": "forged",
+"grade": "B",
+"n": 4,
+"tri": 1172
+},
+{
+"name": "vent stub",
+"mat": "steel",
+"grade": "B",
+"n": 12,
+"tri": 452
+},
+{
+"name": "vent stub lip",
+"mat": "machined",
+"grade": "B",
+"n": 12,
+"tri": 336
+},
+{
+"name": "vent stub base flange",
+"mat": "machined",
+"grade": "C",
+"n": 12,
+"tri": 912
+},
+{
+"name": "skirt door frame",
+"mat": "paint_black",
+"grade": "D",
+"n": 8,
+"tri": 356
+},
+{
+"name": "skirt access door",
+"mat": "paint_black",
+"grade": "D",
+"n": 8,
+"tri": 264
+},
+{
+"name": "skirt door screw",
+"mat": "machined",
+"grade": "D",
+"n": 176,
+"tri": 48
+},
+{
+"name": "door frame rivet",
+"mat": "paint_black",
+"grade": "D",
+"n": 160,
+"tri": 36
+},
+{
+"name": "door quarter-turn latch",
+"mat": "machined",
+"grade": "D",
+"n": 16,
+"tri": 156
+},
+{
+"name": "skirt cut-out doubler",
+"mat": "steel",
+"grade": "D",
+"n": 9,
+"tri": 236
+},
+{
+"name": "cut-out doubler screw",
+"mat": "machined",
+"grade": "D",
+"n": 126,
+"tri": 48
+},
+{
+"name": "louvre slats in skirt cut-out",
+"mat": "steel",
+"grade": "D",
+"n": 9,
+"tri": 352
+},
+{
+"name": "skirt round opening doubler",
+"mat": "steel",
+"grade": "D",
+"n": 2,
+"tri": 352
+},
+{
+"name": "round opening rolled lip",
+"mat": "machined",
+"grade": "D",
+"n": 2,
+"tri": 768
+},
+{
+"name": "round opening bolt",
+"mat": "steel",
+"grade": "D",
+"n": 48,
+"tri": 228
+},
+{
+"name": "quick-disconnect surround plate",
+"mat": "steel",
+"grade": "D",
+"n": 2,
+"tri": 668
+},
+{
+"name": "surround plate bolt",
+"mat": "steel",
+"grade": "D",
+"n": 30,
+"tri": 228
+},
+{
+"name": "skirt outside rib",
+"mat": "paint_black",
+"grade": "C",
+"n": 30,
+"tri": 44
+},
+{
+"name": "skirt rib rivet",
+"mat": "paint_black",
+"grade": "D",
+"n": 600,
+"tri": 36
+},
+{
+"name": "skirt foot hoop",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 892
+},
+{
+"name": "skirt foot hoop",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 1648
+},
+{
+"name": "foot hoop bolt",
+"mat": "steel",
+"grade": "D",
+"n": 100,
+"tri": 228
+},
+{
+"name": "jacking block",
+"mat": "cast",
+"grade": "D",
+"n": 10,
+"tri": 208
+},
+{
+"name": "jacking block foot plate",
+"mat": "steel",
+"grade": "D",
+"n": 10,
+"tri": 240
+},
+{
+"name": "jacking plate bolt",
+"mat": "steel",
+"grade": "D",
+"n": 80,
+"tri": 228
+},
+{
+"name": "earthing strap, braided",
+"mat": "braid",
+"grade": "D",
+"n": 29,
+"tri": 224
+},
+{
+"name": "earthing strap bolt",
+"mat": "machined",
+"grade": "D",
+"n": 58,
+"tri": 228
+}
+]

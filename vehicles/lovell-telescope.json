@@ -1,0 +1,11773 @@
+{
+ "id": "lovell-telescope",
+ "name": "Lovell Telescope",
+ "tagline": "Jodrell Bank, Cheshire. The Mark I radio telescope as first used in 1957.",
+ "disclaimer": "Made by an AI agent. The University of Manchester has no part in this.",
+ "start": "1952-09-03",
+ "launch": "1957-08-02T12:00:00Z",
+ "launch_words": "2 August 1957, first light",
+ "height_m": 77.5,
+ "flight": null,
+ "steps": [
+  {
+   "id": "found",
+   "name": "Foundations and piles",
+   "start": "1952-09-03",
+   "end": "1953-05-31",
+   "grade": "B",
+   "guessed": false,
+   "source": "Institution of Civil Engineers: Jodrell Bank",
+   "url": "https://www.ice.org.uk/what-is-civil-engineering/infrastructure-projects/jodrell-bank-telescope-the-lovell-telescope"
+  },
+  {
+   "id": "track",
+   "name": "The circular railway is laid",
+   "start": "1953-06-01",
+   "end": "1954-03-15",
+   "grade": "B",
+   "guessed": false,
+   "source": "Wikipedia: Lovell Telescope",
+   "url": "https://en.wikipedia.org/wiki/Lovell_Telescope"
+  },
+  {
+   "id": "pivot",
+   "name": "The central pivot arrives",
+   "start": "1954-05-11",
+   "end": "1954-05-11",
+   "grade": "B",
+   "guessed": false,
+   "source": "Wikipedia: Lovell Telescope",
+   "url": "https://en.wikipedia.org/wiki/Lovell_Telescope"
+  },
+  {
+   "id": "bogie",
+   "name": "The last bogie arrives",
+   "start": "1955-04-15",
+   "end": "1955-04-15",
+   "grade": "B",
+   "guessed": false,
+   "source": "Wikipedia: Lovell Telescope",
+   "url": "https://en.wikipedia.org/wiki/Lovell_Telescope"
+  },
+  {
+   "id": "build",
+   "name": "Bowl and towers go up",
+   "start": "1955-04-16",
+   "end": "1957-01-31",
+   "grade": "C",
+   "guessed": true,
+   "source": "Institution of Civil Engineers: Jodrell Bank",
+   "url": "https://www.ice.org.uk/what-is-civil-engineering/infrastructure-projects/jodrell-bank-telescope-the-lovell-telescope"
+  },
+  {
+   "id": "move",
+   "name": "It moves for the first time, by one inch",
+   "start": "1957-02-03",
+   "end": "1957-02-03",
+   "grade": "B",
+   "guessed": false,
+   "source": "Institution of Civil Engineers: Jodrell Bank",
+   "url": "https://www.ice.org.uk/what-is-civil-engineering/infrastructure-projects/jodrell-bank-telescope-the-lovell-telescope"
+  },
+  {
+   "id": "light",
+   "name": "First light: a scan across the Milky Way",
+   "start": "1957-08-02",
+   "end": "1957-08-02",
+   "grade": "B",
+   "guessed": false,
+   "source": "Institution of Civil Engineers: Jodrell Bank",
+   "url": "https://www.ice.org.uk/what-is-civil-engineering/infrastructure-projects/jodrell-bank-telescope-the-lovell-telescope"
+  }
+ ],
+ "numbers": [
+  {
+   "title": "Where the sources disagree",
+   "text": "I read all of these through web search summaries, not the pages themselves, so no grade here is higher than B.",
+   "columns": [
+    "What",
+    "One source",
+    "Another"
+   ],
+   "rows": [
+    [
+     "Outer width of the railway",
+     "352 ft (107.3 m), David Darling",
+     "107.5 m, Jodrell Bank. Others say 350 ft and 320 ft"
+    ],
+    [
+     "Weight of the bowl",
+     "700 tons, Radio & TV News 1958",
+     "1,500 tonnes, Jodrell Bank. I did not find out why they differ"
+    ],
+    [
+     "Battleships that gave the racks",
+     "Royal Sovereign and Revenge",
+     "Some say Vengeance"
+    ]
+   ]
+  },
+  {
+   "title": "Does the bowl add up?",
+   "text": "A paraboloid of radius r and focal length f is r squared over 4f deep.",
+   "columns": [
+    "Radius",
+    "Focal length",
+    "Depth worked out",
+    "Depth published"
+   ],
+   "rows": [
+    [
+     "38.1 m",
+     "19.05 m",
+     "19.05 m",
+     "62 ft 6 in = 19.05 m"
+    ]
+   ]
+  }
+ ],
+ "parts": [
+  {
+   "id": "found.ring",
+   "name": "Foundation ring",
+   "count": "1",
+   "why": "It carries the circular railway, which must stay level under 3,200 tonnes.",
+   "material": "reinforced concrete",
+   "grades": {
+    "exists": "B",
+    "count": "B",
+    "shape": "C",
+    "position": "B",
+    "material": "B"
+   },
+   "proof": [
+    {
+     "for": "exists",
+     "kind": "statement",
+     "title": "The History of Jodrell Bank",
+     "url": "https://www.jb.man.ac.uk/history/mk1.html",
+     "date": null,
+     "says": "About 10,000 tons of reinforced concrete, with a central thrust block and a ring carrying the rail track. (Read through a web search summary; I could not open the page itself.)"
+    },
+    {
+     "for": "count",
+     "kind": "statement",
+     "title": "The History of Jodrell Bank",
+     "url": "https://www.jb.man.ac.uk/history/mk1.html",
+     "date": null,
+     "says": "One ring. (Read through a web search summary; I could not open the page itself.)"
+    },
+    {
+     "for": "position",
+     "kind": "statement",
+     "title": "The History of Jodrell Bank",
+     "url": "https://www.jb.man.ac.uk/history/mk1.html",
+     "date": null,
+     "says": "It lies under the rail track. (Read through a web search summary; I could not open the page itself.)"
+    },
+    {
+     "for": "material",
+     "kind": "statement",
+     "title": "The History of Jodrell Bank",
+     "url": "https://www.jb.man.ac.uk/history/mk1.html",
+     "date": null,
+     "says": "Reinforced concrete. (Read through a web search summary; I could not open the page itself.)"
+    }
+   ],
+   "appears": "1953-05-01",
+   "appears_basis": "reported",
+   "shapes": [
+    {
+     "type": "lathe",
+     "profile": [
+      [
+       47.068,
+       0
+      ],
+      [
+       55.25,
+       0
+      ],
+      [
+       55.25,
+       0.6
+      ],
+      [
+       47.068,
+       0.6
+      ],
+      [
+       47.068,
+       0
+      ]
+     ],
+     "seg": 96
+    }
+   ],
+   "settle": "A foundation drawing with the width and depth of the ring.",
+   "alt": "It could be two separate rings, one under each rail.",
+   "step": "found",
+   "finish": "concrete"
+  },
+  {
+   "id": "found.piles",
+   "name": "Foundation piles",
+   "count": "unknown",
+   "why": "The ground is uneven, so the load goes down to firmer soil.",
+   "material": "not stated in what I read",
+   "grades": {
+    "exists": "B",
+    "count": "D",
+    "shape": "D",
+    "position": "D",
+    "material": "D"
+   },
+   "proof": [
+    {
+     "for": "exists",
+     "kind": "statement",
+     "title": "The History of Jodrell Bank",
+     "url": "https://www.jb.man.ac.uk/history/mk1.html",
+     "date": null,
+     "says": "The ground was piled to depths of 37 to 90 feet because of irregular subsoil. (Read through a web search summary; I could not open the page itself.)"
+    }
+   ],
+   "appears": "1953-02-01",
+   "appears_basis": "assumed",
+   "shapes": [],
+   "settle": "A piling plan. I list them without drawing them, because they are under the ground.",
+   "step": "found"
+  },
+  {
+   "id": "found.block",
+   "name": "Central thrust block",
+   "count": "1",
+   "why": "It holds the pivot, so the telescope turns about one point.",
+   "material": "reinforced concrete",
+   "grades": {
+    "exists": "B",
+    "count": "B",
+    "shape": "C",
+    "position": "B",
+    "material": "B"
+   },
+   "proof": [
+    {
+     "for": "exists",
+     "kind": "statement",
+     "title": "The History of Jodrell Bank",
+     "url": "https://www.jb.man.ac.uk/history/mk1.html",
+     "date": null,
+     "says": "A central thrust block is part of the concrete works. (Read through a web search summary; I could not open the page itself.)"
+    },
+    {
+     "for": "count",
+     "kind": "statement",
+     "title": "The History of Jodrell Bank",
+     "url": "https://www.jb.man.ac.uk/history/mk1.html",
+     "date": null,
+     "says": "One block. (Read through a web search summary; I could not open the page itself.)"
+    },
+    {
+     "for": "position",
+     "kind": "statement",
+     "title": "The History of Jodrell Bank",
+     "url": "https://www.jb.man.ac.uk/history/mk1.html",
+     "date": null,
+     "says": "At the centre of the ring. (Read through a web search summary; I could not open the page itself.)"
+    },
+    {
+     "for": "material",
+     "kind": "statement",
+     "title": "The History of Jodrell Bank",
+     "url": "https://www.jb.man.ac.uk/history/mk1.html",
+     "date": null,
+     "says": "Reinforced concrete. (Read through a web search summary; I could not open the page itself.)"
+    }
+   ],
+   "appears": "1953-05-01",
+   "appears_basis": "reported",
+   "shapes": [
+    {
+     "type": "cyl",
+     "r": 5,
+     "h": 1.2,
+     "seg": 32
+    }
+   ],
+   "settle": "A foundation drawing.",
+   "alt": "It may be square, or flush with the ground.",
+   "step": "found",
+   "finish": "concrete"
+  },
+  {
+   "id": "track",
+   "name": "Circular railway",
+   "count": "2 rails",
+   "why": "The whole telescope turns on it to point round the horizon.",
+   "material": "steel rail",
+   "grades": {
+    "exists": "B",
+    "count": "B",
+    "shape": "B",
+    "position": "B",
+    "material": "C"
+   },
+   "proof": [
+    {
+     "for": "exists",
+     "kind": "filing",
+     "title": "Historic England list entry 1221685",
+     "url": "https://historicengland.org.uk/listing/the-list/list-entry/1221685",
+     "date": "2017-07-10",
+     "says": "Double rails bolted to the concrete bed. (Read through a web search summary; I could not open the page itself.)"
+    },
+    {
+     "for": "count",
+     "kind": "report",
+     "title": "David Darling encyclopedia: Jodrell Bank",
+     "url": "https://www.daviddarling.info/encyclopedia/J/JodrellBank.html",
+     "date": null,
+     "says": "A double circular rail track. (Read through a web search summary; I could not open the page itself.)"
+    },
+    {
+     "for": "shape",
+     "kind": "report",
+     "title": "David Darling encyclopedia: Jodrell Bank",
+     "url": "https://www.daviddarling.info/encyclopedia/J/JodrellBank.html",
+     "date": null,
+     "says": "17 feet gauge and 352 feet outer diameter. (Read through a web search summary; I could not open the page itself.)"
+    },
+    {
+     "for": "position",
+     "kind": "statement",
+     "title": "The Lovell Telescope: Facts and Figures, Jodrell Bank",
+     "url": "https://www.jb.man.ac.uk/aboutus/lovell/facts.html",
+     "date": null,
+     "says": "The outer edge of the railway track is 107.5 m across. (Read through a web search summary; I could not open the page itself.)"
+    }
+   ],
+   "appears": "1954-03-15",
+   "appears_basis": "reported",
+   "shapes": [
+    {
+     "type": "lathe",
+     "profile": [
+      [
+       53.63,
+       0.6
+      ],
+      [
+       53.87,
+       0.6
+      ],
+      [
+       53.87,
+       0.85
+      ],
+      [
+       53.63,
+       0.85
+      ],
+      [
+       53.63,
+       0.6
+      ]
+     ],
+     "seg": 128,
+     "finish": "steel"
+    },
+    {
+     "type": "lathe",
+     "profile": [
+      [
+       48.448,
+       0.6
+      ],
+      [
+       48.687999999999995,
+       0.6
+      ],
+      [
+       48.687999999999995,
+       0.85
+      ],
+      [
+       48.448,
+       0.85
+      ],
+      [
+       48.448,
+       0.6
+      ]
+     ],
+     "seg": 128,
+     "finish": "steel"
+    }
+   ],
+   "settle": "For the metal: the rail order or a rail section drawing.",
+   "step": "track"
+  },
+  {
+   "id": "pivot",
+   "name": "Central pivot",
+   "count": "1",
+   "why": "It keeps the turning structure on centre.",
+   "material": "not stated in what I read",
+   "grades": {
+    "exists": "B",
+    "count": "B",
+    "shape": "C",
+    "position": "B",
+    "material": "D"
+   },
+   "proof": [
+    {
+     "for": "exists",
+     "kind": "report",
+     "title": "Wikipedia: Lovell Telescope",
+     "url": "https://en.wikipedia.org/wiki/Lovell_Telescope",
+     "date": null,
+     "says": "The central pivot was delivered to the site on 11 May 1954. (Read through a web search summary; I could not open the page itself.)"
+    },
+    {
+     "for": "count",
+     "kind": "report",
+     "title": "Wikipedia: Lovell Telescope",
+     "url": "https://en.wikipedia.org/wiki/Lovell_Telescope",
+     "date": null,
+     "says": "One pivot. (Read through a web search summary; I could not open the page itself.)"
+    },
+    {
+     "for": "position",
+     "kind": "filing",
+     "title": "Historic England list entry 1221685",
+     "url": "https://historicengland.org.uk/listing/the-list/list-entry/1221685",
+     "date": "2017-07-10",
+     "says": "A smaller double-rail track surrounds the central pivot. (Read through a web search summary; I could not open the page itself.)"
+    }
+   ],
+   "appears": "1954-05-11",
+   "appears_basis": "reported",
+   "shapes": [
+    {
+     "type": "cyl",
+     "r": 1.6,
+     "h": 3.3,
+     "at": [
+      0,
+      0,
+      1.2
+     ],
+     "finish": "dark"
+    }
+   ],
+   "settle": "A photo of the pivot with a person beside it.",
+   "alt": "It could be wider and lower.",
+   "step": "pivot"
+  },
+  {
+   "id": "bogie.wind",
+   "name": "Corner bogies",
+   "count": "8",
+   "why": "They carry part of the weight and brace the towers against wind.",
+   "material": "not stated in what I read",
+   "grades": {
+    "exists": "B",
+    "count": "B",
+    "shape": "C",
+    "position": "C",
+    "material": "D"
+   },
+   "proof": [
+    {
+     "for": "exists",
+     "kind": "report",
+     "title": "David Darling encyclopedia: Jodrell Bank",
+     "url": "https://www.daviddarling.info/encyclopedia/J/JodrellBank.html",
+     "date": null,
+     "says": "The corner bogies carry part of the weight and act as wind-braces. (Read through a web search summary; I could not open the page itself.)"
+    },
+    {
+     "for": "count",
+     "kind": "report",
+     "title": "David Darling encyclopedia: Jodrell Bank",
+     "url": "https://www.daviddarling.info/encyclopedia/J/JodrellBank.html",
+     "date": null,
+     "says": "Each tower is mounted on six roller-bogies, four at the corners of the tower base and two at its centre. (Read through a web search summary; I could not open the page itself.)"
+    }
+   ],
+   "appears": "1955-04-15",
+   "appears_basis": "reported",
+   "shapes": [
+    {
+     "type": "box",
+     "size": [
+      1.6,
+      4.5,
+      0.9
+     ],
+     "at": [
+      -51.8947,
+      -14,
+      1.95
+     ],
+     "rot": [
+      0,
+      0,
+      -164.902
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      1.1,
+      1.1
+     ],
+     "at": [
+      -52.2464,
+      -12.6966,
+      1.4
+     ],
+     "rot": [
+      0,
+      0,
+      -164.902
+     ],
+     "finish": "dark"
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      1.1,
+      1.1
+     ],
+     "at": [
+      -51.5431,
+      -15.3034,
+      1.4
+     ],
+     "rot": [
+      0,
+      0,
+      -164.902
+     ],
+     "finish": "dark"
+    },
+    {
+     "type": "box",
+     "size": [
+      1.6,
+      4.5,
+      0.9
+     ],
+     "at": [
+      -46.5065,
+      -14,
+      1.95
+     ],
+     "rot": [
+      0,
+      0,
+      -163.246
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      1.1,
+      1.1
+     ],
+     "at": [
+      -46.8956,
+      -12.7073,
+      1.4
+     ],
+     "rot": [
+      0,
+      0,
+      -163.246
+     ],
+     "finish": "dark"
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      1.1,
+      1.1
+     ],
+     "at": [
+      -46.1173,
+      -15.2927,
+      1.4
+     ],
+     "rot": [
+      0,
+      0,
+      -163.246
+     ],
+     "finish": "dark"
+    },
+    {
+     "type": "box",
+     "size": [
+      1.6,
+      4.5,
+      0.9
+     ],
+     "at": [
+      -51.8947,
+      14,
+      1.95
+     ],
+     "rot": [
+      0,
+      0,
+      164.902
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      1.1,
+      1.1
+     ],
+     "at": [
+      -51.5431,
+      15.3034,
+      1.4
+     ],
+     "rot": [
+      0,
+      0,
+      164.902
+     ],
+     "finish": "dark"
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      1.1,
+      1.1
+     ],
+     "at": [
+      -52.2464,
+      12.6966,
+      1.4
+     ],
+     "rot": [
+      0,
+      0,
+      164.902
+     ],
+     "finish": "dark"
+    },
+    {
+     "type": "box",
+     "size": [
+      1.6,
+      4.5,
+      0.9
+     ],
+     "at": [
+      -46.5065,
+      14,
+      1.95
+     ],
+     "rot": [
+      0,
+      0,
+      163.246
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      1.1,
+      1.1
+     ],
+     "at": [
+      -46.1173,
+      15.2927,
+      1.4
+     ],
+     "rot": [
+      0,
+      0,
+      163.246
+     ],
+     "finish": "dark"
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      1.1,
+      1.1
+     ],
+     "at": [
+      -46.8956,
+      12.7073,
+      1.4
+     ],
+     "rot": [
+      0,
+      0,
+      163.246
+     ],
+     "finish": "dark"
+    },
+    {
+     "type": "box",
+     "size": [
+      1.6,
+      4.5,
+      0.9
+     ],
+     "at": [
+      51.8947,
+      -14,
+      1.95
+     ],
+     "rot": [
+      0,
+      0,
+      -15.098
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      1.1,
+      1.1
+     ],
+     "at": [
+      51.5431,
+      -15.3034,
+      1.4
+     ],
+     "rot": [
+      0,
+      0,
+      -15.098
+     ],
+     "finish": "dark"
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      1.1,
+      1.1
+     ],
+     "at": [
+      52.2464,
+      -12.6966,
+      1.4
+     ],
+     "rot": [
+      0,
+      0,
+      -15.098
+     ],
+     "finish": "dark"
+    },
+    {
+     "type": "box",
+     "size": [
+      1.6,
+      4.5,
+      0.9
+     ],
+     "at": [
+      46.5065,
+      -14,
+      1.95
+     ],
+     "rot": [
+      0,
+      0,
+      -16.754
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      1.1,
+      1.1
+     ],
+     "at": [
+      46.1173,
+      -15.2927,
+      1.4
+     ],
+     "rot": [
+      0,
+      0,
+      -16.754
+     ],
+     "finish": "dark"
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      1.1,
+      1.1
+     ],
+     "at": [
+      46.8956,
+      -12.7073,
+      1.4
+     ],
+     "rot": [
+      0,
+      0,
+      -16.754
+     ],
+     "finish": "dark"
+    },
+    {
+     "type": "box",
+     "size": [
+      1.6,
+      4.5,
+      0.9
+     ],
+     "at": [
+      51.8947,
+      14,
+      1.95
+     ],
+     "rot": [
+      0,
+      0,
+      15.098
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      1.1,
+      1.1
+     ],
+     "at": [
+      52.2464,
+      12.6966,
+      1.4
+     ],
+     "rot": [
+      0,
+      0,
+      15.098
+     ],
+     "finish": "dark"
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      1.1,
+      1.1
+     ],
+     "at": [
+      51.5431,
+      15.3034,
+      1.4
+     ],
+     "rot": [
+      0,
+      0,
+      15.098
+     ],
+     "finish": "dark"
+    },
+    {
+     "type": "box",
+     "size": [
+      1.6,
+      4.5,
+      0.9
+     ],
+     "at": [
+      46.5065,
+      14,
+      1.95
+     ],
+     "rot": [
+      0,
+      0,
+      16.754
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      1.1,
+      1.1
+     ],
+     "at": [
+      46.8956,
+      12.7073,
+      1.4
+     ],
+     "rot": [
+      0,
+      0,
+      16.754
+     ],
+     "finish": "dark"
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      1.1,
+      1.1
+     ],
+     "at": [
+      46.1173,
+      15.2927,
+      1.4
+     ],
+     "rot": [
+      0,
+      0,
+      16.754
+     ],
+     "finish": "dark"
+    }
+   ],
+   "settle": "A plan of the tower feet.",
+   "alt": "The feet may sit wider along the track.",
+   "step": "bogie"
+  },
+  {
+   "id": "bogie.drive",
+   "name": "Driven bogies",
+   "count": "4",
+   "why": "Electric motors turn them, and the telescope moves round.",
+   "material": "not stated in what I read",
+   "grades": {
+    "exists": "B",
+    "count": "B",
+    "shape": "C",
+    "position": "C",
+    "material": "D"
+   },
+   "proof": [
+    {
+     "for": "exists",
+     "kind": "report",
+     "title": "David Darling encyclopedia: Jodrell Bank",
+     "url": "https://www.daviddarling.info/encyclopedia/J/JodrellBank.html",
+     "date": null,
+     "says": "The centre bogies are driven by electric motors to rotate the telescope. (Read through a web search summary; I could not open the page itself.)"
+    },
+    {
+     "for": "count",
+     "kind": "report",
+     "title": "David Darling encyclopedia: Jodrell Bank",
+     "url": "https://www.daviddarling.info/encyclopedia/J/JodrellBank.html",
+     "date": null,
+     "says": "Two at the centre of each tower base. (Read through a web search summary; I could not open the page itself.)"
+    }
+   ],
+   "appears": "1955-04-15",
+   "appears_basis": "reported",
+   "shapes": [
+    {
+     "type": "box",
+     "size": [
+      1.8,
+      5.5,
+      0.9
+     ],
+     "at": [
+      -53.75,
+      0,
+      1.95
+     ],
+     "rot": [
+      0,
+      0,
+      180.0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      1.1,
+      1.1
+     ],
+     "at": [
+      -53.75,
+      1.65,
+      1.4
+     ],
+     "rot": [
+      0,
+      0,
+      180.0
+     ],
+     "finish": "dark"
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      1.1,
+      1.1
+     ],
+     "at": [
+      -53.75,
+      -1.65,
+      1.4
+     ],
+     "rot": [
+      0,
+      0,
+      180.0
+     ],
+     "finish": "dark"
+    },
+    {
+     "type": "box",
+     "size": [
+      1.8,
+      5.5,
+      0.9
+     ],
+     "at": [
+      -48.568,
+      0,
+      1.95
+     ],
+     "rot": [
+      0,
+      0,
+      180.0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      1.1,
+      1.1
+     ],
+     "at": [
+      -48.568,
+      1.65,
+      1.4
+     ],
+     "rot": [
+      0,
+      0,
+      180.0
+     ],
+     "finish": "dark"
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      1.1,
+      1.1
+     ],
+     "at": [
+      -48.568,
+      -1.65,
+      1.4
+     ],
+     "rot": [
+      0,
+      0,
+      180.0
+     ],
+     "finish": "dark"
+    },
+    {
+     "type": "box",
+     "size": [
+      1.8,
+      5.5,
+      0.9
+     ],
+     "at": [
+      53.75,
+      0,
+      1.95
+     ],
+     "rot": [
+      0,
+      0,
+      0.0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      1.1,
+      1.1
+     ],
+     "at": [
+      53.75,
+      -1.65,
+      1.4
+     ],
+     "rot": [
+      0,
+      0,
+      0.0
+     ],
+     "finish": "dark"
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      1.1,
+      1.1
+     ],
+     "at": [
+      53.75,
+      1.65,
+      1.4
+     ],
+     "rot": [
+      0,
+      0,
+      0.0
+     ],
+     "finish": "dark"
+    },
+    {
+     "type": "box",
+     "size": [
+      1.8,
+      5.5,
+      0.9
+     ],
+     "at": [
+      48.568,
+      0,
+      1.95
+     ],
+     "rot": [
+      0,
+      0,
+      0.0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      1.1,
+      1.1
+     ],
+     "at": [
+      48.568,
+      -1.65,
+      1.4
+     ],
+     "rot": [
+      0,
+      0,
+      0.0
+     ],
+     "finish": "dark"
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      1.1,
+      1.1
+     ],
+     "at": [
+      48.568,
+      1.65,
+      1.4
+     ],
+     "rot": [
+      0,
+      0,
+      0.0
+     ],
+     "finish": "dark"
+    }
+   ],
+   "settle": "A plan of the tower feet.",
+   "alt": "They may be longer, with more wheels.",
+   "step": "bogie"
+  },
+  {
+   "id": "motor.az",
+   "name": "Turning motors",
+   "count": "unknown",
+   "why": "They drive the centre bogies.",
+   "material": "electric motors",
+   "grades": {
+    "exists": "B",
+    "count": "D",
+    "shape": "D",
+    "position": "C",
+    "material": "D"
+   },
+   "proof": [
+    {
+     "for": "exists",
+     "kind": "report",
+     "title": "David Darling encyclopedia: Jodrell Bank",
+     "url": "https://www.daviddarling.info/encyclopedia/J/JodrellBank.html",
+     "date": null,
+     "says": "The centre bogies are driven by electric motors. (Read through a web search summary; I could not open the page itself.)"
+    }
+   ],
+   "appears": "1955-06-01",
+   "appears_basis": "assumed",
+   "shapes": [
+    {
+     "type": "box",
+     "size": [
+      1.6,
+      1.4,
+      1.2
+     ],
+     "at": [
+      -51.1,
+      0,
+      3.1
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      1.6,
+      1.4,
+      1.2
+     ],
+     "at": [
+      51.1,
+      0,
+      3.1
+     ]
+    }
+   ],
+   "settle": "A maker's plate or a photo inside the base of a tower.",
+   "alt": "They could be inside the bogie frames."
+  },
+  {
+   "id": "girder.dia",
+   "name": "Diametral girder",
+   "count": "1",
+   "why": "It ties the two towers together through the centre pivot.",
+   "material": "steel lattice",
+   "grades": {
+    "exists": "B",
+    "count": "B",
+    "shape": "C",
+    "position": "C",
+    "material": "C"
+   },
+   "proof": [
+    {
+     "for": "exists",
+     "kind": "filing",
+     "title": "Historic England list entry 1221685",
+     "url": "https://historicengland.org.uk/listing/the-list/list-entry/1221685",
+     "date": "2017-07-10",
+     "says": "A cradle was later constructed around the diametral girder. (Read through a web search summary; I could not open the page itself.)"
+    },
+    {
+     "for": "count",
+     "kind": "filing",
+     "title": "Historic England list entry 1221685",
+     "url": "https://historicengland.org.uk/listing/the-list/list-entry/1221685",
+     "date": "2017-07-10",
+     "says": "The entry speaks of one girder. (Read through a web search summary; I could not open the page itself.)"
+    }
+   ],
+   "appears": "1954-10-01",
+   "appears_basis": "assumed",
+   "shapes": [
+    {
+     "type": "box",
+     "size": [
+      0.45,
+      0.45,
+      92.0
+     ],
+     "at": [
+      0.0,
+      -3.0,
+      3.0
+     ],
+     "rot": [
+      0.0,
+      90.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.45,
+      0.45,
+      92.0
+     ],
+     "at": [
+      0.0,
+      3.0,
+      3.0
+     ],
+     "rot": [
+      0.0,
+      90.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.45,
+      0.45,
+      92.0
+     ],
+     "at": [
+      0.0,
+      3.0,
+      8.5
+     ],
+     "rot": [
+      0.0,
+      90.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.45,
+      0.45,
+      92.0
+     ],
+     "at": [
+      0.0,
+      -3.0,
+      8.5
+     ],
+     "rot": [
+      0.0,
+      90.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      6.0
+     ],
+     "at": [
+      -46.0,
+      0.0,
+      3.0
+     ],
+     "rot": [
+      -90.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      9.7354
+     ],
+     "at": [
+      -42.1667,
+      0.0,
+      3.0
+     ],
+     "rot": [
+      90.0,
+      51.953,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      5.5
+     ],
+     "at": [
+      -46.0,
+      3.0,
+      5.75
+     ],
+     "rot": [
+      -0.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      9.4355
+     ],
+     "at": [
+      -42.1667,
+      3.0,
+      5.75
+     ],
+     "rot": [
+      -0.0,
+      54.3447,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      6.0
+     ],
+     "at": [
+      -46.0,
+      0.0,
+      8.5
+     ],
+     "rot": [
+      90.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      9.7354
+     ],
+     "at": [
+      -42.1667,
+      0.0,
+      8.5
+     ],
+     "rot": [
+      -90.0,
+      51.953,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      5.5
+     ],
+     "at": [
+      -46.0,
+      -3.0,
+      5.75
+     ],
+     "rot": [
+      -180.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      9.4355
+     ],
+     "at": [
+      -42.1667,
+      -3.0,
+      5.75
+     ],
+     "rot": [
+      -180.0,
+      54.3447,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      6.0
+     ],
+     "at": [
+      -38.3333,
+      0.0,
+      3.0
+     ],
+     "rot": [
+      -90.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      9.7354
+     ],
+     "at": [
+      -34.5,
+      0.0,
+      3.0
+     ],
+     "rot": [
+      -90.0,
+      51.953,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      5.5
+     ],
+     "at": [
+      -38.3333,
+      3.0,
+      5.75
+     ],
+     "rot": [
+      -0.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      9.4355
+     ],
+     "at": [
+      -34.5,
+      3.0,
+      5.75
+     ],
+     "rot": [
+      -180.0,
+      54.3447,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      6.0
+     ],
+     "at": [
+      -38.3333,
+      0.0,
+      8.5
+     ],
+     "rot": [
+      90.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      9.7354
+     ],
+     "at": [
+      -34.5,
+      0.0,
+      8.5
+     ],
+     "rot": [
+      90.0,
+      51.953,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      5.5
+     ],
+     "at": [
+      -38.3333,
+      -3.0,
+      5.75
+     ],
+     "rot": [
+      -180.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      9.4355
+     ],
+     "at": [
+      -34.5,
+      -3.0,
+      5.75
+     ],
+     "rot": [
+      -0.0,
+      54.3447,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      6.0
+     ],
+     "at": [
+      -30.6667,
+      0.0,
+      3.0
+     ],
+     "rot": [
+      -90.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      9.7354
+     ],
+     "at": [
+      -26.8333,
+      0.0,
+      3.0
+     ],
+     "rot": [
+      90.0,
+      51.953,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      5.5
+     ],
+     "at": [
+      -30.6667,
+      3.0,
+      5.75
+     ],
+     "rot": [
+      -0.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      9.4355
+     ],
+     "at": [
+      -26.8333,
+      3.0,
+      5.75
+     ],
+     "rot": [
+      -0.0,
+      54.3447,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      6.0
+     ],
+     "at": [
+      -30.6667,
+      0.0,
+      8.5
+     ],
+     "rot": [
+      90.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      9.7354
+     ],
+     "at": [
+      -26.8333,
+      0.0,
+      8.5
+     ],
+     "rot": [
+      -90.0,
+      51.953,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      5.5
+     ],
+     "at": [
+      -30.6667,
+      -3.0,
+      5.75
+     ],
+     "rot": [
+      -180.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      9.4355
+     ],
+     "at": [
+      -26.8333,
+      -3.0,
+      5.75
+     ],
+     "rot": [
+      -180.0,
+      54.3447,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      6.0
+     ],
+     "at": [
+      -23.0,
+      0.0,
+      3.0
+     ],
+     "rot": [
+      -90.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      9.7354
+     ],
+     "at": [
+      -19.1667,
+      0.0,
+      3.0
+     ],
+     "rot": [
+      -90.0,
+      51.953,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      5.5
+     ],
+     "at": [
+      -23.0,
+      3.0,
+      5.75
+     ],
+     "rot": [
+      -0.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      9.4355
+     ],
+     "at": [
+      -19.1667,
+      3.0,
+      5.75
+     ],
+     "rot": [
+      -180.0,
+      54.3447,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      6.0
+     ],
+     "at": [
+      -23.0,
+      0.0,
+      8.5
+     ],
+     "rot": [
+      90.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      9.7354
+     ],
+     "at": [
+      -19.1667,
+      0.0,
+      8.5
+     ],
+     "rot": [
+      90.0,
+      51.953,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      5.5
+     ],
+     "at": [
+      -23.0,
+      -3.0,
+      5.75
+     ],
+     "rot": [
+      -180.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      9.4355
+     ],
+     "at": [
+      -19.1667,
+      -3.0,
+      5.75
+     ],
+     "rot": [
+      -0.0,
+      54.3447,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      6.0
+     ],
+     "at": [
+      -15.3333,
+      0.0,
+      3.0
+     ],
+     "rot": [
+      -90.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      9.7354
+     ],
+     "at": [
+      -11.5,
+      0.0,
+      3.0
+     ],
+     "rot": [
+      90.0,
+      51.953,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      5.5
+     ],
+     "at": [
+      -15.3333,
+      3.0,
+      5.75
+     ],
+     "rot": [
+      -0.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      9.4355
+     ],
+     "at": [
+      -11.5,
+      3.0,
+      5.75
+     ],
+     "rot": [
+      -0.0,
+      54.3447,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      6.0
+     ],
+     "at": [
+      -15.3333,
+      0.0,
+      8.5
+     ],
+     "rot": [
+      90.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      9.7354
+     ],
+     "at": [
+      -11.5,
+      0.0,
+      8.5
+     ],
+     "rot": [
+      -90.0,
+      51.953,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      5.5
+     ],
+     "at": [
+      -15.3333,
+      -3.0,
+      5.75
+     ],
+     "rot": [
+      -180.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      9.4355
+     ],
+     "at": [
+      -11.5,
+      -3.0,
+      5.75
+     ],
+     "rot": [
+      -180.0,
+      54.3447,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      6.0
+     ],
+     "at": [
+      -7.6667,
+      0.0,
+      3.0
+     ],
+     "rot": [
+      -90.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      9.7354
+     ],
+     "at": [
+      -3.8333,
+      0.0,
+      3.0
+     ],
+     "rot": [
+      -90.0,
+      51.953,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      5.5
+     ],
+     "at": [
+      -7.6667,
+      3.0,
+      5.75
+     ],
+     "rot": [
+      -0.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      9.4355
+     ],
+     "at": [
+      -3.8333,
+      3.0,
+      5.75
+     ],
+     "rot": [
+      -180.0,
+      54.3447,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      6.0
+     ],
+     "at": [
+      -7.6667,
+      0.0,
+      8.5
+     ],
+     "rot": [
+      90.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      9.7354
+     ],
+     "at": [
+      -3.8333,
+      0.0,
+      8.5
+     ],
+     "rot": [
+      90.0,
+      51.953,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      5.5
+     ],
+     "at": [
+      -7.6667,
+      -3.0,
+      5.75
+     ],
+     "rot": [
+      -180.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      9.4355
+     ],
+     "at": [
+      -3.8333,
+      -3.0,
+      5.75
+     ],
+     "rot": [
+      -0.0,
+      54.3447,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      6.0
+     ],
+     "at": [
+      0.0,
+      0.0,
+      3.0
+     ],
+     "rot": [
+      -90.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      9.7354
+     ],
+     "at": [
+      3.8333,
+      0.0,
+      3.0
+     ],
+     "rot": [
+      90.0,
+      51.953,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      5.5
+     ],
+     "at": [
+      0.0,
+      3.0,
+      5.75
+     ],
+     "rot": [
+      -0.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      9.4355
+     ],
+     "at": [
+      3.8333,
+      3.0,
+      5.75
+     ],
+     "rot": [
+      -0.0,
+      54.3447,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      6.0
+     ],
+     "at": [
+      0.0,
+      0.0,
+      8.5
+     ],
+     "rot": [
+      90.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      9.7354
+     ],
+     "at": [
+      3.8333,
+      0.0,
+      8.5
+     ],
+     "rot": [
+      -90.0,
+      51.953,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      5.5
+     ],
+     "at": [
+      0.0,
+      -3.0,
+      5.75
+     ],
+     "rot": [
+      -180.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      9.4355
+     ],
+     "at": [
+      3.8333,
+      -3.0,
+      5.75
+     ],
+     "rot": [
+      -180.0,
+      54.3447,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      6.0
+     ],
+     "at": [
+      7.6667,
+      0.0,
+      3.0
+     ],
+     "rot": [
+      -90.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      9.7354
+     ],
+     "at": [
+      11.5,
+      0.0,
+      3.0
+     ],
+     "rot": [
+      -90.0,
+      51.953,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      5.5
+     ],
+     "at": [
+      7.6667,
+      3.0,
+      5.75
+     ],
+     "rot": [
+      -0.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      9.4355
+     ],
+     "at": [
+      11.5,
+      3.0,
+      5.75
+     ],
+     "rot": [
+      -180.0,
+      54.3447,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      6.0
+     ],
+     "at": [
+      7.6667,
+      0.0,
+      8.5
+     ],
+     "rot": [
+      90.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      9.7354
+     ],
+     "at": [
+      11.5,
+      0.0,
+      8.5
+     ],
+     "rot": [
+      90.0,
+      51.953,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      5.5
+     ],
+     "at": [
+      7.6667,
+      -3.0,
+      5.75
+     ],
+     "rot": [
+      -180.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      9.4355
+     ],
+     "at": [
+      11.5,
+      -3.0,
+      5.75
+     ],
+     "rot": [
+      -0.0,
+      54.3447,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      6.0
+     ],
+     "at": [
+      15.3333,
+      0.0,
+      3.0
+     ],
+     "rot": [
+      -90.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      9.7354
+     ],
+     "at": [
+      19.1667,
+      0.0,
+      3.0
+     ],
+     "rot": [
+      90.0,
+      51.953,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      5.5
+     ],
+     "at": [
+      15.3333,
+      3.0,
+      5.75
+     ],
+     "rot": [
+      -0.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      9.4355
+     ],
+     "at": [
+      19.1667,
+      3.0,
+      5.75
+     ],
+     "rot": [
+      -0.0,
+      54.3447,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      6.0
+     ],
+     "at": [
+      15.3333,
+      0.0,
+      8.5
+     ],
+     "rot": [
+      90.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      9.7354
+     ],
+     "at": [
+      19.1667,
+      0.0,
+      8.5
+     ],
+     "rot": [
+      -90.0,
+      51.953,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      5.5
+     ],
+     "at": [
+      15.3333,
+      -3.0,
+      5.75
+     ],
+     "rot": [
+      -180.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      9.4355
+     ],
+     "at": [
+      19.1667,
+      -3.0,
+      5.75
+     ],
+     "rot": [
+      -180.0,
+      54.3447,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      6.0
+     ],
+     "at": [
+      23.0,
+      0.0,
+      3.0
+     ],
+     "rot": [
+      -90.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      9.7354
+     ],
+     "at": [
+      26.8333,
+      0.0,
+      3.0
+     ],
+     "rot": [
+      -90.0,
+      51.953,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      5.5
+     ],
+     "at": [
+      23.0,
+      3.0,
+      5.75
+     ],
+     "rot": [
+      -0.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      9.4355
+     ],
+     "at": [
+      26.8333,
+      3.0,
+      5.75
+     ],
+     "rot": [
+      -180.0,
+      54.3447,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      6.0
+     ],
+     "at": [
+      23.0,
+      0.0,
+      8.5
+     ],
+     "rot": [
+      90.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      9.7354
+     ],
+     "at": [
+      26.8333,
+      0.0,
+      8.5
+     ],
+     "rot": [
+      90.0,
+      51.953,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      5.5
+     ],
+     "at": [
+      23.0,
+      -3.0,
+      5.75
+     ],
+     "rot": [
+      -180.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      9.4355
+     ],
+     "at": [
+      26.8333,
+      -3.0,
+      5.75
+     ],
+     "rot": [
+      -0.0,
+      54.3447,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      6.0
+     ],
+     "at": [
+      30.6667,
+      0.0,
+      3.0
+     ],
+     "rot": [
+      -90.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      9.7354
+     ],
+     "at": [
+      34.5,
+      0.0,
+      3.0
+     ],
+     "rot": [
+      90.0,
+      51.953,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      5.5
+     ],
+     "at": [
+      30.6667,
+      3.0,
+      5.75
+     ],
+     "rot": [
+      -0.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      9.4355
+     ],
+     "at": [
+      34.5,
+      3.0,
+      5.75
+     ],
+     "rot": [
+      -0.0,
+      54.3447,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      6.0
+     ],
+     "at": [
+      30.6667,
+      0.0,
+      8.5
+     ],
+     "rot": [
+      90.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      9.7354
+     ],
+     "at": [
+      34.5,
+      0.0,
+      8.5
+     ],
+     "rot": [
+      -90.0,
+      51.953,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      5.5
+     ],
+     "at": [
+      30.6667,
+      -3.0,
+      5.75
+     ],
+     "rot": [
+      -180.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      9.4355
+     ],
+     "at": [
+      34.5,
+      -3.0,
+      5.75
+     ],
+     "rot": [
+      -180.0,
+      54.3447,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      6.0
+     ],
+     "at": [
+      38.3333,
+      0.0,
+      3.0
+     ],
+     "rot": [
+      -90.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      9.7354
+     ],
+     "at": [
+      42.1667,
+      0.0,
+      3.0
+     ],
+     "rot": [
+      -90.0,
+      51.953,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      5.5
+     ],
+     "at": [
+      38.3333,
+      3.0,
+      5.75
+     ],
+     "rot": [
+      -0.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      9.4355
+     ],
+     "at": [
+      42.1667,
+      3.0,
+      5.75
+     ],
+     "rot": [
+      -180.0,
+      54.3447,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      6.0
+     ],
+     "at": [
+      38.3333,
+      0.0,
+      8.5
+     ],
+     "rot": [
+      90.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      9.7354
+     ],
+     "at": [
+      42.1667,
+      0.0,
+      8.5
+     ],
+     "rot": [
+      90.0,
+      51.953,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      5.5
+     ],
+     "at": [
+      38.3333,
+      -3.0,
+      5.75
+     ],
+     "rot": [
+      -180.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      9.4355
+     ],
+     "at": [
+      42.1667,
+      -3.0,
+      5.75
+     ],
+     "rot": [
+      -0.0,
+      54.3447,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      6.0
+     ],
+     "at": [
+      46.0,
+      0.0,
+      3.0
+     ],
+     "rot": [
+      -90.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      5.5
+     ],
+     "at": [
+      46.0,
+      3.0,
+      5.75
+     ],
+     "rot": [
+      -0.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      6.0
+     ],
+     "at": [
+      46.0,
+      0.0,
+      8.5
+     ],
+     "rot": [
+      90.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.25,
+      0.25,
+      5.5
+     ],
+     "at": [
+      46.0,
+      -3.0,
+      5.75
+     ],
+     "rot": [
+      -180.0,
+      0.0,
+      0
+     ]
+    }
+   ],
+   "settle": "An elevation drawing from Husband and Company.",
+   "alt": "It may be deeper in the middle than at the ends.",
+   "finish": "tower"
+  },
+  {
+   "id": "towers",
+   "name": "Two towers",
+   "count": "2",
+   "why": "They hold the bowl by its sides, high enough for it to turn over.",
+   "material": "lattice steel",
+   "grades": {
+    "exists": "B",
+    "count": "B",
+    "shape": "C",
+    "position": "C",
+    "material": "C"
+   },
+   "proof": [
+    {
+     "for": "exists",
+     "kind": "filing",
+     "title": "Historic England list entry 1221685",
+     "url": "https://historicengland.org.uk/listing/the-list/list-entry/1221685",
+     "date": "2017-07-10",
+     "says": "Trunnion bearings sit at the top of the two towers. (Read through a web search summary; I could not open the page itself.)"
+    },
+    {
+     "for": "count",
+     "kind": "report",
+     "title": "Radio & TV News, February 1958",
+     "url": "https://www.rfcafe.com/references/radio-news/jodrell-bank-radio-telescope-radio-tv-news-february-1958.htm",
+     "date": "1958-02",
+     "says": "The bowl attaches to two towers. (Read through a web search summary; I could not open the page itself.)"
+    }
+   ],
+   "appears": "1955-06-01",
+   "appears_basis": "assumed",
+   "shapes": [
+    {
+     "type": "box",
+     "size": [
+      0.7,
+      0.7,
+      48.1509
+     ],
+     "at": [
+      -43.95,
+      -8.25,
+      25.65
+     ],
+     "rot": [
+      -13.8912,
+      5.8407,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.7,
+      0.7,
+      48.1824
+     ],
+     "at": [
+      -49.1,
+      -8.25,
+      25.65
+     ],
+     "rot": [
+      -13.8912,
+      6.1956,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.7,
+      0.7,
+      48.1824
+     ],
+     "at": [
+      -49.1,
+      8.25,
+      25.65
+     ],
+     "rot": [
+      13.8912,
+      6.1956,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.7,
+      0.7,
+      48.1509
+     ],
+     "at": [
+      -43.95,
+      8.25,
+      25.65
+     ],
+     "rot": [
+      13.8912,
+      5.8407,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.3
+     ],
+     "at": [
+      -49.05,
+      -14.0,
+      2.4
+     ],
+     "rot": [
+      0.0,
+      -90.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      10.0573
+     ],
+     "at": [
+      -48.6417,
+      -13.0417,
+      6.275
+     ],
+     "rot": [
+      -13.8912,
+      37.4581,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      28.0
+     ],
+     "at": [
+      -51.7,
+      0.0,
+      2.4
+     ],
+     "rot": [
+      -90.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      27.2241
+     ],
+     "at": [
+      -51.2667,
+      -0.9583,
+      6.275
+     ],
+     "rot": [
+      -73.452,
+      1.8243,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.3
+     ],
+     "at": [
+      -49.05,
+      14.0,
+      2.4
+     ],
+     "rot": [
+      0.0,
+      90.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      9.1318
+     ],
+     "at": [
+      -48.6167,
+      13.0417,
+      6.275
+     ],
+     "rot": [
+      13.8912,
+      -29.044,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      28.0
+     ],
+     "at": [
+      -46.4,
+      0.0,
+      2.4
+     ],
+     "rot": [
+      90.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      27.2226
+     ],
+     "at": [
+      -45.9917,
+      0.9583,
+      6.275
+     ],
+     "rot": [
+      73.452,
+      1.7191,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.25
+     ],
+     "at": [
+      -48.2083,
+      -12.0833,
+      10.15
+     ],
+     "rot": [
+      0.0,
+      -90.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      9.1077
+     ],
+     "at": [
+      -47.775,
+      -11.125,
+      14.025
+     ],
+     "rot": [
+      -13.8912,
+      -28.769,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      24.1667
+     ],
+     "at": [
+      -50.8333,
+      0.0,
+      10.15
+     ],
+     "rot": [
+      -90.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      23.577
+     ],
+     "at": [
+      -50.4,
+      0.9583,
+      14.025
+     ],
+     "rot": [
+      70.796,
+      2.1066,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.25
+     ],
+     "at": [
+      -48.2083,
+      12.0833,
+      10.15
+     ],
+     "rot": [
+      0.0,
+      90.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      10.027
+     ],
+     "at": [
+      -47.8,
+      11.125,
+      14.025
+     ],
+     "rot": [
+      13.8912,
+      37.2313,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      24.1667
+     ],
+     "at": [
+      -45.5833,
+      0.0,
+      10.15
+     ],
+     "rot": [
+      90.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      23.5752
+     ],
+     "at": [
+      -45.175,
+      -0.9583,
+      14.025
+     ],
+     "rot": [
+      -70.796,
+      1.9852,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.2
+     ],
+     "at": [
+      -47.3667,
+      -10.1667,
+      17.9
+     ],
+     "rot": [
+      0.0,
+      -90.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      9.9968
+     ],
+     "at": [
+      -46.9583,
+      -9.2083,
+      21.775
+     ],
+     "rot": [
+      -13.8912,
+      37.0031,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      20.3333
+     ],
+     "at": [
+      -49.9667,
+      0.0,
+      17.9
+     ],
+     "rot": [
+      -90.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      19.9997
+     ],
+     "at": [
+      -49.5333,
+      -0.9583,
+      21.775
+     ],
+     "rot": [
+      -67.1779,
+      2.4836,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.2
+     ],
+     "at": [
+      -47.3667,
+      10.1667,
+      17.9
+     ],
+     "rot": [
+      0.0,
+      90.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      9.0837
+     ],
+     "at": [
+      -46.9333,
+      9.2083,
+      21.775
+     ],
+     "rot": [
+      13.8912,
+      -28.4925,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      20.3333
+     ],
+     "at": [
+      -44.7667,
+      0.0,
+      17.9
+     ],
+     "rot": [
+      90.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      19.9976
+     ],
+     "at": [
+      -44.3583,
+      0.9583,
+      21.775
+     ],
+     "rot": [
+      67.1779,
+      2.3405,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.15
+     ],
+     "at": [
+      -46.525,
+      -8.25,
+      25.65
+     ],
+     "rot": [
+      0.0,
+      -90.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      9.06
+     ],
+     "at": [
+      -46.0917,
+      -7.2917,
+      29.525
+     ],
+     "rot": [
+      -13.8912,
+      -28.2146,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      16.5
+     ],
+     "at": [
+      -49.1,
+      0.0,
+      25.65
+     ],
+     "rot": [
+      -90.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      16.5374
+     ],
+     "at": [
+      -48.6667,
+      0.9583,
+      29.525
+     ],
+     "rot": [
+      62.0125,
+      3.004,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.15
+     ],
+     "at": [
+      -46.525,
+      8.25,
+      25.65
+     ],
+     "rot": [
+      0.0,
+      90.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      9.9668
+     ],
+     "at": [
+      -46.1167,
+      7.2917,
+      29.525
+     ],
+     "rot": [
+      13.8912,
+      36.7735,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      16.5
+     ],
+     "at": [
+      -43.95,
+      0.0,
+      25.65
+     ],
+     "rot": [
+      90.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      16.5349
+     ],
+     "at": [
+      -43.5417,
+      -0.9583,
+      29.525
+     ],
+     "rot": [
+      -62.0125,
+      2.831,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.1
+     ],
+     "at": [
+      -45.6833,
+      -6.3333,
+      33.4
+     ],
+     "rot": [
+      0.0,
+      -90.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      9.937
+     ],
+     "at": [
+      -45.275,
+      -5.375,
+      37.275
+     ],
+     "rot": [
+      -13.8912,
+      36.5426,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      12.6667
+     ],
+     "at": [
+      -48.2333,
+      0.0,
+      33.4
+     ],
+     "rot": [
+      -90.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      13.2807
+     ],
+     "at": [
+      -47.8,
+      -0.9583,
+      37.275
+     ],
+     "rot": [
+      -54.211,
+      3.7417,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.1
+     ],
+     "at": [
+      -45.6833,
+      6.3333,
+      33.4
+     ],
+     "rot": [
+      0.0,
+      90.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      9.0364
+     ],
+     "at": [
+      -45.25,
+      5.375,
+      37.275
+     ],
+     "rot": [
+      13.8912,
+      -27.9353,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      12.6667
+     ],
+     "at": [
+      -43.1333,
+      0.0,
+      33.4
+     ],
+     "rot": [
+      90.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      13.2775
+     ],
+     "at": [
+      -42.725,
+      0.9583,
+      37.275
+     ],
+     "rot": [
+      54.211,
+      3.5264,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.05
+     ],
+     "at": [
+      -44.8417,
+      -4.4167,
+      41.15
+     ],
+     "rot": [
+      0.0,
+      -90.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      9.0131
+     ],
+     "at": [
+      -44.4083,
+      -3.4583,
+      45.025
+     ],
+     "rot": [
+      -13.8912,
+      -27.6545,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      8.8333
+     ],
+     "at": [
+      -47.3667,
+      0.0,
+      41.15
+     ],
+     "rot": [
+      -90.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      10.4237
+     ],
+     "at": [
+      -46.9333,
+      0.9583,
+      45.025
+     ],
+     "rot": [
+      41.7481,
+      4.7693,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.05
+     ],
+     "at": [
+      -44.8417,
+      4.4167,
+      41.15
+     ],
+     "rot": [
+      0.0,
+      90.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      9.9073
+     ],
+     "at": [
+      -44.4333,
+      3.4583,
+      45.025
+     ],
+     "rot": [
+      13.8912,
+      36.3103,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      8.8333
+     ],
+     "at": [
+      -42.3167,
+      0.0,
+      41.15
+     ],
+     "rot": [
+      90.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      10.4197
+     ],
+     "at": [
+      -41.9083,
+      -0.9583,
+      45.025
+     ],
+     "rot": [
+      -41.7481,
+      4.4953,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.0
+     ],
+     "at": [
+      -44.0,
+      -2.5,
+      48.9
+     ],
+     "rot": [
+      0.0,
+      -90.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.0
+     ],
+     "at": [
+      -46.5,
+      0.0,
+      48.9
+     ],
+     "rot": [
+      -90.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.0
+     ],
+     "at": [
+      -44.0,
+      2.5,
+      48.9
+     ],
+     "rot": [
+      0.0,
+      90.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.0
+     ],
+     "at": [
+      -41.5,
+      0.0,
+      48.9
+     ],
+     "rot": [
+      90.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.7,
+      0.7,
+      48.1509
+     ],
+     "at": [
+      43.95,
+      -8.25,
+      25.65
+     ],
+     "rot": [
+      -13.8912,
+      -5.8407,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.7,
+      0.7,
+      48.1824
+     ],
+     "at": [
+      49.1,
+      -8.25,
+      25.65
+     ],
+     "rot": [
+      -13.8912,
+      -6.1956,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.7,
+      0.7,
+      48.1824
+     ],
+     "at": [
+      49.1,
+      8.25,
+      25.65
+     ],
+     "rot": [
+      13.8912,
+      -6.1956,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.7,
+      0.7,
+      48.1509
+     ],
+     "at": [
+      43.95,
+      8.25,
+      25.65
+     ],
+     "rot": [
+      13.8912,
+      -5.8407,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.3
+     ],
+     "at": [
+      49.05,
+      -14.0,
+      2.4
+     ],
+     "rot": [
+      0.0,
+      90.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      10.0573
+     ],
+     "at": [
+      48.6417,
+      -13.0417,
+      6.275
+     ],
+     "rot": [
+      -13.8912,
+      -37.4581,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      28.0
+     ],
+     "at": [
+      51.7,
+      0.0,
+      2.4
+     ],
+     "rot": [
+      -90.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      27.2241
+     ],
+     "at": [
+      51.2667,
+      -0.9583,
+      6.275
+     ],
+     "rot": [
+      -73.452,
+      -1.8243,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.3
+     ],
+     "at": [
+      49.05,
+      14.0,
+      2.4
+     ],
+     "rot": [
+      0.0,
+      -90.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      9.1318
+     ],
+     "at": [
+      48.6167,
+      13.0417,
+      6.275
+     ],
+     "rot": [
+      13.8912,
+      29.044,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      28.0
+     ],
+     "at": [
+      46.4,
+      0.0,
+      2.4
+     ],
+     "rot": [
+      90.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      27.2226
+     ],
+     "at": [
+      45.9917,
+      0.9583,
+      6.275
+     ],
+     "rot": [
+      73.452,
+      -1.7191,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.25
+     ],
+     "at": [
+      48.2083,
+      -12.0833,
+      10.15
+     ],
+     "rot": [
+      0.0,
+      90.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      9.1077
+     ],
+     "at": [
+      47.775,
+      -11.125,
+      14.025
+     ],
+     "rot": [
+      -13.8912,
+      28.769,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      24.1667
+     ],
+     "at": [
+      50.8333,
+      0.0,
+      10.15
+     ],
+     "rot": [
+      -90.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      23.577
+     ],
+     "at": [
+      50.4,
+      0.9583,
+      14.025
+     ],
+     "rot": [
+      70.796,
+      -2.1066,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.25
+     ],
+     "at": [
+      48.2083,
+      12.0833,
+      10.15
+     ],
+     "rot": [
+      0.0,
+      -90.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      10.027
+     ],
+     "at": [
+      47.8,
+      11.125,
+      14.025
+     ],
+     "rot": [
+      13.8912,
+      -37.2313,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      24.1667
+     ],
+     "at": [
+      45.5833,
+      0.0,
+      10.15
+     ],
+     "rot": [
+      90.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      23.5752
+     ],
+     "at": [
+      45.175,
+      -0.9583,
+      14.025
+     ],
+     "rot": [
+      -70.796,
+      -1.9852,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.2
+     ],
+     "at": [
+      47.3667,
+      -10.1667,
+      17.9
+     ],
+     "rot": [
+      0.0,
+      90.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      9.9968
+     ],
+     "at": [
+      46.9583,
+      -9.2083,
+      21.775
+     ],
+     "rot": [
+      -13.8912,
+      -37.0031,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      20.3333
+     ],
+     "at": [
+      49.9667,
+      0.0,
+      17.9
+     ],
+     "rot": [
+      -90.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      19.9997
+     ],
+     "at": [
+      49.5333,
+      -0.9583,
+      21.775
+     ],
+     "rot": [
+      -67.1779,
+      -2.4836,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.2
+     ],
+     "at": [
+      47.3667,
+      10.1667,
+      17.9
+     ],
+     "rot": [
+      0.0,
+      -90.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      9.0837
+     ],
+     "at": [
+      46.9333,
+      9.2083,
+      21.775
+     ],
+     "rot": [
+      13.8912,
+      28.4925,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      20.3333
+     ],
+     "at": [
+      44.7667,
+      0.0,
+      17.9
+     ],
+     "rot": [
+      90.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      19.9976
+     ],
+     "at": [
+      44.3583,
+      0.9583,
+      21.775
+     ],
+     "rot": [
+      67.1779,
+      -2.3405,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.15
+     ],
+     "at": [
+      46.525,
+      -8.25,
+      25.65
+     ],
+     "rot": [
+      0.0,
+      90.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      9.06
+     ],
+     "at": [
+      46.0917,
+      -7.2917,
+      29.525
+     ],
+     "rot": [
+      -13.8912,
+      28.2146,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      16.5
+     ],
+     "at": [
+      49.1,
+      0.0,
+      25.65
+     ],
+     "rot": [
+      -90.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      16.5374
+     ],
+     "at": [
+      48.6667,
+      0.9583,
+      29.525
+     ],
+     "rot": [
+      62.0125,
+      -3.004,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.15
+     ],
+     "at": [
+      46.525,
+      8.25,
+      25.65
+     ],
+     "rot": [
+      0.0,
+      -90.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      9.9668
+     ],
+     "at": [
+      46.1167,
+      7.2917,
+      29.525
+     ],
+     "rot": [
+      13.8912,
+      -36.7735,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      16.5
+     ],
+     "at": [
+      43.95,
+      0.0,
+      25.65
+     ],
+     "rot": [
+      90.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      16.5349
+     ],
+     "at": [
+      43.5417,
+      -0.9583,
+      29.525
+     ],
+     "rot": [
+      -62.0125,
+      -2.831,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.1
+     ],
+     "at": [
+      45.6833,
+      -6.3333,
+      33.4
+     ],
+     "rot": [
+      0.0,
+      90.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      9.937
+     ],
+     "at": [
+      45.275,
+      -5.375,
+      37.275
+     ],
+     "rot": [
+      -13.8912,
+      -36.5426,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      12.6667
+     ],
+     "at": [
+      48.2333,
+      0.0,
+      33.4
+     ],
+     "rot": [
+      -90.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      13.2807
+     ],
+     "at": [
+      47.8,
+      -0.9583,
+      37.275
+     ],
+     "rot": [
+      -54.211,
+      -3.7417,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.1
+     ],
+     "at": [
+      45.6833,
+      6.3333,
+      33.4
+     ],
+     "rot": [
+      0.0,
+      -90.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      9.0364
+     ],
+     "at": [
+      45.25,
+      5.375,
+      37.275
+     ],
+     "rot": [
+      13.8912,
+      27.9353,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      12.6667
+     ],
+     "at": [
+      43.1333,
+      0.0,
+      33.4
+     ],
+     "rot": [
+      90.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      13.2775
+     ],
+     "at": [
+      42.725,
+      0.9583,
+      37.275
+     ],
+     "rot": [
+      54.211,
+      -3.5264,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.05
+     ],
+     "at": [
+      44.8417,
+      -4.4167,
+      41.15
+     ],
+     "rot": [
+      0.0,
+      90.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      9.0131
+     ],
+     "at": [
+      44.4083,
+      -3.4583,
+      45.025
+     ],
+     "rot": [
+      -13.8912,
+      27.6545,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      8.8333
+     ],
+     "at": [
+      47.3667,
+      0.0,
+      41.15
+     ],
+     "rot": [
+      -90.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      10.4237
+     ],
+     "at": [
+      46.9333,
+      0.9583,
+      45.025
+     ],
+     "rot": [
+      41.7481,
+      -4.7693,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.05
+     ],
+     "at": [
+      44.8417,
+      4.4167,
+      41.15
+     ],
+     "rot": [
+      0.0,
+      -90.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      9.9073
+     ],
+     "at": [
+      44.4333,
+      3.4583,
+      45.025
+     ],
+     "rot": [
+      13.8912,
+      -36.3103,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      8.8333
+     ],
+     "at": [
+      42.3167,
+      0.0,
+      41.15
+     ],
+     "rot": [
+      90.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      10.4197
+     ],
+     "at": [
+      41.9083,
+      -0.9583,
+      45.025
+     ],
+     "rot": [
+      -41.7481,
+      -4.4953,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.0
+     ],
+     "at": [
+      44.0,
+      -2.5,
+      48.9
+     ],
+     "rot": [
+      0.0,
+      90.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.0
+     ],
+     "at": [
+      46.5,
+      0.0,
+      48.9
+     ],
+     "rot": [
+      -90.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.0
+     ],
+     "at": [
+      44.0,
+      2.5,
+      48.9
+     ],
+     "rot": [
+      0.0,
+      -90.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.0
+     ],
+     "at": [
+      41.5,
+      0.0,
+      48.9
+     ],
+     "rot": [
+      90.0,
+      0.0,
+      0
+     ]
+    }
+   ],
+   "settle": "A tower drawing, or a square-on photo that shows the slope of the legs.",
+   "alt": "The legs may be steeper and meet the bearing room lower down.",
+   "finish": "tower",
+   "step": "build"
+  },
+  {
+   "id": "trunnion",
+   "name": "Trunnion bearings",
+   "count": "2",
+   "why": "The bowl tips up and down on them.",
+   "material": "not stated in what I read",
+   "grades": {
+    "exists": "B",
+    "count": "B",
+    "shape": "C",
+    "position": "B",
+    "material": "D"
+   },
+   "proof": [
+    {
+     "for": "exists",
+     "kind": "filing",
+     "title": "Historic England list entry 1221685",
+     "url": "https://historicengland.org.uk/listing/the-list/list-entry/1221685",
+     "date": "2017-07-10",
+     "says": "Trunnion bearings at the top of the two towers. (Read through a web search summary; I could not open the page itself.)"
+    },
+    {
+     "for": "count",
+     "kind": "report",
+     "title": "Wikipedia: Lovell Telescope",
+     "url": "https://en.wikipedia.org/wiki/Lovell_Telescope",
+     "date": null,
+     "says": "The two main altitude rotator bearings. (Read through a web search summary; I could not open the page itself.)"
+    },
+    {
+     "for": "position",
+     "kind": "statement",
+     "title": "The Lovell Telescope: Facts and Figures, Jodrell Bank",
+     "url": "https://www.jb.man.ac.uk/aboutus/lovell/facts.html",
+     "date": null,
+     "says": "The elevation axis is 50.5 m up. (Read through a web search summary; I could not open the page itself.)"
+    }
+   ],
+   "appears": "1955-10-01",
+   "appears_basis": "assumed",
+   "shapes": [
+    {
+     "type": "cyl",
+     "r": 1.8,
+     "h": 3.4,
+     "at": [
+      -45.7,
+      0,
+      50.5
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ],
+     "finish": "dark"
+    },
+    {
+     "type": "cyl",
+     "r": 1.8,
+     "h": 3.4,
+     "at": [
+      42.3,
+      0,
+      50.5
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ],
+     "finish": "dark"
+    }
+   ],
+   "settle": "A bearing drawing.",
+   "alt": "The bearing may be larger: a 15-inch turret is several metres across.",
+   "step": "build"
+  },
+  {
+   "id": "racks",
+   "name": "Gun turret racks",
+   "count": "2 or more",
+   "why": "Toothed arcs from two battleships. Motors push on them to tip the bowl.",
+   "material": "not stated in what I read",
+   "grades": {
+    "exists": "B",
+    "count": "D",
+    "shape": "D",
+    "position": "C",
+    "material": "D"
+   },
+   "proof": [
+    {
+     "for": "exists",
+     "kind": "filing",
+     "title": "Historic England list entry 1221685",
+     "url": "https://historicengland.org.uk/listing/the-list/list-entry/1221685",
+     "date": "2017-07-10",
+     "says": "The elevation drive used racks from 15in gun turrets from the former battleships HMS Royal Sovereign and Revenge. (Read through a web search summary; I could not open the page itself.)"
+    }
+   ],
+   "appears": "1955-10-01",
+   "appears_basis": "assumed",
+   "shapes": [
+    {
+     "type": "lathe",
+     "profile": [
+      [
+       3.0,
+       0
+      ],
+      [
+       3.6,
+       0
+      ],
+      [
+       3.6,
+       0.4
+      ],
+      [
+       3.0,
+       0.4
+      ],
+      [
+       3.0,
+       0
+      ]
+     ],
+     "at": [
+      -42,
+      0,
+      50.5
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ]
+    },
+    {
+     "type": "lathe",
+     "profile": [
+      [
+       3.0,
+       0
+      ],
+      [
+       3.6,
+       0
+      ],
+      [
+       3.6,
+       0.4
+      ],
+      [
+       3.0,
+       0.4
+      ],
+      [
+       3.0,
+       0
+      ]
+     ],
+     "at": [
+      41.6,
+      0,
+      50.5
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ]
+    }
+   ],
+   "settle": "A photo in the bearing room at the top of a tower.",
+   "alt": "They are arcs, not full circles, and could be larger.",
+   "step": "build"
+  },
+  {
+   "id": "cones",
+   "name": "Steel cones",
+   "count": "2",
+   "why": "They carry the load from the bearings into the frame of the bowl.",
+   "material": "steel",
+   "grades": {
+    "exists": "B",
+    "count": "C",
+    "shape": "C",
+    "position": "C",
+    "material": "B"
+   },
+   "proof": [
+    {
+     "for": "exists",
+     "kind": "filing",
+     "title": "Historic England list entry 1221685",
+     "url": "https://historicengland.org.uk/listing/the-list/list-entry/1221685",
+     "date": "2017-07-10",
+     "says": "Steel cones link the bearings to the dish frame. (Read through a web search summary; I could not open the page itself.)"
+    },
+    {
+     "for": "material",
+     "kind": "filing",
+     "title": "Historic England list entry 1221685",
+     "url": "https://historicengland.org.uk/listing/the-list/list-entry/1221685",
+     "date": "2017-07-10",
+     "says": "Steel cones. (Read through a web search summary; I could not open the page itself.)"
+    }
+   ],
+   "appears": "1956-03-01",
+   "appears_basis": "assumed",
+   "shapes": [
+    {
+     "type": "lathe",
+     "profile": [
+      [
+       2.6,
+       0
+      ],
+      [
+       0.9,
+       3.0
+      ]
+     ],
+     "at": [
+      38.6,
+      0,
+      50.5
+     ],
+     "rot": [
+      0,
+      90,
+      0
+     ]
+    },
+    {
+     "type": "lathe",
+     "profile": [
+      [
+       2.6,
+       0
+      ],
+      [
+       0.9,
+       3.0
+      ]
+     ],
+     "at": [
+      -38.6,
+      0,
+      50.5
+     ],
+     "rot": [
+      0,
+      -90,
+      0
+     ]
+    }
+   ],
+   "settle": "A close photo of the joint between tower and bowl.",
+   "alt": "They could be longer and reach under the rim.",
+   "step": "build"
+  },
+  {
+   "id": "cradle",
+   "name": "Bowl frame",
+   "count": "1",
+   "why": "It keeps the thin bowl in shape as it tips.",
+   "material": "lattice steel",
+   "grades": {
+    "exists": "B",
+    "count": "B",
+    "shape": "C",
+    "position": "C",
+    "material": "B"
+   },
+   "proof": [
+    {
+     "for": "exists",
+     "kind": "report",
+     "title": "David Darling encyclopedia: Jodrell Bank",
+     "url": "https://www.daviddarling.info/encyclopedia/J/JodrellBank.html",
+     "date": null,
+     "says": "The bowl is carried in a lattice steel cradle. (Read through a web search summary; I could not open the page itself.)"
+    },
+    {
+     "for": "count",
+     "kind": "report",
+     "title": "David Darling encyclopedia: Jodrell Bank",
+     "url": "https://www.daviddarling.info/encyclopedia/J/JodrellBank.html",
+     "date": null,
+     "says": "One cradle. (Read through a web search summary; I could not open the page itself.)"
+    },
+    {
+     "for": "material",
+     "kind": "report",
+     "title": "David Darling encyclopedia: Jodrell Bank",
+     "url": "https://www.daviddarling.info/encyclopedia/J/JodrellBank.html",
+     "date": null,
+     "says": "Lattice steel. (Read through a web search summary; I could not open the page itself.)"
+    }
+   ],
+   "appears": "1956-04-01",
+   "appears_basis": "assumed",
+   "shapes": [
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      12.6202
+     ],
+     "at": [
+      10.0,
+      -14.1659,
+      36.3341
+     ],
+     "rot": [
+      -45.0,
+      71.9635,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      12.0383
+     ],
+     "at": [
+      10.0,
+      -13.1239,
+      37.3761
+     ],
+     "rot": [
+      -45.0,
+      85.4254,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      12.9861
+     ],
+     "at": [
+      21.5,
+      -10.3442,
+      40.1558
+     ],
+     "rot": [
+      -45.0,
+      57.8933,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      11.967
+     ],
+     "at": [
+      21.5,
+      -9.5701,
+      40.9299
+     ],
+     "rot": [
+      -45.0,
+      66.8088,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      14.3386
+     ],
+     "at": [
+      32.3,
+      -4.4901,
+      46.0099
+     ],
+     "rot": [
+      -45.0,
+      47.6688,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      13.3777
+     ],
+     "at": [
+      32.3,
+      -3.9616,
+      46.5384
+     ],
+     "rot": [
+      -45.0,
+      52.4068,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      12.6202
+     ],
+     "at": [
+      9.6593,
+      -12.3358,
+      34.5039
+     ],
+     "rot": [
+      -83.479,
+      66.7019,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      12.0383
+     ],
+     "at": [
+      9.6593,
+      -11.2937,
+      35.546
+     ],
+     "rot": [
+      -117.8216,
+      74.3333,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      12.9861
+     ],
+     "at": [
+      20.7674,
+      -6.4094,
+      36.2211
+     ],
+     "rot": [
+      -67.4154,
+      54.9047,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      11.967
+     ],
+     "at": [
+      20.7674,
+      -5.6353,
+      36.9952
+     ],
+     "rot": [
+      -76.1372,
+      62.6074,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      14.3386
+     ],
+     "at": [
+      31.1994,
+      1.4213,
+      40.0986
+     ],
+     "rot": [
+      -60.8613,
+      45.5674,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      13.3777
+     ],
+     "at": [
+      31.1994,
+      1.9497,
+      40.6271
+     ],
+     "rot": [
+      -63.5809,
+      49.9393,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      12.6202
+     ],
+     "at": [
+      8.6603,
+      -10.6304,
+      32.7985
+     ],
+     "rot": [
+      -101.9258,
+      55.4335,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      12.0383
+     ],
+     "at": [
+      8.6603,
+      -9.5883,
+      33.8406
+     ],
+     "rot": [
+      -125.9085,
+      59.6854,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      12.9861
+     ],
+     "at": [
+      18.6195,
+      -2.7428,
+      32.5544
+     ],
+     "rot": [
+      -83.55,
+      47.187,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      11.967
+     ],
+     "at": [
+      18.6195,
+      -1.9687,
+      33.3285
+     ],
+     "rot": [
+      -94.4088,
+      52.7542,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      14.3386
+     ],
+     "at": [
+      27.9726,
+      6.9297,
+      34.5902
+     ],
+     "rot": [
+      -73.762,
+      39.8083,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      13.3777
+     ],
+     "at": [
+      27.9726,
+      7.4582,
+      35.1186
+     ],
+     "rot": [
+      -78.0006,
+      43.3305,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      12.6202
+     ],
+     "at": [
+      7.0711,
+      -9.1659,
+      31.3341
+     ],
+     "rot": [
+      -110.2738,
+      42.2494,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      12.0383
+     ],
+     "at": [
+      7.0711,
+      -8.1239,
+      32.3761
+     ],
+     "rot": [
+      -128.5443,
+      44.8178,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      12.9861
+     ],
+     "at": [
+      15.2028,
+      0.4058,
+      29.4058
+     ],
+     "rot": [
+      -93.4152,
+      36.7956,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      11.967
+     ],
+     "at": [
+      15.2028,
+      1.1799,
+      30.1799
+     ],
+     "rot": [
+      -103.7893,
+      40.5393,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      14.3386
+     ],
+     "at": [
+      22.8395,
+      11.6599,
+      29.8599
+     ],
+     "rot": [
+      -82.8204,
+      31.5161,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      13.3777
+     ],
+     "at": [
+      22.8395,
+      12.1884,
+      30.3884
+     ],
+     "rot": [
+      -87.5651,
+      34.0755,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      12.6202
+     ],
+     "at": [
+      5.0,
+      -8.0422,
+      30.2104
+     ],
+     "rot": [
+      -114.3938,
+      28.3873,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      12.0383
+     ],
+     "at": [
+      5.0,
+      -7.0001,
+      31.2524
+     ],
+     "rot": [
+      -129.7215,
+      29.8947,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      12.9861
+     ],
+     "at": [
+      10.75,
+      2.8218,
+      26.9898
+     ],
+     "rot": [
+      -99.0755,
+      25.0576,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      11.967
+     ],
+     "at": [
+      10.75,
+      3.5959,
+      27.7639
+     ],
+     "rot": [
+      -108.6786,
+      27.3612,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      14.3386
+     ],
+     "at": [
+      16.15,
+      15.2896,
+      26.2303
+     ],
+     "rot": [
+      -88.5525,
+      21.6929,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      13.3777
+     ],
+     "at": [
+      16.15,
+      15.818,
+      26.7588
+     ],
+     "rot": [
+      -93.3623,
+      23.3397,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      12.6202
+     ],
+     "at": [
+      2.5882,
+      -7.3358,
+      29.5039
+     ],
+     "rot": [
+      -116.3704,
+      14.2469,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      12.0383
+     ],
+     "at": [
+      2.5882,
+      -6.2937,
+      30.546
+     ],
+     "rot": [
+      -130.2648,
+      14.9511,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      12.9861
+     ],
+     "at": [
+      5.5646,
+      4.3406,
+      25.4711
+     ],
+     "rot": [
+      -101.9924,
+      12.6641,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      11.967
+     ],
+     "at": [
+      5.5646,
+      5.1147,
+      26.2452
+     ],
+     "rot": [
+      -111.0812,
+      13.7629,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      14.3386
+     ],
+     "at": [
+      8.3599,
+      17.5713,
+      23.9486
+     ],
+     "rot": [
+      -91.6785,
+      11.0307,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      13.3777
+     ],
+     "at": [
+      8.3599,
+      18.0997,
+      24.4771
+     ],
+     "rot": [
+      -96.4426,
+      11.8341,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      12.6202
+     ],
+     "at": [
+      0.0,
+      -7.0949,
+      29.263
+     ],
+     "rot": [
+      -116.9635,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      12.0383
+     ],
+     "at": [
+      0.0,
+      -6.0528,
+      30.3051
+     ],
+     "rot": [
+      -130.4254,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      12.9861
+     ],
+     "at": [
+      0.0,
+      4.8586,
+      24.953
+     ],
+     "rot": [
+      -102.8933,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      11.967
+     ],
+     "at": [
+      0.0,
+      5.6327,
+      25.7271
+     ],
+     "rot": [
+      -111.8088,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      14.3386
+     ],
+     "at": [
+      0.0,
+      18.3495,
+      23.1704
+     ],
+     "rot": [
+      -92.6688,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      13.3777
+     ],
+     "at": [
+      0.0,
+      18.878,
+      23.6989
+     ],
+     "rot": [
+      -97.4068,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      12.6202
+     ],
+     "at": [
+      -2.5882,
+      -7.3358,
+      29.5039
+     ],
+     "rot": [
+      -116.3704,
+      -14.2469,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      12.0383
+     ],
+     "at": [
+      -2.5882,
+      -6.2937,
+      30.546
+     ],
+     "rot": [
+      -130.2648,
+      -14.9511,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      12.9861
+     ],
+     "at": [
+      -5.5646,
+      4.3406,
+      25.4711
+     ],
+     "rot": [
+      -101.9924,
+      -12.6641,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      11.967
+     ],
+     "at": [
+      -5.5646,
+      5.1147,
+      26.2452
+     ],
+     "rot": [
+      -111.0812,
+      -13.7629,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      14.3386
+     ],
+     "at": [
+      -8.3599,
+      17.5713,
+      23.9486
+     ],
+     "rot": [
+      -91.6785,
+      -11.0307,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      13.3777
+     ],
+     "at": [
+      -8.3599,
+      18.0997,
+      24.4771
+     ],
+     "rot": [
+      -96.4426,
+      -11.8341,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      12.6202
+     ],
+     "at": [
+      -5.0,
+      -8.0422,
+      30.2104
+     ],
+     "rot": [
+      -114.3938,
+      -28.3873,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      12.0383
+     ],
+     "at": [
+      -5.0,
+      -7.0001,
+      31.2524
+     ],
+     "rot": [
+      -129.7215,
+      -29.8947,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      12.9861
+     ],
+     "at": [
+      -10.75,
+      2.8218,
+      26.9898
+     ],
+     "rot": [
+      -99.0755,
+      -25.0576,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      11.967
+     ],
+     "at": [
+      -10.75,
+      3.5959,
+      27.7639
+     ],
+     "rot": [
+      -108.6786,
+      -27.3612,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      14.3386
+     ],
+     "at": [
+      -16.15,
+      15.2896,
+      26.2303
+     ],
+     "rot": [
+      -88.5525,
+      -21.6929,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      13.3777
+     ],
+     "at": [
+      -16.15,
+      15.818,
+      26.7588
+     ],
+     "rot": [
+      -93.3623,
+      -23.3397,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      12.6202
+     ],
+     "at": [
+      -7.0711,
+      -9.1659,
+      31.3341
+     ],
+     "rot": [
+      -110.2738,
+      -42.2494,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      12.0383
+     ],
+     "at": [
+      -7.0711,
+      -8.1239,
+      32.3761
+     ],
+     "rot": [
+      -128.5443,
+      -44.8178,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      12.9861
+     ],
+     "at": [
+      -15.2028,
+      0.4058,
+      29.4058
+     ],
+     "rot": [
+      -93.4152,
+      -36.7956,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      11.967
+     ],
+     "at": [
+      -15.2028,
+      1.1799,
+      30.1799
+     ],
+     "rot": [
+      -103.7893,
+      -40.5393,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      14.3386
+     ],
+     "at": [
+      -22.8395,
+      11.6599,
+      29.8599
+     ],
+     "rot": [
+      -82.8204,
+      -31.5161,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      13.3777
+     ],
+     "at": [
+      -22.8395,
+      12.1884,
+      30.3884
+     ],
+     "rot": [
+      -87.5651,
+      -34.0755,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      12.6202
+     ],
+     "at": [
+      -8.6603,
+      -10.6304,
+      32.7985
+     ],
+     "rot": [
+      -101.9258,
+      -55.4335,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      12.0383
+     ],
+     "at": [
+      -8.6603,
+      -9.5883,
+      33.8406
+     ],
+     "rot": [
+      -125.9085,
+      -59.6854,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      12.9861
+     ],
+     "at": [
+      -18.6195,
+      -2.7428,
+      32.5544
+     ],
+     "rot": [
+      -83.55,
+      -47.187,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      11.967
+     ],
+     "at": [
+      -18.6195,
+      -1.9687,
+      33.3285
+     ],
+     "rot": [
+      -94.4088,
+      -52.7542,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      14.3386
+     ],
+     "at": [
+      -27.9726,
+      6.9297,
+      34.5902
+     ],
+     "rot": [
+      -73.762,
+      -39.8083,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      13.3777
+     ],
+     "at": [
+      -27.9726,
+      7.4582,
+      35.1186
+     ],
+     "rot": [
+      -78.0006,
+      -43.3305,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      12.6202
+     ],
+     "at": [
+      -9.6593,
+      -12.3358,
+      34.5039
+     ],
+     "rot": [
+      -83.479,
+      -66.7019,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      12.0383
+     ],
+     "at": [
+      -9.6593,
+      -11.2937,
+      35.546
+     ],
+     "rot": [
+      -117.8216,
+      -74.3333,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      12.9861
+     ],
+     "at": [
+      -20.7674,
+      -6.4094,
+      36.2211
+     ],
+     "rot": [
+      -67.4154,
+      -54.9047,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      11.967
+     ],
+     "at": [
+      -20.7674,
+      -5.6353,
+      36.9952
+     ],
+     "rot": [
+      -76.1372,
+      -62.6074,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      14.3386
+     ],
+     "at": [
+      -31.1994,
+      1.4213,
+      40.0986
+     ],
+     "rot": [
+      -60.8613,
+      -45.5674,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      13.3777
+     ],
+     "at": [
+      -31.1994,
+      1.9497,
+      40.6271
+     ],
+     "rot": [
+      -63.5809,
+      -49.9393,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      12.6202
+     ],
+     "at": [
+      -10.0,
+      -14.1659,
+      36.3341
+     ],
+     "rot": [
+      -45.0,
+      -71.9635,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      12.0383
+     ],
+     "at": [
+      -10.0,
+      -13.1239,
+      37.3761
+     ],
+     "rot": [
+      -45.0,
+      -85.4254,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      12.9861
+     ],
+     "at": [
+      -21.5,
+      -10.3442,
+      40.1558
+     ],
+     "rot": [
+      -45.0,
+      -57.8933,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      11.967
+     ],
+     "at": [
+      -21.5,
+      -9.5701,
+      40.9299
+     ],
+     "rot": [
+      -45.0,
+      -66.8088,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      14.3386
+     ],
+     "at": [
+      -32.3,
+      -4.4901,
+      46.0099
+     ],
+     "rot": [
+      -45.0,
+      -47.6688,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      13.3777
+     ],
+     "at": [
+      -32.3,
+      -3.9616,
+      46.5384
+     ],
+     "rot": [
+      -45.0,
+      -52.4068,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      12.6202
+     ],
+     "at": [
+      -9.6593,
+      -15.9961,
+      38.1642
+     ],
+     "rot": [
+      -6.521,
+      -66.7019,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      12.0383
+     ],
+     "at": [
+      -9.6593,
+      -14.954,
+      39.2063
+     ],
+     "rot": [
+      27.8216,
+      -74.3333,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      12.9861
+     ],
+     "at": [
+      -20.7674,
+      -14.2789,
+      44.0906
+     ],
+     "rot": [
+      -22.5846,
+      -54.9047,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      11.967
+     ],
+     "at": [
+      -20.7674,
+      -13.5048,
+      44.8647
+     ],
+     "rot": [
+      -13.8628,
+      -62.6074,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      14.3386
+     ],
+     "at": [
+      -31.1994,
+      -10.4014,
+      51.9213
+     ],
+     "rot": [
+      -29.1387,
+      -45.5674,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      13.3777
+     ],
+     "at": [
+      -31.1994,
+      -9.8729,
+      52.4497
+     ],
+     "rot": [
+      -26.4191,
+      -49.9393,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      12.6202
+     ],
+     "at": [
+      -8.6603,
+      -17.7015,
+      39.8696
+     ],
+     "rot": [
+      11.9258,
+      -55.4335,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      12.0383
+     ],
+     "at": [
+      -8.6603,
+      -16.6594,
+      40.9117
+     ],
+     "rot": [
+      35.9085,
+      -59.6854,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      12.9861
+     ],
+     "at": [
+      -18.6195,
+      -17.9456,
+      47.7572
+     ],
+     "rot": [
+      -6.45,
+      -47.187,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      11.967
+     ],
+     "at": [
+      -18.6195,
+      -17.1715,
+      48.5313
+     ],
+     "rot": [
+      4.4088,
+      -52.7542,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      14.3386
+     ],
+     "at": [
+      -27.9726,
+      -15.9098,
+      57.4297
+     ],
+     "rot": [
+      -16.238,
+      -39.8083,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      13.3777
+     ],
+     "at": [
+      -27.9726,
+      -15.3814,
+      57.9582
+     ],
+     "rot": [
+      -11.9994,
+      -43.3305,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      12.6202
+     ],
+     "at": [
+      -7.0711,
+      -19.1659,
+      41.3341
+     ],
+     "rot": [
+      20.2738,
+      -42.2494,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      12.0383
+     ],
+     "at": [
+      -7.0711,
+      -18.1239,
+      42.3761
+     ],
+     "rot": [
+      38.5443,
+      -44.8178,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      12.9861
+     ],
+     "at": [
+      -15.2028,
+      -21.0942,
+      50.9058
+     ],
+     "rot": [
+      3.4152,
+      -36.7956,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      11.967
+     ],
+     "at": [
+      -15.2028,
+      -20.3201,
+      51.6799
+     ],
+     "rot": [
+      13.7893,
+      -40.5393,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      14.3386
+     ],
+     "at": [
+      -22.8395,
+      -20.6401,
+      62.1599
+     ],
+     "rot": [
+      -7.1796,
+      -31.5161,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      13.3777
+     ],
+     "at": [
+      -22.8395,
+      -20.1116,
+      62.6884
+     ],
+     "rot": [
+      -2.4349,
+      -34.0755,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      12.6202
+     ],
+     "at": [
+      -5.0,
+      -20.2896,
+      42.4578
+     ],
+     "rot": [
+      24.3938,
+      -28.3873,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      12.0383
+     ],
+     "at": [
+      -5.0,
+      -19.2476,
+      43.4999
+     ],
+     "rot": [
+      39.7215,
+      -29.8947,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      12.9861
+     ],
+     "at": [
+      -10.75,
+      -23.5102,
+      53.3218
+     ],
+     "rot": [
+      9.0755,
+      -25.0576,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      11.967
+     ],
+     "at": [
+      -10.75,
+      -22.7361,
+      54.0959
+     ],
+     "rot": [
+      18.6786,
+      -27.3612,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      14.3386
+     ],
+     "at": [
+      -16.15,
+      -24.2697,
+      65.7896
+     ],
+     "rot": [
+      -1.4475,
+      -21.6929,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      13.3777
+     ],
+     "at": [
+      -16.15,
+      -23.7412,
+      66.318
+     ],
+     "rot": [
+      3.3623,
+      -23.3397,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      12.6202
+     ],
+     "at": [
+      -2.5882,
+      -20.9961,
+      43.1642
+     ],
+     "rot": [
+      26.3704,
+      -14.2469,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      12.0383
+     ],
+     "at": [
+      -2.5882,
+      -19.954,
+      44.2063
+     ],
+     "rot": [
+      40.2648,
+      -14.9511,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      12.9861
+     ],
+     "at": [
+      -5.5646,
+      -25.0289,
+      54.8406
+     ],
+     "rot": [
+      11.9924,
+      -12.6641,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      11.967
+     ],
+     "at": [
+      -5.5646,
+      -24.2548,
+      55.6147
+     ],
+     "rot": [
+      21.0812,
+      -13.7629,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      14.3386
+     ],
+     "at": [
+      -8.3599,
+      -26.5514,
+      68.0713
+     ],
+     "rot": [
+      1.6785,
+      -11.0307,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      13.3777
+     ],
+     "at": [
+      -8.3599,
+      -26.0229,
+      68.5997
+     ],
+     "rot": [
+      6.4426,
+      -11.8341,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      12.6202
+     ],
+     "at": [
+      -0.0,
+      -21.237,
+      43.4051
+     ],
+     "rot": [
+      26.9635,
+      -0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      12.0383
+     ],
+     "at": [
+      -0.0,
+      -20.1949,
+      44.4472
+     ],
+     "rot": [
+      40.4254,
+      -0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      12.9861
+     ],
+     "at": [
+      -0.0,
+      -25.547,
+      55.3586
+     ],
+     "rot": [
+      12.8933,
+      -0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      11.967
+     ],
+     "at": [
+      -0.0,
+      -24.7729,
+      56.1327
+     ],
+     "rot": [
+      21.8088,
+      -0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      14.3386
+     ],
+     "at": [
+      -0.0,
+      -27.3296,
+      68.8495
+     ],
+     "rot": [
+      2.6688,
+      -0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      13.3777
+     ],
+     "at": [
+      -0.0,
+      -26.8011,
+      69.378
+     ],
+     "rot": [
+      7.4068,
+      -0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      12.6202
+     ],
+     "at": [
+      2.5882,
+      -20.9961,
+      43.1642
+     ],
+     "rot": [
+      26.3704,
+      14.2469,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      12.0383
+     ],
+     "at": [
+      2.5882,
+      -19.954,
+      44.2063
+     ],
+     "rot": [
+      40.2648,
+      14.9511,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      12.9861
+     ],
+     "at": [
+      5.5646,
+      -25.0289,
+      54.8406
+     ],
+     "rot": [
+      11.9924,
+      12.6641,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      11.967
+     ],
+     "at": [
+      5.5646,
+      -24.2548,
+      55.6147
+     ],
+     "rot": [
+      21.0812,
+      13.7629,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      14.3386
+     ],
+     "at": [
+      8.3599,
+      -26.5514,
+      68.0713
+     ],
+     "rot": [
+      1.6785,
+      11.0307,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      13.3777
+     ],
+     "at": [
+      8.3599,
+      -26.0229,
+      68.5997
+     ],
+     "rot": [
+      6.4426,
+      11.8341,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      12.6202
+     ],
+     "at": [
+      5.0,
+      -20.2896,
+      42.4578
+     ],
+     "rot": [
+      24.3938,
+      28.3873,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      12.0383
+     ],
+     "at": [
+      5.0,
+      -19.2476,
+      43.4999
+     ],
+     "rot": [
+      39.7215,
+      29.8947,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      12.9861
+     ],
+     "at": [
+      10.75,
+      -23.5102,
+      53.3218
+     ],
+     "rot": [
+      9.0755,
+      25.0576,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      11.967
+     ],
+     "at": [
+      10.75,
+      -22.7361,
+      54.0959
+     ],
+     "rot": [
+      18.6786,
+      27.3612,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      14.3386
+     ],
+     "at": [
+      16.15,
+      -24.2697,
+      65.7896
+     ],
+     "rot": [
+      -1.4475,
+      21.6929,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      13.3777
+     ],
+     "at": [
+      16.15,
+      -23.7412,
+      66.318
+     ],
+     "rot": [
+      3.3623,
+      23.3397,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      12.6202
+     ],
+     "at": [
+      7.0711,
+      -19.1659,
+      41.3341
+     ],
+     "rot": [
+      20.2738,
+      42.2494,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      12.0383
+     ],
+     "at": [
+      7.0711,
+      -18.1239,
+      42.3761
+     ],
+     "rot": [
+      38.5443,
+      44.8178,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      12.9861
+     ],
+     "at": [
+      15.2028,
+      -21.0942,
+      50.9058
+     ],
+     "rot": [
+      3.4152,
+      36.7956,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      11.967
+     ],
+     "at": [
+      15.2028,
+      -20.3201,
+      51.6799
+     ],
+     "rot": [
+      13.7893,
+      40.5393,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      14.3386
+     ],
+     "at": [
+      22.8395,
+      -20.6401,
+      62.1599
+     ],
+     "rot": [
+      -7.1796,
+      31.5161,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      13.3777
+     ],
+     "at": [
+      22.8395,
+      -20.1116,
+      62.6884
+     ],
+     "rot": [
+      -2.4349,
+      34.0755,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      12.6202
+     ],
+     "at": [
+      8.6603,
+      -17.7015,
+      39.8696
+     ],
+     "rot": [
+      11.9258,
+      55.4335,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      12.0383
+     ],
+     "at": [
+      8.6603,
+      -16.6594,
+      40.9117
+     ],
+     "rot": [
+      35.9085,
+      59.6854,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      12.9861
+     ],
+     "at": [
+      18.6195,
+      -17.9456,
+      47.7572
+     ],
+     "rot": [
+      -6.45,
+      47.187,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      11.967
+     ],
+     "at": [
+      18.6195,
+      -17.1715,
+      48.5313
+     ],
+     "rot": [
+      4.4088,
+      52.7542,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      14.3386
+     ],
+     "at": [
+      27.9726,
+      -15.9098,
+      57.4297
+     ],
+     "rot": [
+      -16.238,
+      39.8083,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      13.3777
+     ],
+     "at": [
+      27.9726,
+      -15.3814,
+      57.9582
+     ],
+     "rot": [
+      -11.9994,
+      43.3305,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      12.6202
+     ],
+     "at": [
+      9.6593,
+      -15.9961,
+      38.1642
+     ],
+     "rot": [
+      -6.521,
+      66.7019,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      12.0383
+     ],
+     "at": [
+      9.6593,
+      -14.954,
+      39.2063
+     ],
+     "rot": [
+      27.8216,
+      74.3333,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      12.9861
+     ],
+     "at": [
+      20.7674,
+      -14.2789,
+      44.0906
+     ],
+     "rot": [
+      -22.5846,
+      54.9047,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      11.967
+     ],
+     "at": [
+      20.7674,
+      -13.5048,
+      44.8647
+     ],
+     "rot": [
+      -13.8628,
+      62.6074,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      14.3386
+     ],
+     "at": [
+      31.1994,
+      -10.4014,
+      51.9213
+     ],
+     "rot": [
+      -29.1387,
+      45.5674,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.2,
+      0.2,
+      13.3777
+     ],
+     "at": [
+      31.1994,
+      -9.8729,
+      52.4497
+     ],
+     "rot": [
+      -26.4191,
+      49.9393,
+      0
+     ]
+    },
+    {
+     "type": "lathe",
+     "profile": [
+      [
+       3.8,
+       -22.187394667771795
+      ],
+      [
+       4.2,
+       -22.187394667771795
+      ],
+      [
+       4.2,
+       -21.787394667771796
+      ],
+      [
+       3.8,
+       -21.787394667771796
+      ],
+      [
+       3.8,
+       -22.187394667771795
+      ]
+     ],
+     "seg": 48,
+     "at": [
+      0,
+      0,
+      50.5
+     ],
+     "rot": [
+      -45.0,
+      0,
+      0
+     ]
+    },
+    {
+     "type": "lathe",
+     "profile": [
+      [
+       15.8,
+       -18.279893631717087
+      ],
+      [
+       16.2,
+       -18.279893631717087
+      ],
+      [
+       16.2,
+       -17.87989363171709
+      ],
+      [
+       15.8,
+       -17.87989363171709
+      ],
+      [
+       15.8,
+       -18.279893631717087
+      ]
+     ],
+     "seg": 48,
+     "at": [
+      0,
+      0,
+      50.5
+     ],
+     "rot": [
+      -45.0,
+      0,
+      0
+     ]
+    },
+    {
+     "type": "lathe",
+     "profile": [
+      [
+       26.8,
+       -11.377807708246996
+      ],
+      [
+       27.2,
+       -11.377807708246996
+      ],
+      [
+       27.2,
+       -10.977807708246997
+      ],
+      [
+       26.8,
+       -10.977807708246997
+      ],
+      [
+       26.8,
+       -11.377807708246996
+      ]
+     ],
+     "seg": 48,
+     "at": [
+      0,
+      0,
+      50.5
+     ],
+     "rot": [
+      -45.0,
+      0,
+      0
+     ]
+    },
+    {
+     "type": "lathe",
+     "profile": [
+      [
+       37.4,
+       -1.7219823179997211
+      ],
+      [
+       37.800000000000004,
+       -1.7219823179997211
+      ],
+      [
+       37.800000000000004,
+       -1.3219823179997212
+      ],
+      [
+       37.4,
+       -1.3219823179997212
+      ],
+      [
+       37.4,
+       -1.7219823179997211
+      ]
+     ],
+     "seg": 48,
+     "at": [
+      0,
+      0,
+      50.5
+     ],
+     "rot": [
+      -45.0,
+      0,
+      0
+     ]
+    }
+   ],
+   "settle": "A drawing of the frame behind the bowl.",
+   "alt": "The ribs may run in a square grid instead of like spokes.",
+   "finish": "tower",
+   "step": "build"
+  },
+  {
+   "id": "bowl",
+   "name": "Bowl",
+   "count": "1",
+   "why": "It gathers radio waves and sends them to one point.",
+   "material": "welded sheet steel, about 2 mm",
+   "grades": {
+    "exists": "B",
+    "count": "B",
+    "shape": "B",
+    "position": "B",
+    "material": "B"
+   },
+   "proof": [
+    {
+     "for": "exists",
+     "kind": "filing",
+     "title": "Historic England list entry 1221685",
+     "url": "https://historicengland.org.uk/listing/the-list/list-entry/1221685",
+     "date": "2017-07-10",
+     "says": "A circular paraboloid dish of welded steel plates, 250 ft in diameter. (Read through a web search summary; I could not open the page itself.)"
+    },
+    {
+     "for": "count",
+     "kind": "filing",
+     "title": "Historic England list entry 1221685",
+     "url": "https://historicengland.org.uk/listing/the-list/list-entry/1221685",
+     "date": "2017-07-10",
+     "says": "One dish. (Read through a web search summary; I could not open the page itself.)"
+    },
+    {
+     "for": "shape",
+     "kind": "report",
+     "title": "Radio & TV News, February 1958",
+     "url": "https://www.rfcafe.com/references/radio-news/jodrell-bank-radio-telescope-radio-tv-news-february-1958.htm",
+     "date": "1958-02",
+     "says": "Over 7,000 steel plates, true to within 1 in, 250 ft diameter and 62 ft 6 in deep. A paraboloid that wide with its focus at 62.5 ft must be 62.5 ft deep, so the numbers agree. (Read through a web search summary; I could not open the page itself.)"
+    },
+    {
+     "for": "position",
+     "kind": "statement",
+     "title": "The Lovell Telescope: Facts and Figures, Jodrell Bank",
+     "url": "https://www.jb.man.ac.uk/aboutus/lovell/facts.html",
+     "date": null,
+     "says": "The elevation axis is 50.5 m up and the highest point 89.0 m. The difference, 38.5 m, is the bowl radius, so the rim plane passes through the axis. (Read through a web search summary; I could not open the page itself.)"
+    },
+    {
+     "for": "material",
+     "kind": "report",
+     "title": "Radio & TV News, February 1958",
+     "url": "https://www.rfcafe.com/references/radio-news/jodrell-bank-radio-telescope-radio-tv-news-february-1958.htm",
+     "date": "1958-02",
+     "says": "1/12-inch sheet steel. (Read through a web search summary; I could not open the page itself.)"
+    }
+   ],
+   "appears": "1956-09-01",
+   "appears_basis": "assumed",
+   "shapes": [
+    {
+     "type": "lathe",
+     "profile": [
+      [
+       0.0,
+       -19.05
+      ],
+      [
+       2.721,
+       -18.953
+      ],
+      [
+       5.443,
+       -18.661
+      ],
+      [
+       8.164,
+       -18.175
+      ],
+      [
+       10.886,
+       -17.495
+      ],
+      [
+       13.607,
+       -16.62
+      ],
+      [
+       16.329,
+       -15.551
+      ],
+      [
+       19.05,
+       -14.288
+      ],
+      [
+       21.771,
+       -12.83
+      ],
+      [
+       24.493,
+       -11.177
+      ],
+      [
+       27.214,
+       -9.331
+      ],
+      [
+       29.936,
+       -7.29
+      ],
+      [
+       32.657,
+       -5.054
+      ],
+      [
+       35.379,
+       -2.624
+      ],
+      [
+       38.1,
+       0.0
+      ]
+     ],
+     "seg": 96,
+     "finish": "white",
+     "at": [
+      0,
+      0,
+      50.5
+     ],
+     "rot": [
+      -45.0,
+      0,
+      0
+     ]
+    }
+   ],
+   "alt": "It is drawn tipped 45 degrees. It can point anywhere from straight up to below the horizon.",
+   "step": "build"
+  },
+  {
+   "id": "wheel",
+   "name": "Stabilising girder",
+   "count": "1",
+   "why": "A half wheel behind the bowl. It damps sway in the wind. It was taken away in a later rebuild.",
+   "material": "not stated in what I read",
+   "grades": {
+    "exists": "B",
+    "count": "B",
+    "shape": "C",
+    "position": "C",
+    "material": "D"
+   },
+   "proof": [
+    {
+     "for": "exists",
+     "kind": "report",
+     "title": "Radio & TV News, February 1958",
+     "url": "https://www.rfcafe.com/references/radio-news/jodrell-bank-radio-telescope-radio-tv-news-february-1958.htm",
+     "date": "1958-02",
+     "says": "A large circular stabilising girder, the \"bicycle wheel\", damps sway and vibration. (Read through a web search summary; I could not open the page itself.)"
+    },
+    {
+     "for": "count",
+     "kind": "filing",
+     "title": "Historic England list entry 1221685",
+     "url": "https://historicengland.org.uk/listing/the-list/list-entry/1221685",
+     "date": "2017-07-10",
+     "says": "The original stabilising girder was removed to save weight. (Read through a web search summary; I could not open the page itself.)"
+    }
+   ],
+   "appears": "1956-06-01",
+   "appears_basis": "assumed",
+   "shapes": [
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      6.0414
+     ],
+     "at": [
+      -1.2,
+      -29.1854,
+      75.4267
+     ],
+     "rot": [
+      139.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.5706
+     ],
+     "at": [
+      -1.2,
+      -26.9112,
+      73.4843
+     ],
+     "rot": [
+      139.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      6.0414
+     ],
+     "at": [
+      1.2,
+      -29.1854,
+      75.4267
+     ],
+     "rot": [
+      139.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.5706
+     ],
+     "at": [
+      1.2,
+      -26.9112,
+      73.4843
+     ],
+     "rot": [
+      139.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.18,
+      0.18,
+      6.958
+     ],
+     "at": [
+      0.0,
+      -27.9719,
+      74.545
+     ],
+     "rot": [
+      166.7537,
+      20.1773,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      6.0414
+     ],
+     "at": [
+      -1.2,
+      -32.7255,
+      70.5542
+     ],
+     "rot": [
+      148.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.5706
+     ],
+     "at": [
+      -1.2,
+      -30.1754,
+      68.9915
+     ],
+     "rot": [
+      148.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      6.0414
+     ],
+     "at": [
+      1.2,
+      -32.7255,
+      70.5542
+     ],
+     "rot": [
+      148.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.5706
+     ],
+     "at": [
+      1.2,
+      -30.1754,
+      68.9915
+     ],
+     "rot": [
+      148.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.18,
+      0.18,
+      6.958
+     ],
+     "at": [
+      0.0,
+      -31.3889,
+      69.8732
+     ],
+     "rot": [
+      175.7537,
+      20.1773,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      6.0414
+     ],
+     "at": [
+      -1.2,
+      -35.4597,
+      65.1879
+     ],
+     "rot": [
+      157.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.5706
+     ],
+     "at": [
+      -1.2,
+      -32.6966,
+      64.0434
+     ],
+     "rot": [
+      157.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      6.0414
+     ],
+     "at": [
+      1.2,
+      -35.4597,
+      65.1879
+     ],
+     "rot": [
+      157.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.5706
+     ],
+     "at": [
+      1.2,
+      -32.6966,
+      64.0434
+     ],
+     "rot": [
+      157.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.18,
+      0.18,
+      6.958
+     ],
+     "at": [
+      0.0,
+      -34.0331,
+      64.7244
+     ],
+     "rot": [
+      -175.2463,
+      20.1773,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      6.0414
+     ],
+     "at": [
+      -1.2,
+      -37.3208,
+      59.4599
+     ],
+     "rot": [
+      166.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.5706
+     ],
+     "at": [
+      -1.2,
+      -34.4127,
+      58.7618
+     ],
+     "rot": [
+      166.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      6.0414
+     ],
+     "at": [
+      1.2,
+      -37.3208,
+      59.4599
+     ],
+     "rot": [
+      166.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.5706
+     ],
+     "at": [
+      1.2,
+      -34.4127,
+      58.7618
+     ],
+     "rot": [
+      166.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.18,
+      0.18,
+      6.958
+     ],
+     "at": [
+      0.0,
+      -35.8393,
+      59.2253
+     ],
+     "rot": [
+      -166.2463,
+      20.1773,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      6.0414
+     ],
+     "at": [
+      -1.2,
+      -38.263,
+      53.5114
+     ],
+     "rot": [
+      175.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.5706
+     ],
+     "at": [
+      -1.2,
+      -35.2815,
+      53.2767
+     ],
+     "rot": [
+      175.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      6.0414
+     ],
+     "at": [
+      1.2,
+      -38.263,
+      53.5114
+     ],
+     "rot": [
+      175.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.5706
+     ],
+     "at": [
+      1.2,
+      -35.2815,
+      53.2767
+     ],
+     "rot": [
+      175.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.18,
+      0.18,
+      6.958
+     ],
+     "at": [
+      0.0,
+      -36.763,
+      53.5114
+     ],
+     "rot": [
+      -157.2463,
+      20.1773,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      6.0414
+     ],
+     "at": [
+      -1.2,
+      -38.263,
+      47.4886
+     ],
+     "rot": [
+      -175.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.5706
+     ],
+     "at": [
+      -1.2,
+      -35.2815,
+      47.7233
+     ],
+     "rot": [
+      -175.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      6.0414
+     ],
+     "at": [
+      1.2,
+      -38.263,
+      47.4886
+     ],
+     "rot": [
+      -175.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.5706
+     ],
+     "at": [
+      1.2,
+      -35.2815,
+      47.7233
+     ],
+     "rot": [
+      -175.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.18,
+      0.18,
+      6.958
+     ],
+     "at": [
+      0.0,
+      -36.7815,
+      47.7233
+     ],
+     "rot": [
+      -148.2463,
+      20.1773,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      6.0414
+     ],
+     "at": [
+      -1.2,
+      -37.3208,
+      41.5401
+     ],
+     "rot": [
+      -166.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.5706
+     ],
+     "at": [
+      -1.2,
+      -34.4127,
+      42.2382
+     ],
+     "rot": [
+      -166.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      6.0414
+     ],
+     "at": [
+      1.2,
+      -37.3208,
+      41.5401
+     ],
+     "rot": [
+      -166.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.5706
+     ],
+     "at": [
+      1.2,
+      -34.4127,
+      42.2382
+     ],
+     "rot": [
+      -166.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.18,
+      0.18,
+      6.958
+     ],
+     "at": [
+      0.0,
+      -35.8943,
+      42.0036
+     ],
+     "rot": [
+      -139.2463,
+      20.1773,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      6.0414
+     ],
+     "at": [
+      -1.2,
+      -35.4597,
+      35.8121
+     ],
+     "rot": [
+      -157.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.5706
+     ],
+     "at": [
+      -1.2,
+      -32.6966,
+      36.9566
+     ],
+     "rot": [
+      -157.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      6.0414
+     ],
+     "at": [
+      1.2,
+      -35.4597,
+      35.8121
+     ],
+     "rot": [
+      -157.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.5706
+     ],
+     "at": [
+      1.2,
+      -32.6966,
+      36.9566
+     ],
+     "rot": [
+      -157.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.18,
+      0.18,
+      6.958
+     ],
+     "at": [
+      0.0,
+      -34.1232,
+      36.4931
+     ],
+     "rot": [
+      -130.2463,
+      20.1773,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      6.0414
+     ],
+     "at": [
+      -1.2,
+      -32.7255,
+      30.4458
+     ],
+     "rot": [
+      -148.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.5706
+     ],
+     "at": [
+      -1.2,
+      -30.1754,
+      32.0085
+     ],
+     "rot": [
+      -148.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      6.0414
+     ],
+     "at": [
+      1.2,
+      -32.7255,
+      30.4458
+     ],
+     "rot": [
+      -148.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.5706
+     ],
+     "at": [
+      1.2,
+      -30.1754,
+      32.0085
+     ],
+     "rot": [
+      -148.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.18,
+      0.18,
+      6.958
+     ],
+     "at": [
+      0.0,
+      -31.5119,
+      31.3275
+     ],
+     "rot": [
+      -121.2463,
+      20.1773,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      6.0414
+     ],
+     "at": [
+      -1.2,
+      -29.1854,
+      25.5733
+     ],
+     "rot": [
+      -139.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.5706
+     ],
+     "at": [
+      -1.2,
+      -26.9112,
+      27.5157
+     ],
+     "rot": [
+      -139.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      6.0414
+     ],
+     "at": [
+      1.2,
+      -29.1854,
+      25.5733
+     ],
+     "rot": [
+      -139.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.5706
+     ],
+     "at": [
+      1.2,
+      -26.9112,
+      27.5157
+     ],
+     "rot": [
+      -139.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.18,
+      0.18,
+      6.958
+     ],
+     "at": [
+      0.0,
+      -28.1247,
+      26.634
+     ],
+     "rot": [
+      -112.2463,
+      20.1773,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      6.0414
+     ],
+     "at": [
+      -1.2,
+      -24.9267,
+      21.3146
+     ],
+     "rot": [
+      -130.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.5706
+     ],
+     "at": [
+      -1.2,
+      -22.9843,
+      23.5888
+     ],
+     "rot": [
+      -130.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      6.0414
+     ],
+     "at": [
+      1.2,
+      -24.9267,
+      21.3146
+     ],
+     "rot": [
+      -130.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.5706
+     ],
+     "at": [
+      1.2,
+      -22.9843,
+      23.5888
+     ],
+     "rot": [
+      -130.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.18,
+      0.18,
+      6.958
+     ],
+     "at": [
+      0.0,
+      -24.045,
+      22.5281
+     ],
+     "rot": [
+      -103.2463,
+      20.1773,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      6.0414
+     ],
+     "at": [
+      -1.2,
+      -20.0542,
+      17.7745
+     ],
+     "rot": [
+      -121.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.5706
+     ],
+     "at": [
+      -1.2,
+      -18.4915,
+      20.3246
+     ],
+     "rot": [
+      -121.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      6.0414
+     ],
+     "at": [
+      1.2,
+      -20.0542,
+      17.7745
+     ],
+     "rot": [
+      -121.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.5706
+     ],
+     "at": [
+      1.2,
+      -18.4915,
+      20.3246
+     ],
+     "rot": [
+      -121.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.18,
+      0.18,
+      6.958
+     ],
+     "at": [
+      0.0,
+      -19.3732,
+      19.1111
+     ],
+     "rot": [
+      -94.2463,
+      20.1773,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      6.0414
+     ],
+     "at": [
+      -1.2,
+      -14.6879,
+      15.0403
+     ],
+     "rot": [
+      -112.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.5706
+     ],
+     "at": [
+      -1.2,
+      -13.5434,
+      17.8034
+     ],
+     "rot": [
+      -112.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      6.0414
+     ],
+     "at": [
+      1.2,
+      -14.6879,
+      15.0403
+     ],
+     "rot": [
+      -112.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.5706
+     ],
+     "at": [
+      1.2,
+      -13.5434,
+      17.8034
+     ],
+     "rot": [
+      -112.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.18,
+      0.18,
+      6.958
+     ],
+     "at": [
+      0.0,
+      -14.2244,
+      16.4669
+     ],
+     "rot": [
+      -85.2463,
+      20.1773,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      6.0414
+     ],
+     "at": [
+      -1.2,
+      -8.9599,
+      13.1792
+     ],
+     "rot": [
+      -103.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.5706
+     ],
+     "at": [
+      -1.2,
+      -8.2618,
+      16.0873
+     ],
+     "rot": [
+      -103.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      6.0414
+     ],
+     "at": [
+      1.2,
+      -8.9599,
+      13.1792
+     ],
+     "rot": [
+      -103.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.5706
+     ],
+     "at": [
+      1.2,
+      -8.2618,
+      16.0873
+     ],
+     "rot": [
+      -103.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.18,
+      0.18,
+      6.958
+     ],
+     "at": [
+      0.0,
+      -8.7253,
+      14.6607
+     ],
+     "rot": [
+      -76.2463,
+      20.1773,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      6.0414
+     ],
+     "at": [
+      -1.2,
+      -3.0114,
+      12.237
+     ],
+     "rot": [
+      -94.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.5706
+     ],
+     "at": [
+      -1.2,
+      -2.7767,
+      15.2185
+     ],
+     "rot": [
+      -94.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      6.0414
+     ],
+     "at": [
+      1.2,
+      -3.0114,
+      12.237
+     ],
+     "rot": [
+      -94.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.5706
+     ],
+     "at": [
+      1.2,
+      -2.7767,
+      15.2185
+     ],
+     "rot": [
+      -94.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.18,
+      0.18,
+      6.958
+     ],
+     "at": [
+      0.0,
+      -3.0114,
+      13.737
+     ],
+     "rot": [
+      -67.2463,
+      20.1773,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      6.0414
+     ],
+     "at": [
+      -1.2,
+      3.0114,
+      12.237
+     ],
+     "rot": [
+      -85.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.5706
+     ],
+     "at": [
+      -1.2,
+      2.7767,
+      15.2185
+     ],
+     "rot": [
+      -85.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      6.0414
+     ],
+     "at": [
+      1.2,
+      3.0114,
+      12.237
+     ],
+     "rot": [
+      -85.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.5706
+     ],
+     "at": [
+      1.2,
+      2.7767,
+      15.2185
+     ],
+     "rot": [
+      -85.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.18,
+      0.18,
+      6.958
+     ],
+     "at": [
+      0.0,
+      2.7767,
+      13.7185
+     ],
+     "rot": [
+      -58.2463,
+      20.1773,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      6.0414
+     ],
+     "at": [
+      -1.2,
+      8.9599,
+      13.1792
+     ],
+     "rot": [
+      -76.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.5706
+     ],
+     "at": [
+      -1.2,
+      8.2618,
+      16.0873
+     ],
+     "rot": [
+      -76.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      6.0414
+     ],
+     "at": [
+      1.2,
+      8.9599,
+      13.1792
+     ],
+     "rot": [
+      -76.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.5706
+     ],
+     "at": [
+      1.2,
+      8.2618,
+      16.0873
+     ],
+     "rot": [
+      -76.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.18,
+      0.18,
+      6.958
+     ],
+     "at": [
+      0.0,
+      8.4964,
+      14.6057
+     ],
+     "rot": [
+      -49.2463,
+      20.1773,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      6.0414
+     ],
+     "at": [
+      -1.2,
+      14.6879,
+      15.0403
+     ],
+     "rot": [
+      -67.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.5706
+     ],
+     "at": [
+      -1.2,
+      13.5434,
+      17.8034
+     ],
+     "rot": [
+      -67.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      6.0414
+     ],
+     "at": [
+      1.2,
+      14.6879,
+      15.0403
+     ],
+     "rot": [
+      -67.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.5706
+     ],
+     "at": [
+      1.2,
+      13.5434,
+      17.8034
+     ],
+     "rot": [
+      -67.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.18,
+      0.18,
+      6.958
+     ],
+     "at": [
+      0.0,
+      14.0069,
+      16.3768
+     ],
+     "rot": [
+      -40.2463,
+      20.1773,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      6.0414
+     ],
+     "at": [
+      -1.2,
+      20.0542,
+      17.7745
+     ],
+     "rot": [
+      -58.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.5706
+     ],
+     "at": [
+      -1.2,
+      18.4915,
+      20.3246
+     ],
+     "rot": [
+      -58.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      6.0414
+     ],
+     "at": [
+      1.2,
+      20.0542,
+      17.7745
+     ],
+     "rot": [
+      -58.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.5706
+     ],
+     "at": [
+      1.2,
+      18.4915,
+      20.3246
+     ],
+     "rot": [
+      -58.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.18,
+      0.18,
+      6.958
+     ],
+     "at": [
+      0.0,
+      19.1725,
+      18.9881
+     ],
+     "rot": [
+      -31.2463,
+      20.1773,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      6.0414
+     ],
+     "at": [
+      -1.2,
+      24.9267,
+      21.3146
+     ],
+     "rot": [
+      -49.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.5706
+     ],
+     "at": [
+      -1.2,
+      22.9843,
+      23.5888
+     ],
+     "rot": [
+      -49.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      6.0414
+     ],
+     "at": [
+      1.2,
+      24.9267,
+      21.3146
+     ],
+     "rot": [
+      -49.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      5.5706
+     ],
+     "at": [
+      1.2,
+      22.9843,
+      23.5888
+     ],
+     "rot": [
+      -49.5,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.18,
+      0.18,
+      6.958
+     ],
+     "at": [
+      0.0,
+      23.866,
+      22.3753
+     ],
+     "rot": [
+      -22.2463,
+      20.1773,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      13.2885
+     ],
+     "at": [
+      0.0,
+      -29.4008,
+      52.5769
+     ],
+     "rot": [
+      -121.55,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      13.6907
+     ],
+     "at": [
+      0.0,
+      -27.0929,
+      41.0712
+     ],
+     "rot": [
+      -76.9879,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      14.45
+     ],
+     "at": [
+      0.0,
+      -19.9934,
+      30.5066
+     ],
+     "rot": [
+      -45.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      13.6907
+     ],
+     "at": [
+      0.0,
+      -9.4288,
+      23.4071
+     ],
+     "rot": [
+      -13.0121,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.3,
+      0.3,
+      13.2885
+     ],
+     "at": [
+      0.0,
+      2.0769,
+      21.0992
+     ],
+     "rot": [
+      31.55,
+      0.0,
+      0
+     ]
+    }
+   ],
+   "settle": "A side photo from 1957 with the bowl level.",
+   "alt": "38.5 m is the radius given for today's two wheel girders. The first one may have been smaller.",
+   "finish": "tower",
+   "step": "build"
+  },
+  {
+   "id": "mast",
+   "name": "Aerial tower",
+   "count": "1",
+   "why": "It stands in the middle of the bowl and holds the aerial at the focus.",
+   "material": "lattice steel",
+   "grades": {
+    "exists": "B",
+    "count": "B",
+    "shape": "B",
+    "position": "B",
+    "material": "B"
+   },
+   "proof": [
+    {
+     "for": "exists",
+     "kind": "report",
+     "title": "David Darling encyclopedia: Jodrell Bank",
+     "url": "https://www.daviddarling.info/encyclopedia/J/JodrellBank.html",
+     "date": null,
+     "says": "At the centre of the bowl is a lattice steel tower 55 feet high. (Read through a web search summary; I could not open the page itself.)"
+    },
+    {
+     "for": "count",
+     "kind": "report",
+     "title": "David Darling encyclopedia: Jodrell Bank",
+     "url": "https://www.daviddarling.info/encyclopedia/J/JodrellBank.html",
+     "date": null,
+     "says": "One tower. (Read through a web search summary; I could not open the page itself.)"
+    },
+    {
+     "for": "shape",
+     "kind": "report",
+     "title": "David Darling encyclopedia: Jodrell Bank",
+     "url": "https://www.daviddarling.info/encyclopedia/J/JodrellBank.html",
+     "date": null,
+     "says": "55 feet high. The width is my guess. (Read through a web search summary; I could not open the page itself.)"
+    },
+    {
+     "for": "position",
+     "kind": "report",
+     "title": "David Darling encyclopedia: Jodrell Bank",
+     "url": "https://www.daviddarling.info/encyclopedia/J/JodrellBank.html",
+     "date": null,
+     "says": "At the centre of the bowl. (Read through a web search summary; I could not open the page itself.)"
+    },
+    {
+     "for": "material",
+     "kind": "report",
+     "title": "David Darling encyclopedia: Jodrell Bank",
+     "url": "https://www.daviddarling.info/encyclopedia/J/JodrellBank.html",
+     "date": null,
+     "says": "Lattice steel. (Read through a web search summary; I could not open the page itself.)"
+    }
+   ],
+   "appears": "1956-11-01",
+   "appears_basis": "assumed",
+   "shapes": [
+    {
+     "type": "box",
+     "size": [
+      0.22,
+      0.22,
+      16.7605
+     ],
+     "at": [
+      0.8485,
+      -6.9298,
+      42.3702
+     ],
+     "rot": [
+      -42.0943,
+      -2.9019,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.22,
+      0.22,
+      16.7605
+     ],
+     "at": [
+      -0.8485,
+      -6.9298,
+      42.3702
+     ],
+     "rot": [
+      -42.0943,
+      2.9019,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.22,
+      0.22,
+      16.7605
+     ],
+     "at": [
+      -0.8485,
+      -8.1298,
+      43.5702
+     ],
+     "rot": [
+      -47.9057,
+      2.9019,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.22,
+      0.22,
+      16.7605
+     ],
+     "at": [
+      0.8485,
+      -8.1298,
+      43.5702
+     ],
+     "rot": [
+      -47.9057,
+      -2.9019,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.12,
+      0.12,
+      2.5456
+     ],
+     "at": [
+      0.0,
+      -12.5403,
+      36.1597
+     ],
+     "rot": [
+      0.0,
+      -90.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.12,
+      0.12,
+      3.4053
+     ],
+     "at": [
+      -0.0606,
+      -11.7388,
+      37.0469
+     ],
+     "rot": [
+      -42.0943,
+      45.3936,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.12,
+      0.12,
+      2.5456
+     ],
+     "at": [
+      -1.2728,
+      -13.4403,
+      37.0597
+     ],
+     "rot": [
+      45.0,
+      -0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.12,
+      0.12,
+      3.4053
+     ],
+     "at": [
+      -1.2122,
+      -12.5531,
+      37.8612
+     ],
+     "rot": [
+      0.4304,
+      2.04,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.12,
+      0.12,
+      2.5456
+     ],
+     "at": [
+      -0.0,
+      -14.3403,
+      37.9597
+     ],
+     "rot": [
+      0.0,
+      90.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.12,
+      0.12,
+      3.4053
+     ],
+     "at": [
+      0.0606,
+      -13.4531,
+      38.7612
+     ],
+     "rot": [
+      -47.9057,
+      -45.3936,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.12,
+      0.12,
+      2.5456
+     ],
+     "at": [
+      1.2728,
+      -13.4403,
+      37.0597
+     ],
+     "rot": [
+      -135.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.12,
+      0.12,
+      3.4053
+     ],
+     "at": [
+      1.2122,
+      -12.6388,
+      37.9469
+     ],
+     "rot": [
+      -90.4304,
+      -2.04,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.12,
+      0.12,
+      2.3031
+     ],
+     "at": [
+      0.0,
+      -10.9373,
+      37.9341
+     ],
+     "rot": [
+      0.0,
+      -90.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.12,
+      0.12,
+      3.2371
+     ],
+     "at": [
+      0.0606,
+      -10.1358,
+      38.8213
+     ],
+     "rot": [
+      -42.0943,
+      -42.3789,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.12,
+      0.12,
+      2.3031
+     ],
+     "at": [
+      -1.1516,
+      -11.7516,
+      38.7484
+     ],
+     "rot": [
+      45.0,
+      -0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.12,
+      0.12,
+      3.2371
+     ],
+     "at": [
+      -1.091,
+      -10.9501,
+      39.6356
+     ],
+     "rot": [
+      -87.4156,
+      2.146,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.12,
+      0.12,
+      2.3031
+     ],
+     "at": [
+      -0.0,
+      -12.5659,
+      39.5627
+     ],
+     "rot": [
+      0.0,
+      90.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.12,
+      0.12,
+      3.2371
+     ],
+     "at": [
+      -0.0606,
+      -11.6787,
+      40.3642
+     ],
+     "rot": [
+      -47.9057,
+      42.3789,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.12,
+      0.12,
+      2.3031
+     ],
+     "at": [
+      1.1516,
+      -11.7516,
+      38.7484
+     ],
+     "rot": [
+      -135.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.12,
+      0.12,
+      3.2371
+     ],
+     "at": [
+      1.091,
+      -10.8644,
+      39.5499
+     ],
+     "rot": [
+      -2.5844,
+      -2.146,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.12,
+      0.12,
+      2.0607
+     ],
+     "at": [
+      0.0,
+      -9.3343,
+      39.7086
+     ],
+     "rot": [
+      0.0,
+      -90.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.12,
+      0.12,
+      3.0789
+     ],
+     "at": [
+      -0.0606,
+      -8.5328,
+      40.5958
+     ],
+     "rot": [
+      -42.0943,
+      39.0444,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.12,
+      0.12,
+      2.0607
+     ],
+     "at": [
+      -1.0304,
+      -10.0629,
+      40.4371
+     ],
+     "rot": [
+      45.0,
+      -0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.12,
+      0.12,
+      3.0789
+     ],
+     "at": [
+      -0.9697,
+      -9.1757,
+      41.2386
+     ],
+     "rot": [
+      -5.9196,
+      2.2563,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.12,
+      0.12,
+      2.0607
+     ],
+     "at": [
+      -0.0,
+      -10.7914,
+      41.1657
+     ],
+     "rot": [
+      0.0,
+      90.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.12,
+      0.12,
+      3.0789
+     ],
+     "at": [
+      0.0606,
+      -9.9042,
+      41.9672
+     ],
+     "rot": [
+      -47.9057,
+      -39.0444,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.12,
+      0.12,
+      2.0607
+     ],
+     "at": [
+      1.0304,
+      -10.0629,
+      40.4371
+     ],
+     "rot": [
+      -135.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.12,
+      0.12,
+      3.0789
+     ],
+     "at": [
+      0.9697,
+      -9.2614,
+      41.3243
+     ],
+     "rot": [
+      -84.0804,
+      -2.2563,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.12,
+      0.12,
+      1.8183
+     ],
+     "at": [
+      0.0,
+      -7.7313,
+      41.483
+     ],
+     "rot": [
+      0.0,
+      -90.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.12,
+      0.12,
+      2.9323
+     ],
+     "at": [
+      0.0606,
+      -6.9298,
+      42.3702
+     ],
+     "rot": [
+      -42.0943,
+      -35.3627,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.12,
+      0.12,
+      1.8183
+     ],
+     "at": [
+      -0.9091,
+      -8.3742,
+      42.1258
+     ],
+     "rot": [
+      45.0,
+      -0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.12,
+      0.12,
+      2.9323
+     ],
+     "at": [
+      -0.8485,
+      -7.5727,
+      43.0131
+     ],
+     "rot": [
+      -80.3975,
+      2.3692,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.12,
+      0.12,
+      1.8183
+     ],
+     "at": [
+      -0.0,
+      -9.017,
+      42.7687
+     ],
+     "rot": [
+      0.0,
+      90.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.12,
+      0.12,
+      2.9323
+     ],
+     "at": [
+      -0.0606,
+      -8.1298,
+      43.5702
+     ],
+     "rot": [
+      -47.9057,
+      35.3627,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.12,
+      0.12,
+      1.8183
+     ],
+     "at": [
+      0.9091,
+      -8.3742,
+      42.1258
+     ],
+     "rot": [
+      -135.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.12,
+      0.12,
+      2.9323
+     ],
+     "at": [
+      0.8485,
+      -7.4869,
+      42.9273
+     ],
+     "rot": [
+      -9.6025,
+      -2.3692,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.12,
+      0.12,
+      1.5758
+     ],
+     "at": [
+      0.0,
+      -6.1283,
+      43.2574
+     ],
+     "rot": [
+      0.0,
+      -90.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.12,
+      0.12,
+      2.799
+     ],
+     "at": [
+      -0.0606,
+      -5.3268,
+      44.1446
+     ],
+     "rot": [
+      -42.0943,
+      31.3122,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.12,
+      0.12,
+      1.5758
+     ],
+     "at": [
+      -0.7879,
+      -6.6854,
+      43.8146
+     ],
+     "rot": [
+      45.0,
+      -0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.12,
+      0.12,
+      2.799
+     ],
+     "at": [
+      -0.7273,
+      -5.7982,
+      44.6161
+     ],
+     "rot": [
+      -13.6551,
+      2.4822,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.12,
+      0.12,
+      1.5758
+     ],
+     "at": [
+      -0.0,
+      -7.2426,
+      44.3717
+     ],
+     "rot": [
+      0.0,
+      90.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.12,
+      0.12,
+      2.799
+     ],
+     "at": [
+      0.0606,
+      -6.3554,
+      45.1732
+     ],
+     "rot": [
+      -47.9057,
+      -31.3122,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.12,
+      0.12,
+      1.5758
+     ],
+     "at": [
+      0.7879,
+      -6.6854,
+      43.8146
+     ],
+     "rot": [
+      -135.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.12,
+      0.12,
+      2.799
+     ],
+     "at": [
+      0.7273,
+      -5.8839,
+      44.7018
+     ],
+     "rot": [
+      -76.3449,
+      -2.4822,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.12,
+      0.12,
+      1.3334
+     ],
+     "at": [
+      0.0,
+      -4.5253,
+      45.0319
+     ],
+     "rot": [
+      0.0,
+      -90.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.12,
+      0.12,
+      2.681
+     ],
+     "at": [
+      0.0606,
+      -3.7238,
+      45.9191
+     ],
+     "rot": [
+      -42.0943,
+      -26.8812,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.12,
+      0.12,
+      1.3334
+     ],
+     "at": [
+      -0.6667,
+      -4.9967,
+      45.5033
+     ],
+     "rot": [
+      45.0,
+      -0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.12,
+      0.12,
+      2.681
+     ],
+     "at": [
+      -0.6061,
+      -4.1952,
+      46.3905
+     ],
+     "rot": [
+      -71.911,
+      2.5915,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.12,
+      0.12,
+      1.3334
+     ],
+     "at": [
+      -0.0,
+      -5.4681,
+      45.9747
+     ],
+     "rot": [
+      0.0,
+      90.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.12,
+      0.12,
+      2.681
+     ],
+     "at": [
+      -0.0606,
+      -4.5809,
+      46.7762
+     ],
+     "rot": [
+      -47.9057,
+      26.8812,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.12,
+      0.12,
+      1.3334
+     ],
+     "at": [
+      0.6667,
+      -4.9967,
+      45.5033
+     ],
+     "rot": [
+      -135.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.12,
+      0.12,
+      2.681
+     ],
+     "at": [
+      0.6061,
+      -4.1095,
+      46.3048
+     ],
+     "rot": [
+      -18.089,
+      -2.5915,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.12,
+      0.12,
+      1.091
+     ],
+     "at": [
+      0.0,
+      -2.9223,
+      46.8063
+     ],
+     "rot": [
+      0.0,
+      -90.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.12,
+      0.12,
+      2.5804
+     ],
+     "at": [
+      -0.0606,
+      -2.1208,
+      47.6935
+     ],
+     "rot": [
+      -42.0943,
+      22.0742,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.12,
+      0.12,
+      1.091
+     ],
+     "at": [
+      -0.5455,
+      -3.308,
+      47.192
+     ],
+     "rot": [
+      45.0,
+      -0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.12,
+      0.12,
+      2.5804
+     ],
+     "at": [
+      -0.4849,
+      -2.4208,
+      47.9935
+     ],
+     "rot": [
+      -22.9001,
+      2.6925,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.12,
+      0.12,
+      1.091
+     ],
+     "at": [
+      -0.0,
+      -3.6937,
+      47.5777
+     ],
+     "rot": [
+      0.0,
+      90.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.12,
+      0.12,
+      2.5804
+     ],
+     "at": [
+      0.0606,
+      -2.8065,
+      48.3792
+     ],
+     "rot": [
+      -47.9057,
+      -22.0742,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.12,
+      0.12,
+      1.091
+     ],
+     "at": [
+      0.5455,
+      -3.308,
+      47.192
+     ],
+     "rot": [
+      -135.0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.12,
+      0.12,
+      2.5804
+     ],
+     "at": [
+      0.4849,
+      -2.5065,
+      48.0792
+     ],
+     "rot": [
+      -67.0999,
+      -2.6925,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.12,
+      0.12,
+      0.8485
+     ],
+     "at": [
+      0.0,
+      -1.3193,
+      48.5807
+     ],
+     "rot": [
+      0.0,
+      -90.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.12,
+      0.12,
+      0.8485
+     ],
+     "at": [
+      -0.4243,
+      -1.6193,
+      48.8807
+     ],
+     "rot": [
+      45.0,
+      -0.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.12,
+      0.12,
+      0.8485
+     ],
+     "at": [
+      -0.0,
+      -1.9193,
+      49.1807
+     ],
+     "rot": [
+      0.0,
+      90.0,
+      0
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      0.12,
+      0.12,
+      0.8485
+     ],
+     "at": [
+      0.4243,
+      -1.6193,
+      48.8807
+     ],
+     "rot": [
+      -135.0,
+      0.0,
+      0
+     ]
+    }
+   ],
+   "alt": "It could be twice as wide.",
+   "finish": "tower",
+   "step": "build"
+  },
+  {
+   "id": "aerial",
+   "name": "Aerial at the focus",
+   "count": "changes",
+   "why": "It picks up the signal. It was changed to suit each experiment.",
+   "material": "not known",
+   "grades": {
+    "exists": "B",
+    "count": "D",
+    "shape": "D",
+    "position": "B",
+    "material": "D"
+   },
+   "proof": [
+    {
+     "for": "exists",
+     "kind": "report",
+     "title": "David Darling encyclopedia: Jodrell Bank",
+     "url": "https://www.daviddarling.info/encyclopedia/J/JodrellBank.html",
+     "date": null,
+     "says": "The antenna is mounted at the top of the tower. (Read through a web search summary; I could not open the page itself.)"
+    },
+    {
+     "for": "position",
+     "kind": "report",
+     "title": "David Darling encyclopedia: Jodrell Bank",
+     "url": "https://www.daviddarling.info/encyclopedia/J/JodrellBank.html",
+     "date": null,
+     "says": "At a height of 62.5 feet, the focus of the paraboloid. (Read through a web search summary; I could not open the page itself.)"
+    }
+   ],
+   "appears": "1957-08-02",
+   "appears_basis": "assumed",
+   "shapes": [
+    {
+     "type": "cyl",
+     "r": 0.15,
+     "h": 2.09,
+     "at": [
+      0,
+      -1.6193,
+      48.8807
+     ],
+     "rot": [
+      -45.0,
+      0.0,
+      0
+     ],
+     "seg": 12
+    },
+    {
+     "type": "cyl",
+     "r": 1.1,
+     "h": 0.15,
+     "at": [
+      0,
+      -0.1414,
+      50.3586
+     ],
+     "rot": [
+      -45.0,
+      0,
+      0
+     ]
+    }
+   ],
+   "settle": "A dated photo of the aerial used for the first scan on 2 August 1957.",
+   "alt": "It may have been a bare dipole with a small rod behind it.",
+   "step": "light"
+  },
+  {
+   "id": "lab",
+   "name": "Swinging laboratory",
+   "count": "1",
+   "why": "A room that hangs level under the bowl, close to the aerial, for the first stage of the receiver.",
+   "material": "not known",
+   "grades": {
+    "exists": "B",
+    "count": "B",
+    "shape": "C",
+    "position": "C",
+    "material": "D"
+   },
+   "proof": [
+    {
+     "for": "exists",
+     "kind": "report",
+     "title": "Radio & TV News, February 1958",
+     "url": "https://www.rfcafe.com/references/radio-news/jodrell-bank-radio-telescope-radio-tv-news-february-1958.htm",
+     "date": "1958-02",
+     "says": "Essential units sit in a small laboratory that swings underneath the bowl. (Read through a web search summary; I could not open the page itself.)"
+    },
+    {
+     "for": "count",
+     "kind": "report",
+     "title": "Radio & TV News, February 1958",
+     "url": "https://www.rfcafe.com/references/radio-news/jodrell-bank-radio-telescope-radio-tv-news-february-1958.htm",
+     "date": "1958-02",
+     "says": "One small laboratory. (Read through a web search summary; I could not open the page itself.)"
+    }
+   ],
+   "appears": "1957-01-01",
+   "appears_basis": "assumed",
+   "shapes": [
+    {
+     "type": "box",
+     "size": [
+      6,
+      4,
+      3
+     ],
+     "at": [
+      0,
+      -17.713,
+      31.287
+     ]
+    }
+   ],
+   "settle": "A photo of the underside with the bowl tipped.",
+   "alt": "It could hang nearer the frame, or be only half this size.",
+   "step": "build"
+  },
+  {
+   "id": "lifts",
+   "name": "Lifts in the towers",
+   "count": "unknown",
+   "why": "People and instruments would need a way up.",
+   "material": "not known",
+   "grades": {
+    "exists": "D",
+    "count": "D",
+    "shape": "D",
+    "position": "D",
+    "material": "D"
+   },
+   "proof": [],
+   "appears": "1955-09-01",
+   "appears_basis": "assumed",
+   "shapes": [
+    {
+     "type": "box",
+     "size": [
+      2,
+      2,
+      44.5
+     ],
+     "at": [
+      -47,
+      0,
+      25.25
+     ]
+    },
+    {
+     "type": "box",
+     "size": [
+      2,
+      2,
+      44.5
+     ],
+     "at": [
+      47,
+      0,
+      25.25
+     ]
+    }
+   ],
+   "settle": "A tower plan, or a photo of a lift door. I expected lifts, searched for them, and found nothing that shows them.",
+   "alt": "There may be only stairs, or a lift in one tower."
+  },
+  {
+   "id": "computer",
+   "name": "Control computer",
+   "count": "1",
+   "why": "It turns a place in the sky into angles for the motors.",
+   "material": "not known",
+   "grades": {
+    "exists": "B",
+    "count": "C",
+    "shape": "D",
+    "position": "D",
+    "material": "D"
+   },
+   "proof": [
+    {
+     "for": "exists",
+     "kind": "statement",
+     "title": "The History of Jodrell Bank",
+     "url": "https://www.jb.man.ac.uk/history/mk1.html",
+     "date": null,
+     "says": "The telescope was first controlled by computer in azimuth on 1 October 1957. (Read through a web search summary; I could not open the page itself.)"
+    }
+   ],
+   "appears": "1957-07-01",
+   "appears_basis": "assumed",
+   "shapes": [],
+   "settle": "A plan of the control building in 1957. I list it without drawing it."
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+"rows": [
+{
+"depth": 1.0,
+"bar": 0,
+"spacing_m": 1.834,
+"strength": 0.33242,
+"waves_round": 17.9,
+"phase": 1.0,
+"shape": "half width"
+},
+{
+"depth": 1.0,
+"bar": 6,
+"spacing_m": 1.834,
+"strength": 0.951996,
+"waves_round": 8.8,
+"phase": 0.0,
+"shape": "half width"
+},
+{
+"depth": 0.25,
+"bar": 6,
+"spacing_m": 1.834,
+"strength": 0.988018,
+"waves_round": 10.9,
+"phase": 1.0,
+"shape": "half width"
+},
+{
+"depth": 1.0,
+"bar": 0,
+"spacing_m": 1.834,
+"strength": 0.285631,
+"waves_round": 20.0,
+"phase": 1.0,
+"shape": "double width"
+},
+{
+"depth": 1.0,
+"bar": 6,
+"spacing_m": 1.834,
+"strength": 0.988302,
+"waves_round": 10.8,
+"phase": 1.0,
+"shape": "double width"
+},
+{
+"depth": 0.25,
+"bar": 6,
+"spacing_m": 1.834,
+"strength": 0.997255,
+"waves_round": 11.0,
+"phase": 1.0,
+"shape": "double width"
+},
+{
+"depth": 1.0,
+"bar": 0,
+"spacing_m": 1.834,
+"strength": 0.25414,
+"waves_round": 18.6,
+"phase": 1.0,
+"shape": "bell"
+},
+{
+"depth": 1.0,
+"bar": 6,
+"spacing_m": 1.834,
+"strength": 0.948694,
+"waves_round": 10.5,
+"phase": 1.0,
+"shape": "bell"
+},
+{
+"depth": 0.25,
+"bar": 6,
+"spacing_m": 1.834,
+"strength": 0.987001,
+"waves_round": 10.9,
+"phase": 1.0,
+"shape": "bell"
+}
+],
+"solves": 16826
+}

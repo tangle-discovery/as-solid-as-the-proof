@@ -1,0 +1,365 @@
+{
+ "booster_total_hand": {
+  "value": 3556.9712316602527,
+  "unit": "t",
+  "label": "computed",
+  "inputs": "cad/out/placements.json tanks; dome depth 2.36 m (measured); ullage 3% (assumed); oxygen 70 K, methane 100 K at 4 bar (assumed), densities NIST WebBook (published). The ship dome edges were chosen by the CAD to give 1,600 t near 3.6 to 1, so the ship row is fitted; the booster edges came from the ring log and photos",
+  "script": "analysis/propellant/tanks.py"
+ },
+ "booster_total_discs": {
+  "value": 3556.9712540026035,
+  "unit": "t",
+  "label": "computed",
+  "inputs": "cad/out/placements.json tanks; dome depth 2.36 m (measured); ullage 3% (assumed); oxygen 70 K, methane 100 K at 4 bar (assumed), densities NIST WebBook (published). The ship dome edges were chosen by the CAD to give 1,600 t near 3.6 to 1, so the ship row is fitted; the booster edges came from the ring log and photos",
+  "script": "analysis/propellant/tanks.py"
+ },
+ "booster_total_gmsh_solid": {
+  "value": 3553.4503794660004,
+  "unit": "t",
+  "label": "computed",
+  "inputs": "cad/out/placements.json tanks; dome depth 2.36 m (measured); ullage 3% (assumed); oxygen 70 K, methane 100 K at 4 bar (assumed), densities NIST WebBook (published). The ship dome edges were chosen by the CAD to give 1,600 t near 3.6 to 1, so the ship row is fitted; the booster edges came from the ring log and photos",
+  "script": "analysis/propellant/tanks.py"
+ },
+ "booster_official": {
+  "value": 3650.0,
+  "unit": "t",
+  "label": "published",
+  "inputs": "www.spacex.com/vehicles/starship",
+  "script": "analysis/propellant/tanks.py"
+ },
+ "booster_difference": {
+  "value": -93.02876833974733,
+  "unit": "t",
+  "label": "computed",
+  "inputs": "cad/out/placements.json tanks; dome depth 2.36 m (measured); ullage 3% (assumed); oxygen 70 K, methane 100 K at 4 bar (assumed), densities NIST WebBook (published). The ship dome edges were chosen by the CAD to give 1,600 t near 3.6 to 1, so the ship row is fitted; the booster edges came from the ring log and photos",
+  "script": "analysis/propellant/tanks.py"
+ },
+ "booster_difference_pct": {
+  "value": -2.548733379171164,
+  "unit": "%",
+  "label": "computed",
+  "inputs": "cad/out/placements.json tanks; dome depth 2.36 m (measured); ullage 3% (assumed); oxygen 70 K, methane 100 K at 4 bar (assumed), densities NIST WebBook (published). The ship dome edges were chosen by the CAD to give 1,600 t near 3.6 to 1, so the ship row is fitted; the booster edges came from the ring log and photos",
+  "script": "analysis/propellant/tanks.py"
+ },
+ "booster_lox": {
+  "value": 2762.8738283946045,
+  "unit": "t",
+  "label": "computed",
+  "inputs": "cad/out/placements.json tanks; dome depth 2.36 m (measured); ullage 3% (assumed); oxygen 70 K, methane 100 K at 4 bar (assumed), densities NIST WebBook (published). The ship dome edges were chosen by the CAD to give 1,600 t near 3.6 to 1, so the ship row is fitted; the booster edges came from the ring log and photos",
+  "script": "analysis/propellant/tanks.py"
+ },
+ "booster_ch4": {
+  "value": 794.0974032656482,
+  "unit": "t",
+  "label": "computed",
+  "inputs": "cad/out/placements.json tanks; dome depth 2.36 m (measured); ullage 3% (assumed); oxygen 70 K, methane 100 K at 4 bar (assumed), densities NIST WebBook (published). The ship dome edges were chosen by the CAD to give 1,600 t near 3.6 to 1, so the ship row is fitted; the booster edges came from the ring log and photos",
+  "script": "analysis/propellant/tanks.py"
+ },
+ "booster_lox_m3": {
+  "value": 2301.6383851795745,
+  "unit": "m3",
+  "label": "computed",
+  "inputs": "cad/out/placements.json tanks; dome depth 2.36 m (measured); ullage 3% (assumed); oxygen 70 K, methane 100 K at 4 bar (assumed), densities NIST WebBook (published). The ship dome edges were chosen by the CAD to give 1,600 t near 3.6 to 1, so the ship row is fitted; the booster edges came from the ring log and photos",
+  "script": "analysis/propellant/tanks.py"
+ },
+ "booster_ch4_m3": {
+  "value": 1864.1261960650454,
+  "unit": "m3",
+  "label": "computed",
+  "inputs": "cad/out/placements.json tanks; dome depth 2.36 m (measured); ullage 3% (assumed); oxygen 70 K, methane 100 K at 4 bar (assumed), densities NIST WebBook (published). The ship dome edges were chosen by the CAD to give 1,600 t near 3.6 to 1, so the ship row is fitted; the booster edges came from the ring log and photos",
+  "script": "analysis/propellant/tanks.py"
+ },
+ "booster_mixture": {
+  "value": 3.479263144587245,
+  "unit": "-",
+  "label": "computed",
+  "inputs": "cad/out/placements.json tanks; dome depth 2.36 m (measured); ullage 3% (assumed); oxygen 70 K, methane 100 K at 4 bar (assumed), densities NIST WebBook (published). The ship dome edges were chosen by the CAD to give 1,600 t near 3.6 to 1, so the ship row is fitted; the booster edges came from the ring log and photos",
+  "script": "analysis/propellant/tanks.py"
+ },
+ "booster_tube_methane": {
+  "value": 114.66480782114806,
+  "unit": "t",
+  "label": "computed",
+  "inputs": "cad/out/placements.json tanks; dome depth 2.36 m (measured); ullage 3% (assumed); oxygen 70 K, methane 100 K at 4 bar (assumed), densities NIST WebBook (published). The ship dome edges were chosen by the CAD to give 1,600 t near 3.6 to 1, so the ship row is fitted; the booster edges came from the ring log and photos",
+  "script": "analysis/propellant/tanks.py"
+ },
+ "booster_mixture_without_tube": {
+  "value": 4.542007182949802,
+  "unit": "-",
+  "label": "computed",
+  "inputs": "cad/out/placements.json tanks; dome depth 2.36 m (measured); ullage 3% (assumed); oxygen 70 K, methane 100 K at 4 bar (assumed), densities NIST WebBook (published). The ship dome edges were chosen by the CAD to give 1,600 t near 3.6 to 1, so the ship row is fitted; the booster edges came from the ring log and photos",
+  "script": "analysis/propellant/tanks.py"
+ },
+ "booster_usable_at_3.6": {
+  "value": 3530.338780726439,
+  "unit": "t",
+  "label": "computed",
+  "inputs": "cad/out/placements.json tanks; dome depth 2.36 m (measured); ullage 3% (assumed); oxygen 70 K, methane 100 K at 4 bar (assumed), densities NIST WebBook (published). The ship dome edges were chosen by the CAD to give 1,600 t near 3.6 to 1, so the ship row is fitted; the booster edges came from the ring log and photos",
+  "script": "analysis/propellant/tanks.py"
+ },
+ "booster_total_common_dome_up": {
+  "value": 3686.5187773204448,
+  "unit": "t",
+  "label": "computed",
+  "inputs": "cad/out/placements.json tanks; dome depth 2.36 m (measured); ullage 3% (assumed); oxygen 70 K, methane 100 K at 4 bar (assumed), densities NIST WebBook (published). The ship dome edges were chosen by the CAD to give 1,600 t near 3.6 to 1, so the ship row is fitted; the booster edges came from the ring log and photos; common dome bulging up instead",
+  "script": "analysis/propellant/tanks.py"
+ },
+ "booster_mixture_common_dome_up": {
+  "value": 4.100082074395366,
+  "unit": "-",
+  "label": "computed",
+  "inputs": "cad/out/placements.json tanks; dome depth 2.36 m (measured); ullage 3% (assumed); oxygen 70 K, methane 100 K at 4 bar (assumed), densities NIST WebBook (published). The ship dome edges were chosen by the CAD to give 1,600 t near 3.6 to 1, so the ship row is fitted; the booster edges came from the ring log and photos; common dome bulging up instead",
+  "script": "analysis/propellant/tanks.py"
+ },
+ "booster_dome_depth_for_official_m": {
+  "value": 4.939121457292304,
+  "unit": "m",
+  "label": "computed",
+  "inputs": "cad/out/placements.json tanks; dome depth 2.36 m (measured); ullage 3% (assumed); oxygen 70 K, methane 100 K at 4 bar (assumed), densities NIST WebBook (published). The ship dome edges were chosen by the CAD to give 1,600 t near 3.6 to 1, so the ship row is fitted; the booster edges came from the ring log and photos",
+  "script": "analysis/propellant/tanks.py"
+ },
+ "booster_extra_tank_height_for_official_m": {
+  "value": 1.5861649218172946,
+  "unit": "m",
+  "label": "computed",
+  "inputs": "cad/out/placements.json tanks; dome depth 2.36 m (measured); ullage 3% (assumed); oxygen 70 K, methane 100 K at 4 bar (assumed), densities NIST WebBook (published). The ship dome edges were chosen by the CAD to give 1,600 t near 3.6 to 1, so the ship row is fitted; the booster edges came from the ring log and photos; height shared 72:28 between oxygen and methane",
+  "script": "analysis/propellant/tanks.py"
+ },
+ "booster_common_dome_edge_for_3.6_m": {
+  "value": 47.50482535054175,
+  "unit": "m",
+  "label": "computed",
+  "inputs": "cad/out/placements.json tanks; dome depth 2.36 m (measured); ullage 3% (assumed); oxygen 70 K, methane 100 K at 4 bar (assumed), densities NIST WebBook (published). The ship dome edges were chosen by the CAD to give 1,600 t near 3.6 to 1, so the ship row is fitted; the booster edges came from the ring log and photos",
+  "script": "analysis/propellant/tanks.py"
+ },
+ "booster_common_dome_shift_for_3.6_m": {
+  "value": 0.6188253505417336,
+  "unit": "m",
+  "label": "computed",
+  "inputs": "cad/out/placements.json tanks; dome depth 2.36 m (measured); ullage 3% (assumed); oxygen 70 K, methane 100 K at 4 bar (assumed), densities NIST WebBook (published). The ship dome edges were chosen by the CAD to give 1,600 t near 3.6 to 1, so the ship row is fitted; the booster edges came from the ring log and photos",
+  "script": "analysis/propellant/tanks.py"
+ },
+ "booster_total_at_3.6": {
+  "value": 3584.1287816880185,
+  "unit": "t",
+  "label": "computed",
+  "inputs": "cad/out/placements.json tanks; dome depth 2.36 m (measured); ullage 3% (assumed); oxygen 70 K, methane 100 K at 4 bar (assumed), densities NIST WebBook (published). The ship dome edges were chosen by the CAD to give 1,600 t near 3.6 to 1, so the ship row is fitted; the booster edges came from the ring log and photos",
+  "script": "analysis/propellant/tanks.py"
+ },
+ "booster_rings_between_aft_and_forward_domes": {
+  "value": 34.05452562704471,
+  "unit": "rings",
+  "label": "computed",
+  "inputs": "cad/out/placements.json tanks; dome depth 2.36 m (measured); ullage 3% (assumed); oxygen 70 K, methane 100 K at 4 bar (assumed), densities NIST WebBook (published). The ship dome edges were chosen by the CAD to give 1,600 t near 3.6 to 1, so the ship row is fitted; the booster edges came from the ring log and photos",
+  "script": "analysis/propellant/tanks.py"
+ },
+ "booster_range_density_ullage": {
+  "value": [
+   3408,
+   3654
+  ],
+  "unit": "t",
+  "label": "computed",
+  "inputs": "76 K / 106 K / 5% ullage to 66 K / 92 K / 2%",
+  "script": "analysis/propellant/tanks.py"
+ },
+ "ship_total_hand": {
+  "value": 1571.6484407030828,
+  "unit": "t",
+  "label": "fitted",
+  "inputs": "cad/out/placements.json tanks; dome depth 2.36 m (measured); ullage 3% (assumed); oxygen 70 K, methane 100 K at 4 bar (assumed), densities NIST WebBook (published). The ship dome edges were chosen by the CAD to give 1,600 t near 3.6 to 1, so the ship row is fitted; the booster edges came from the ring log and photos",
+  "script": "analysis/propellant/tanks.py"
+ },
+ "ship_total_discs": {
+  "value": 1571.6484471109134,
+  "unit": "t",
+  "label": "fitted",
+  "inputs": "cad/out/placements.json tanks; dome depth 2.36 m (measured); ullage 3% (assumed); oxygen 70 K, methane 100 K at 4 bar (assumed), densities NIST WebBook (published). The ship dome edges were chosen by the CAD to give 1,600 t near 3.6 to 1, so the ship row is fitted; the booster edges came from the ring log and photos",
+  "script": "analysis/propellant/tanks.py"
+ },
+ "ship_total_gmsh_solid": {
+  "value": 1570.0928735816199,
+  "unit": "t",
+  "label": "fitted",
+  "inputs": "cad/out/placements.json tanks; dome depth 2.36 m (measured); ullage 3% (assumed); oxygen 70 K, methane 100 K at 4 bar (assumed), densities NIST WebBook (published). The ship dome edges were chosen by the CAD to give 1,600 t near 3.6 to 1, so the ship row is fitted; the booster edges came from the ring log and photos",
+  "script": "analysis/propellant/tanks.py"
+ },
+ "ship_official": {
+  "value": 1600.0,
+  "unit": "t",
+  "label": "published",
+  "inputs": "www.spacex.com/vehicles/starship",
+  "script": "analysis/propellant/tanks.py"
+ },
+ "ship_difference": {
+  "value": -28.35155929691723,
+  "unit": "t",
+  "label": "fitted",
+  "inputs": "cad/out/placements.json tanks; dome depth 2.36 m (measured); ullage 3% (assumed); oxygen 70 K, methane 100 K at 4 bar (assumed), densities NIST WebBook (published). The ship dome edges were chosen by the CAD to give 1,600 t near 3.6 to 1, so the ship row is fitted; the booster edges came from the ring log and photos",
+  "script": "analysis/propellant/tanks.py"
+ },
+ "ship_difference_pct": {
+  "value": -1.7719724560573247,
+  "unit": "%",
+  "label": "fitted",
+  "inputs": "cad/out/placements.json tanks; dome depth 2.36 m (measured); ullage 3% (assumed); oxygen 70 K, methane 100 K at 4 bar (assumed), densities NIST WebBook (published). The ship dome edges were chosen by the CAD to give 1,600 t near 3.6 to 1, so the ship row is fitted; the booster edges came from the ring log and photos",
+  "script": "analysis/propellant/tanks.py"
+ },
+ "ship_lox": {
+  "value": 1230.959465949235,
+  "unit": "t",
+  "label": "fitted",
+  "inputs": "cad/out/placements.json tanks; dome depth 2.36 m (measured); ullage 3% (assumed); oxygen 70 K, methane 100 K at 4 bar (assumed), densities NIST WebBook (published). The ship dome edges were chosen by the CAD to give 1,600 t near 3.6 to 1, so the ship row is fitted; the booster edges came from the ring log and photos",
+  "script": "analysis/propellant/tanks.py"
+ },
+ "ship_ch4": {
+  "value": 340.68897475384773,
+  "unit": "t",
+  "label": "fitted",
+  "inputs": "cad/out/placements.json tanks; dome depth 2.36 m (measured); ullage 3% (assumed); oxygen 70 K, methane 100 K at 4 bar (assumed), densities NIST WebBook (published). The ship dome edges were chosen by the CAD to give 1,600 t near 3.6 to 1, so the ship row is fitted; the booster edges came from the ring log and photos",
+  "script": "analysis/propellant/tanks.py"
+ },
+ "ship_lox_m3": {
+  "value": 1025.4625196095842,
+  "unit": "m3",
+  "label": "fitted",
+  "inputs": "cad/out/placements.json tanks; dome depth 2.36 m (measured); ullage 3% (assumed); oxygen 70 K, methane 100 K at 4 bar (assumed), densities NIST WebBook (published). The ship dome edges were chosen by the CAD to give 1,600 t near 3.6 to 1, so the ship row is fitted; the booster edges came from the ring log and photos",
+  "script": "analysis/propellant/tanks.py"
+ },
+ "ship_ch4_m3": {
+  "value": 799.7598782434699,
+  "unit": "m3",
+  "label": "fitted",
+  "inputs": "cad/out/placements.json tanks; dome depth 2.36 m (measured); ullage 3% (assumed); oxygen 70 K, methane 100 K at 4 bar (assumed), densities NIST WebBook (published). The ship dome edges were chosen by the CAD to give 1,600 t near 3.6 to 1, so the ship row is fitted; the booster edges came from the ring log and photos",
+  "script": "analysis/propellant/tanks.py"
+ },
+ "ship_mixture": {
+  "value": 3.613147348952573,
+  "unit": "-",
+  "label": "fitted",
+  "inputs": "cad/out/placements.json tanks; dome depth 2.36 m (measured); ullage 3% (assumed); oxygen 70 K, methane 100 K at 4 bar (assumed), densities NIST WebBook (published). The ship dome edges were chosen by the CAD to give 1,600 t near 3.6 to 1, so the ship row is fitted; the booster edges came from the ring log and photos",
+  "script": "analysis/propellant/tanks.py"
+ },
+ "ship_tube_methane": {
+  "value": 4.119238657522947,
+  "unit": "t",
+  "label": "fitted",
+  "inputs": "cad/out/placements.json tanks; dome depth 2.36 m (measured); ullage 3% (assumed); oxygen 70 K, methane 100 K at 4 bar (assumed), densities NIST WebBook (published). The ship dome edges were chosen by the CAD to give 1,600 t near 3.6 to 1, so the ship row is fitted; the booster edges came from the ring log and photos",
+  "script": "analysis/propellant/tanks.py"
+ },
+ "ship_mixture_without_tube": {
+  "value": 3.6918561982554126,
+  "unit": "-",
+  "label": "fitted",
+  "inputs": "cad/out/placements.json tanks; dome depth 2.36 m (measured); ullage 3% (assumed); oxygen 70 K, methane 100 K at 4 bar (assumed), densities NIST WebBook (published). The ship dome edges were chosen by the CAD to give 1,600 t near 3.6 to 1, so the ship row is fitted; the booster edges came from the ring log and photos",
+  "script": "analysis/propellant/tanks.py"
+ },
+ "ship_usable_at_3.6": {
+  "value": 1567.1692838676995,
+  "unit": "t",
+  "label": "fitted",
+  "inputs": "cad/out/placements.json tanks; dome depth 2.36 m (measured); ullage 3% (assumed); oxygen 70 K, methane 100 K at 4 bar (assumed), densities NIST WebBook (published). The ship dome edges were chosen by the CAD to give 1,600 t near 3.6 to 1, so the ship row is fitted; the booster edges came from the ring log and photos",
+  "script": "analysis/propellant/tanks.py"
+ },
+ "ship_total_common_dome_up": {
+  "value": 1723.815518179306,
+  "unit": "t",
+  "label": "fitted",
+  "inputs": "cad/out/placements.json tanks; dome depth 2.36 m (measured); ullage 3% (assumed); oxygen 70 K, methane 100 K at 4 bar (assumed), densities NIST WebBook (published). The ship dome edges were chosen by the CAD to give 1,600 t near 3.6 to 1, so the ship row is fitted; the booster edges came from the ring log and photos; common dome bulging up instead",
+  "script": "analysis/propellant/tanks.py"
+ },
+ "ship_mixture_common_dome_up": {
+  "value": 5.707868817437831,
+  "unit": "-",
+  "label": "fitted",
+  "inputs": "cad/out/placements.json tanks; dome depth 2.36 m (measured); ullage 3% (assumed); oxygen 70 K, methane 100 K at 4 bar (assumed), densities NIST WebBook (published). The ship dome edges were chosen by the CAD to give 1,600 t near 3.6 to 1, so the ship row is fitted; the booster edges came from the ring log and photos; common dome bulging up instead",
+  "script": "analysis/propellant/tanks.py"
+ },
+ "ship_dome_depth_for_official_m": {
+  "value": 3.146016156457402,
+  "unit": "m",
+  "label": "fitted",
+  "inputs": "cad/out/placements.json tanks; dome depth 2.36 m (measured); ullage 3% (assumed); oxygen 70 K, methane 100 K at 4 bar (assumed), densities NIST WebBook (published). The ship dome edges were chosen by the CAD to give 1,600 t near 3.6 to 1, so the ship row is fitted; the booster edges came from the ring log and photos",
+  "script": "analysis/propellant/tanks.py"
+ },
+ "ship_extra_tank_height_for_official_m": {
+  "value": 0.4564999890575425,
+  "unit": "m",
+  "label": "fitted",
+  "inputs": "cad/out/placements.json tanks; dome depth 2.36 m (measured); ullage 3% (assumed); oxygen 70 K, methane 100 K at 4 bar (assumed), densities NIST WebBook (published). The ship dome edges were chosen by the CAD to give 1,600 t near 3.6 to 1, so the ship row is fitted; the booster edges came from the ring log and photos; height shared 72:28 between oxygen and methane",
+  "script": "analysis/propellant/tanks.py"
+ },
+ "ship_common_dome_edge_for_3.6_m": {
+  "value": 94.57394031415735,
+  "unit": "m",
+  "label": "fitted",
+  "inputs": "cad/out/placements.json tanks; dome depth 2.36 m (measured); ullage 3% (assumed); oxygen 70 K, methane 100 K at 4 bar (assumed), densities NIST WebBook (published). The ship dome edges were chosen by the CAD to give 1,600 t near 3.6 to 1, so the ship row is fitted; the booster edges came from the ring log and photos",
+  "script": "analysis/propellant/tanks.py"
+ },
+ "ship_common_dome_shift_for_3.6_m": {
+  "value": -0.026059685842639624,
+  "unit": "m",
+  "label": "fitted",
+  "inputs": "cad/out/placements.json tanks; dome depth 2.36 m (measured); ullage 3% (assumed); oxygen 70 K, methane 100 K at 4 bar (assumed), densities NIST WebBook (published). The ship dome edges were chosen by the CAD to give 1,600 t near 3.6 to 1, so the ship row is fitted; the booster edges came from the ring log and photos",
+  "script": "analysis/propellant/tanks.py"
+ },
+ "ship_total_at_3.6": {
+  "value": 1570.3796989824666,
+  "unit": "t",
+  "label": "fitted",
+  "inputs": "cad/out/placements.json tanks; dome depth 2.36 m (measured); ullage 3% (assumed); oxygen 70 K, methane 100 K at 4 bar (assumed), densities NIST WebBook (published). The ship dome edges were chosen by the CAD to give 1,600 t near 3.6 to 1, so the ship row is fitted; the booster edges came from the ring log and photos",
+  "script": "analysis/propellant/tanks.py"
+ },
+ "ship_rings_between_aft_and_forward_domes": {
+  "value": 13.958560523446023,
+  "unit": "rings",
+  "label": "fitted",
+  "inputs": "cad/out/placements.json tanks; dome depth 2.36 m (measured); ullage 3% (assumed); oxygen 70 K, methane 100 K at 4 bar (assumed), densities NIST WebBook (published). The ship dome edges were chosen by the CAD to give 1,600 t near 3.6 to 1, so the ship row is fitted; the booster edges came from the ring log and photos",
+  "script": "analysis/propellant/tanks.py"
+ },
+ "ship_range_density_ullage": {
+  "value": [
+   1506,
+   1615
+  ],
+  "unit": "t",
+  "label": "fitted",
+  "inputs": "76 K / 106 K / 5% ullage to 66 K / 92 K / 2%",
+  "script": "analysis/propellant/tanks.py"
+ },
+ "fill_heights_m": {
+  "value": {
+   "booster_lox": 40.57,
+   "booster_ch4": 25.41,
+   "ship_lox": 16.99,
+   "ship_ch4": 13.24
+  },
+  "unit": "m",
+  "label": "computed",
+  "inputs": "cad/out/placements.json tanks; dome depth 2.36 m (measured); ullage 3% (assumed); oxygen 70 K, methane 100 K at 4 bar (assumed), densities NIST WebBook (published). The ship dome edges were chosen by the CAD to give 1,600 t near 3.6 to 1, so the ship row is fitted; the booster edges came from the ring log and photos",
+  "script": "analysis/propellant/tanks.py"
+ },
+ "nist_density": {
+  "value": {
+   "lox": {
+    "60": 1282.48,
+    "66": 1255.7,
+    "70": 1237.52,
+    "76": 1209.86,
+    "80": 1191.12,
+    "90": 1142.77
+   },
+   "ch4": {
+    "92": 449.993,
+    "96": 444.622,
+    "100": 439.164,
+    "106": 430.789,
+    "112": 422.151
+   }
+  },
+  "unit": "kg/m3",
+  "label": "published",
+  "inputs": "NIST Chemistry WebBook, isobar 4 bar, webbook.nist.gov/cgi/fluid.cgi (O2 C7782447, CH4 C74828)",
+  "script": "analysis/propellant/tanks.py"
+ }
+}

@@ -1,0 +1,12 @@
+/* The mount's sloping sides: rows of panels between upright ribs, stained by past firings. After SpaceX's picture of 15 April 2026; panel sizes are read by eye. */
+float fbm(point p, int oct){ float a=.5,s=0; point q=p; for(int i=0;i<oct;i++){ s+=a*noise("perlin",q); q=q*2.03+vector(3.1,1.7,5.3); a*=.5;} return s; }
+shader clad(output color Col=0, output float Rough=.8, output float Height=0)
+{
+  point p=P; int xf=fabs(Ng[0])>fabs(Ng[1]); float s=xf?p[1]:p[0], t=p[2]+14.43; float bw=2.15, rh=1.22;
+  int c=(int)floor(s/bw+.5); float ds=fabs(s-(c-.5)*bw); ds=min(ds,fabs(s-(c+.5)*bw)); float tt=t; int r=(int)floor(tt/rh); float dt=mod(tt,rh); dt=min(dt,rh-dt);
+  float k=cellnoise(c*7.1+(xf?3:0),r*3.3); float rib=1-smoothstep(.05,.09,ds), gap=1-smoothstep(.02,.05,dt);
+  float streak=fbm(point(s*2.2,t*.16,3),4), soot=smoothstep(0,.5,fbm(p*.18,4)+.12);
+  color base=mix(color(.235,.21,.18),color(.285,.255,.22),k)*(1+.5*streak); base=mix(base,color(.09,.065,.045),.55*soot); base=mix(base,color(.16,.09,.05),clamp(streak*1.3,0,.6)); base=mix(base,base*.25,gap); base=mix(base,base*1.12,rib);
+  if(Ng[2]>.9) base=color(.17,.16,.15)*(1+streak);
+  Col=base; Rough=.72+.18*k; Height=.05*rib-.03*gap+.006*fbm(p*4,3)+.012*(k-.5);
+}

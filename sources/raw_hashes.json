@@ -1,0 +1,230 @@
+{
+ "raw/pages/desk.txt": {
+  "source_id": "desk",
+  "url": "https://starshipdesk.com/strips/",
+  "bytes": 1115,
+  "sha256": "a469ac71b75770fb80ec2f52e8e4333baf984b0fac03eb95cdc22e6a40941de1"
+ },
+ "raw/pages/faa-2026.txt": {
+  "source_id": "faa-2026",
+  "url": "https://www.faa.gov/space/stakeholder_engagement/spacex_starship/DraftTieredEAandAppendices_July2026.pdf",
+  "bytes": 978,
+  "sha256": "3ed5ad25c8edbc23b8372e7e763a9d755580cfdd4d293accb03ce837c1bd18c3"
+ },
+ "raw/pages/faa-es.txt": {
+  "source_id": "faa-es",
+  "url": "https://www.faa.gov/media/94341",
+  "bytes": 849,
+  "sha256": "9f10c69ef5823fcfae1f75a71f0da4fe906e6e83733f5299bc69b46a43d080e0"
+ },
+ "raw/pages/rw-b9.txt": {
+  "source_id": "rw-b9",
+  "url": "https://ringwatchers.com/article/s25-b9-updates",
+  "bytes": 881,
+  "sha256": "6442987da8907880018e5b8d1381844e92b3ea39d2bc98842013cd9d4eddfea3"
+ },
+ "raw/pages/rw-cams.txt": {
+  "source_id": "rw-cams",
+  "url": "https://ringwatchers.com/article/starship-onboard-cams",
+  "bytes": 600,
+  "sha256": "9b4ed8fd18c7d58542a4e771a303f6e629be74fc84769f5eab416398d9c43aa2"
+ },
+ "raw/pages/rw-nose.txt": {
+  "source_id": "rw-nose",
+  "url": "https://ringwatchers.com/article/s33-nose",
+  "bytes": 3129,
+  "sha256": "c237ace95c0384a4a3bb954c8b2526bfa7ca6c46ec490c302bb941ad2b3cca14"
+ },
+ "raw/pages/rw-pez33.txt": {
+  "source_id": "rw-pez33",
+  "url": "https://ringwatchers.com/article/s33-pez",
+  "bytes": 2043,
+  "sha256": "3e5b0f5d408c3dd81f91b8ab98f7d45e776bdfc72553677ab496264ef46267c6"
+ },
+ "raw/pages/rw-prop29.txt": {
+  "source_id": "rw-prop29",
+  "url": "https://ringwatchers.com/article/prop-dist-29v33",
+  "bytes": 431,
+  "sha256": "67ae777cfc55480c501e15110f338f5a750cfe5bda9f42ed33a7b910e600521a"
+ },
+ "raw/pages/rw-propb.txt": {
+  "source_id": "rw-propb",
+  "url": "https://ringwatchers.com/article/booster-prop-distribution",
+  "bytes": 723,
+  "sha256": "21730ca65fcf8db7c22caad20f11d03764b1370ec1d91943bbca693a75e61d3b"
+ },
+ "raw/pages/rw-props.txt": {
+  "source_id": "rw-props",
+  "url": "https://ringwatchers.com/article/ship-prop-distribution",
+  "bytes": 800,
+  "sha256": "ed276efecee94880d61192f551fbf9ea9189c6f3fe47ce3d9742801dd4dbe555"
+ },
+ "raw/pages/rw-tps30.txt": {
+  "source_id": "rw-tps30",
+  "url": "https://ringwatchers.com/article/s30-tps",
+  "bytes": 773,
+  "sha256": "1b30ab7593a7b7ff08dfb5d723e495b8c1e132c926582d15658b862ad4debe87"
+ },
+ "raw/pages/rw-tps33.txt": {
+  "source_id": "rw-tps33",
+  "url": "https://ringwatchers.com/article/s33-tps",
+  "bytes": 1162,
+  "sha256": "f1831528177805e376c67c145f775fb4831d3de42ae9ba108a601d97955c4d95"
+ },
+ "raw/pages/space-com.txt": {
+  "source_id": "space-com",
+  "url": "https://www.space.com/space-exploration/launches-spacecraft/spacexs-starship-v3-megarocket-will-do-something-completely-new-on-flight-12-take-a-good-look-at-itself",
+  "bytes": 903,
+  "sha256": "590e93501f3e1ebaabd47741775fe50a4b821829a4f1749d9355d0fadbcdaace"
+ },
+ "raw/pages/sx-f12-may.txt": {
+  "source_id": "sx-f12-may",
+  "url": "https://web.archive.org/web/20260512230209/https://content.spacex.com/api/spacex-website/missions/starship-flight-12",
+  "bytes": 9395,
+  "sha256": "a15ee05c08f0c9c3a1a17b33bba970afe3d27f292d69ca1e7d298bbcc5ae6692"
+ },
+ "raw/pages/sx-f13-jul.txt": {
+  "source_id": "sx-f13-jul",
+  "url": "https://web.archive.org/web/20260711230753/https://content.spacex.com/api/spacex-website/missions/starship-flight-13",
+  "bytes": 11035,
+  "sha256": "316ad2fec022cac2cdb458aea31b522aa4dd0d347109c1eb169fdbd1ac851dbe"
+ },
+ "raw/pages/sx-f14-sep.txt": {
+  "source_id": "sx-f14-sep",
+  "url": "https://web.archive.org/web/20260915174256/https://content.spacex.com/api/spacex-website/missions/starship-flight-14",
+  "bytes": 12066,
+  "sha256": "83cf419dc21bd249bfb2a7c91be36599155cc33c79b81e0e5bb9bc209ffe19da"
+ },
+ "raw/pages/sx-prospectus.txt": {
+  "source_id": "sx-prospectus",
+  "url": "https://content.spacex.com/cms-assets/FINAL_Documents%20and%20Updates/SpaceX%20-%20EU%20Prospectus%20(Approved%20by%20Bafin)%20-%20June%205,%202026.pdf",
+  "bytes": 912,
+  "sha256": "0649f25ed5bae2595d411737909f007aa618fc164a5bc7c0906a38d29bf9e268"
+ },
+ "raw/pages/tesla-oracle.txt": {
+  "source_id": "tesla-oracle",
+  "url": "https://www.teslaoracle.com/2025/08/16/spacex-reveals-grid-fins-of-the-next-gen-starship-super-heavy-booster/",
+  "bytes": 391,
+  "sha256": "cd142fe45e8f681a0e8c38c47f008c88c5a529aec5d24c9aad37932df92d2aeb"
+ },
+ "raw/rw/s33-aft.txt": {
+  "source_id": "rw-aft",
+  "url": "https://ringwatchers.com/article/s33-aft",
+  "bytes": 41487,
+  "sha256": "68f626b56847464e20a7cee955080535bd930598c49bf1e977469bb68ada4ddb"
+ },
+ "raw/rw/s33-tanks.txt": {
+  "source_id": "rw-tanks",
+  "url": "https://ringwatchers.com/article/s33-tanks",
+  "bytes": 82802,
+  "sha256": "10a708e829e92b0cbcd71ab6cb23cee8a9bb69696c00edb19bf44ef9fda7541b"
+ },
+ "raw/rw/s37-tps.txt": {
+  "source_id": "rw-tps37",
+  "url": "https://ringwatchers.com/article/s37-tps",
+  "bytes": 13898,
+  "sha256": "0c1ad682e0a10c8abe50a65675b3215119c8049d077de7aac542e1a53abf7bb5"
+ },
+ "raw/rw/s39-b19-history.txt": {
+  "source_id": "rw-s39",
+  "url": "https://ringwatchers.com/article/s39-b19-history",
+  "bytes": 23565,
+  "sha256": "7dc2ec0b2cb6eea43e3927b603d02b7aa1e5eba508c24e5bc2660e7df9903135"
+ },
+ "raw/rw/s42-b22-chronology.txt": {
+  "source_id": "rw-b22",
+  "url": "https://ringwatchers.com/article/s42-b22-chronology",
+  "bytes": 13947,
+  "sha256": "1fe9321a0ec2fae2deb14a57401de57a78346fbc7520ee1e5a4bc6ef06033202"
+ },
+ "raw/rw/starship-paint.txt": {
+  "source_id": "rw-paint",
+  "url": "https://ringwatchers.com/article/starship-paint",
+  "bytes": 10484,
+  "sha256": "9fb48848ccc5c857b420b9ff6b7b513dfb0f176e813e6f34fa202b1ec32ddb11"
+ },
+ "raw/sx_f12.json": {
+  "source_id": "sx-f12",
+  "url": "https://www.spacex.com/launches/starship-flight-12",
+  "bytes": 14122,
+  "sha256": "48a47507d9ff5e546bb0b15e7c92d9ad49cd99967b0603fe8b433b13b0a47c1b"
+ },
+ "raw/sx_f14.json": {
+  "source_id": "sx-f14",
+  "url": "https://www.spacex.com/launches/starship-flight-14",
+  "bytes": 15315,
+  "sha256": "e3dde69f3956c6f54b46cf557477b75954810980605fb07f058f2288755964d0"
+ },
+ "raw/sx_upd_flight-7-report.txt": {
+  "source_id": "sx-f7rep",
+  "url": "https://www.spacex.com/updates#flight-7-report",
+  "bytes": 5730,
+  "sha256": "d8c3dc5066600fb5f8170475d4637488893cb3b644e8b3c48647c36858d432ac"
+ },
+ "raw/sx_upd_flight-9-report.txt": {
+  "source_id": "sx-f9rep",
+  "url": "https://www.spacex.com/updates#flight-9-report",
+  "bytes": 7218,
+  "sha256": "8e5830af8142a0ada46ca82ba58e272bdf378cab6db37dfea08018921d8b6930"
+ },
+ "raw/sx_upd_moon-and-beyond.txt": {
+  "source_id": "sx-moon",
+  "url": "https://www.spacex.com/updates#moon-and-beyond",
+  "bytes": 14253,
+  "sha256": "fea4b2ddf08529458e5cbe262be6e18a134f0e42a59e9c763edc803c32d9b117"
+ },
+ "raw/sx_upd_starship-catch.txt": {
+  "source_id": "sx-catch",
+  "url": "https://www.spacex.com/updates#starship-catch",
+  "bytes": 9294,
+  "sha256": "582fc2dacd2d18e6e17ff9a82fb91a58edd2b1e1e6dcae61d7bb92ef05e7058e"
+ },
+ "raw/sx_upd_starship-v3.txt": {
+  "source_id": "sx-v3",
+  "url": "https://www.spacex.com/updates#starship-v3",
+  "bytes": 8003,
+  "sha256": "44013c845a57e330f4c7cfffc9ed689c14e38647df1825c427dd9fadb301c9d9"
+ },
+ "raw/sx_vehicle_page.txt": {
+  "source_id": "sx-vehicle",
+  "url": "https://www.spacex.com/vehicles/starship/",
+  "bytes": 7545,
+  "sha256": "67b04568850589d7709db0dad64173656accb4a4b7a0301a1fad49741e34c08c"
+ },
+ "raw/wp_SpaceX_Raptor.txt": {
+  "source_id": "wp-raptor",
+  "url": "https://en.wikipedia.org/wiki/SpaceX_Raptor",
+  "bytes": 17383,
+  "sha256": "1fc47842ad37d76d90917a49e05998490fbeed6dd77129d6232dea3b5b4497d2"
+ },
+ "raw/wp_SpaceX_Starbase.txt": {
+  "source_id": "wp-starbase",
+  "url": "https://en.wikipedia.org/wiki/SpaceX_Starbase",
+  "bytes": 61775,
+  "sha256": "fa87dd052d28a288578620bd984432515c132eedddc51942741983fbc61cde92"
+ },
+ "raw/wp_SpaceX_Starship.txt": {
+  "source_id": "wp-starship",
+  "url": "https://en.wikipedia.org/wiki/SpaceX_Starship",
+  "bytes": 65812,
+  "sha256": "9810da5cd5b6be25d36aa5210a537fd1dc5c25b69012ac6c4fb167deaed69f23"
+ },
+ "raw/wp_SpaceX_Starship_(spacecraft).txt": {
+  "source_id": "wp-ship",
+  "url": "https://en.wikipedia.org/wiki/SpaceX_Starship_(spacecraft)",
+  "bytes": 22668,
+  "sha256": "5c744d5263ea006310e392f70b7cb56876e088d79d6595918bf68fe385e18b72"
+ },
+ "raw/wp_SpaceX_Super_Heavy.txt": {
+  "source_id": "wp-booster",
+  "url": "https://en.wikipedia.org/wiki/SpaceX_Super_Heavy",
+  "bytes": 16957,
+  "sha256": "3cb22275628629ea5fc15f47fc293e891c9b15ceda6a06d2e6f583c570756a09"
+ },
+ "raw/wp_Starship_flight_test_12.txt": {
+  "source_id": "wp-f12",
+  "url": "https://en.wikipedia.org/wiki/Starship_flight_test_12",
+  "bytes": 4951,
+  "sha256": "2019a3668d2c509067e2a35f2cc7ce608906e581506449761ec709ff0b5a55dd"
+ }
+}

@@ -1,0 +1,893 @@
+[
+{
+"t_s": 1.5,
+"vehicle": "booster",
+"use": "fit",
+"speed_kmh": 1,
+"ours_kmh": 0,
+"height_km": 0.0,
+"ours_km": 0.02
+},
+{
+"t_s": 2.5,
+"vehicle": "booster",
+"use": "held",
+"speed_kmh": 3,
+"ours_kmh": 0,
+"height_km": 0.0,
+"ours_km": 0.02
+},
+{
+"t_s": 2.5,
+"vehicle": "booster",
+"use": "later",
+"speed_kmh": 3,
+"ours_kmh": 0,
+"height_km": 0.0,
+"ours_km": 0.02
+},
+{
+"t_s": 3.5,
+"vehicle": "booster",
+"use": "fit",
+"speed_kmh": 12,
+"ours_kmh": 8,
+"height_km": 0.0,
+"ours_km": 0.02
+},
+{
+"t_s": 3.5,
+"vehicle": "booster",
+"use": "fit",
+"speed_kmh": 8,
+"ours_kmh": 8,
+"height_km": 0.0,
+"ours_km": 0.02
+},
+{
+"t_s": 3.5,
+"vehicle": "booster",
+"use": "fit",
+"speed_kmh": 15,
+"ours_kmh": 8,
+"height_km": 0.0,
+"ours_km": 0.02
+},
+{
+"t_s": 4.5,
+"vehicle": "booster",
+"use": "held",
+"speed_kmh": 23,
+"ours_kmh": 23,
+"height_km": 0.0,
+"ours_km": 0.02
+},
+{
+"t_s": 4.5,
+"vehicle": "booster",
+"use": "later",
+"speed_kmh": 32,
+"ours_kmh": 23,
+"height_km": 0.0,
+"ours_km": 0.02
+},
+{
+"t_s": 4.5,
+"vehicle": "booster",
+"use": "later",
+"speed_kmh": 30,
+"ours_kmh": 23,
+"height_km": 0.0,
+"ours_km": 0.02
+},
+{
+"t_s": 5.5,
+"vehicle": "booster",
+"use": "check",
+"speed_kmh": 47,
+"ours_kmh": 39,
+"height_km": 0.0,
+"ours_km": 0.02
+},
+{
+"t_s": 7.5,
+"vehicle": "booster",
+"use": "fit",
+"speed_kmh": 65,
+"ours_kmh": 72,
+"height_km": 0.0,
+"ours_km": 0.03
+},
+{
+"t_s": 7.5,
+"vehicle": "booster",
+"use": "fit",
+"speed_kmh": 73,
+"ours_kmh": 72,
+"height_km": 0.0,
+"ours_km": 0.03
+},
+{
+"t_s": 7.5,
+"vehicle": "booster",
+"use": "check",
+"speed_kmh": 78,
+"ours_kmh": 72,
+"height_km": null,
+"ours_km": 0.03
+},
+{
+"t_s": 8.5,
+"vehicle": "booster",
+"use": "fit",
+"speed_kmh": 83,
+"ours_kmh": 88,
+"height_km": 0.0,
+"ours_km": 0.04
+},
+{
+"t_s": 8.5,
+"vehicle": "booster",
+"use": "held",
+"speed_kmh": 95,
+"ours_kmh": 88,
+"height_km": 0.0,
+"ours_km": 0.04
+},
+{
+"t_s": 9.5,
+"vehicle": "booster",
+"use": "fit",
+"speed_kmh": 106,
+"ours_kmh": 105,
+"height_km": 0.1,
+"ours_km": 0.05
+},
+{
+"t_s": 10.5,
+"vehicle": "booster",
+"use": "check",
+"speed_kmh": 122,
+"ours_kmh": 122,
+"height_km": 0.1,
+"ours_km": 0.07
+},
+{
+"t_s": 10.5,
+"vehicle": "booster",
+"use": "later",
+"speed_kmh": 117,
+"ours_kmh": 122,
+"height_km": 0.1,
+"ours_km": 0.07
+},
+{
+"t_s": 11.5,
+"vehicle": "booster",
+"use": "check",
+"speed_kmh": 133,
+"ours_kmh": 139,
+"height_km": 0.1,
+"ours_km": 0.09
+},
+{
+"t_s": 11.5,
+"vehicle": "booster",
+"use": "later",
+"speed_kmh": 134,
+"ours_kmh": 139,
+"height_km": 0.1,
+"ours_km": 0.09
+},
+{
+"t_s": 12.5,
+"vehicle": "booster",
+"use": "fit",
+"speed_kmh": 153,
+"ours_kmh": 157,
+"height_km": 0.1,
+"ours_km": 0.12
+},
+{
+"t_s": 12.5,
+"vehicle": "booster",
+"use": "later",
+"speed_kmh": 146,
+"ours_kmh": 157,
+"height_km": 0.1,
+"ours_km": 0.12
+},
+{
+"t_s": 13.5,
+"vehicle": "booster",
+"use": "fit",
+"speed_kmh": 174,
+"ours_kmh": 175,
+"height_km": 0.19999999999999998,
+"ours_km": 0.16
+},
+{
+"t_s": 13.5,
+"vehicle": "booster",
+"use": "held",
+"speed_kmh": 163,
+"ours_kmh": 175,
+"height_km": 0.1,
+"ours_km": 0.16
+},
+{
+"t_s": 14.5,
+"vehicle": "booster",
+"use": "fit",
+"speed_kmh": 198,
+"ours_kmh": 193,
+"height_km": 0.19999999999999998,
+"ours_km": 0.19
+},
+{
+"t_s": 14.5,
+"vehicle": "booster",
+"use": "fit",
+"speed_kmh": 186,
+"ours_kmh": 193,
+"height_km": 0.19999999999999998,
+"ours_km": 0.19
+},
+{
+"t_s": 16.5,
+"vehicle": "booster",
+"use": "check",
+"speed_kmh": 225,
+"ours_kmh": 230,
+"height_km": 0.30000000000000004,
+"ours_km": 0.28
+},
+{
+"t_s": 17.5,
+"vehicle": "booster",
+"use": "fit",
+"speed_kmh": 249,
+"ours_kmh": 249,
+"height_km": 0.30000000000000004,
+"ours_km": 0.34
+},
+{
+"t_s": 17.5,
+"vehicle": "booster",
+"use": "check",
+"speed_kmh": 248,
+"ours_kmh": 249,
+"height_km": 0.30000000000000004,
+"ours_km": 0.34
+},
+{
+"t_s": 18.5,
+"vehicle": "booster",
+"use": "held",
+"speed_kmh": 271,
+"ours_kmh": 268,
+"height_km": 0.4,
+"ours_km": 0.4
+},
+{
+"t_s": 18.5,
+"vehicle": "booster",
+"use": "fit",
+"speed_kmh": 261,
+"ours_kmh": 268,
+"height_km": 0.4,
+"ours_km": 0.4
+},
+{
+"t_s": 19.5,
+"vehicle": "booster",
+"use": "fit",
+"speed_kmh": 297,
+"ours_kmh": 288,
+"height_km": 0.5,
+"ours_km": 0.46
+},
+{
+"t_s": 19.5,
+"vehicle": "booster",
+"use": "fit",
+"speed_kmh": 284,
+"ours_kmh": 288,
+"height_km": 0.5,
+"ours_km": 0.46
+},
+{
+"t_s": 20.5,
+"vehicle": "booster",
+"use": "later",
+"speed_kmh": 312,
+"ours_kmh": 307,
+"height_km": 0.6,
+"ours_km": 0.53
+},
+{
+"t_s": 21.5,
+"vehicle": "booster",
+"use": "check",
+"speed_kmh": 323,
+"ours_kmh": 328,
+"height_km": 0.6,
+"ours_km": 0.6
+},
+{
+"t_s": 22.5,
+"vehicle": "booster",
+"use": "held",
+"speed_kmh": 350,
+"ours_kmh": 348,
+"height_km": 0.7000000000000001,
+"ours_km": 0.68
+},
+{
+"t_s": 22.5,
+"vehicle": "booster",
+"use": "later",
+"speed_kmh": 341,
+"ours_kmh": 348,
+"height_km": 0.7000000000000001,
+"ours_km": 0.68
+},
+{
+"t_s": 23.5,
+"vehicle": "booster",
+"use": "fit",
+"speed_kmh": 361,
+"ours_kmh": 369,
+"height_km": 0.8,
+"ours_km": 0.76
+},
+{
+"t_s": 23.5,
+"vehicle": "booster",
+"use": "check",
+"speed_kmh": 361,
+"ours_kmh": 369,
+"height_km": null,
+"ours_km": 0.76
+},
+{
+"t_s": 24.5,
+"vehicle": "booster",
+"use": "fit",
+"speed_kmh": 400,
+"ours_kmh": 390,
+"height_km": 0.9,
+"ours_km": 0.86
+},
+{
+"t_s": 25.5,
+"vehicle": "booster",
+"use": "later",
+"speed_kmh": 418,
+"ours_kmh": 411,
+"height_km": 1.0,
+"ours_km": 0.95
+},
+{
+"t_s": 25.5,
+"vehicle": "booster",
+"use": "later",
+"speed_kmh": 414,
+"ours_kmh": 411,
+"height_km": 1.0,
+"ours_km": 0.95
+},
+{
+"t_s": 26.5,
+"vehicle": "booster",
+"use": "fit",
+"speed_kmh": 434,
+"ours_kmh": 433,
+"height_km": 1.0999999999999999,
+"ours_km": 1.05
+},
+{
+"t_s": 26.5,
+"vehicle": "booster",
+"use": "check",
+"speed_kmh": null,
+"ours_kmh": 433,
+"height_km": 1.0999999999999999,
+"ours_km": 1.05
+},
+{
+"t_s": 26.5,
+"vehicle": "booster",
+"use": "later",
+"speed_kmh": 447,
+"ours_kmh": 433,
+"height_km": 1.0999999999999999,
+"ours_km": 1.05
+},
+{
+"t_s": 26.5,
+"vehicle": "booster",
+"use": "later",
+"speed_kmh": 429,
+"ours_kmh": 433,
+"height_km": null,
+"ours_km": 1.05
+},
+{
+"t_s": 27.5,
+"vehicle": "booster",
+"use": "later",
+"speed_kmh": 466,
+"ours_kmh": 455,
+"height_km": null,
+"ours_km": 1.16
+},
+{
+"t_s": 28.5,
+"vehicle": "booster",
+"use": "held",
+"speed_kmh": 471,
+"ours_kmh": 477,
+"height_km": 1.2999999999999998,
+"ours_km": 1.27
+},
+{
+"t_s": 28.5,
+"vehicle": "booster",
+"use": "later",
+"speed_kmh": 474,
+"ours_kmh": 477,
+"height_km": 1.2999999999999998,
+"ours_km": 1.27
+},
+{
+"t_s": 29.5,
+"vehicle": "booster",
+"use": "check",
+"speed_kmh": 502,
+"ours_kmh": 500,
+"height_km": null,
+"ours_km": 1.39
+},
+{
+"t_s": 30.5,
+"vehicle": "booster",
+"use": "later",
+"speed_kmh": 532,
+"ours_kmh": 523,
+"height_km": 1.5999999999999999,
+"ours_km": 1.52
+},
+{
+"t_s": 30.5,
+"vehicle": "booster",
+"use": "later",
+"speed_kmh": 528,
+"ours_kmh": 523,
+"height_km": 1.5999999999999999,
+"ours_km": 1.52
+},
+{
+"t_s": 31.5,
+"vehicle": "booster",
+"use": "check",
+"speed_kmh": null,
+"ours_kmh": 546,
+"height_km": 1.7,
+"ours_km": 1.65
+},
+{
+"t_s": 33.5,
+"vehicle": "booster",
+"use": "fit",
+"speed_kmh": 591,
+"ours_kmh": 595,
+"height_km": 1.9,
+"ours_km": 1.93
+},
+{
+"t_s": 35.5,
+"vehicle": "booster",
+"use": "later",
+"speed_kmh": 658,
+"ours_kmh": 644,
+"height_km": 2.3,
+"ours_km": 2.23
+},
+{
+"t_s": 38.5,
+"vehicle": "booster",
+"use": "fit",
+"speed_kmh": 721,
+"ours_kmh": 722,
+"height_km": 2.6999999999999997,
+"ours_km": 2.74
+},
+{
+"t_s": 40.5,
+"vehicle": "booster",
+"use": "later",
+"speed_kmh": 795,
+"ours_kmh": 775,
+"height_km": 3.1999999999999997,
+"ours_km": 3.11
+},
+{
+"t_s": 41.5,
+"vehicle": "booster",
+"use": "later",
+"speed_kmh": 834,
+"ours_kmh": 803,
+"height_km": 3.5,
+"ours_km": 3.31
+},
+{
+"t_s": 43.5,
+"vehicle": "booster",
+"use": "fit",
+"speed_kmh": 863,
+"ours_kmh": 858,
+"height_km": 3.6999999999999997,
+"ours_km": 3.72
+},
+{
+"t_s": 63.5,
+"vehicle": "booster",
+"use": "check",
+"speed_kmh": 1275,
+"ours_kmh": 1275,
+"height_km": 9.1,
+"ours_km": 9.13
+},
+{
+"t_s": 153.5,
+"vehicle": "ship",
+"use": "check",
+"speed_kmh": 5812,
+"ours_kmh": 5812,
+"height_km": null,
+"ours_km": 58.22
+},
+{
+"t_s": 153.5,
+"vehicle": "ship",
+"use": "check",
+"speed_kmh": 5812,
+"ours_kmh": 5812,
+"height_km": null,
+"ours_km": 58.22
+},
+{
+"t_s": 158.5,
+"vehicle": "ship",
+"use": "fit",
+"speed_kmh": 5909,
+"ours_kmh": 5885,
+"height_km": null,
+"ours_km": 63.24
+},
+{
+"t_s": 160.5,
+"vehicle": "ship",
+"use": "later",
+"speed_kmh": 5949,
+"ours_kmh": 5914,
+"height_km": null,
+"ours_km": 64.53
+},
+{
+"t_s": 165.5,
+"vehicle": "ship",
+"use": "later",
+"speed_kmh": 6043,
+"ours_kmh": 5990,
+"height_km": null,
+"ours_km": 67.7
+},
+{
+"t_s": 167.5,
+"vehicle": "ship",
+"use": "check",
+"speed_kmh": 6083,
+"ours_kmh": 6021,
+"height_km": null,
+"ours_km": 68.94
+},
+{
+"t_s": 170.5,
+"vehicle": "ship",
+"use": "later",
+"speed_kmh": 6140,
+"ours_kmh": 6069,
+"height_km": null,
+"ours_km": 70.8
+},
+{
+"t_s": 370.5,
+"vehicle": "booster",
+"use": "check",
+"speed_kmh": 1576,
+"ours_kmh": 1576,
+"height_km": 1.4,
+"ours_km": 1.45
+},
+{
+"t_s": 370.5,
+"vehicle": "ship",
+"use": "check",
+"speed_kmh": 11073,
+"ours_kmh": 11073,
+"height_km": null,
+"ours_km": 137.57
+},
+{
+"t_s": 390.5,
+"vehicle": "booster",
+"use": "check",
+"speed_kmh": null,
+"ours_kmh": 332,
+"height_km": 0.0,
+"ours_km": -4.96
+},
+{
+"t_s": 390.5,
+"vehicle": "ship",
+"use": "check",
+"speed_kmh": 12044,
+"ours_kmh": 11898,
+"height_km": null,
+"ours_km": 139.36
+},
+{
+"t_s": 588.5,
+"vehicle": "ship",
+"use": "check",
+"speed_kmh": 26495,
+"ours_kmh": 26495,
+"height_km": 148.9,
+"ours_km": 149.0
+},
+{
+"t_s": 3958.5,
+"vehicle": "ship",
+"use": "later",
+"speed_kmh": 400,
+"ours_kmh": 372,
+"height_km": 1.7999999999999998,
+"ours_km": 1.81
+},
+{
+"t_s": 3966.5,
+"vehicle": "ship",
+"use": "check",
+"speed_kmh": 367,
+"ours_kmh": 356,
+"height_km": 1.0,
+"ours_km": 1.0
+},
+{
+"t_s": 3968.5,
+"vehicle": "ship",
+"use": "fit",
+"speed_kmh": null,
+"ours_kmh": 355,
+"height_km": 0.8,
+"ours_km": 0.8
+},
+{
+"t_s": 3969.5,
+"vehicle": "ship",
+"use": "fit",
+"speed_kmh": null,
+"ours_kmh": 355,
+"height_km": 0.7000000000000001,
+"ours_km": 0.7
+},
+{
+"t_s": 3970.5,
+"vehicle": "ship",
+"use": "fit",
+"speed_kmh": 356,
+"ours_kmh": 355,
+"height_km": 0.6,
+"ours_km": 0.6
+},
+{
+"t_s": 3970.5,
+"vehicle": "ship",
+"use": "later",
+"speed_kmh": 355,
+"ours_kmh": 355,
+"height_km": 0.6,
+"ours_km": 0.6
+},
+{
+"t_s": 3971.5,
+"vehicle": "ship",
+"use": "check",
+"speed_kmh": 355,
+"ours_kmh": 355,
+"height_km": 0.6,
+"ours_km": 0.5
+},
+{
+"t_s": 3971.5,
+"vehicle": "ship",
+"use": "later",
+"speed_kmh": 353,
+"ours_kmh": 355,
+"height_km": 0.5,
+"ours_km": 0.5
+},
+{
+"t_s": 3974.5,
+"vehicle": "ship",
+"use": "held",
+"speed_kmh": 260,
+"ours_kmh": 240,
+"height_km": 0.30000000000000004,
+"ours_km": 0.26
+},
+{
+"t_s": 3974.5,
+"vehicle": "ship",
+"use": "fit",
+"speed_kmh": 246,
+"ours_kmh": 240,
+"height_km": 0.30000000000000004,
+"ours_km": 0.26
+},
+{
+"t_s": 3974.5,
+"vehicle": "ship",
+"use": "check",
+"speed_kmh": 275,
+"ours_kmh": 240,
+"height_km": 0.30000000000000004,
+"ours_km": 0.26
+},
+{
+"t_s": 3974.5,
+"vehicle": "ship",
+"use": "fit",
+"speed_kmh": null,
+"ours_kmh": 240,
+"height_km": 0.30000000000000004,
+"ours_km": 0.26
+},
+{
+"t_s": 3975.5,
+"vehicle": "ship",
+"use": "fit",
+"speed_kmh": 185,
+"ours_kmh": 201,
+"height_km": 0.19999999999999998,
+"ours_km": 0.19
+},
+{
+"t_s": 3976.5,
+"vehicle": "ship",
+"use": "check",
+"speed_kmh": 179,
+"ours_kmh": 163,
+"height_km": 0.19999999999999998,
+"ours_km": 0.14
+},
+{
+"t_s": 3976.5,
+"vehicle": "ship",
+"use": "later",
+"speed_kmh": 172,
+"ours_kmh": 163,
+"height_km": 0.19999999999999998,
+"ours_km": 0.14
+},
+{
+"t_s": 3977.5,
+"vehicle": "ship",
+"use": "later",
+"speed_kmh": 112,
+"ours_kmh": 124,
+"height_km": 0.1,
+"ours_km": 0.1
+},
+{
+"t_s": 3978.5,
+"vehicle": "ship",
+"use": "check",
+"speed_kmh": 74,
+"ours_kmh": 86,
+"height_km": 0.0,
+"ours_km": 0.08
+},
+{
+"t_s": 3979.5,
+"vehicle": "ship",
+"use": "held",
+"speed_kmh": 67,
+"ours_kmh": 62,
+"height_km": 0.0,
+"ours_km": 0.05
+},
+{
+"t_s": 3979.5,
+"vehicle": "ship",
+"use": "fit",
+"speed_kmh": 62,
+"ours_kmh": 62,
+"height_km": 0.0,
+"ours_km": 0.05
+},
+{
+"t_s": 3979.5,
+"vehicle": "ship",
+"use": "fit",
+"speed_kmh": null,
+"ours_kmh": 62,
+"height_km": 0.0,
+"ours_km": 0.05
+},
+{
+"t_s": 3980.5,
+"vehicle": "ship",
+"use": "fit",
+"speed_kmh": 46,
+"ours_kmh": 53,
+"height_km": 0.0,
+"ours_km": 0.04
+},
+{
+"t_s": 3980.5,
+"vehicle": "ship",
+"use": "check",
+"speed_kmh": 44,
+"ours_kmh": 53,
+"height_km": 0.0,
+"ours_km": 0.04
+},
+{
+"t_s": 3980.5,
+"vehicle": "ship",
+"use": "later",
+"speed_kmh": 48,
+"ours_kmh": 53,
+"height_km": 0.0,
+"ours_km": 0.04
+},
+{
+"t_s": 3981.5,
+"vehicle": "ship",
+"use": "later",
+"speed_kmh": 42,
+"ours_kmh": 44,
+"height_km": 0.0,
+"ours_km": 0.03
+},
+{
+"t_s": 3983.5,
+"vehicle": "ship",
+"use": "check",
+"speed_kmh": 20,
+"ours_kmh": 26,
+"height_km": 0.0,
+"ours_km": 0.01
+},
+{
+"t_s": 3984.5,
+"vehicle": "ship",
+"use": "held",
+"speed_kmh": 18,
+"ours_kmh": 17,
+"height_km": 0.0,
+"ours_km": 0.0
+},
+{
+"t_s": 3984.5,
+"vehicle": "ship",
+"use": "fit",
+"speed_kmh": 17,
+"ours_kmh": 17,
+"height_km": 0.0,
+"ours_km": 0.0
+}
+]

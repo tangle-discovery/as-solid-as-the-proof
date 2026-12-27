@@ -1,0 +1,92 @@
+{
+ "what": "Readings of the Flight 12 broadcast found after our flight path was fixed (path committed 24 December 2026, 02:37 and 03:36 UTC; these readings came in between 03:13 and 03:52 and nobody told the path about them). Never use them in a fit.",
+ "flight": "Starship Flight 12, 22 May 2026",
+ "reading": "Each figure was read twice from an enlarged crop, the second time in shuffled order without labels. That second reading was not fully blind: the clock is in the picture and the reader was the same.",
+ "points": [
+  {
+   "clock_s": 29,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 497,
+   "altitude_km": 1.5,
+   "engines_lit": 33,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/TTV_20260523_133000/TTV_20260523_133000.thumbs/TTV_20260523_133000_001765.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice",
+   "note": "Outside the gaps. Ring not measured."
+  },
+  {
+   "clock_s": 34,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 620,
+   "altitude_km": 2.2,
+   "engines_lit": 33,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/TTV_20260523_133000/TTV_20260523_133000.thumbs/TTV_20260523_133000_001770.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice",
+   "note": "Outside the gaps. Ring not measured."
+  },
+  {
+   "clock_s": 39,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 754,
+   "altitude_km": 3.1,
+   "engines_lit": 33,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/TTV_20260523_133000/TTV_20260523_133000.thumbs/TTV_20260523_133000_001775.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice",
+   "note": "Outside the gaps. Ring not measured. The clip is cut before the next still."
+  },
+  {
+   "clock_s": 48,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 993,
+   "altitude_km": 5.0,
+   "engines_lit": 33,
+   "propellant_bars": {
+    "booster": [
+     0.71,
+     0.01
+    ]
+   },
+   "url": "https://archive.org/download/TTV_20260523_083000/TTV_20260523_083000.thumbs/TTV_20260523_083000_001685.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice",
+   "note": "All 33 booster engines are lit. The only reading found inside gap A."
+  },
+  {
+   "clock_s": 586,
+   "clock_error_s": 0.5,
+   "vehicle": "ship",
+   "speed_kmh": 26496,
+   "altitude_km": 149,
+   "engines_lit": null,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/FRANCE24_20260523_183000/FRANCE24_20260523_183000.thumbs/FRANCE24_20260523_183000_001225.jpg",
+   "legible": "partly",
+   "read_by": "Claude (evidence), twice",
+   "note": "Read through the news ticker, which crosses the figures. The engine dial has already been replaced by a globe, as at 588 s, so this looks like the coast after engine stop, not the burn."
+  }
+ ],
+ "searched": [
+  "Result: gap A one reading, gap B none, gap C one second (two pictures) at its very end. No picture between T+6:31 and T+9:46 was found.",
+  "How: public 5-second stills of archive.org TV News, found through its public caption search, then sorted by a program that looks for the SpaceX clock, then by eye. The program can miss a clock that is covered or very small.",
+  "archive.org open collections, titles with flight 12, twelfth, IFT-12, V3, ship 39 or booster 19 from 22 May on: no full-length Flight 12 video, only two updates from before the launch.",
+  "Caption search, 17 phrases, 22 to 25 May, and starship or spacex stories to 24 July: the stories found were opened at one or more stills each. Bloomberg, SFGTV, C-SPAN and CCTV stories after 25 May were left out, apart from the C-SPAN2 programme below. The climb replays end before T+0:44 or jump to staging, coast or landing.",
+  "64 channels at up to four moments of the climb itself on 22 May: no live climb found.",
+  "TTV (Taiwan), 22 May 23:00 to 25 May 09:00 UTC: end of 118 half-hours at 15 s steps, and whole half-hours to 23 May 17:00 at 25 s steps. The flight closes the 04:30, 06:30, 08:30 and 13:30 bulletins of 23 May; only 08:30 runs past T+0:44.",
+  "CTV (Taiwan), 22 May 23:00 to 23 May 23:30: last 230 s of 50 half-hours at 10 s steps. Nothing of Flight 12.",
+  "Russia 24, Russia 1 and Channel One, 22 to 24 May: 44 programmes at 20 s steps. No clock beyond those already in telemetry_f12.json.",
+  "SKAI (Greece), 23 May: goes from T+2:38 straight to landing. DR1 (Denmark), 27 May: ends near T+0:23.",
+  "Share-sale days: PBS News Hour 11 June whole at 10 s steps; CNBC 12 June, Squawk Box and Squawk on the Street whole at 15 s steps. The latest climb clock seen there is T+0:24; one replay shows re-entry.",
+  "Programmes about Flight 13: C-SPAN2 16 July whole (325 stills) and Telemundo 24 July show Flight 13 on the pad. Caption hits from 20 July to 8 August gave no Flight 12 clock inside a gap.",
+  "Ian and Jay Space Out, 24 May and 14 June: talk only.",
+  "Not tried: most hours of most channels without a caption hit, and CCTV, whose stills are garbled. A NASASpaceflight upload was left alone."
+ ]
+}

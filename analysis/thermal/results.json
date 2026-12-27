@@ -1,0 +1,113 @@
+{
+ "surface_peak_hand": {
+  "value": 1424.6594400893323,
+  "unit": "K",
+  "label": "computed",
+  "inputs": "flight/trajectory.json from T+2200 s; LI-900 (NASA RP-1289, published); emissivity 0.85; tile 50 mm (assumed); steel skin from cad/params.json, insulated behind; radiation balance, no conduction",
+  "script": "analysis/thermal/tile_heat.py"
+ },
+ "surface_peak_finite_volume": {
+  "value": 1410.2095432795138,
+  "unit": "K",
+  "label": "computed",
+  "inputs": "flight/trajectory.json from T+2200 s; LI-900 (NASA RP-1289, published); emissivity 0.85; tile 50 mm (assumed); steel skin from cad/params.json, insulated behind",
+  "script": "analysis/thermal/tile_heat.py"
+ },
+ "surface_peak_fenicsx": {
+  "value": 1410.23050826091,
+  "unit": "K",
+  "label": "computed",
+  "inputs": "flight/trajectory.json from T+2200 s; LI-900 (NASA RP-1289, published); emissivity 0.85; tile 50 mm (assumed); steel skin from cad/params.json, insulated behind",
+  "script": "analysis/thermal/tile_heat.py"
+ },
+ "skin_rise_hand": {
+  "value": 51.57473793455688,
+  "unit": "K",
+  "label": "computed",
+  "inputs": "steady conduction at mean k 0.072 W/mK for 900 s, tile heat capacity ignored: upper-side estimate",
+  "script": "analysis/thermal/tile_heat.py"
+ },
+ "skin_peak_finite_volume": {
+  "value": 365.76568784234314,
+  "unit": "K",
+  "label": "computed",
+  "inputs": "flight/trajectory.json from T+2200 s; LI-900 (NASA RP-1289, published); emissivity 0.85; tile 50 mm (assumed); steel skin from cad/params.json, insulated behind",
+  "script": "analysis/thermal/tile_heat.py"
+ },
+ "skin_peak_fenicsx": {
+  "value": 365.9069808241171,
+  "unit": "K",
+  "label": "computed",
+  "inputs": "flight/trajectory.json from T+2200 s; LI-900 (NASA RP-1289, published); emissivity 0.85; tile 50 mm (assumed); steel skin from cad/params.json, insulated behind",
+  "script": "analysis/thermal/tile_heat.py"
+ },
+ "mesh_convergence": {
+  "value": {
+   "fv_cells": [
+    20,
+    40,
+    80
+   ],
+   "fv_surface": [
+    1410.1210976325228,
+    1410.1971698809896,
+    1410.2095432795138
+   ],
+   "fv_skin": [
+    365.34395307705057,
+    365.6823792361136,
+    365.76568784234314
+   ],
+   "fe_surface": [
+    1410.2301894495934,
+    1410.23050826091
+   ],
+   "fe_skin": [
+    366.15899899618546,
+    365.9069808241171
+   ]
+  },
+  "unit": "K",
+  "label": "computed",
+  "inputs": "flight/trajectory.json from T+2200 s; LI-900 (NASA RP-1289, published); emissivity 0.85; tile 50 mm (assumed); steel skin from cad/params.json, insulated behind",
+  "script": "analysis/thermal/tile_heat.py"
+ },
+ "curve_skin_vs_tile_mm": {
+  "value": {
+   "tile_mm": [
+    20,
+    30,
+    40,
+    50,
+    60,
+    80
+   ],
+   "skin_peak_K": [
+    574.8,
+    478.8,
+    414.0,
+    365.7,
+    332.0,
+    300.1
+   ]
+  },
+  "unit": "K",
+  "label": "computed",
+  "inputs": "flight/trajectory.json from T+2200 s; LI-900 (NASA RP-1289, published); emissivity 0.85; tile 50 mm (assumed); steel skin from cad/params.json, insulated behind",
+  "script": "analysis/thermal/tile_heat.py"
+ },
+ "peak_heat_flux": {
+  "value": 211.63,
+  "unit": "kW/m2",
+  "label": "computed",
+  "inputs": "Sutton-Graves constant 1.7415e-4 (textbook), 4.5 m radius, 1/sqrt2 for a cylinder",
+  "script": "analysis/thermal/tile_heat.py"
+ },
+ "heat_load": {
+  "value": 159.07426,
+  "unit": "MJ/m2",
+  "label": "computed",
+  "inputs": "flight/trajectory.json from T+2200 s; LI-900 (NASA RP-1289, published); emissivity 0.85; tile 50 mm (assumed); steel skin from cad/params.json, insulated behind",
+  "script": "analysis/thermal/tile_heat.py"
+ }
+}

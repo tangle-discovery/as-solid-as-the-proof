@@ -1,0 +1,54 @@
+part,what,value,error_either_way,unit,grade,where_it_comes_from,name_in_cad_params_json,name_in_rebuild_layout_py
+whole rocket,height,124.0,,m,A,SpaceX vehicle page,stack_h,S_TIP
+whole rocket,width of the hull,9.0,,m,A,SpaceX vehicle page,dia,R (half)
+booster,"length, lattice ring and engines included",72.0,,m,A,SpaceX vehicle page,booster_h,
+ship,length,52.0,,m,A,SpaceX vehicle page,ship_h,
+hull,height of one welded ring,1.834,0.010,m,B,"m2, B19_Lift_Pad2 photo, fitted camera +-0.010 (9 rings)",ring_h,RING
+booster,number of welded rings,35,1,rings,C,"Booster 19 stacking log, bottom to top, except AX: the log gives it 2 rings, two readings of the Flight 13 pad photo show 35 in all, so 1; order of A2-A6 and F2-F3 to be confirmed",booster_sections,"B_BOT, B_TOP"
+ship,number of welded rings below the nose,21,,rings,C,"Ship 39 stacking log, bottom to top",ship_sections,S_RINGS_TOP
+ship,height of the nose,13.6,,m,C,52 m less 21 rings,nose_h,"S_RINGS_TOP to S_TIP, 13.486"
+hull,thickness of the wall,0.00397,,m,C,"Wikipedia, which names no version; no figure for this version is public",skin_t,SKIN
+tanks,how deep the domes bulge,2.36,0.25,m,B,"lead, B19_Lift_Pad2 photo: apex silhouette over hull rim, camera 11.7 deg below, +-0.25 m; applied to all domes (C for those not visible)",dome_h,
+booster tanks,edge of the middle dome below the rim of its section,1.9,0.4,m,B,"m2 blind, SpaceX photo of the transfer tube going into Booster 18: dome edge below the section rim, +-0.4 m",booster_common_edge,B_COMMON
+ship tanks,edge of the bottom dome above the skirt,6.3,,m,C,"solved together: vacuum engine 4.4 m must fit under the aft dome, domes must sit in the logged sections (AX, CX, FX), and the volumes must hold 1,600 t at about 3.6 to 1. Edge heights above the ship skirt.",ship_domes.aft,S_AFT_DOME
+ship tanks,edge of the middle dome above the skirt,22.6,,m,C,"solved together: vacuum engine 4.4 m must fit under the aft dome, domes must sit in the logged sections (AX, CX, FX), and the volumes must hold 1,600 t at about 3.6 to 1. Edge heights above the ship skirt.",ship_domes.common,S_COMMON
+ship tanks,edge of the top dome above the skirt,31.9,,m,C,"solved together: vacuum engine 4.4 m must fit under the aft dome, domes must sit in the logged sections (AX, CX, FX), and the volumes must hold 1,600 t at about 3.6 to 1. Edge heights above the ship skirt.",ship_domes.fwd,S_FWD_DOME
+booster,width of the fuel pipe through the oxygen tank,2.95,0.3,m,B,"evidence team, B18 tube photo 2.9 +-0.3; NSF says 3 m by 50 m",transfer_tube_d,B_TUBE
+booster,lift-off engines,33,,engines,A,SpaceX vehicle page,,B_ENGINES
+ship,engines,6,,engines,A,SpaceX vehicle page,,"S_ENG_SL, S_ENG_VAC"
+sea-level engine,width of the nozzle mouth,1.3,,m,A,SpaceX vehicle page,raptor_sl.exit_d,ENGINE_SL; the 20 outer bells are drawn 1.20 in the detailed model
+sea-level engine,height,2.9,,m,A,SpaceX vehicle page,raptor_sl.h,ENGINE_SL
+vacuum engine,width of the nozzle mouth,2.3,,m,A,SpaceX vehicle page,raptor_vac.exit_d,ENGINE_VAC
+vacuum engine,height,4.4,,m,A,SpaceX vehicle page,raptor_vac.h,ENGINE_VAC
+lattice ring between the stages,pairs of struts,20,,pairs,B,"m2, B19_Lift_Pad2 photo, fitted camera: 40 struts in 20 V pairs",truss_nodes,T_NODES
+lattice ring between the stages,open height,2.7,0.03,m,B,"m2, B19_Lift_Pad2 photo, fitted camera +-0.03; m1 2.66",truss_h,"T_BOT, T_TOP"
+lattice ring between the stages,top of the booster to the first solid hull,3.04,0.03,m,B,"m2, B19_Lift_Pad2 photo, fitted camera +-0.03; m1 2.99",hull_top_gap,
+grid fin,reach from the hull,4.07,,m,B,"m2, B19_Lift_Pad2 photo, fitted camera; plan outline eight-sided",gridfin.span,B_FIN
+grid fin,width across,3.53,,m,B,"m2, B19_Lift_Pad2 photo, fitted camera; plan outline eight-sided",gridfin.chord,B_FIN
+grid fin,depth,0.46,,m,B,"m2, B19_Lift_Pad2 photo, fitted camera; plan outline eight-sided",gridfin.depth,B_FIN
+grid fin,height of the waves in the lower edge,0.3,,m,B,"m2, B19_Lift_Pad2 photo, fitted camera; plan outline eight-sided",gridfin.wave,B_FIN
+grid fin,spacing of the lattice walls,0.36,,m,B,"m2, B19_Lift_Pad2 photo, fitted camera; plan outline eight-sided",gridfin.wall,B_FIN
+grid fin,angles round the hull,"90, 180, 270",,degrees,B,"m2, B19_Lift_Pad2 photo, fitted camera; plan outline eight-sided",gridfin.angles_deg,B_FINS
+grid fin,middle of the fin below the top of the booster,6.68,0.05,m,B,"m2, B19_Lift_Pad2 photo, fitted camera +-0.05",gridfin_below_top,B_FIN_Z
+booster chine,length of the long pair,31.4,,m,B,"m1, SpaceX V3 turntable render (not a photo) lengths 31.4/22.4, width 1.23; zero direction to be tied to the fins. A photo of the next booster reads 28.5 +-1.5 m (m2); not resolved",chines.long,B_CHINE_LONG
+booster chine,length of the short pair,22.4,,m,B,"m1, SpaceX V3 turntable render (not a photo) lengths 31.4/22.4, width 1.23; zero direction to be tied to the fins",chines.short,B_CHINE_SHORT
+booster chine,width,1.23,,m,B,"m1, SpaceX V3 turntable render (not a photo) lengths 31.4/22.4, width 1.23; zero direction to be tied to the fins",chines.w,B_CHINE
+front flap,reach from the middle of the rocket,7.69,,m,B,"m2, SpaceX render: tip 7.69 m from axis, leaning leeward (68 deg from the steel centre line); root 6.5 (m1 6.3)",fwd_flap.tip,S_FWD_FLAP
+front flap,thickness,0.45,,m,C,not published and not measured; chosen,fwd_flap.t,S_FWD_FLAP
+rear flap,length of the hinge line,12.05,,m,B,"m1, SpaceX V3 turntable render (not a photo) reach 3.66, root 12.06",aft_flap.root,S_AFT_FLAP
+rear flap,reach from the middle of the rocket,8.16,,m,B,"m1, SpaceX V3 turntable render (not a photo) reach 3.66, root 12.06",aft_flap.tip,S_AFT_FLAP
+heat tile,"flat side to flat side, gap included",0.253,0.010,m,B,"m1, photo: tile pitch 0.253 +-0.01 m",tile_af,S_TILE_AF
+heat shield,how far the tiles run round the hull,156,3,degrees,B,"m2, SpaceX render 78 +-1.5 and Ship 39 wet-dress photo 79 +-3. m1 read 104 from the photo by counting the smooth black strip as tiles",tile_half_angle_deg,S_TILE_HALF (half)
+heat tile,thickness,0.06,,m,D,assumed in the detailed model,,S_TILE_T
+payload door,width along the hull,8.4,,m,B,"m1, SpaceX V3 turntable render (not a photo) slot 0.9 x 8.4 m round the hull",door.w,S_DOOR
+payload door,height,0.9,,m,B,"m1, SpaceX V3 turntable render (not a photo) slot 0.9 x 8.4 m round the hull",door.h,S_DOOR
+launch mount,top above the ground,18.0,,m,C,"lead, static-fire photo, hull width as scale; perspective uncorrected",mount_h,"GROUND, MOUNT_DECK_Z"
+tower,height,146.0,,m,C,"height: older published 146 m, m1 126 +-8 above the mount ring agrees; bay 6.0 +-0.4 (B); distance unmeasured (C)",tower.h,TOWER
+tower,"distance from the rocket, middle to middle",27.0,,m,C,"height: older published 146 m, m1 126 +-8 above the mount ring agrees; bay 6.0 +-0.4 (B); distance unmeasured (C)",tower.dist,TOWER
+catch arm,length,24.7,,m,C,follows from the unmeasured tower distance: the arm must pass the centre line; m1 photo 27 +-5 m,chopstick.len,ARM
+whole rocket,mass at lift-off,5533,,t,A,"SpaceX EU prospectus, 5 June 2026 (the table does not name the version)",,
+booster,propellant,3650,,t,A,SpaceX vehicle page,,
+ship,propellant,1600,,t,A,SpaceX vehicle page,,
+booster,thrust,8240,,tonnes-force,A,SpaceX vehicle page,,
+ship,thrust,1614,,tonnes-force,A,SpaceX vehicle page,,
+tanks,"pressure of the gas above the liquid, taken for the wall sums",6,,bar,C,assumed; no figure for this version is public,,

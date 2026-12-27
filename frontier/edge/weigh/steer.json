@@ -1,0 +1,396 @@
+{
+ "what": "flights with free steering that come nearest to the readings",
+ "label": "computed",
+ "added": "after the prediction and after the result",
+ "knots_s": [
+  154.5,
+  185.0,
+  230.0,
+  290.0,
+  370.0,
+  470.0,
+  575.0
+ ],
+ "any_climb_angle_19_to_29": [
+  {
+   "ship_and_cargo_t": 80.0,
+   "load_t": 1600.0,
+   "engines": 0.966,
+   "misfit_of_readings": 0.4,
+   "worst_miss_in_errors": 0.44,
+   "off_kmh": {
+    "158.5": -2,
+    "160.5": -3,
+    "165.5": 1,
+    "170.5": 1,
+    "370.5": -2,
+    "390.5": 3
+   },
+   "climb_angle_at_parting": 19.0,
+   "pitch_deg": [
+    41.0,
+    57.2,
+    59.9,
+    48.6,
+    31.0,
+    -24.1,
+    59.4
+   ],
+   "most_thrust_off_path_deg": 47.0,
+   "highest_km": 180.0,
+   "cutoff_s": 551.1,
+   "propellant_left_t": 160.0,
+   "propellant_at_370_t": 783.0,
+   "climb_and_thrust_angle_at_380_deg": [
+    7.5,
+    17.2
+   ],
+   "climb_and_thrust_angle_at_164_deg": [
+    17.4,
+    29.2
+   ]
+  },
+  {
+   "ship_and_cargo_t": 100.0,
+   "load_t": 1600.0,
+   "engines": 0.966,
+   "misfit_of_readings": 0.37,
+   "worst_miss_in_errors": 0.45,
+   "off_kmh": {
+    "158.5": -2,
+    "160.5": -3,
+    "165.5": 1,
+    "170.5": 1,
+    "370.5": -2,
+    "390.5": 2
+   },
+   "climb_angle_at_parting": 19.0,
+   "pitch_deg": [
+    39.4,
+    56.8,
+    60.5,
+    47.6,
+    26.8,
+    -13.0,
+    40.6
+   ],
+   "most_thrust_off_path_deg": 48.0,
+   "highest_km": 169.0,
+   "cutoff_s": 551.0,
+   "propellant_left_t": 154.0,
+   "propellant_at_370_t": 783.0,
+   "climb_and_thrust_angle_at_380_deg": [
+    6.0,
+    16.2
+   ],
+   "climb_and_thrust_angle_at_164_deg": [
+    17.3,
+    28.0
+   ]
+  },
+  {
+   "ship_and_cargo_t": 130.0,
+   "load_t": 1600.0,
+   "engines": 0.966,
+   "misfit_of_readings": 0.37,
+   "worst_miss_in_errors": 0.47,
+   "off_kmh": {
+    "158.5": -2,
+    "160.5": -3,
+    "165.5": 1,
+    "170.5": 1,
+    "370.5": 0,
+    "390.5": 0
+   },
+   "climb_angle_at_parting": 19.0,
+   "pitch_deg": [
+    36.8,
+    56.0,
+    60.7,
+    46.4,
+    20.6,
+    5.0,
+    9.3
+   ],
+   "most_thrust_off_path_deg": 49.0,
+   "highest_km": 154.0,
+   "cutoff_s": 554.1,
+   "propellant_left_t": 137.0,
+   "propellant_at_370_t": 783.0,
+   "climb_and_thrust_angle_at_380_deg": [
+    3.9,
+    14.9
+   ],
+   "climb_and_thrust_angle_at_164_deg": [
+    17.2,
+    26.2
+   ]
+  },
+  {
+   "ship_and_cargo_t": 150.0,
+   "load_t": 1600.0,
+   "engines": 0.966,
+   "misfit_of_readings": 0.41,
+   "worst_miss_in_errors": 0.5,
+   "off_kmh": {
+    "158.5": -2,
+    "160.5": -3,
+    "165.5": 1,
+    "170.5": 1,
+    "370.5": 1,
+    "390.5": -1
+   },
+   "climb_angle_at_parting": 19.0,
+   "pitch_deg": [
+    35.0,
+    55.5,
+    60.8,
+    45.3,
+    16.9,
+    11.7,
+    11.1
+   ],
+   "most_thrust_off_path_deg": 49.0,
+   "highest_km": 143.0,
+   "cutoff_s": 558.6,
+   "propellant_left_t": 119.0,
+   "propellant_at_370_t": 783.0,
+   "climb_and_thrust_angle_at_380_deg": [
+    2.5,
+    13.8
+   ],
+   "climb_and_thrust_angle_at_164_deg": [
+    17.1,
+    24.9
+   ]
+  },
+  {
+   "ship_and_cargo_t": 163.0,
+   "load_t": 1600.0,
+   "engines": 0.966,
+   "misfit_of_readings": 0.46,
+   "worst_miss_in_errors": 0.52,
+   "off_kmh": {
+    "158.5": -2,
+    "160.5": -3,
+    "165.5": 1,
+    "170.5": 1,
+    "370.5": 1,
+    "390.5": -1
+   },
+   "climb_angle_at_parting": 19.0,
+   "pitch_deg": [
+    33.8,
+    55.2,
+    60.9,
+    44.7,
+    14.4,
+    19.7,
+    1.1
+   ],
+   "most_thrust_off_path_deg": 49.0,
+   "highest_km": 143.0,
+   "cutoff_s": 561.7,
+   "propellant_left_t": 108.0,
+   "propellant_at_370_t": 783.0,
+   "climb_and_thrust_angle_at_380_deg": [
+    1.7,
+    13.4
+   ],
+   "climb_and_thrust_angle_at_164_deg": [
+    17.1,
+    24.1
+   ]
+  },
+  {
+   "ship_and_cargo_t": 200.0,
+   "load_t": 1600.0,
+   "engines": 0.966,
+   "misfit_of_readings": 0.72,
+   "worst_miss_in_errors": 0.59,
+   "off_kmh": {
+    "158.5": -3,
+    "160.5": -4,
+    "165.5": 1,
+    "170.5": 1,
+    "370.5": 4,
+    "390.5": -4
+   },
+   "climb_angle_at_parting": 19.0,
+   "pitch_deg": [
+    29.8,
+    54.3,
+    61.5,
+    42.4,
+    7.4,
+    42.0,
+    -15.9
+   ],
+   "most_thrust_off_path_deg": 51.0,
+   "highest_km": 146.0,
+   "cutoff_s": 574.5,
+   "propellant_left_t": 64.0,
+   "propellant_at_370_t": 783.0,
+   "climb_and_thrust_angle_at_380_deg": [
+    -0.8,
+    12.2
+   ],
+   "climb_and_thrust_angle_at_164_deg": [
+    16.9,
+    21.4
+   ]
+  },
+  {
+   "ship_and_cargo_t": 240.0,
+   "load_t": 1600.0,
+   "engines": 0.966,
+   "misfit_of_readings": 4.02,
+   "worst_miss_in_errors": 1.11,
+   "off_kmh": {
+    "158.5": -5,
+    "160.5": -6,
+    "165.5": -1,
+    "170.5": 1,
+    "370.5": 16,
+    "390.5": -17
+   },
+   "climb_angle_at_parting": 19.9,
+   "pitch_deg": [
+    22.3,
+    49.5,
+    55.6,
+    45.0,
+    4.4,
+    55.7,
+    -16.6
+   ],
+   "most_thrust_off_path_deg": 55.0,
+   "highest_km": 148.0,
+   "cutoff_s": 588.0,
+   "propellant_left_t": 18.0,
+   "propellant_at_370_t": 783.0,
+   "climb_and_thrust_angle_at_380_deg": [
+    -2.1,
+    12.4
+   ],
+   "climb_and_thrust_angle_at_164_deg": [
+    17.4,
+    14.3
+   ]
+  },
+  {
+   "ship_and_cargo_t": 280.0,
+   "load_t": 1600.0,
+   "engines": 0.966,
+   "misfit_of_readings": 144.24,
+   "worst_miss_in_errors": 6.1,
+   "off_kmh": {
+    "158.5": -16,
+    "160.5": -23,
+    "165.5": -30,
+    "170.5": -37,
+    "370.5": 60,
+    "390.5": -88
+   },
+   "climb_angle_at_parting": 24.0,
+   "pitch_deg": [
+    20.7,
+    44.2,
+    40.6,
+    37.3,
+    22.8,
+    37.6,
+    -3.5
+   ],
+   "most_thrust_off_path_deg": 37.0,
+   "highest_km": 145.0,
+   "cutoff_s": 588.0,
+   "propellant_left_t": 7.0,
+   "propellant_at_370_t": 783.0,
+   "climb_and_thrust_angle_at_380_deg": [
+    -0.8,
+    25.4
+   ],
+   "climb_and_thrust_angle_at_164_deg": [
+    21.3,
+    7.5
+   ]
+  }
+ ],
+ "published_weight_and_our_climb_angle": {
+  "ship_and_cargo_t": 130.4186046511628,
+  "load_t": 1600.0,
+  "engines": 0.966,
+  "misfit_of_readings": 2.5,
+  "worst_miss_in_errors": 1.16,
+  "off_kmh": {
+   "158.5": -5,
+   "160.5": -7,
+   "165.5": -2,
+   "170.5": 3,
+   "370.5": -1,
+   "390.5": 1
+  },
+  "climb_angle_at_parting": 24.0,
+  "pitch_deg": [
+   24.0,
+   46.4,
+   58.8,
+   50.1,
+   18.6,
+   -8.4,
+   35.1
+  ],
+  "most_thrust_off_path_deg": 45.0,
+  "highest_km": 174.0,
+  "cutoff_s": 554.9,
+  "propellant_left_t": 134.0,
+  "propellant_at_370_t": 783.0,
+  "climb_and_thrust_angle_at_380_deg": [
+   5.3,
+   10.2
+  ],
+  "climb_and_thrust_angle_at_164_deg": [
+   21.4,
+   10.4
+  ]
+ },
+ "same_but_smoother": {
+  "ship_and_cargo_t": 130.4186046511628,
+  "load_t": 1600.0,
+  "engines": 0.966,
+  "misfit_of_readings": 35.25,
+  "worst_miss_in_errors": 2.95,
+  "off_kmh": {
+   "158.5": -9,
+   "160.5": -13,
+   "165.5": -15,
+   "170.5": -18,
+   "370.5": 12,
+   "390.5": 32
+  },
+  "climb_angle_at_parting": 24.0,
+  "pitch_deg": [
+   36.0,
+   48.1,
+   58.5,
+   49.1,
+   13.0,
+   -1.2,
+   22.1
+  ],
+  "most_thrust_off_path_deg": 44.0,
+  "highest_km": 175.0,
+  "cutoff_s": 553.3,
+  "propellant_left_t": 139.0,
+  "propellant_at_370_t": 783.0,
+  "climb_and_thrust_angle_at_380_deg": [
+   4.6,
+   6.8
+  ],
+  "climb_and_thrust_angle_at_164_deg": [
+   21.9,
+   18.2
+  ]
+ }
+}

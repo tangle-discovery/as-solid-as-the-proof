@@ -1,0 +1,3873 @@
+[
+{
+"name": "booster aft dome knuckle gore",
+"mat": "steel",
+"grade": "D",
+"n": 18,
+"tri": 248
+},
+{
+"name": "booster aft dome crown gore",
+"mat": "steel",
+"grade": "D",
+"n": 18,
+"tri": 192
+},
+{
+"name": "booster aft dome stitched seam, knuckle",
+"mat": "weld",
+"grade": "D",
+"n": 18,
+"tri": 240
+},
+{
+"name": "booster aft dome stitched seam, crown",
+"mat": "weld",
+"grade": "D",
+"n": 18,
+"tri": 300
+},
+{
+"name": "booster aft dome row weld",
+"mat": "weld",
+"grade": "D",
+"n": 18,
+"tri": 40
+},
+{
+"name": "booster aft dome rim weld",
+"mat": "weld",
+"grade": "D",
+"n": 18,
+"tri": 20
+},
+{
+"name": "booster aft dome joint ring",
+"mat": "machined",
+"grade": "D",
+"n": 18,
+"tri": 40
+},
+{
+"name": "booster aft dome joint ring bolt",
+"mat": "machined",
+"grade": "D",
+"n": 72,
+"tri": 64
+},
+{
+"name": "booster aft dome petal doubler",
+"mat": "skin",
+"grade": "C",
+"n": 18,
+"tri": 256
+},
+{
+"name": "booster aft dome petal doubler, tank side",
+"mat": "skin",
+"grade": "D",
+"n": 18,
+"tri": 256
+},
+{
+"name": "booster aft petal dash welds",
+"mat": "weld",
+"grade": "C",
+"n": 18,
+"tri": 432
+},
+{
+"name": "booster aft dome knuckle rib",
+"mat": "steel",
+"grade": "D",
+"n": 54,
+"tri": 60
+},
+{
+"name": "manway frame",
+"mat": "machined",
+"grade": "C",
+"n": 1,
+"tri": 640
+},
+{
+"name": "manway hatch cover",
+"mat": "steel",
+"grade": "C",
+"n": 1,
+"tri": 480
+},
+{
+"name": "manway bolt",
+"mat": "machined",
+"grade": "C",
+"n": 24,
+"tri": 64
+},
+{
+"name": "manway stitched doubler",
+"mat": "skin",
+"grade": "B",
+"n": 1,
+"tri": 160
+},
+{
+"name": "manway doubler dash weld",
+"mat": "weld",
+"grade": "B",
+"n": 30,
+"tri": 12
+},
+{
+"name": "manway lift handle",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 160
+},
+{
+"name": "manway inner clamp dog",
+"mat": "forged",
+"grade": "D",
+"n": 8,
+"tri": 44
+},
+{
+"name": "manway frame",
+"mat": "machined",
+"grade": "C",
+"n": 1,
+"tri": 640
+},
+{
+"name": "manway hatch cover",
+"mat": "steel",
+"grade": "C",
+"n": 1,
+"tri": 480
+},
+{
+"name": "manway bolt",
+"mat": "machined",
+"grade": "C",
+"n": 24,
+"tri": 64
+},
+{
+"name": "manway stitched doubler",
+"mat": "skin",
+"grade": "B",
+"n": 1,
+"tri": 160
+},
+{
+"name": "manway doubler dash weld",
+"mat": "weld",
+"grade": "B",
+"n": 30,
+"tri": 12
+},
+{
+"name": "manway lift handle",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 160
+},
+{
+"name": "manway inner clamp dog",
+"mat": "forged",
+"grade": "D",
+"n": 8,
+"tri": 44
+},
+{
+"name": "booster common dome knuckle gore",
+"mat": "steel",
+"grade": "C",
+"n": 18,
+"tri": 248
+},
+{
+"name": "booster common dome crown gore",
+"mat": "steel",
+"grade": "C",
+"n": 18,
+"tri": 192
+},
+{
+"name": "booster common dome stitched seam, knuckle",
+"mat": "weld",
+"grade": "C",
+"n": 18,
+"tri": 240
+},
+{
+"name": "booster common dome stitched seam, crown",
+"mat": "weld",
+"grade": "C",
+"n": 18,
+"tri": 312
+},
+{
+"name": "booster common dome inner gore",
+"mat": "steel",
+"grade": "C",
+"n": 18,
+"tri": 192
+},
+{
+"name": "booster common dome stitched seam, inner",
+"mat": "weld",
+"grade": "C",
+"n": 18,
+"tri": 252
+},
+{
+"name": "booster common dome row weld",
+"mat": "weld",
+"grade": "C",
+"n": 18,
+"tri": 40
+},
+{
+"name": "booster common dome rim weld",
+"mat": "weld",
+"grade": "C",
+"n": 18,
+"tri": 20
+},
+{
+"name": "booster common dome joint ring",
+"mat": "machined",
+"grade": "D",
+"n": 18,
+"tri": 40
+},
+{
+"name": "booster common dome joint ring bolt",
+"mat": "machined",
+"grade": "D",
+"n": 72,
+"tri": 64
+},
+{
+"name": "booster common dome petal doubler",
+"mat": "skin",
+"grade": "C",
+"n": 18,
+"tri": 256
+},
+{
+"name": "booster common dome petal doubler, tank side",
+"mat": "skin",
+"grade": "D",
+"n": 18,
+"tri": 256
+},
+{
+"name": "booster common petal dash welds",
+"mat": "weld",
+"grade": "C",
+"n": 18,
+"tri": 432
+},
+{
+"name": "booster common dome knuckle rib",
+"mat": "steel",
+"grade": "D",
+"n": 54,
+"tri": 60
+},
+{
+"name": "manway frame",
+"mat": "machined",
+"grade": "C",
+"n": 1,
+"tri": 640
+},
+{
+"name": "manway hatch cover",
+"mat": "steel",
+"grade": "C",
+"n": 1,
+"tri": 480
+},
+{
+"name": "manway bolt",
+"mat": "machined",
+"grade": "C",
+"n": 24,
+"tri": 64
+},
+{
+"name": "manway stitched doubler",
+"mat": "skin",
+"grade": "B",
+"n": 1,
+"tri": 160
+},
+{
+"name": "manway doubler dash weld",
+"mat": "weld",
+"grade": "B",
+"n": 30,
+"tri": 12
+},
+{
+"name": "manway lift handle",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 160
+},
+{
+"name": "manway inner clamp dog",
+"mat": "forged",
+"grade": "D",
+"n": 8,
+"tri": 44
+},
+{
+"name": "manway frame",
+"mat": "machined",
+"grade": "C",
+"n": 1,
+"tri": 640
+},
+{
+"name": "manway hatch cover",
+"mat": "steel",
+"grade": "C",
+"n": 1,
+"tri": 480
+},
+{
+"name": "manway bolt",
+"mat": "machined",
+"grade": "C",
+"n": 24,
+"tri": 64
+},
+{
+"name": "manway stitched doubler",
+"mat": "skin",
+"grade": "B",
+"n": 1,
+"tri": 160
+},
+{
+"name": "manway doubler dash weld",
+"mat": "weld",
+"grade": "B",
+"n": 30,
+"tri": 12
+},
+{
+"name": "manway lift handle",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 160
+},
+{
+"name": "manway inner clamp dog",
+"mat": "forged",
+"grade": "D",
+"n": 8,
+"tri": 44
+},
+{
+"name": "manway frame",
+"mat": "machined",
+"grade": "C",
+"n": 1,
+"tri": 640
+},
+{
+"name": "manway hatch cover",
+"mat": "steel",
+"grade": "C",
+"n": 1,
+"tri": 480
+},
+{
+"name": "manway bolt",
+"mat": "machined",
+"grade": "C",
+"n": 24,
+"tri": 64
+},
+{
+"name": "manway stitched doubler",
+"mat": "skin",
+"grade": "B",
+"n": 1,
+"tri": 160
+},
+{
+"name": "manway doubler dash weld",
+"mat": "weld",
+"grade": "B",
+"n": 30,
+"tri": 12
+},
+{
+"name": "manway lift handle",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 160
+},
+{
+"name": "manway inner clamp dog",
+"mat": "forged",
+"grade": "D",
+"n": 8,
+"tri": 44
+},
+{
+"name": "ship aft dome knuckle gore",
+"mat": "steel",
+"grade": "C",
+"n": 18,
+"tri": 248
+},
+{
+"name": "ship aft dome crown gore",
+"mat": "steel",
+"grade": "C",
+"n": 18,
+"tri": 192
+},
+{
+"name": "ship aft dome stitched seam, knuckle",
+"mat": "weld",
+"grade": "C",
+"n": 18,
+"tri": 240
+},
+{
+"name": "ship aft dome stitched seam, crown",
+"mat": "weld",
+"grade": "C",
+"n": 18,
+"tri": 312
+},
+{
+"name": "ship aft dome inner gore",
+"mat": "steel",
+"grade": "C",
+"n": 18,
+"tri": 192
+},
+{
+"name": "ship aft dome stitched seam, inner",
+"mat": "weld",
+"grade": "C",
+"n": 18,
+"tri": 360
+},
+{
+"name": "ship aft dome row weld",
+"mat": "weld",
+"grade": "C",
+"n": 18,
+"tri": 40
+},
+{
+"name": "ship aft dome rim weld",
+"mat": "weld",
+"grade": "C",
+"n": 18,
+"tri": 20
+},
+{
+"name": "ship aft dome joint ring",
+"mat": "machined",
+"grade": "D",
+"n": 18,
+"tri": 40
+},
+{
+"name": "ship aft dome joint ring bolt",
+"mat": "machined",
+"grade": "D",
+"n": 72,
+"tri": 64
+},
+{
+"name": "ship aft dome petal doubler",
+"mat": "skin",
+"grade": "C",
+"n": 18,
+"tri": 256
+},
+{
+"name": "ship aft dome petal doubler, tank side",
+"mat": "skin",
+"grade": "D",
+"n": 18,
+"tri": 256
+},
+{
+"name": "ship aft petal dash welds",
+"mat": "weld",
+"grade": "C",
+"n": 18,
+"tri": 432
+},
+{
+"name": "ship aft dome knuckle rib",
+"mat": "steel",
+"grade": "D",
+"n": 54,
+"tri": 60
+},
+{
+"name": "manway frame",
+"mat": "machined",
+"grade": "C",
+"n": 1,
+"tri": 640
+},
+{
+"name": "manway hatch cover",
+"mat": "steel",
+"grade": "C",
+"n": 1,
+"tri": 480
+},
+{
+"name": "manway bolt",
+"mat": "machined",
+"grade": "C",
+"n": 24,
+"tri": 64
+},
+{
+"name": "manway stitched doubler",
+"mat": "skin",
+"grade": "B",
+"n": 1,
+"tri": 160
+},
+{
+"name": "manway doubler dash weld",
+"mat": "weld",
+"grade": "B",
+"n": 30,
+"tri": 12
+},
+{
+"name": "manway lift handle",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 160
+},
+{
+"name": "manway inner clamp dog",
+"mat": "forged",
+"grade": "D",
+"n": 8,
+"tri": 44
+},
+{
+"name": "manway frame",
+"mat": "machined",
+"grade": "C",
+"n": 1,
+"tri": 640
+},
+{
+"name": "manway hatch cover",
+"mat": "steel",
+"grade": "C",
+"n": 1,
+"tri": 480
+},
+{
+"name": "manway bolt",
+"mat": "machined",
+"grade": "C",
+"n": 24,
+"tri": 64
+},
+{
+"name": "manway stitched doubler",
+"mat": "skin",
+"grade": "B",
+"n": 1,
+"tri": 160
+},
+{
+"name": "manway doubler dash weld",
+"mat": "weld",
+"grade": "B",
+"n": 30,
+"tri": 12
+},
+{
+"name": "manway lift handle",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 160
+},
+{
+"name": "manway inner clamp dog",
+"mat": "forged",
+"grade": "D",
+"n": 8,
+"tri": 44
+},
+{
+"name": "ship aft dome centre plate",
+"mat": "machined",
+"grade": "D",
+"n": 18,
+"tri": 24
+},
+{
+"name": "ship aft dome centre plate bolt",
+"mat": "machined",
+"grade": "D",
+"n": 54,
+"tri": 64
+},
+{
+"name": "ship aft dome centre plate rib",
+"mat": "steel",
+"grade": "D",
+"n": 18,
+"tri": 44
+},
+{
+"name": "ship common dome knuckle gore",
+"mat": "steel",
+"grade": "C",
+"n": 18,
+"tri": 248
+},
+{
+"name": "ship common dome crown gore",
+"mat": "steel",
+"grade": "C",
+"n": 18,
+"tri": 192
+},
+{
+"name": "ship common dome stitched seam, knuckle",
+"mat": "weld",
+"grade": "C",
+"n": 18,
+"tri": 240
+},
+{
+"name": "ship common dome stitched seam, crown",
+"mat": "weld",
+"grade": "C",
+"n": 18,
+"tri": 312
+},
+{
+"name": "ship common dome inner gore",
+"mat": "steel",
+"grade": "C",
+"n": 18,
+"tri": 192
+},
+{
+"name": "ship common dome stitched seam, inner",
+"mat": "weld",
+"grade": "C",
+"n": 18,
+"tri": 360
+},
+{
+"name": "ship common dome row weld",
+"mat": "weld",
+"grade": "C",
+"n": 18,
+"tri": 40
+},
+{
+"name": "ship common dome rim weld",
+"mat": "weld",
+"grade": "C",
+"n": 18,
+"tri": 20
+},
+{
+"name": "ship common dome joint ring",
+"mat": "machined",
+"grade": "D",
+"n": 18,
+"tri": 40
+},
+{
+"name": "ship common dome joint ring bolt",
+"mat": "machined",
+"grade": "D",
+"n": 72,
+"tri": 64
+},
+{
+"name": "ship common dome petal doubler",
+"mat": "skin",
+"grade": "C",
+"n": 18,
+"tri": 256
+},
+{
+"name": "ship common dome petal doubler, tank side",
+"mat": "skin",
+"grade": "D",
+"n": 18,
+"tri": 256
+},
+{
+"name": "ship common petal dash welds",
+"mat": "weld",
+"grade": "C",
+"n": 18,
+"tri": 432
+},
+{
+"name": "ship common dome knuckle rib",
+"mat": "steel",
+"grade": "D",
+"n": 54,
+"tri": 60
+},
+{
+"name": "manway frame",
+"mat": "machined",
+"grade": "C",
+"n": 1,
+"tri": 640
+},
+{
+"name": "manway hatch cover",
+"mat": "steel",
+"grade": "C",
+"n": 1,
+"tri": 480
+},
+{
+"name": "manway bolt",
+"mat": "machined",
+"grade": "C",
+"n": 24,
+"tri": 64
+},
+{
+"name": "manway stitched doubler",
+"mat": "skin",
+"grade": "B",
+"n": 1,
+"tri": 160
+},
+{
+"name": "manway doubler dash weld",
+"mat": "weld",
+"grade": "B",
+"n": 30,
+"tri": 12
+},
+{
+"name": "manway lift handle",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 160
+},
+{
+"name": "manway inner clamp dog",
+"mat": "forged",
+"grade": "D",
+"n": 8,
+"tri": 44
+},
+{
+"name": "manway frame",
+"mat": "machined",
+"grade": "C",
+"n": 1,
+"tri": 640
+},
+{
+"name": "manway hatch cover",
+"mat": "steel",
+"grade": "C",
+"n": 1,
+"tri": 480
+},
+{
+"name": "manway bolt",
+"mat": "machined",
+"grade": "C",
+"n": 24,
+"tri": 64
+},
+{
+"name": "manway stitched doubler",
+"mat": "skin",
+"grade": "B",
+"n": 1,
+"tri": 160
+},
+{
+"name": "manway doubler dash weld",
+"mat": "weld",
+"grade": "B",
+"n": 30,
+"tri": 12
+},
+{
+"name": "manway lift handle",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 160
+},
+{
+"name": "manway inner clamp dog",
+"mat": "forged",
+"grade": "D",
+"n": 8,
+"tri": 44
+},
+{
+"name": "ship common dome centre plate",
+"mat": "machined",
+"grade": "D",
+"n": 17,
+"tri": 24
+},
+{
+"name": "ship common dome centre plate, line port",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 140
+},
+{
+"name": "ship common dome centre plate bolt",
+"mat": "machined",
+"grade": "D",
+"n": 54,
+"tri": 64
+},
+{
+"name": "ship common dome centre plate rib",
+"mat": "steel",
+"grade": "D",
+"n": 17,
+"tri": 44
+},
+{
+"name": "ship forward dome knuckle gore",
+"mat": "steel",
+"grade": "C",
+"n": 18,
+"tri": 248
+},
+{
+"name": "ship forward dome crown gore",
+"mat": "steel",
+"grade": "C",
+"n": 18,
+"tri": 192
+},
+{
+"name": "ship forward dome stitched seam, knuckle",
+"mat": "weld",
+"grade": "C",
+"n": 18,
+"tri": 240
+},
+{
+"name": "ship forward dome stitched seam, crown",
+"mat": "weld",
+"grade": "C",
+"n": 18,
+"tri": 312
+},
+{
+"name": "ship forward dome inner gore",
+"mat": "steel",
+"grade": "C",
+"n": 18,
+"tri": 192
+},
+{
+"name": "ship forward dome stitched seam, inner",
+"mat": "weld",
+"grade": "C",
+"n": 18,
+"tri": 360
+},
+{
+"name": "ship forward dome row weld",
+"mat": "weld",
+"grade": "C",
+"n": 18,
+"tri": 40
+},
+{
+"name": "ship forward dome rim weld",
+"mat": "weld",
+"grade": "C",
+"n": 18,
+"tri": 20
+},
+{
+"name": "ship forward dome joint ring",
+"mat": "machined",
+"grade": "D",
+"n": 18,
+"tri": 40
+},
+{
+"name": "ship forward dome joint ring bolt",
+"mat": "machined",
+"grade": "D",
+"n": 72,
+"tri": 64
+},
+{
+"name": "ship forward dome petal doubler",
+"mat": "skin",
+"grade": "C",
+"n": 18,
+"tri": 256
+},
+{
+"name": "ship forward dome petal doubler, tank side",
+"mat": "skin",
+"grade": "D",
+"n": 18,
+"tri": 256
+},
+{
+"name": "ship forward petal dash welds",
+"mat": "weld",
+"grade": "C",
+"n": 18,
+"tri": 432
+},
+{
+"name": "ship forward dome knuckle rib",
+"mat": "steel",
+"grade": "D",
+"n": 54,
+"tri": 60
+},
+{
+"name": "manway frame",
+"mat": "machined",
+"grade": "C",
+"n": 1,
+"tri": 640
+},
+{
+"name": "manway hatch cover",
+"mat": "steel",
+"grade": "C",
+"n": 1,
+"tri": 480
+},
+{
+"name": "manway bolt",
+"mat": "machined",
+"grade": "C",
+"n": 24,
+"tri": 64
+},
+{
+"name": "manway stitched doubler",
+"mat": "skin",
+"grade": "B",
+"n": 1,
+"tri": 160
+},
+{
+"name": "manway doubler dash weld",
+"mat": "weld",
+"grade": "B",
+"n": 30,
+"tri": 12
+},
+{
+"name": "manway lift handle",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 160
+},
+{
+"name": "manway inner clamp dog",
+"mat": "forged",
+"grade": "D",
+"n": 8,
+"tri": 44
+},
+{
+"name": "manway frame",
+"mat": "machined",
+"grade": "C",
+"n": 1,
+"tri": 640
+},
+{
+"name": "manway hatch cover",
+"mat": "steel",
+"grade": "C",
+"n": 1,
+"tri": 480
+},
+{
+"name": "manway bolt",
+"mat": "machined",
+"grade": "C",
+"n": 24,
+"tri": 64
+},
+{
+"name": "manway stitched doubler",
+"mat": "skin",
+"grade": "B",
+"n": 1,
+"tri": 160
+},
+{
+"name": "manway doubler dash weld",
+"mat": "weld",
+"grade": "B",
+"n": 30,
+"tri": 12
+},
+{
+"name": "manway lift handle",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 160
+},
+{
+"name": "manway inner clamp dog",
+"mat": "forged",
+"grade": "D",
+"n": 8,
+"tri": 44
+},
+{
+"name": "ship forward dome centre plate",
+"mat": "machined",
+"grade": "D",
+"n": 18,
+"tri": 24
+},
+{
+"name": "ship forward dome centre plate bolt",
+"mat": "machined",
+"grade": "D",
+"n": 54,
+"tri": 64
+},
+{
+"name": "ship forward dome centre plate rib",
+"mat": "steel",
+"grade": "D",
+"n": 18,
+"tri": 44
+},
+{
+"name": "transfer tube barrel",
+"mat": "skin",
+"grade": "A",
+"n": 9,
+"tri": 6072
+},
+{
+"name": "transfer tube barrel",
+"mat": "skin",
+"grade": "A",
+"n": 8,
+"tri": 6072
+},
+{
+"name": "transfer tube barrel sector",
+"mat": "skin",
+"grade": "A",
+"n": 72,
+"tri": 472
+},
+{
+"name": "transfer tube dot-weld field",
+"mat": "weld",
+"grade": "B",
+"n": 17,
+"tri": 8640
+},
+{
+"name": "transfer tube dot-weld field sector",
+"mat": "weld",
+"grade": "B",
+"n": 72,
+"tri": 480
+},
+{
+"name": "transfer tube hoop stiffener",
+"mat": "steel",
+"grade": "B",
+"n": 51,
+"tri": 2160
+},
+{
+"name": "transfer tube hoop sector",
+"mat": "steel",
+"grade": "B",
+"n": 216,
+"tri": 44
+},
+{
+"name": "hoop joint clamp",
+"mat": "forged",
+"grade": "D",
+"n": 126,
+"tri": 124
+},
+{
+"name": "transfer tube barrel joint dashes",
+"mat": "weld",
+"grade": "B",
+"n": 17,
+"tri": 4608
+},
+{
+"name": "transfer tube barrel joint dashes, sector",
+"mat": "weld",
+"grade": "B",
+"n": 72,
+"tri": 204
+},
+{
+"name": "transfer tube upright seam strip",
+"mat": "weld",
+"grade": "B",
+"n": 42,
+"tri": 428
+},
+{
+"name": "transfer tube bellows stack sector",
+"mat": "machined",
+"grade": "B",
+"n": 18,
+"tri": 300
+},
+{
+"name": "transfer tube bellows stack sector",
+"mat": "machined",
+"grade": "B",
+"n": 18,
+"tri": 300
+},
+{
+"name": "transfer tube bellows collar sector",
+"mat": "machined",
+"grade": "B",
+"n": 18,
+"tri": 60
+},
+{
+"name": "transfer tube end collar sector",
+"mat": "machined",
+"grade": "B",
+"n": 18,
+"tri": 24
+},
+{
+"name": "end collar bolt",
+"mat": "machined",
+"grade": "D",
+"n": 72,
+"tri": 64
+},
+{
+"name": "bellows limit rod",
+"mat": "machined",
+"grade": "D",
+"n": 18,
+"tri": 296
+},
+{
+"name": "transfer tube end flare sector",
+"mat": "skin",
+"grade": "D",
+"n": 18,
+"tri": 32
+},
+{
+"name": "end flare weld",
+"mat": "weld",
+"grade": "D",
+"n": 18,
+"tri": 20
+},
+{
+"name": "end flare foot vane",
+"mat": "steel",
+"grade": "D",
+"n": 18,
+"tri": 108
+},
+{
+"name": "oxygen landing tank barrel panel",
+"mat": "skin",
+"grade": "D",
+"n": 72,
+"tri": 248
+},
+{
+"name": "oxygen landing tank end gore",
+"mat": "steel",
+"grade": "D",
+"n": 36,
+"tri": 68
+},
+{
+"name": "oxygen landing tank hoop",
+"mat": "steel",
+"grade": "D",
+"n": 234,
+"tri": 44
+},
+{
+"name": "oxygen landing tank upright seam",
+"mat": "weld",
+"grade": "D",
+"n": 72,
+"tri": 24
+},
+{
+"name": "oxygen landing tank collar on the tube",
+"mat": "machined",
+"grade": "D",
+"n": 36,
+"tri": 16
+},
+{
+"name": "landing tank collar bolt",
+"mat": "machined",
+"grade": "D",
+"n": 72,
+"tri": 64
+},
+{
+"name": "oxygen landing tank dot-weld field",
+"mat": "weld",
+"grade": "D",
+"n": 72,
+"tri": 560
+},
+{
+"name": "oxygen landing tank inner rib",
+"mat": "steel",
+"grade": "D",
+"n": 144,
+"tri": 28
+},
+{
+"name": "oxygen landing tank inner baffle",
+"mat": "steel",
+"grade": "D",
+"n": 54,
+"tri": 288
+},
+{
+"name": "landing tank strut lug",
+"mat": "forged",
+"grade": "D",
+"n": 36,
+"tri": 168
+},
+{
+"name": "oxygen landing tank strut barrel",
+"mat": "steel",
+"grade": "D",
+"n": 36,
+"tri": 112
+},
+{
+"name": "oxygen landing tank strut end weld",
+"mat": "weld",
+"grade": "D",
+"n": 72,
+"tri": 88
+},
+{
+"name": "oxygen landing tank strut fork end",
+"mat": "forged",
+"grade": "D",
+"n": 72,
+"tri": 156
+},
+{
+"name": "oxygen landing tank strut pin with nuts",
+"mat": "machined",
+"grade": "D",
+"n": 72,
+"tri": 68
+},
+{
+"name": "oxygen landing tank strut wall pad",
+"mat": "steel",
+"grade": "D",
+"n": 18,
+"tri": 188
+},
+{
+"name": "methane landing tank barrel",
+"mat": "skin",
+"grade": "D",
+"n": 4,
+"tri": 576
+},
+{
+"name": "methane landing tank end dome",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 2592
+},
+{
+"name": "methane landing tank end dome, lower",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 2592
+},
+{
+"name": "methane landing tank hoop",
+"mat": "steel",
+"grade": "D",
+"n": 9,
+"tri": 1728
+},
+{
+"name": "methane landing tank stitched seam",
+"mat": "weld",
+"grade": "D",
+"n": 4,
+"tri": 1728
+},
+{
+"name": "methane landing tank dot-weld field",
+"mat": "weld",
+"grade": "D",
+"n": 4,
+"tri": 2880
+},
+{
+"name": "methane landing tank dome gore weld",
+"mat": "weld",
+"grade": "D",
+"n": 1,
+"tri": 1296
+},
+{
+"name": "methane landing tank dome gore weld, lower",
+"mat": "weld",
+"grade": "D",
+"n": 1,
+"tri": 1296
+},
+{
+"name": "methane landing tank port flange",
+"mat": "machined",
+"grade": "D",
+"n": 2,
+"tri": 624
+},
+{
+"name": "methane landing tank outlet line",
+"mat": "skin",
+"grade": "D",
+"n": 16,
+"tri": 224
+},
+{
+"name": "outlet line joint sleeve",
+"mat": "machined",
+"grade": "D",
+"n": 16,
+"tri": 672
+},
+{
+"name": "methane landing tank strut lug",
+"mat": "forged",
+"grade": "D",
+"n": 27,
+"tri": 88
+},
+{
+"name": "methane landing tank strut barrel",
+"mat": "steel",
+"grade": "D",
+"n": 27,
+"tri": 112
+},
+{
+"name": "methane landing tank strut end weld",
+"mat": "weld",
+"grade": "D",
+"n": 54,
+"tri": 88
+},
+{
+"name": "methane landing tank strut fork end",
+"mat": "forged",
+"grade": "D",
+"n": 54,
+"tri": 156
+},
+{
+"name": "methane landing tank strut pin with nuts",
+"mat": "machined",
+"grade": "D",
+"n": 54,
+"tri": 68
+},
+{
+"name": "booster lowest plate sector",
+"mat": "machined",
+"grade": "D",
+"n": 18,
+"tri": 16
+},
+{
+"name": "lowest plate rib",
+"mat": "steel",
+"grade": "D",
+"n": 18,
+"tri": 172
+},
+{
+"name": "lowest plate edge bolt",
+"mat": "machined",
+"grade": "D",
+"n": 90,
+"tri": 64
+},
+{
+"name": "inner row outlet collar",
+"mat": "machined",
+"grade": "D",
+"n": 10,
+"tri": 336
+},
+{
+"name": "inner row outlet collar bolts",
+"mat": "machined",
+"grade": "D",
+"n": 10,
+"tri": 200
+},
+{
+"name": "inner row outlet swirl-stopping vanes",
+"mat": "steel",
+"grade": "D",
+"n": 10,
+"tri": 140
+},
+{
+"name": "inner row outlet screen cage",
+"mat": "wire",
+"grade": "D",
+"n": 10,
+"tri": 2040
+},
+{
+"name": "outer row outlet collar",
+"mat": "machined",
+"grade": "D",
+"n": 20,
+"tri": 336
+},
+{
+"name": "outer row outlet collar bolts",
+"mat": "machined",
+"grade": "D",
+"n": 20,
+"tri": 200
+},
+{
+"name": "outer row outlet swirl-stopping vanes",
+"mat": "steel",
+"grade": "D",
+"n": 20,
+"tri": 140
+},
+{
+"name": "outer row outlet screen cage",
+"mat": "wire",
+"grade": "D",
+"n": 20,
+"tri": 2040
+},
+{
+"name": "dome opening curb ring",
+"mat": "machined",
+"grade": "D",
+"n": 18,
+"tri": 20
+},
+{
+"name": "curb ring bolt",
+"mat": "machined",
+"grade": "D",
+"n": 72,
+"tri": 64
+},
+{
+"name": "dome opening swirl-stopping vane",
+"mat": "steel",
+"grade": "D",
+"n": 18,
+"tri": 244
+},
+{
+"name": "dome opening screen sector",
+"mat": "wire",
+"grade": "D",
+"n": 18,
+"tri": 630
+},
+{
+"name": "screen top cap",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 352
+},
+{
+"name": "downcomer bellows section",
+"mat": "machined",
+"grade": "D",
+"n": 3,
+"tri": 6528
+},
+{
+"name": "downcomer bellows tie rod",
+"mat": "machined",
+"grade": "D",
+"n": 27,
+"tri": 208
+},
+{
+"name": "downcomer barrel",
+"mat": "skin",
+"grade": "C",
+"n": 8,
+"tri": 492
+},
+{
+"name": "downcomer dot-weld field",
+"mat": "weld",
+"grade": "D",
+"n": 8,
+"tri": 3264
+},
+{
+"name": "downcomer flange pair",
+"mat": "machined",
+"grade": "D",
+"n": 10,
+"tri": 1344
+},
+{
+"name": "downcomer flange bolts",
+"mat": "machined",
+"grade": "D",
+"n": 10,
+"tri": 960
+},
+{
+"name": "downcomer hoop stiffener",
+"mat": "steel",
+"grade": "D",
+"n": 14,
+"tri": 1344
+},
+{
+"name": "downcomer brace collar",
+"mat": "forged",
+"grade": "D",
+"n": 5,
+"tri": 1240
+},
+{
+"name": "downcomer brace barrel",
+"mat": "steel",
+"grade": "D",
+"n": 45,
+"tri": 112
+},
+{
+"name": "downcomer brace end weld",
+"mat": "weld",
+"grade": "D",
+"n": 90,
+"tri": 88
+},
+{
+"name": "downcomer brace fork end",
+"mat": "forged",
+"grade": "D",
+"n": 90,
+"tri": 156
+},
+{
+"name": "downcomer brace pin with nuts",
+"mat": "machined",
+"grade": "D",
+"n": 90,
+"tri": 68
+},
+{
+"name": "downcomer brace wall pad",
+"mat": "steel",
+"grade": "D",
+"n": 45,
+"tri": 188
+},
+{
+"name": "downcomer foot manifold",
+"mat": "cast",
+"grade": "D",
+"n": 1,
+"tri": 784
+},
+{
+"name": "large-bell feed line",
+"mat": "skin",
+"grade": "C",
+"n": 1,
+"tri": 440
+},
+{
+"name": "feed line flange pair",
+"mat": "machined",
+"grade": "D",
+"n": 2,
+"tri": 768
+},
+{
+"name": "feed line flange bolts",
+"mat": "machined",
+"grade": "D",
+"n": 2,
+"tri": 400
+},
+{
+"name": "feed line bellows",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 3360
+},
+{
+"name": "feed line dome collar",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 632
+},
+{
+"name": "feed line hanger clamp",
+"mat": "forged",
+"grade": "D",
+"n": 2,
+"tri": 280
+},
+{
+"name": "feed line prop barrel",
+"mat": "steel",
+"grade": "D",
+"n": 2,
+"tri": 112
+},
+{
+"name": "feed line prop end weld",
+"mat": "weld",
+"grade": "D",
+"n": 4,
+"tri": 88
+},
+{
+"name": "feed line prop barrel",
+"mat": "steel",
+"grade": "D",
+"n": 2,
+"tri": 112
+},
+{
+"name": "feed line prop end weld",
+"mat": "weld",
+"grade": "D",
+"n": 4,
+"tri": 88
+},
+{
+"name": "feed line prop fork end",
+"mat": "forged",
+"grade": "D",
+"n": 8,
+"tri": 156
+},
+{
+"name": "feed line prop pin with nuts",
+"mat": "machined",
+"grade": "D",
+"n": 8,
+"tri": 68
+},
+{
+"name": "large-bell feed line",
+"mat": "skin",
+"grade": "C",
+"n": 1,
+"tri": 440
+},
+{
+"name": "feed line flange pair",
+"mat": "machined",
+"grade": "D",
+"n": 2,
+"tri": 768
+},
+{
+"name": "feed line flange bolts",
+"mat": "machined",
+"grade": "D",
+"n": 2,
+"tri": 400
+},
+{
+"name": "feed line bellows",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 3360
+},
+{
+"name": "feed line dome collar",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 632
+},
+{
+"name": "feed line hanger clamp",
+"mat": "forged",
+"grade": "D",
+"n": 2,
+"tri": 280
+},
+{
+"name": "feed line prop barrel",
+"mat": "steel",
+"grade": "D",
+"n": 2,
+"tri": 112
+},
+{
+"name": "feed line prop end weld",
+"mat": "weld",
+"grade": "D",
+"n": 4,
+"tri": 88
+},
+{
+"name": "feed line prop barrel",
+"mat": "steel",
+"grade": "D",
+"n": 2,
+"tri": 112
+},
+{
+"name": "feed line prop end weld",
+"mat": "weld",
+"grade": "D",
+"n": 4,
+"tri": 88
+},
+{
+"name": "feed line prop fork end",
+"mat": "forged",
+"grade": "D",
+"n": 8,
+"tri": 156
+},
+{
+"name": "feed line prop pin with nuts",
+"mat": "machined",
+"grade": "D",
+"n": 8,
+"tri": 68
+},
+{
+"name": "large-bell feed line",
+"mat": "skin",
+"grade": "C",
+"n": 1,
+"tri": 440
+},
+{
+"name": "feed line flange pair",
+"mat": "machined",
+"grade": "D",
+"n": 2,
+"tri": 768
+},
+{
+"name": "feed line flange bolts",
+"mat": "machined",
+"grade": "D",
+"n": 2,
+"tri": 400
+},
+{
+"name": "feed line bellows",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 3360
+},
+{
+"name": "feed line dome collar",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 632
+},
+{
+"name": "feed line hanger clamp",
+"mat": "forged",
+"grade": "D",
+"n": 2,
+"tri": 280
+},
+{
+"name": "feed line prop barrel",
+"mat": "steel",
+"grade": "D",
+"n": 2,
+"tri": 112
+},
+{
+"name": "feed line prop end weld",
+"mat": "weld",
+"grade": "D",
+"n": 4,
+"tri": 88
+},
+{
+"name": "feed line prop barrel",
+"mat": "steel",
+"grade": "D",
+"n": 2,
+"tri": 112
+},
+{
+"name": "feed line prop end weld",
+"mat": "weld",
+"grade": "D",
+"n": 4,
+"tri": 88
+},
+{
+"name": "feed line prop fork end",
+"mat": "forged",
+"grade": "D",
+"n": 8,
+"tri": 156
+},
+{
+"name": "feed line prop pin with nuts",
+"mat": "machined",
+"grade": "D",
+"n": 8,
+"tri": 68
+},
+{
+"name": "ship outlet collar",
+"mat": "machined",
+"grade": "D",
+"n": 6,
+"tri": 336
+},
+{
+"name": "ship outlet collar bolts",
+"mat": "machined",
+"grade": "D",
+"n": 6,
+"tri": 200
+},
+{
+"name": "ship outlet swirl-stopping vanes",
+"mat": "steel",
+"grade": "D",
+"n": 6,
+"tri": 140
+},
+{
+"name": "ship outlet screen cage",
+"mat": "wire",
+"grade": "D",
+"n": 6,
+"tri": 2040
+},
+{
+"name": "header line A length",
+"mat": "skin",
+"grade": "D",
+"n": 1,
+"tri": 56
+},
+{
+"name": "header line A butt weld",
+"mat": "weld",
+"grade": "D",
+"n": 1,
+"tri": 192
+},
+{
+"name": "header line A length",
+"mat": "skin",
+"grade": "D",
+"n": 1,
+"tri": 56
+},
+{
+"name": "header line A flange pair",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 768
+},
+{
+"name": "header line A flange bolts",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 320
+},
+{
+"name": "header line A length",
+"mat": "skin",
+"grade": "D",
+"n": 1,
+"tri": 56
+},
+{
+"name": "header line A butt weld",
+"mat": "weld",
+"grade": "D",
+"n": 1,
+"tri": 192
+},
+{
+"name": "header line A length",
+"mat": "skin",
+"grade": "D",
+"n": 1,
+"tri": 56
+},
+{
+"name": "header line A flange pair",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 768
+},
+{
+"name": "header line A flange bolts",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 320
+},
+{
+"name": "header line A length",
+"mat": "skin",
+"grade": "D",
+"n": 1,
+"tri": 56
+},
+{
+"name": "header line A butt weld",
+"mat": "weld",
+"grade": "D",
+"n": 1,
+"tri": 192
+},
+{
+"name": "header line A length",
+"mat": "skin",
+"grade": "D",
+"n": 1,
+"tri": 56
+},
+{
+"name": "header line A flange pair",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 768
+},
+{
+"name": "header line A flange bolts",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 320
+},
+{
+"name": "header line A length",
+"mat": "skin",
+"grade": "D",
+"n": 1,
+"tri": 56
+},
+{
+"name": "header line A butt weld",
+"mat": "weld",
+"grade": "D",
+"n": 1,
+"tri": 192
+},
+{
+"name": "header line A length",
+"mat": "skin",
+"grade": "D",
+"n": 1,
+"tri": 56
+},
+{
+"name": "header line A flange pair",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 768
+},
+{
+"name": "header line A flange bolts",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 320
+},
+{
+"name": "header line A length",
+"mat": "skin",
+"grade": "D",
+"n": 1,
+"tri": 56
+},
+{
+"name": "header line A butt weld",
+"mat": "weld",
+"grade": "D",
+"n": 1,
+"tri": 192
+},
+{
+"name": "header line A length",
+"mat": "skin",
+"grade": "D",
+"n": 1,
+"tri": 56
+},
+{
+"name": "header line A flange pair",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 768
+},
+{
+"name": "header line A flange bolts",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 320
+},
+{
+"name": "header line A length",
+"mat": "skin",
+"grade": "D",
+"n": 1,
+"tri": 56
+},
+{
+"name": "header line A butt weld",
+"mat": "weld",
+"grade": "D",
+"n": 1,
+"tri": 192
+},
+{
+"name": "header line A length",
+"mat": "skin",
+"grade": "D",
+"n": 1,
+"tri": 56
+},
+{
+"name": "header line A flange pair",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 768
+},
+{
+"name": "header line A flange bolts",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 320
+},
+{
+"name": "header line A length",
+"mat": "skin",
+"grade": "D",
+"n": 1,
+"tri": 56
+},
+{
+"name": "header line A butt weld",
+"mat": "weld",
+"grade": "D",
+"n": 1,
+"tri": 192
+},
+{
+"name": "header line A length",
+"mat": "skin",
+"grade": "D",
+"n": 1,
+"tri": 56
+},
+{
+"name": "header line A flange pair",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 768
+},
+{
+"name": "header line A flange bolts",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 320
+},
+{
+"name": "header line A length",
+"mat": "skin",
+"grade": "D",
+"n": 1,
+"tri": 56
+},
+{
+"name": "header line A butt weld",
+"mat": "weld",
+"grade": "D",
+"n": 1,
+"tri": 192
+},
+{
+"name": "header line A length",
+"mat": "skin",
+"grade": "D",
+"n": 1,
+"tri": 56
+},
+{
+"name": "header line A flange pair",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 768
+},
+{
+"name": "header line A flange bolts",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 320
+},
+{
+"name": "header line A length",
+"mat": "skin",
+"grade": "D",
+"n": 1,
+"tri": 56
+},
+{
+"name": "header line A butt weld",
+"mat": "weld",
+"grade": "D",
+"n": 1,
+"tri": 192
+},
+{
+"name": "header line A length",
+"mat": "skin",
+"grade": "D",
+"n": 1,
+"tri": 56
+},
+{
+"name": "header line A flange pair",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 768
+},
+{
+"name": "header line A flange bolts",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 320
+},
+{
+"name": "header line A length",
+"mat": "skin",
+"grade": "D",
+"n": 1,
+"tri": 280
+},
+{
+"name": "header line A butt weld",
+"mat": "weld",
+"grade": "D",
+"n": 1,
+"tri": 192
+},
+{
+"name": "header line A length",
+"mat": "skin",
+"grade": "D",
+"n": 1,
+"tri": 56
+},
+{
+"name": "header line A flange pair",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 768
+},
+{
+"name": "header line A flange bolts",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 320
+},
+{
+"name": "header line A length",
+"mat": "skin",
+"grade": "D",
+"n": 1,
+"tri": 280
+},
+{
+"name": "header line A butt weld",
+"mat": "weld",
+"grade": "D",
+"n": 1,
+"tri": 192
+},
+{
+"name": "header line A length",
+"mat": "skin",
+"grade": "D",
+"n": 1,
+"tri": 56
+},
+{
+"name": "header line A flange pair",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 768
+},
+{
+"name": "header line A flange bolts",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 320
+},
+{
+"name": "header line A length",
+"mat": "skin",
+"grade": "D",
+"n": 1,
+"tri": 280
+},
+{
+"name": "header line A butt weld",
+"mat": "weld",
+"grade": "D",
+"n": 1,
+"tri": 192
+},
+{
+"name": "header line stand-off clamp",
+"mat": "steel",
+"grade": "D",
+"n": 14,
+"tri": 216
+},
+{
+"name": "header line B length",
+"mat": "skin",
+"grade": "D",
+"n": 1,
+"tri": 252
+},
+{
+"name": "header line B butt weld",
+"mat": "weld",
+"grade": "D",
+"n": 1,
+"tri": 192
+},
+{
+"name": "header line B length",
+"mat": "skin",
+"grade": "D",
+"n": 1,
+"tri": 56
+},
+{
+"name": "header line B flange pair",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 768
+},
+{
+"name": "header line B flange bolts",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 320
+},
+{
+"name": "header line B length",
+"mat": "skin",
+"grade": "D",
+"n": 1,
+"tri": 56
+},
+{
+"name": "header line B butt weld",
+"mat": "weld",
+"grade": "D",
+"n": 1,
+"tri": 192
+},
+{
+"name": "header line B length",
+"mat": "skin",
+"grade": "D",
+"n": 1,
+"tri": 56
+},
+{
+"name": "header line B flange pair",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 768
+},
+{
+"name": "header line B flange bolts",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 320
+},
+{
+"name": "header line B length",
+"mat": "skin",
+"grade": "D",
+"n": 1,
+"tri": 56
+},
+{
+"name": "header line B butt weld",
+"mat": "weld",
+"grade": "D",
+"n": 1,
+"tri": 192
+},
+{
+"name": "header line B length",
+"mat": "skin",
+"grade": "D",
+"n": 1,
+"tri": 56
+},
+{
+"name": "header line B flange pair",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 768
+},
+{
+"name": "header line B flange bolts",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 320
+},
+{
+"name": "header line B length",
+"mat": "skin",
+"grade": "D",
+"n": 1,
+"tri": 56
+},
+{
+"name": "header line B butt weld",
+"mat": "weld",
+"grade": "D",
+"n": 1,
+"tri": 192
+},
+{
+"name": "header line B length",
+"mat": "skin",
+"grade": "D",
+"n": 1,
+"tri": 56
+},
+{
+"name": "header line B flange pair",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 768
+},
+{
+"name": "header line B flange bolts",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 320
+},
+{
+"name": "header line B length",
+"mat": "skin",
+"grade": "D",
+"n": 1,
+"tri": 56
+},
+{
+"name": "header line B butt weld",
+"mat": "weld",
+"grade": "D",
+"n": 1,
+"tri": 192
+},
+{
+"name": "header line B length",
+"mat": "skin",
+"grade": "D",
+"n": 1,
+"tri": 56
+},
+{
+"name": "header line B flange pair",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 768
+},
+{
+"name": "header line B flange bolts",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 320
+},
+{
+"name": "header line B length",
+"mat": "skin",
+"grade": "D",
+"n": 1,
+"tri": 56
+},
+{
+"name": "header line B butt weld",
+"mat": "weld",
+"grade": "D",
+"n": 1,
+"tri": 192
+},
+{
+"name": "header line B length",
+"mat": "skin",
+"grade": "D",
+"n": 1,
+"tri": 84
+},
+{
+"name": "header line B flange pair",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 768
+},
+{
+"name": "header line B flange bolts",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 320
+},
+{
+"name": "header line B length",
+"mat": "skin",
+"grade": "D",
+"n": 1,
+"tri": 224
+},
+{
+"name": "header line B butt weld",
+"mat": "weld",
+"grade": "D",
+"n": 1,
+"tri": 192
+},
+{
+"name": "header line B length",
+"mat": "skin",
+"grade": "D",
+"n": 1,
+"tri": 56
+},
+{
+"name": "header line B flange pair",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 768
+},
+{
+"name": "header line B flange bolts",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 320
+},
+{
+"name": "header line B length",
+"mat": "skin",
+"grade": "D",
+"n": 1,
+"tri": 196
+},
+{
+"name": "header line B butt weld",
+"mat": "weld",
+"grade": "D",
+"n": 1,
+"tri": 192
+},
+{
+"name": "header line B length",
+"mat": "skin",
+"grade": "D",
+"n": 1,
+"tri": 308
+},
+{
+"name": "header line B flange pair",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 768
+},
+{
+"name": "header line B flange bolts",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 320
+},
+{
+"name": "header line B length",
+"mat": "skin",
+"grade": "D",
+"n": 1,
+"tri": 56
+},
+{
+"name": "header line B butt weld",
+"mat": "weld",
+"grade": "D",
+"n": 1,
+"tri": 192
+},
+{
+"name": "header line B length",
+"mat": "skin",
+"grade": "D",
+"n": 1,
+"tri": 56
+},
+{
+"name": "header line B flange pair",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 768
+},
+{
+"name": "header line B flange bolts",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 320
+},
+{
+"name": "header line B length",
+"mat": "skin",
+"grade": "D",
+"n": 1,
+"tri": 56
+},
+{
+"name": "header line B butt weld",
+"mat": "weld",
+"grade": "D",
+"n": 1,
+"tri": 192
+},
+{
+"name": "header line B length",
+"mat": "skin",
+"grade": "D",
+"n": 1,
+"tri": 252
+},
+{
+"name": "header line B flange pair",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 768
+},
+{
+"name": "header line B flange bolts",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 320
+},
+{
+"name": "header line B length",
+"mat": "skin",
+"grade": "D",
+"n": 1,
+"tri": 252
+},
+{
+"name": "header line B butt weld",
+"mat": "weld",
+"grade": "D",
+"n": 1,
+"tri": 192
+},
+{
+"name": "header line B length",
+"mat": "skin",
+"grade": "D",
+"n": 1,
+"tri": 252
+},
+{
+"name": "header line B flange pair",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 768
+},
+{
+"name": "header line B flange bolts",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 320
+},
+{
+"name": "header line stand-off clamp, inner line",
+"mat": "steel",
+"grade": "D",
+"n": 8,
+"tri": 216
+},
+{
+"name": "header line A stand-off arm in the bay",
+"mat": "steel",
+"grade": "D",
+"n": 4,
+"tri": 216
+},
+{
+"name": "header line B stand-off arm in the bay",
+"mat": "steel",
+"grade": "D",
+"n": 4,
+"tri": 216
+},
+{
+"name": "header line A pass-through hub",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 240
+},
+{
+"name": "header line A pass-through doubler",
+"mat": "skin",
+"grade": "D",
+"n": 1,
+"tri": 128
+},
+{
+"name": "header line A pass-through bolts",
+"mat": "machined",
+"grade": "D",
+"n": 12,
+"tri": 64
+},
+{
+"name": "header line A pass-through hub",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 240
+},
+{
+"name": "header line A pass-through doubler",
+"mat": "skin",
+"grade": "D",
+"n": 1,
+"tri": 128
+},
+{
+"name": "header line A pass-through bolts",
+"mat": "machined",
+"grade": "D",
+"n": 12,
+"tri": 64
+},
+{
+"name": "header line A pass-through hub",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 240
+},
+{
+"name": "header line A pass-through doubler",
+"mat": "skin",
+"grade": "D",
+"n": 1,
+"tri": 128
+},
+{
+"name": "header line A pass-through bolts",
+"mat": "machined",
+"grade": "D",
+"n": 12,
+"tri": 64
+},
+{
+"name": "header line B pass-through hub",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 240
+},
+{
+"name": "header line B pass-through doubler",
+"mat": "skin",
+"grade": "D",
+"n": 1,
+"tri": 128
+},
+{
+"name": "header line B pass-through bolts",
+"mat": "machined",
+"grade": "D",
+"n": 12,
+"tri": 64
+},
+{
+"name": "header line B pass-through hub",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 240
+},
+{
+"name": "header line B pass-through doubler",
+"mat": "skin",
+"grade": "D",
+"n": 1,
+"tri": 128
+},
+{
+"name": "header line B pass-through bolts",
+"mat": "machined",
+"grade": "D",
+"n": 12,
+"tri": 64
+},
+{
+"name": "header line end boss with bolts",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 800
+},
+{
+"name": "header line end boss with bolts",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 800
+},
+{
+"name": "header line stay collar",
+"mat": "forged",
+"grade": "D",
+"n": 1,
+"tri": 276
+},
+{
+"name": "header line stay collar",
+"mat": "forged",
+"grade": "D",
+"n": 1,
+"tri": 276
+},
+{
+"name": "header line stay collar",
+"mat": "forged",
+"grade": "D",
+"n": 1,
+"tri": 276
+},
+{
+"name": "header line stay barrel",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 112
+},
+{
+"name": "header line stay end weld",
+"mat": "weld",
+"grade": "D",
+"n": 6,
+"tri": 88
+},
+{
+"name": "header line stay barrel",
+"mat": "steel",
+"grade": "D",
+"n": 6,
+"tri": 112
+},
+{
+"name": "header line stay end weld",
+"mat": "weld",
+"grade": "D",
+"n": 12,
+"tri": 88
+},
+{
+"name": "header line stay fork end",
+"mat": "forged",
+"grade": "D",
+"n": 18,
+"tri": 156
+},
+{
+"name": "header line stay pin with nuts",
+"mat": "machined",
+"grade": "D",
+"n": 18,
+"tri": 68
+},
+{
+"name": "header line stay wall pad",
+"mat": "steel",
+"grade": "D",
+"n": 9,
+"tri": 188
+},
+{
+"name": "oxygen header ball gore, belt",
+"mat": "skin",
+"grade": "D",
+"n": 18,
+"tri": 304
+},
+{
+"name": "oxygen header ball gore, cap",
+"mat": "skin",
+"grade": "D",
+"n": 36,
+"tri": 220
+},
+{
+"name": "oxygen header ball stitched seam",
+"mat": "weld",
+"grade": "D",
+"n": 18,
+"tri": 540
+},
+{
+"name": "oxygen header ball stitched seam, cap",
+"mat": "weld",
+"grade": "D",
+"n": 36,
+"tri": 384
+},
+{
+"name": "oxygen header ball row weld",
+"mat": "weld",
+"grade": "D",
+"n": 36,
+"tri": 20
+},
+{
+"name": "oxygen header ball girth ring",
+"mat": "machined",
+"grade": "D",
+"n": 18,
+"tri": 28
+},
+{
+"name": "oxygen header ball pole flange",
+"mat": "machined",
+"grade": "D",
+"n": 36,
+"tri": 16
+},
+{
+"name": "oxygen pole flange bolt",
+"mat": "machined",
+"grade": "D",
+"n": 36,
+"tri": 64
+},
+{
+"name": "oxygen header ball inner vane",
+"mat": "steel",
+"grade": "D",
+"n": 9,
+"tri": 332
+},
+{
+"name": "methane header ball gore, belt",
+"mat": "skin",
+"grade": "D",
+"n": 18,
+"tri": 304
+},
+{
+"name": "methane header ball gore, cap",
+"mat": "skin",
+"grade": "D",
+"n": 36,
+"tri": 220
+},
+{
+"name": "methane header ball stitched seam",
+"mat": "weld",
+"grade": "D",
+"n": 18,
+"tri": 468
+},
+{
+"name": "methane header ball stitched seam, cap",
+"mat": "weld",
+"grade": "D",
+"n": 36,
+"tri": 336
+},
+{
+"name": "methane header ball row weld",
+"mat": "weld",
+"grade": "D",
+"n": 36,
+"tri": 20
+},
+{
+"name": "methane header ball girth ring",
+"mat": "machined",
+"grade": "D",
+"n": 18,
+"tri": 28
+},
+{
+"name": "methane header ball pole flange",
+"mat": "machined",
+"grade": "D",
+"n": 36,
+"tri": 16
+},
+{
+"name": "methane pole flange bolt",
+"mat": "machined",
+"grade": "D",
+"n": 36,
+"tri": 64
+},
+{
+"name": "methane header ball inner vane",
+"mat": "steel",
+"grade": "D",
+"n": 9,
+"tri": 332
+},
+{
+"name": "header ball strut lug",
+"mat": "forged",
+"grade": "D",
+"n": 72,
+"tri": 128
+},
+{
+"name": "header ball strut barrel",
+"mat": "steel",
+"grade": "D",
+"n": 18,
+"tri": 112
+},
+{
+"name": "header ball strut end weld",
+"mat": "weld",
+"grade": "D",
+"n": 36,
+"tri": 88
+},
+{
+"name": "header ball strut barrel",
+"mat": "steel",
+"grade": "D",
+"n": 18,
+"tri": 112
+},
+{
+"name": "header ball strut end weld",
+"mat": "weld",
+"grade": "D",
+"n": 36,
+"tri": 88
+},
+{
+"name": "header ball strut barrel",
+"mat": "steel",
+"grade": "D",
+"n": 18,
+"tri": 112
+},
+{
+"name": "header ball strut end weld",
+"mat": "weld",
+"grade": "D",
+"n": 36,
+"tri": 88
+},
+{
+"name": "header ball strut barrel",
+"mat": "steel",
+"grade": "D",
+"n": 18,
+"tri": 112
+},
+{
+"name": "header ball strut end weld",
+"mat": "weld",
+"grade": "D",
+"n": 36,
+"tri": 88
+},
+{
+"name": "header ball strut fork end",
+"mat": "forged",
+"grade": "D",
+"n": 144,
+"tri": 156
+},
+{
+"name": "header ball strut pin with nuts",
+"mat": "machined",
+"grade": "D",
+"n": 144,
+"tri": 68
+},
+{
+"name": "header ball strut wall pad",
+"mat": "steel",
+"grade": "D",
+"n": 36,
+"tri": 188
+},
+{
+"name": "header ball support cone sector",
+"mat": "steel",
+"grade": "D",
+"n": 18,
+"tri": 274
+},
+{
+"name": "support cone rib",
+"mat": "steel",
+"grade": "D",
+"n": 18,
+"tri": 32
+},
+{
+"name": "support cone edge ring",
+"mat": "machined",
+"grade": "D",
+"n": 18,
+"tri": 24
+},
+{
+"name": "support cone bolt",
+"mat": "machined",
+"grade": "D",
+"n": 72,
+"tri": 64
+},
+{
+"name": "support cone hole lip",
+"mat": "steel",
+"grade": "D",
+"n": 18,
+"tri": 160
+},
+{
+"name": "slosh baffle panel",
+"mat": "steel",
+"grade": "D",
+"n": 156,
+"tri": 566
+},
+{
+"name": "slosh baffle panel, notched for wall runs",
+"mat": "steel",
+"grade": "D",
+"n": 60,
+"tri": 578
+},
+{
+"name": "baffle edge angle",
+"mat": "steel",
+"grade": "D",
+"n": 216,
+"tri": 24
+},
+{
+"name": "baffle splice plate with bolts",
+"mat": "skin",
+"grade": "D",
+"n": 216,
+"tri": 172
+},
+{
+"name": "baffle bracket",
+"mat": "steel",
+"grade": "D",
+"n": 432,
+"tri": 212
+},
+{
+"name": "baffle dot welds",
+"mat": "weld",
+"grade": "D",
+"n": 216,
+"tri": 128
+},
+{
+"name": "slosh baffle panel, ship",
+"mat": "steel",
+"grade": "D",
+"n": 132,
+"tri": 566
+},
+{
+"name": "slosh baffle panel, notched for wall runs, ship",
+"mat": "steel",
+"grade": "D",
+"n": 66,
+"tri": 578
+},
+{
+"name": "baffle edge angle, ship",
+"mat": "steel",
+"grade": "D",
+"n": 198,
+"tri": 24
+},
+{
+"name": "baffle splice plate with bolts",
+"mat": "skin",
+"grade": "D",
+"n": 198,
+"tri": 172
+},
+{
+"name": "baffle bracket",
+"mat": "steel",
+"grade": "D",
+"n": 396,
+"tri": 212
+},
+{
+"name": "baffle dot welds",
+"mat": "weld",
+"grade": "D",
+"n": 198,
+"tri": 128
+},
+{
+"name": "transfer tube brace lug",
+"mat": "forged",
+"grade": "D",
+"n": 144,
+"tri": 168
+},
+{
+"name": "transfer tube brace barrel",
+"mat": "steel",
+"grade": "D",
+"n": 144,
+"tri": 112
+},
+{
+"name": "transfer tube brace end weld",
+"mat": "weld",
+"grade": "D",
+"n": 288,
+"tri": 88
+},
+{
+"name": "transfer tube brace fork end",
+"mat": "forged",
+"grade": "D",
+"n": 288,
+"tri": 156
+},
+{
+"name": "transfer tube brace pin with nuts",
+"mat": "machined",
+"grade": "D",
+"n": 288,
+"tri": 68
+},
+{
+"name": "transfer tube brace wall pad",
+"mat": "steel",
+"grade": "D",
+"n": 72,
+"tri": 188
+},
+{
+"name": "standing baffle plate",
+"mat": "steel",
+"grade": "D",
+"n": 30,
+"tri": 1364
+},
+{
+"name": "standing baffle edge angle",
+"mat": "steel",
+"grade": "D",
+"n": 30,
+"tri": 164
+},
+{
+"name": "standing baffle tie lug",
+"mat": "forged",
+"grade": "D",
+"n": 30,
+"tri": 52
+},
+{
+"name": "standing baffle tie barrel",
+"mat": "steel",
+"grade": "D",
+"n": 30,
+"tri": 112
+},
+{
+"name": "standing baffle tie fork end",
+"mat": "forged",
+"grade": "D",
+"n": 60,
+"tri": 156
+},
+{
+"name": "standing baffle tie pin with nuts",
+"mat": "machined",
+"grade": "D",
+"n": 60,
+"tri": 68
+},
+{
+"name": "standing baffle tie wall pad",
+"mat": "steel",
+"grade": "D",
+"n": 30,
+"tri": 188
+},
+{
+"name": "sensor mast lattice section",
+"mat": "steel",
+"grade": "D",
+"n": 12,
+"tri": 960
+},
+{
+"name": "sensor mast joint plate",
+"mat": "machined",
+"grade": "D",
+"n": 13,
+"tri": 356
+},
+{
+"name": "mast sensor pod",
+"mat": "brass",
+"grade": "D",
+"n": 12,
+"tri": 132
+},
+{
+"name": "mast cable",
+"mat": "cable",
+"grade": "D",
+"n": 12,
+"tri": 432
+},
+{
+"name": "sensor mast stay collar",
+"mat": "forged",
+"grade": "D",
+"n": 4,
+"tri": 588
+},
+{
+"name": "sensor mast stay barrel",
+"mat": "steel",
+"grade": "D",
+"n": 36,
+"tri": 112
+},
+{
+"name": "sensor mast stay end weld",
+"mat": "weld",
+"grade": "D",
+"n": 72,
+"tri": 88
+},
+{
+"name": "sensor mast stay fork end",
+"mat": "forged",
+"grade": "D",
+"n": 72,
+"tri": 156
+},
+{
+"name": "sensor mast stay pin with nuts",
+"mat": "machined",
+"grade": "D",
+"n": 72,
+"tri": 68
+},
+{
+"name": "sensor mast stay wall pad",
+"mat": "steel",
+"grade": "D",
+"n": 36,
+"tri": 188
+},
+{
+"name": "ring spray bar",
+"mat": "skin",
+"grade": "D",
+"n": 18,
+"tri": 160
+},
+{
+"name": "ring spray bar union",
+"mat": "machined",
+"grade": "D",
+"n": 18,
+"tri": 48
+},
+{
+"name": "spray bar nozzle",
+"mat": "brass",
+"grade": "D",
+"n": 72,
+"tri": 64
+},
+{
+"name": "ring spray bar clip",
+"mat": "steel",
+"grade": "D",
+"n": 18,
+"tri": 156
+},
+{
+"name": "ring spray bar hanger barrel",
+"mat": "steel",
+"grade": "D",
+"n": 18,
+"tri": 112
+},
+{
+"name": "ring spray bar hanger end weld",
+"mat": "weld",
+"grade": "D",
+"n": 36,
+"tri": 88
+},
+{
+"name": "ring spray bar hanger fork end",
+"mat": "forged",
+"grade": "D",
+"n": 36,
+"tri": 156
+},
+{
+"name": "ring spray bar hanger pin with nuts",
+"mat": "machined",
+"grade": "D",
+"n": 36,
+"tri": 68
+},
+{
+"name": "ring spray bar hanger wall pad",
+"mat": "steel",
+"grade": "D",
+"n": 18,
+"tri": 188
+},
+{
+"name": "ring spray bar",
+"mat": "skin",
+"grade": "D",
+"n": 18,
+"tri": 160
+},
+{
+"name": "ring spray bar union",
+"mat": "machined",
+"grade": "D",
+"n": 18,
+"tri": 48
+},
+{
+"name": "spray bar nozzle",
+"mat": "brass",
+"grade": "D",
+"n": 72,
+"tri": 64
+},
+{
+"name": "ring spray bar clip",
+"mat": "steel",
+"grade": "D",
+"n": 18,
+"tri": 156
+},
+{
+"name": "ring spray bar hanger barrel",
+"mat": "steel",
+"grade": "D",
+"n": 18,
+"tri": 112
+},
+{
+"name": "ring spray bar hanger end weld",
+"mat": "weld",
+"grade": "D",
+"n": 36,
+"tri": 88
+},
+{
+"name": "ring spray bar hanger fork end",
+"mat": "forged",
+"grade": "D",
+"n": 36,
+"tri": 156
+},
+{
+"name": "ring spray bar hanger pin with nuts",
+"mat": "machined",
+"grade": "D",
+"n": 36,
+"tri": 68
+},
+{
+"name": "ring spray bar hanger wall pad",
+"mat": "steel",
+"grade": "D",
+"n": 18,
+"tri": 188
+},
+{
+"name": "ring spray bar",
+"mat": "skin",
+"grade": "D",
+"n": 18,
+"tri": 160
+},
+{
+"name": "ring spray bar union",
+"mat": "machined",
+"grade": "D",
+"n": 18,
+"tri": 48
+},
+{
+"name": "spray bar nozzle",
+"mat": "brass",
+"grade": "D",
+"n": 72,
+"tri": 64
+},
+{
+"name": "ring spray bar clip",
+"mat": "steel",
+"grade": "D",
+"n": 18,
+"tri": 156
+},
+{
+"name": "ring spray bar hanger barrel",
+"mat": "steel",
+"grade": "D",
+"n": 18,
+"tri": 112
+},
+{
+"name": "ring spray bar hanger end weld",
+"mat": "weld",
+"grade": "D",
+"n": 36,
+"tri": 88
+},
+{
+"name": "ring spray bar hanger fork end",
+"mat": "forged",
+"grade": "D",
+"n": 36,
+"tri": 156
+},
+{
+"name": "ring spray bar hanger pin with nuts",
+"mat": "machined",
+"grade": "D",
+"n": 36,
+"tri": 68
+},
+{
+"name": "ring spray bar hanger wall pad",
+"mat": "steel",
+"grade": "D",
+"n": 18,
+"tri": 188
+},
+{
+"name": "ring spray bar",
+"mat": "skin",
+"grade": "D",
+"n": 18,
+"tri": 160
+},
+{
+"name": "ring spray bar union",
+"mat": "machined",
+"grade": "D",
+"n": 18,
+"tri": 48
+},
+{
+"name": "spray bar nozzle",
+"mat": "brass",
+"grade": "D",
+"n": 72,
+"tri": 64
+},
+{
+"name": "ring spray bar clip",
+"mat": "steel",
+"grade": "D",
+"n": 18,
+"tri": 156
+},
+{
+"name": "ring spray bar hanger barrel",
+"mat": "steel",
+"grade": "D",
+"n": 18,
+"tri": 112
+},
+{
+"name": "ring spray bar hanger end weld",
+"mat": "weld",
+"grade": "D",
+"n": 36,
+"tri": 88
+},
+{
+"name": "ring spray bar hanger fork end",
+"mat": "forged",
+"grade": "D",
+"n": 36,
+"tri": 156
+},
+{
+"name": "ring spray bar hanger pin with nuts",
+"mat": "machined",
+"grade": "D",
+"n": 36,
+"tri": 68
+},
+{
+"name": "ring spray bar hanger wall pad",
+"mat": "steel",
+"grade": "D",
+"n": 18,
+"tri": 188
+},
+{
+"name": "cable conduit length",
+"mat": "galv",
+"grade": "D",
+"n": 116,
+"tri": 96
+},
+{
+"name": "conduit coupling",
+"mat": "galv",
+"grade": "D",
+"n": 180,
+"tri": 144
+},
+{
+"name": "conduit stand-off clip",
+"mat": "steel",
+"grade": "D",
+"n": 328,
+"tri": 168
+},
+{
+"name": "cable bundle",
+"mat": "cable",
+"grade": "D",
+"n": 58,
+"tri": 360
+},
+{
+"name": "cable tie",
+"mat": "plastic",
+"grade": "D",
+"n": 328,
+"tri": 140
+},
+{
+"name": "cable clip",
+"mat": "steel",
+"grade": "D",
+"n": 164,
+"tri": 108
+},
+{
+"name": "wall line length",
+"mat": "skin",
+"grade": "D",
+"n": 29,
+"tri": 144
+},
+{
+"name": "wall line flange pair",
+"mat": "machined",
+"grade": "D",
+"n": 20,
+"tri": 480
+},
+{
+"name": "wall line flange bolts",
+"mat": "machined",
+"grade": "D",
+"n": 20,
+"tri": 320
+},
+{
+"name": "wall line butt weld",
+"mat": "weld",
+"grade": "D",
+"n": 21,
+"tri": 216
+},
+{
+"name": "wall line saddle",
+"mat": "steel",
+"grade": "D",
+"n": 82,
+"tri": 216
+},
+{
+"name": "inspection rung",
+"mat": "steel",
+"grade": "D",
+"n": 246,
+"tri": 120
+},
+{
+"name": "level probe mast",
+"mat": "machined",
+"grade": "D",
+"n": 29,
+"tri": 632
+},
+{
+"name": "probe mast collar",
+"mat": "machined",
+"grade": "D",
+"n": 45,
+"tri": 384
+},
+{
+"name": "level sensor",
+"mat": "brass",
+"grade": "D",
+"n": 123,
+"tri": 316
+},
+{
+"name": "probe mast stand-off",
+"mat": "steel",
+"grade": "D",
+"n": 82,
+"tri": 168
+},
+{
+"name": "probe wire",
+"mat": "cable",
+"grade": "D",
+"n": 29,
+"tri": 84
+},
+{
+"name": "cable conduit length",
+"mat": "galv",
+"grade": "D",
+"n": 32,
+"tri": 96
+},
+{
+"name": "cable bundle",
+"mat": "cable",
+"grade": "D",
+"n": 16,
+"tri": 360
+},
+{
+"name": "wall line length",
+"mat": "skin",
+"grade": "D",
+"n": 8,
+"tri": 144
+},
+{
+"name": "level probe mast",
+"mat": "machined",
+"grade": "D",
+"n": 8,
+"tri": 632
+},
+{
+"name": "probe wire",
+"mat": "cable",
+"grade": "D",
+"n": 8,
+"tri": 84
+},
+{
+"name": "cable conduit length",
+"mat": "galv",
+"grade": "D",
+"n": 16,
+"tri": 96
+},
+{
+"name": "cable bundle",
+"mat": "cable",
+"grade": "D",
+"n": 8,
+"tri": 348
+},
+{
+"name": "wall line length",
+"mat": "skin",
+"grade": "D",
+"n": 4,
+"tri": 144
+},
+{
+"name": "level probe mast",
+"mat": "machined",
+"grade": "D",
+"n": 4,
+"tri": 632
+},
+{
+"name": "probe wire",
+"mat": "cable",
+"grade": "D",
+"n": 4,
+"tri": 84
+},
+{
+"name": "data plate",
+"mat": "plate",
+"grade": "D",
+"n": 9,
+"tri": 476
+}
+]

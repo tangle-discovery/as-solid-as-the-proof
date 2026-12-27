@@ -1,0 +1,38 @@
+/* Welded steel rings with frost, and black hexagon tiles on the ship's windward side. Sizes from cad/params.json; dents and frost are drawn by eye. */
+float fbm(point p, int oct){ float a=.5,s=0; point q=p; for(int i=0;i<oct;i++){ s+=a*noise("perlin",q); q=q*2.03+vector(3.1,1.7,5.3); a*=.5;} return s; }
+shader hull(float half_deg=78, float frosty=1, float lie=0, float y0=0, float zc=0, float xo=0, output color Col=0, output float Metal=1, output float Rough=.3, output float Height=0, output float Tile=0)
+{
+  point p=P; if(lie>.5) p=point(P[1]-y0,P[2]-zc,P[0]-xo);     /* lying down: the long axis runs along x */
+  float th=atan2(p[1],p[0]); float z=p[2]; float z0 = z<70 ? 4.77 : 72.0; float RH=1.834;
+  float r=hypot(p[0],p[1]); float uu=mod(z-z0,RH); int k=(int)floor((z-z0)/RH); float ds=min(uu,RH-uu);
+  int rings = (z>4.77 && z<68.97) || (z>72 && z<110.6);
+  if(!rings) ds=1;
+  float tw = fabs(fabs(th)-M_PI);                        /* 0 on the windward side, -x */
+  /* steel */
+  float seam=exp(-pow(ds/.022,2)), heat=exp(-pow(ds/.085,2));
+  float vs0=(cellnoise(k*7.13)*2-1)*M_PI; float dv=fabs(mod(th-vs0+3*M_PI,2*M_PI)-M_PI)*4.5; float vseam=rings?exp(-pow(dv/.022,2)):0, vheat=rings?exp(-pow(dv/.08,2)):0;
+  float tone=.50+.07*(cellnoise(k*3.7+11)-.5)+.03*fbm(point(th*9,z*.4,2),3); color steel=color(1,.965,.92)*tone; 
+  steel=mix(steel,steel*color(.80,.68,.52),.55*max(heat,vheat)); steel=mix(steel,color(.35,.34,.33),.5*max(seam,vseam));
+  float buck=.011*fbm(point(cos(th)*3.2,sin(th)*3.2,z*.85+k*9.1),3)+.0035*fbm(point(cos(th)*9,sin(th)*9,z*2.2+k*4.3),2);   /* shallow dents between the welds */
+  float h=buck-.006*exp(-pow(ds/.16,2))+.004*max(seam,vseam);
+  float strg=(z<41||(z>105&&z<110.5)) ? .0011*sin(th*140) : 0; h+=strg;
+  float rough=.24+.10*fbm(point(th*6,z*.7,4),3)+.12*max(seam,vseam);
+  /* frost: over the cold tanks, in streaks, thinner at the welds */
+  float zone=smoothstep(6.6,8.2,z)*(1-smoothstep(45.6,46.4,z)) + smoothstep(48.4,49.3,z)*(1-smoothstep(65.4,66.6,z)) + .75*smoothstep(77.6,79.4,z)*(1-smoothstep(102.4,104.4,z));
+  float st=fbm(point(cos(th)*20,sin(th)*20,z*.22),4)+.8*fbm(point(cos(th)*5,sin(th)*5,z*1.1),4); float curd=fbm(point(cos(th)*11,sin(th)*11,z*1.9),4);
+  float fr=frosty*zone*mix(.66,1.,smoothstep(-.55,.25,st+.25*curd-.08*heat+.55*(zone-1)));
+  color frost=color(.78,.81,.84)*(.90+.35*curd+.12*st);
+  Col=mix(steel,frost,.97*fr); Metal=1-.95*fr; Rough=mix(rough,.85,fr); Height=h*(1-.5*fr)+.035*fr*curd;
+  /* tiles: 25.3 cm across the flats, point up */
+  float lim=half_deg*M_PI/180; 
+  if(z>72.3 && tw<lim && r>1.2){
+    float af=.253, sx=af, sy=af*.8660254; float s=th*4.5, t=z; int row=(int)floor(t/sy+.5); float best=1e9,b2=1e9; float idx=0,idy=0;
+    for(int j=-1;j<=1;j++){ int rr=row+j; float off=(mod((float)rr,2.0)>.5)?.5:0; float cx=(floor(s/sx-off+.5)+off)*sx, cy=rr*sy;
+      for(int i=-1;i<=1;i++){ float dx=s-(cx+i*sx), dy=t-cy, d=dx*dx+dy*dy; if(d<best){b2=best;best=d;idx=cx+i*sx;idy=cy;} else if(d<b2) b2=d; } }
+    float edge=(sqrt(b2)-sqrt(best))*.5;                 /* near 0 on a joint */
+    float gap=1-smoothstep(.004,.012,edge); float c=cellnoise(idx*37.3,idy*91.7);
+    float grime=fbm(point(s*.35,t*.12,8),3);
+    Col=color(.022,.023,.026)*(0.62+.75*c)+color(.03,.03,.032)*max(0,grime); Col=mix(Col,color(.004,.004,.004),gap); Metal=0; Rough=.42+.22*c; 
+    Height=.004*(c-.5)-.012*gap+.004*(cellnoise(idy*17.1,idx*5.3)-.5)*(s-idx)*4; Tile=1;
+  }
+}

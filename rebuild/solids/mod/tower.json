@@ -1,0 +1,1591 @@
+[
+{
+"name": "column, box section 1.5 m",
+"mat": "paint_white",
+"grade": "B",
+"n": 48,
+"tri": 48
+},
+{
+"name": "column splice plate",
+"mat": "paint_white",
+"grade": "B",
+"n": 132,
+"tri": 44
+},
+{
+"name": "column splice plate, narrow, beside the rail",
+"mat": "paint_white",
+"grade": "B",
+"n": 44,
+"tri": 44
+},
+{
+"name": "column splice plate, set over beside the rail",
+"mat": "paint_white",
+"grade": "B",
+"n": 22,
+"tri": 44
+},
+{
+"name": "splice bolts, block of 2 rows by 10",
+"mat": "galv",
+"grade": "B",
+"n": 264,
+"tri": 720
+},
+{
+"name": "splice bolts, block of 2 rows by 3",
+"mat": "galv",
+"grade": "B",
+"n": 88,
+"tri": 216
+},
+{
+"name": "splice bolts, block of 2 rows by 7",
+"mat": "galv",
+"grade": "B",
+"n": 44,
+"tri": 504
+},
+{
+"name": "column butt weld",
+"mat": "weld",
+"grade": "B",
+"n": 44,
+"tri": 32
+},
+{
+"name": "carriage rail strip, 2 m length",
+"mat": "rust",
+"grade": "B",
+"n": 272,
+"tri": 140
+},
+{
+"name": "rail bolt in its pocket",
+"mat": "galv",
+"grade": "B",
+"n": 816,
+"tri": 36
+},
+{
+"name": "face girder",
+"mat": "galv",
+"grade": "B",
+"n": 96,
+"tri": 44
+},
+{
+"name": "girder web stiffener",
+"mat": "galv",
+"grade": "B",
+"n": 2112,
+"tri": 12
+},
+{
+"name": "face brace, H section",
+"mat": "galv",
+"grade": "B",
+"n": 184,
+"tri": 44
+},
+{
+"name": "brace batten plate",
+"mat": "paint_white",
+"grade": "B",
+"n": 120,
+"tri": 44
+},
+{
+"name": "gusset bolt",
+"mat": "galv",
+"grade": "B",
+"n": 8832,
+"tri": 36
+},
+{
+"name": "gusset nut block, 2 by 3",
+"mat": "galv",
+"grade": "B",
+"n": 1196,
+"tri": 120
+},
+{
+"name": "gusset plate at the column",
+"mat": "paint_white",
+"grade": "B",
+"n": 44,
+"tri": 40
+},
+{
+"name": "gusset plate at the column",
+"mat": "paint_white",
+"grade": "B",
+"n": 44,
+"tri": 40
+},
+{
+"name": "gusset plate where the V meets the girder",
+"mat": "paint_white",
+"grade": "B",
+"n": 44,
+"tri": 72
+},
+{
+"name": "gusset plate at the column",
+"mat": "paint_white",
+"grade": "B",
+"n": 2,
+"tri": 40
+},
+{
+"name": "gusset plate at the column",
+"mat": "paint_white",
+"grade": "B",
+"n": 2,
+"tri": 40
+},
+{
+"name": "gusset plate where the V meets the girder",
+"mat": "paint_white",
+"grade": "B",
+"n": 2,
+"tri": 72
+},
+{
+"name": "gusset plate at the column",
+"mat": "paint_white",
+"grade": "B",
+"n": 44,
+"tri": 40
+},
+{
+"name": "gusset plate at the column",
+"mat": "paint_white",
+"grade": "B",
+"n": 44,
+"tri": 40
+},
+{
+"name": "gusset plate where the V meets the girder",
+"mat": "paint_white",
+"grade": "B",
+"n": 44,
+"tri": 72
+},
+{
+"name": "gusset plate at the column",
+"mat": "paint_white",
+"grade": "B",
+"n": 2,
+"tri": 40
+},
+{
+"name": "gusset plate at the column",
+"mat": "paint_white",
+"grade": "B",
+"n": 2,
+"tri": 40
+},
+{
+"name": "gusset plate where the V meets the girder",
+"mat": "paint_white",
+"grade": "B",
+"n": 2,
+"tri": 72
+},
+{
+"name": "column pedestal",
+"mat": "concrete",
+"grade": "D",
+"n": 4,
+"tri": 44
+},
+{
+"name": "column base plate",
+"mat": "paint_white",
+"grade": "C",
+"n": 4,
+"tri": 44
+},
+{
+"name": "anchor bolt with double nut",
+"mat": "galv",
+"grade": "D",
+"n": 80,
+"tri": 164
+},
+{
+"name": "base stiffener",
+"mat": "paint_white",
+"grade": "D",
+"n": 48,
+"tri": 16
+},
+{
+"name": "grating panel, slats and cross rods",
+"mat": "galv",
+"grade": "B",
+"n": 1174,
+"tri": 252
+},
+{
+"name": "chequer plate panel",
+"mat": "paint_grey",
+"grade": "C",
+"n": 179,
+"tri": 12
+},
+{
+"name": "grating clip",
+"mat": "galv",
+"grade": "D",
+"n": 417,
+"tri": 32
+},
+{
+"name": "floor joist",
+"mat": "paint_tower",
+"grade": "B",
+"n": 230,
+"tri": 44
+},
+{
+"name": "main floor beam",
+"mat": "paint_tower",
+"grade": "B",
+"n": 46,
+"tri": 44
+},
+{
+"name": "level bracing under the deck",
+"mat": "paint_tower",
+"grade": "B",
+"n": 115,
+"tri": 44
+},
+{
+"name": "level bracing plate",
+"mat": "paint_tower",
+"grade": "B",
+"n": 69,
+"tri": 44
+},
+{
+"name": "hand rail post with foot",
+"mat": "galv",
+"grade": "B",
+"n": 1882,
+"tri": 64
+},
+{
+"name": "cage post above the hand rail",
+"mat": "paint_black",
+"grade": "C",
+"n": 76,
+"tri": 12
+},
+{
+"name": "hand rail tube",
+"mat": "galv",
+"grade": "B",
+"n": 3068,
+"tri": 28
+},
+{
+"name": "toe board",
+"mat": "galv",
+"grade": "B",
+"n": 1100,
+"tri": 12
+},
+{
+"name": "deck edge plate",
+"mat": "paint_grey",
+"grade": "C",
+"n": 46,
+"tri": 36
+},
+{
+"name": "deck edge plate",
+"mat": "paint_grey",
+"grade": "C",
+"n": 46,
+"tri": 24
+},
+{
+"name": "walkway bracket",
+"mat": "paint_black",
+"grade": "C",
+"n": 34,
+"tri": 200
+},
+{
+"name": "walkway edge channel",
+"mat": "paint_black",
+"grade": "C",
+"n": 14,
+"tri": 28
+},
+{
+"name": "walkway lattice tube",
+"mat": "paint_black",
+"grade": "C",
+"n": 158,
+"tri": 20
+},
+{
+"name": "walkway bracket bolts",
+"mat": "galv",
+"grade": "D",
+"n": 34,
+"tri": 288
+},
+{
+"name": "stair tread, grating with nosing",
+"mat": "galv",
+"grade": "B",
+"n": 644,
+"tri": 128
+},
+{
+"name": "stair stringer",
+"mat": "galv",
+"grade": "B",
+"n": 92,
+"tri": 28
+},
+{
+"name": "landing frame channel",
+"mat": "paint_grey",
+"grade": "B",
+"n": 92,
+"tri": 28
+},
+{
+"name": "landing hanger",
+"mat": "paint_tower",
+"grade": "C",
+"n": 92,
+"tri": 20
+},
+{
+"name": "ladder, 6 m",
+"mat": "galv",
+"grade": "C",
+"n": 33,
+"tri": 360
+},
+{
+"name": "ladder cage hoop",
+"mat": "galv",
+"grade": "C",
+"n": 132,
+"tri": 72
+},
+{
+"name": "ladder cage strap",
+"mat": "galv",
+"grade": "C",
+"n": 231,
+"tri": 12
+},
+{
+"name": "ladder bracket",
+"mat": "galv",
+"grade": "D",
+"n": 99,
+"tri": 36
+},
+{
+"name": "lift mast, lattice length of 3 m",
+"mat": "rust",
+"grade": "B",
+"n": 46,
+"tri": 368
+},
+{
+"name": "lift mast rack",
+"mat": "forged",
+"grade": "D",
+"n": 46,
+"tri": 372
+},
+{
+"name": "lift mast joint bolts",
+"mat": "rust",
+"grade": "C",
+"n": 46,
+"tri": 400
+},
+{
+"name": "lift mast tie to the floor",
+"mat": "rust",
+"grade": "D",
+"n": 23,
+"tri": 72
+},
+{
+"name": "lift car frame",
+"mat": "yellow",
+"grade": "C",
+"n": 1,
+"tri": 192
+},
+{
+"name": "lift car panel, meshed",
+"mat": "galv",
+"grade": "C",
+"n": 4,
+"tri": 480
+},
+{
+"name": "lift car floor and roof",
+"mat": "paint_grey",
+"grade": "D",
+"n": 1,
+"tri": 176
+},
+{
+"name": "lift car guide shoe",
+"mat": "forged",
+"grade": "D",
+"n": 4,
+"tri": 140
+},
+{
+"name": "riser pipe, 6 m length",
+"mat": "paint_white",
+"grade": "B",
+"n": 73,
+"tri": 44
+},
+{
+"name": "riser pipe with expansion bend",
+"mat": "paint_white",
+"grade": "B",
+"n": 10,
+"tri": 528
+},
+{
+"name": "pipe flange pair, 150 mm",
+"mat": "paint_white",
+"grade": "C",
+"n": 83,
+"tri": 768
+},
+{
+"name": "flange bolts, 150 mm",
+"mat": "galv",
+"grade": "C",
+"n": 83,
+"tri": 576
+},
+{
+"name": "riser bracket off the column",
+"mat": "galv",
+"grade": "B",
+"n": 44,
+"tri": 456
+},
+{
+"name": "cable wall, 13 cables, 3 m length",
+"mat": "cable",
+"grade": "B",
+"n": 44,
+"tri": 864
+},
+{
+"name": "marked cable in the wall",
+"mat": "yellow",
+"grade": "C",
+"n": 44,
+"tri": 96
+},
+{
+"name": "cable wall ladder, 3 m",
+"mat": "galv",
+"grade": "C",
+"n": 44,
+"tri": 144
+},
+{
+"name": "cable wall clamp bar",
+"mat": "galv",
+"grade": "C",
+"n": 132,
+"tri": 108
+},
+{
+"name": "cable wall standoff",
+"mat": "galv",
+"grade": "D",
+"n": 176,
+"tri": 12
+},
+{
+"name": "cable wall end box",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 44
+},
+{
+"name": "riser rack post",
+"mat": "paint_tower",
+"grade": "D",
+"n": 88,
+"tri": 32
+},
+{
+"name": "riser rack rail",
+"mat": "paint_tower",
+"grade": "D",
+"n": 88,
+"tri": 28
+},
+{
+"name": "lagged riser, 6 m length",
+"mat": "insul",
+"grade": "B",
+"n": 14,
+"tri": 716
+},
+{
+"name": "pipe flange pair, 480 mm",
+"mat": "insul",
+"grade": "C",
+"n": 16,
+"tri": 768
+},
+{
+"name": "flange bolts, 480 mm",
+"mat": "galv",
+"grade": "C",
+"n": 16,
+"tri": 576
+},
+{
+"name": "riser saddle clamp",
+"mat": "galv",
+"grade": "C",
+"n": 30,
+"tri": 736
+},
+{
+"name": "riser with offset bend",
+"mat": "insul",
+"grade": "B",
+"n": 1,
+"tri": 832
+},
+{
+"name": "riser top elbow and run across the floor",
+"mat": "insul",
+"grade": "B",
+"n": 1,
+"tri": 704
+},
+{
+"name": "lagged riser, 6 m length",
+"mat": "paint_black",
+"grade": "B",
+"n": 19,
+"tri": 716
+},
+{
+"name": "pipe flange pair, 380 mm",
+"mat": "paint_black",
+"grade": "C",
+"n": 21,
+"tri": 768
+},
+{
+"name": "flange bolts, 380 mm",
+"mat": "galv",
+"grade": "C",
+"n": 21,
+"tri": 576
+},
+{
+"name": "riser saddle clamp",
+"mat": "galv",
+"grade": "C",
+"n": 40,
+"tri": 736
+},
+{
+"name": "riser with offset bend",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 832
+},
+{
+"name": "riser top elbow and run across the floor",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 704
+},
+{
+"name": "bare riser, 6 m length",
+"mat": "steel",
+"grade": "B",
+"n": 13,
+"tri": 716
+},
+{
+"name": "pipe flange pair, 460 mm",
+"mat": "steel",
+"grade": "C",
+"n": 15,
+"tri": 768
+},
+{
+"name": "flange bolts, 460 mm",
+"mat": "galv",
+"grade": "C",
+"n": 15,
+"tri": 576
+},
+{
+"name": "riser saddle clamp",
+"mat": "galv",
+"grade": "C",
+"n": 28,
+"tri": 736
+},
+{
+"name": "riser with offset bend",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 832
+},
+{
+"name": "riser top elbow and run across the floor",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 704
+},
+{
+"name": "bare riser, 6 m length",
+"mat": "paint_white",
+"grade": "B",
+"n": 20,
+"tri": 716
+},
+{
+"name": "pipe flange pair, 300 mm",
+"mat": "paint_white",
+"grade": "C",
+"n": 23,
+"tri": 768
+},
+{
+"name": "flange bolts, 300 mm",
+"mat": "galv",
+"grade": "C",
+"n": 23,
+"tri": 576
+},
+{
+"name": "riser saddle clamp",
+"mat": "galv",
+"grade": "C",
+"n": 44,
+"tri": 736
+},
+{
+"name": "riser with offset bend",
+"mat": "paint_white",
+"grade": "B",
+"n": 2,
+"tri": 832
+},
+{
+"name": "riser top elbow and run across the floor",
+"mat": "paint_white",
+"grade": "B",
+"n": 1,
+"tri": 704
+},
+{
+"name": "red marker band",
+"mat": "red",
+"grade": "B",
+"n": 14,
+"tri": 160
+},
+{
+"name": "face pipe run, white elbows",
+"mat": "insul",
+"grade": "B",
+"n": 5,
+"tri": 392
+},
+{
+"name": "face pipe run, bare metal",
+"mat": "steel",
+"grade": "B",
+"n": 5,
+"tri": 64
+},
+{
+"name": "face pipe run, staple bend",
+"mat": "paint_white",
+"grade": "B",
+"n": 4,
+"tri": 728
+},
+{
+"name": "red marker band, face run",
+"mat": "red",
+"grade": "B",
+"n": 15,
+"tri": 144
+},
+{
+"name": "face run stool",
+"mat": "galv",
+"grade": "D",
+"n": 51,
+"tri": 36
+},
+{
+"name": "pipe flange pair, 320 mm",
+"mat": "steel",
+"grade": "C",
+"n": 10,
+"tri": 768
+},
+{
+"name": "flange bolts, 320 mm",
+"mat": "galv",
+"grade": "C",
+"n": 10,
+"tri": 576
+},
+{
+"name": "vent pipe that reaches out sideways",
+"mat": "insul",
+"grade": "B",
+"n": 1,
+"tri": 448
+},
+{
+"name": "vent pipe bracket beam",
+"mat": "galv",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "vent pipe saddle",
+"mat": "galv",
+"grade": "C",
+"n": 4,
+"tri": 44
+},
+{
+"name": "vent pipe bracket knee",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 28
+},
+{
+"name": "cable tray, 3 m length",
+"mat": "galv",
+"grade": "B",
+"n": 184,
+"tri": 144
+},
+{
+"name": "cable loom in its tray",
+"mat": "cable",
+"grade": "B",
+"n": 184,
+"tri": 468
+},
+{
+"name": "cable tie",
+"mat": "plastic",
+"grade": "D",
+"n": 552,
+"tri": 12
+},
+{
+"name": "cable tray hanger",
+"mat": "galv",
+"grade": "D",
+"n": 276,
+"tri": 48
+},
+{
+"name": "conduit with clips, 6 m",
+"mat": "galv",
+"grade": "D",
+"n": 69,
+"tri": 120
+},
+{
+"name": "flood lamp housing",
+"mat": "paint_grey",
+"grade": "B",
+"n": 119,
+"tri": 296
+},
+{
+"name": "flood lamp glass",
+"mat": "lamp",
+"grade": "B",
+"n": 119,
+"tri": 128
+},
+{
+"name": "lamp guard",
+"mat": "wire",
+"grade": "C",
+"n": 119,
+"tri": 200
+},
+{
+"name": "lamp cable loop",
+"mat": "red",
+"grade": "C",
+"n": 119,
+"tri": 168
+},
+{
+"name": "junction box",
+"mat": "paint_grey",
+"grade": "C",
+"n": 73,
+"tri": 288
+},
+{
+"name": "data plate",
+"mat": "plate",
+"grade": "D",
+"n": 85,
+"tri": 12
+},
+{
+"name": "junction box cables",
+"mat": "cable",
+"grade": "D",
+"n": 73,
+"tri": 288
+},
+{
+"name": "electrical cabinet",
+"mat": "paint_grey",
+"grade": "D",
+"n": 37,
+"tri": 420
+},
+{
+"name": "cabinet conduits",
+"mat": "galv",
+"grade": "D",
+"n": 23,
+"tri": 72
+},
+{
+"name": "tank on saddles",
+"mat": "paint_white",
+"grade": "D",
+"n": 9,
+"tri": 1172
+},
+{
+"name": "tank saddle",
+"mat": "paint_tower",
+"grade": "D",
+"n": 18,
+"tri": 60
+},
+{
+"name": "gauge",
+"mat": "brass",
+"grade": "D",
+"n": 9,
+"tri": 132
+},
+{
+"name": "tank pipework",
+"mat": "steel",
+"grade": "D",
+"n": 9,
+"tri": 400
+},
+{
+"name": "pump motor, finned",
+"mat": "paint_grey",
+"grade": "D",
+"n": 12,
+"tri": 1192
+},
+{
+"name": "pump casing",
+"mat": "cast",
+"grade": "D",
+"n": 12,
+"tri": 600
+},
+{
+"name": "pump base frame",
+"mat": "paint_tower",
+"grade": "D",
+"n": 12,
+"tri": 112
+},
+{
+"name": "pump pipework",
+"mat": "insul",
+"grade": "D",
+"n": 12,
+"tri": 320
+},
+{
+"name": "gas bottle",
+"mat": "paint_white",
+"grade": "D",
+"n": 90,
+"tri": 216
+},
+{
+"name": "bottle rack",
+"mat": "yellow",
+"grade": "D",
+"n": 18,
+"tri": 108
+},
+{
+"name": "bottle header with hoses",
+"mat": "steel",
+"grade": "D",
+"n": 18,
+"tri": 536
+},
+{
+"name": "valve actuator drum",
+"mat": "red",
+"grade": "B",
+"n": 23,
+"tri": 812
+},
+{
+"name": "frosted valve body",
+"mat": "insul",
+"grade": "C",
+"n": 23,
+"tri": 648
+},
+{
+"name": "valve pipe with elbow",
+"mat": "insul",
+"grade": "C",
+"n": 23,
+"tri": 224
+},
+{
+"name": "valve stand",
+"mat": "paint_tower",
+"grade": "D",
+"n": 23,
+"tri": 88
+},
+{
+"name": "actuator air lines",
+"mat": "copper",
+"grade": "D",
+"n": 23,
+"tri": 336
+},
+{
+"name": "orange drum pair",
+"mat": "yellow",
+"grade": "B",
+"n": 13,
+"tri": 560
+},
+{
+"name": "drum cradle",
+"mat": "paint_tower",
+"grade": "D",
+"n": 13,
+"tri": 48
+},
+{
+"name": "transformer",
+"mat": "paint_grey",
+"grade": "D",
+"n": 17,
+"tri": 588
+},
+{
+"name": "transformer cables",
+"mat": "cable",
+"grade": "D",
+"n": 17,
+"tri": 360
+},
+{
+"name": "hose reel",
+"mat": "red",
+"grade": "D",
+"n": 15,
+"tri": 492
+},
+{
+"name": "hose on its reel",
+"mat": "rubber",
+"grade": "D",
+"n": 15,
+"tri": 840
+},
+{
+"name": "upright vessel",
+"mat": "insul",
+"grade": "D",
+"n": 17,
+"tri": 800
+},
+{
+"name": "vessel legs",
+"mat": "galv",
+"grade": "D",
+"n": 17,
+"tri": 176
+},
+{
+"name": "vessel pipework with valve",
+"mat": "steel",
+"grade": "D",
+"n": 17,
+"tri": 652
+},
+{
+"name": "valve manifold pipes",
+"mat": "steel",
+"grade": "D",
+"n": 15,
+"tri": 640
+},
+{
+"name": "manifold hand wheels",
+"mat": "red",
+"grade": "D",
+"n": 15,
+"tri": 920
+},
+{
+"name": "manifold frame",
+"mat": "paint_tower",
+"grade": "D",
+"n": 15,
+"tri": 60
+},
+{
+"name": "gauge board",
+"mat": "paint_white",
+"grade": "D",
+"n": 15,
+"tri": 428
+},
+{
+"name": "cable drum, timber",
+"mat": "concrete_clad",
+"grade": "D",
+"n": 11,
+"tri": 372
+},
+{
+"name": "cable on the drum",
+"mat": "cable",
+"grade": "D",
+"n": 11,
+"tri": 1120
+},
+{
+"name": "tool chest",
+"mat": "red",
+"grade": "D",
+"n": 16,
+"tri": 136
+},
+{
+"name": "fire extinguisher on its post",
+"mat": "red",
+"grade": "D",
+"n": 25,
+"tri": 168
+},
+{
+"name": "air cooler",
+"mat": "paint_white",
+"grade": "D",
+"n": 12,
+"tri": 724
+},
+{
+"name": "loose rope down the face, 3 m length",
+"mat": "wire",
+"grade": "B",
+"n": 38,
+"tri": 372
+},
+{
+"name": "rope davit",
+"mat": "yellow",
+"grade": "C",
+"n": 1,
+"tri": 216
+},
+{
+"name": "rope end weight",
+"mat": "yellow",
+"grade": "D",
+"n": 1,
+"tri": 112
+},
+{
+"name": "frosted pot hung under the deck",
+"mat": "insul",
+"grade": "B",
+"n": 9,
+"tri": 540
+},
+{
+"name": "pot hanger",
+"mat": "galv",
+"grade": "D",
+"n": 9,
+"tri": 48
+},
+{
+"name": "pot pipe",
+"mat": "insul",
+"grade": "C",
+"n": 9,
+"tri": 200
+},
+{
+"name": "camera mast",
+"mat": "paint_white",
+"grade": "C",
+"n": 6,
+"tri": 60
+},
+{
+"name": "camera in its housing",
+"mat": "paint_white",
+"grade": "C",
+"n": 12,
+"tri": 164
+},
+{
+"name": "camera glass",
+"mat": "glass",
+"grade": "C",
+"n": 12,
+"tri": 44
+},
+{
+"name": "wind sheet tied to the rail",
+"mat": "paint_white",
+"grade": "B",
+"n": 5,
+"tri": 276
+},
+{
+"name": "wind sheet tie",
+"mat": "plastic",
+"grade": "D",
+"n": 20,
+"tri": 64
+},
+{
+"name": "strip flood lamp housing",
+"mat": "paint_grey",
+"grade": "C",
+"n": 36,
+"tri": 152
+},
+{
+"name": "strip flood lamp glass",
+"mat": "lamp",
+"grade": "C",
+"n": 36,
+"tri": 12
+},
+{
+"name": "armour plate, 1.55 by 3 m",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 271,
+"tri": 44
+},
+{
+"name": "armour plate, newer",
+"mat": "paint_grey",
+"grade": "C",
+"n": 74,
+"tri": 44
+},
+{
+"name": "armour plate bolts, 14",
+"mat": "galv",
+"grade": "C",
+"n": 345,
+"tri": 280
+},
+{
+"name": "armour girt",
+"mat": "galv",
+"grade": "D",
+"n": 122,
+"tri": 28
+},
+{
+"name": "armour mullion",
+"mat": "galv",
+"grade": "D",
+"n": 345,
+"tri": 12
+},
+{
+"name": "armour stiffening rib",
+"mat": "galv",
+"grade": "D",
+"n": 690,
+"tri": 12
+},
+{
+"name": "winch house wall panel",
+"mat": "paint_white",
+"grade": "D",
+"n": 12,
+"tri": 164
+},
+{
+"name": "winch house louvre",
+"mat": "galv",
+"grade": "D",
+"n": 6,
+"tri": 192
+},
+{
+"name": "winch house roof",
+"mat": "paint_grey",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "winch house post",
+"mat": "paint_tower",
+"grade": "D",
+"n": 4,
+"tri": 32
+},
+{
+"name": "winch house foundation",
+"mat": "concrete",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "winch drum",
+"mat": "cast",
+"grade": "C",
+"n": 2,
+"tri": 336
+},
+{
+"name": "rope wound on the drum",
+"mat": "wire",
+"grade": "C",
+"n": 12,
+"tri": 864
+},
+{
+"name": "winch motor and gear case",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 1340
+},
+{
+"name": "winch bed frame",
+"mat": "paint_tower",
+"grade": "D",
+"n": 2,
+"tri": 112
+},
+{
+"name": "hoist rope, 3 m length",
+"mat": "wire",
+"grade": "B",
+"n": 196,
+"tri": 372
+},
+{
+"name": "hoist rope, level run",
+"mat": "wire",
+"grade": "C",
+"n": 36,
+"tri": 132
+},
+{
+"name": "rope end socket",
+"mat": "forged",
+"grade": "D",
+"n": 4,
+"tri": 156
+},
+{
+"name": "sheave",
+"mat": "cast",
+"grade": "C",
+"n": 8,
+"tri": 1056
+},
+{
+"name": "sheave side plate with bearing",
+"mat": "paint_tower",
+"grade": "D",
+"n": 16,
+"tri": 364
+},
+{
+"name": "sheave shaft",
+"mat": "machined",
+"grade": "D",
+"n": 8,
+"tri": 112
+},
+{
+"name": "rope over the sheaves",
+"mat": "wire",
+"grade": "C",
+"n": 1,
+"tri": 576
+},
+{
+"name": "rope over the sheaves",
+"mat": "wire",
+"grade": "C",
+"n": 1,
+"tri": 576
+},
+{
+"name": "rope over the sheaves",
+"mat": "wire",
+"grade": "C",
+"n": 1,
+"tri": 576
+},
+{
+"name": "rope over the sheaves",
+"mat": "wire",
+"grade": "C",
+"n": 1,
+"tri": 576
+},
+{
+"name": "crown beam",
+"mat": "paint_tower",
+"grade": "C",
+"n": 7,
+"tri": 44
+},
+{
+"name": "crown cross beam",
+"mat": "paint_tower",
+"grade": "C",
+"n": 6,
+"tri": 44
+},
+{
+"name": "crown beam stiffener",
+"mat": "paint_tower",
+"grade": "D",
+"n": 168,
+"tri": 12
+},
+{
+"name": "top house wall panel",
+"mat": "paint_white",
+"grade": "B",
+"n": 99,
+"tri": 164
+},
+{
+"name": "top house frame post",
+"mat": "paint_tower",
+"grade": "D",
+"n": 10,
+"tri": 32
+},
+{
+"name": "top house light opening",
+"mat": "galv",
+"grade": "C",
+"n": 56,
+"tri": 108
+},
+{
+"name": "top house strip light",
+"mat": "lamp",
+"grade": "C",
+"n": 56,
+"tri": 44
+},
+{
+"name": "top house girt trim",
+"mat": "paint_grey",
+"grade": "C",
+"n": 12,
+"tri": 12
+},
+{
+"name": "top house wall panel, cut to the slope",
+"mat": "paint_white",
+"grade": "B",
+"n": 1,
+"tri": 160
+},
+{
+"name": "top house wall panel, cut to the slope",
+"mat": "paint_white",
+"grade": "B",
+"n": 1,
+"tri": 160
+},
+{
+"name": "top house wall panel, cut to the slope",
+"mat": "paint_white",
+"grade": "B",
+"n": 1,
+"tri": 160
+},
+{
+"name": "top house wall panel, cut to the slope",
+"mat": "paint_white",
+"grade": "B",
+"n": 1,
+"tri": 160
+},
+{
+"name": "top house wall panel, cut to the slope",
+"mat": "paint_white",
+"grade": "B",
+"n": 1,
+"tri": 160
+},
+{
+"name": "top house wall panel, cut to the slope",
+"mat": "paint_white",
+"grade": "B",
+"n": 1,
+"tri": 160
+},
+{
+"name": "top house wall panel, cut to the slope",
+"mat": "paint_white",
+"grade": "B",
+"n": 1,
+"tri": 160
+},
+{
+"name": "top house wall panel, cut to the slope",
+"mat": "paint_white",
+"grade": "B",
+"n": 1,
+"tri": 160
+},
+{
+"name": "top house sloping soffit panel",
+"mat": "paint_white",
+"grade": "C",
+"n": 8,
+"tri": 12
+},
+{
+"name": "soffit rib",
+"mat": "paint_tower",
+"grade": "D",
+"n": 13,
+"tri": 12
+},
+{
+"name": "roof panel with seams",
+"mat": "paint_grey",
+"grade": "D",
+"n": 11,
+"tri": 80
+},
+{
+"name": "lightning mast",
+"mat": "galv",
+"grade": "C",
+"n": 2,
+"tri": 192
+},
+{
+"name": "mast guy wire",
+"mat": "wire",
+"grade": "D",
+"n": 4,
+"tri": 16
+},
+{
+"name": "wind sensor",
+"mat": "paint_white",
+"grade": "D",
+"n": 1,
+"tri": 328
+},
+{
+"name": "red warning lamp",
+"mat": "red",
+"grade": "C",
+"n": 2,
+"tri": 224
+},
+{
+"name": "lamp and sensor pole",
+"mat": "galv",
+"grade": "D",
+"n": 3,
+"tri": 116
+},
+{
+"name": "roof cooling unit",
+"mat": "paint_grey",
+"grade": "D",
+"n": 3,
+"tri": 396
+},
+{
+"name": "roof hatch",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 100
+},
+{
+"name": "column cap plate",
+"mat": "paint_white",
+"grade": "C",
+"n": 4,
+"tri": 44
+}
+]

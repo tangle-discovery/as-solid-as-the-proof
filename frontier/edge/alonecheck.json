@@ -1,0 +1,66 @@
+[
+ {
+  "depth": 1.0,
+  "bar": 0,
+  "seam_far_away_m": 7.4,
+  "phase": 0,
+  "strength": 0.3056,
+  "waves_round": 19.0
+ },
+ {
+  "depth": 1.0,
+  "bar": 0,
+  "seam_far_away_m": 7.4,
+  "phase": 1,
+  "strength": 0.305,
+  "waves_round": 19.0
+ },
+ {
+  "depth": 1.0,
+  "bar": 0,
+  "seam_far_away_m": 11.0,
+  "phase": 0,
+  "strength": 0.3053,
+  "waves_round": 19.0
+ },
+ {
+  "depth": 1.0,
+  "bar": 0,
+  "seam_far_away_m": 11.0,
+  "phase": 1,
+  "strength": 0.3053,
+  "waves_round": 19.0
+ },
+ {
+  "depth": 2.0,
+  "bar": 0,
+  "seam_far_away_m": 7.4,
+  "phase": 0,
+  "strength": 0.2369,
+  "waves_round": 13.3
+ },
+ {
+  "depth": 2.0,
+  "bar": 0,
+  "seam_far_away_m": 7.4,
+  "phase": 1,
+  "strength": 0.2095,
+  "waves_round": 10.2
+ },
+ {
+  "depth": 2.0,
+  "bar": 0,
+  "seam_far_away_m": 11.0,
+  "phase": 0,
+  "strength": 0.2349,
+  "waves_round": 12.1
+ },
+ {
+  "depth": 2.0,
+  "bar": 0,
+  "seam_far_away_m": 11.0,
+  "phase": 1,
+  "strength": 0.2467,
+  "waves_round": 13.0
+ }
+]

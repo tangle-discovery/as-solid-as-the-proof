@@ -1,0 +1,266 @@
+{
+ "what": "second, separate sum of methane freezing on a bare pipe in chilled oxygen",
+ "label": "computed",
+ "tries": 6000,
+ "heat_of_fusion_J_per_kg": 58544,
+ "heat_of_fusion_source": "NIST Chemistry WebBook, methane, 0.9392 kJ/mol at 90.67 K, crystal I to liquid, Vogt and Pitzer 1976",
+ "from_memory": {
+  "solid_density": 490.0,
+  "solid_heat_capacity": 2800.0,
+  "steel_W_per_mK": [
+   7,
+   9
+  ]
+ },
+ "pipe_contents_cool": {
+  "chance_of_ice": 0.907,
+  "thickness_mm_all_tries": [
+   0.0,
+   1.22,
+   6.24
+  ],
+  "thickness_mm_if_any": [
+   0.1,
+   1.38,
+   6.34
+  ],
+  "ice_kg_all_tries": [
+   0.0,
+   215.3,
+   1105.17
+  ],
+  "ice_kg_if_any": [
+   17.64,
+   244.11,
+   1122.9
+  ],
+  "first_seen_min_if_any": [
+   0.02,
+   0.02,
+   22.78
+  ],
+  "share_of_iced_tries_with_ice_in_the_first_minute": 0.665,
+  "chance_1_to_5_mm": 0.512,
+  "methane_cools_K": [
+   1.31,
+   5.1,
+   11.48
+  ],
+  "oxygen_warms_K_at_35_min": [
+   0.18,
+   0.57,
+   1.12
+  ],
+  "share_with_ice_at_15_min": 0.821,
+  "share_with_ice_at_30_min": 0.943,
+  "growth_15_to_30_min_where_ice_at_15": [
+   1.27,
+   1.93,
+   10.73
+  ],
+  "share_of_those_growing_more_than_twofold": 0.466,
+  "share_where_ice_appears_only_after_15_min": 0.122,
+  "share_where_ice_melts_back": 0.0
+ },
+ "pipe_contents_kept_fresh": {
+  "chance_of_ice": 0.56,
+  "thickness_mm_all_tries": [
+   0.0,
+   0.1,
+   3.68
+  ],
+  "thickness_mm_if_any": [
+   0.03,
+   0.64,
+   4.52
+  ],
+  "ice_kg_all_tries": [
+   0.0,
+   17.32,
+   651.68
+  ],
+  "ice_kg_if_any": [
+   5.2,
+   112.81,
+   800.0
+  ],
+  "first_seen_min_if_any": [
+   0.02,
+   0.02,
+   0.02
+  ],
+  "share_of_iced_tries_with_ice_in_the_first_minute": 1.0,
+  "chance_1_to_5_mm": 0.193,
+  "methane_cools_K": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "oxygen_warms_K_at_35_min": [
+   0.22,
+   0.86,
+   1.92
+  ],
+  "share_with_ice_at_15_min": 0.571,
+  "share_with_ice_at_30_min": 0.555,
+  "growth_15_to_30_min_where_ice_at_15": [
+   0.25,
+   0.96,
+   1.0
+  ],
+  "share_of_those_growing_more_than_twofold": 0.0,
+  "share_where_ice_appears_only_after_15_min": 0.0,
+  "share_where_ice_melts_back": 0.983
+ },
+ "middle_values": {
+  "cooling": {
+   "mm": 1.2,
+   "first_min": 0.0,
+   "methane_ends_K": 97.5
+  },
+  "fresh": {
+   "mm": 0.1
+  },
+  "h_methane_W_m2K": 491,
+  "h_oxygen_W_m2K": 562
+ },
+ "rank_correlation_with_thickness": {
+  "To": -0.4,
+  "Tm": -0.76,
+  "wall": -0.06,
+  "kw": 0.02,
+  "fo": 0.2,
+  "fm": -0.19,
+  "ki": 0.22,
+  "t_end": 0.21
+ },
+ "one_input_held_at_each_end": {
+  "To": [
+   {
+    "at": 66,
+    "chance": 1.0,
+    "middle_mm": 2.09
+   },
+   {
+    "at": 80,
+    "chance": 0.64,
+    "middle_mm": 0.24
+   }
+  ],
+  "Tm": [
+   {
+    "at": 95,
+    "chance": 1.0,
+    "middle_mm": 5.43
+   },
+   {
+    "at": 111,
+    "chance": 0.66,
+    "middle_mm": 0.22
+   }
+  ],
+  "fo": [
+   {
+    "at": 0.5,
+    "chance": 0.7,
+    "middle_mm": 0.6
+   },
+   {
+    "at": 2.0,
+    "chance": 0.99,
+    "middle_mm": 1.52
+   }
+  ],
+  "fm": [
+   {
+    "at": 0.5,
+    "chance": 0.99,
+    "middle_mm": 1.78
+   },
+   {
+    "at": 2.0,
+    "chance": 0.79,
+    "middle_mm": 0.86
+   }
+  ],
+  "wall": [
+   {
+    "at": 0.003,
+    "chance": 0.95,
+    "middle_mm": 1.33
+   },
+   {
+    "at": 0.01,
+    "chance": 0.84,
+    "middle_mm": 1.0
+   }
+  ],
+  "ki": [
+   {
+    "at": 0.2,
+    "chance": 0.9,
+    "middle_mm": 0.7
+   },
+   {
+    "at": 0.5,
+    "chance": 0.9,
+    "middle_mm": 1.72
+   }
+  ],
+  "t_end": [
+   {
+    "at": 900,
+    "chance": 0.81,
+    "middle_mm": 0.65
+   },
+   {
+    "at": 2100,
+    "chance": 0.96,
+    "middle_mm": 1.79
+   }
+  ]
+ },
+ "impurity_mole_fraction": {
+  "0.0": {
+   "freezing_point_K": 90.75,
+   "chance": 0.897,
+   "middle_mm": 1.17
+  },
+  "0.01": {
+   "freezing_point_K": 90.02,
+   "chance": 0.858,
+   "middle_mm": 0.97
+  },
+  "0.03": {
+   "freezing_point_K": 88.56,
+   "chance": 0.758,
+   "middle_mm": 0.62
+  },
+  "0.05": {
+   "freezing_point_K": 87.11,
+   "chance": 0.644,
+   "middle_mm": 0.32
+  }
+ },
+ "pressure": {
+  "melting_line_bar_per_K": 37.3,
+  "shift_K_3_bar": 0.077,
+  "shift_K_5_bar": 0.131
+ },
+ "stirring_in_the_pipe": {
+  "wall_layer_flow_m3_s": 1.15,
+  "pipe_turned_over_every_s": 233,
+  "top_to_bottom_K": 1.3,
+  "note": "Eckert and Jackson's turbulent layer; far beyond the sizes it was measured at",
+  "methane_gets_denser_pct_per_K": 0.31
+ },
+ "steps_check": {
+  "chance_dt_2s": 0.897,
+  "chance_dt_1s": 0.897,
+  "middle_mm": [
+   1.175,
+   1.174
+  ]
+ },
+ "seconds": 122
+}

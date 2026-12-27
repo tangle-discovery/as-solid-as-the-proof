@@ -1,0 +1,2697 @@
+[
+{
+"name": "cable harness along a ring frame",
+"mat": "cable",
+"grade": "D",
+"n": 24,
+"tri": 504
+},
+{
+"name": "harness clip and tie",
+"mat": "galv",
+"grade": "D",
+"n": 48,
+"tri": 100
+},
+{
+"name": "cable harness along a ring frame",
+"mat": "cable",
+"grade": "D",
+"n": 24,
+"tri": 504
+},
+{
+"name": "harness clip and tie",
+"mat": "galv",
+"grade": "D",
+"n": 48,
+"tri": 100
+},
+{
+"name": "cable ladder",
+"mat": "galv",
+"grade": "D",
+"n": 6,
+"tri": 188
+},
+{
+"name": "cable bundle on the ladder",
+"mat": "cable",
+"grade": "D",
+"n": 6,
+"tri": 588
+},
+{
+"name": "cable bundle tie",
+"mat": "plastic",
+"grade": "D",
+"n": 36,
+"tri": 36
+},
+{
+"name": "cable ladder foot",
+"mat": "galv",
+"grade": "D",
+"n": 24,
+"tri": 12
+},
+{
+"name": "cable ladder",
+"mat": "galv",
+"grade": "D",
+"n": 6,
+"tri": 188
+},
+{
+"name": "cable bundle on the ladder",
+"mat": "cable",
+"grade": "D",
+"n": 6,
+"tri": 588
+},
+{
+"name": "cable bundle tie",
+"mat": "plastic",
+"grade": "D",
+"n": 30,
+"tri": 36
+},
+{
+"name": "cable ladder foot",
+"mat": "galv",
+"grade": "D",
+"n": 24,
+"tri": 12
+},
+{
+"name": "cable ladder",
+"mat": "galv",
+"grade": "D",
+"n": 6,
+"tri": 188
+},
+{
+"name": "cable bundle on the ladder",
+"mat": "cable",
+"grade": "D",
+"n": 6,
+"tri": 588
+},
+{
+"name": "cable bundle tie",
+"mat": "plastic",
+"grade": "D",
+"n": 30,
+"tri": 36
+},
+{
+"name": "cable ladder foot",
+"mat": "galv",
+"grade": "D",
+"n": 24,
+"tri": 12
+},
+{
+"name": "equipment box with cooling ribs",
+"mat": "paint_grey",
+"grade": "D",
+"n": 16,
+"tri": 200
+},
+{
+"name": "equipment box screws",
+"mat": "machined",
+"grade": "D",
+"n": 16,
+"tri": 416
+},
+{
+"name": "round plug on a box",
+"mat": "brass",
+"grade": "D",
+"n": 64,
+"tri": 288
+},
+{
+"name": "lead from a plug",
+"mat": "cable",
+"grade": "D",
+"n": 16,
+"tri": 672
+},
+{
+"name": "box data plate",
+"mat": "plate",
+"grade": "D",
+"n": 16,
+"tri": 12
+},
+{
+"name": "bay lamp body with fins",
+"mat": "paint_black",
+"grade": "D",
+"n": 9,
+"tri": 640
+},
+{
+"name": "bay lamp glass",
+"mat": "lamp",
+"grade": "D",
+"n": 9,
+"tri": 160
+},
+{
+"name": "ring sheet at the payload door",
+"mat": "skin",
+"grade": "B",
+"n": 1,
+"tri": 1462
+},
+{
+"name": "ring sheet at the payload door",
+"mat": "skin",
+"grade": "B",
+"n": 1,
+"tri": 1274
+},
+{
+"name": "ring sheet at the payload door",
+"mat": "skin",
+"grade": "B",
+"n": 1,
+"tri": 1324
+},
+{
+"name": "ring sheet at the payload door",
+"mat": "skin",
+"grade": "B",
+"n": 1,
+"tri": 1334
+},
+{
+"name": "ring sheet at the payload door",
+"mat": "skin",
+"grade": "B",
+"n": 1,
+"tri": 1350
+},
+{
+"name": "ring sheet at the payload door",
+"mat": "skin",
+"grade": "B",
+"n": 1,
+"tri": 1414
+},
+{
+"name": "ring sheet at the payload door",
+"mat": "skin",
+"grade": "B",
+"n": 1,
+"tri": 1288
+},
+{
+"name": "ring sheet at the payload door",
+"mat": "skin",
+"grade": "B",
+"n": 1,
+"tri": 1082
+},
+{
+"name": "ring sheet at the payload door",
+"mat": "skin",
+"grade": "B",
+"n": 1,
+"tri": 1122
+},
+{
+"name": "ring sheet at the payload door",
+"mat": "skin",
+"grade": "B",
+"n": 1,
+"tri": 1138
+},
+{
+"name": "ring sheet at the payload door",
+"mat": "skin",
+"grade": "B",
+"n": 1,
+"tri": 928
+},
+{
+"name": "ring sheet at the payload door",
+"mat": "skin",
+"grade": "B",
+"n": 1,
+"tri": 1254
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 5,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 5,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 5,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 5,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 5,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 5,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 5,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 5,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 5,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 5,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 5,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 5,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 5,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 5,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 5,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 5,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 5,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 5,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 5,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 5,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 6,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 6,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 6,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 6,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 6,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 6,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 6,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 6,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 6,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 6,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 6,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 6,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 6,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 6,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 6,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 6,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 6,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 6,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 6,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 6,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 5,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 5,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 5,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 5,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 5,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 5,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 5,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 5,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 5,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 5,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 4,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 4,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 4,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 4,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 4,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 4,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 5,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 5,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 5,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 5,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 5,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 5,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 5,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 5,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 5,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 5,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 5,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 5,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 5,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 5,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 5,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 4,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 4,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 4,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 4,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 4,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 4,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 5,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 5,
+"tri": 1886
+},
+{
+"name": "ring sheet, dented skin",
+"mat": "skin",
+"grade": "A",
+"n": 5,
+"tri": 1886
+},
+{
+"name": "nose gore panel, tier 1",
+"mat": "skin",
+"grade": "B",
+"n": 8,
+"tri": 808
+},
+{
+"name": "nose gore panel, tier 1",
+"mat": "skin",
+"grade": "B",
+"n": 8,
+"tri": 808
+},
+{
+"name": "nose gore panel, tier 1",
+"mat": "skin",
+"grade": "B",
+"n": 8,
+"tri": 808
+},
+{
+"name": "gore weld bead",
+"mat": "weld",
+"grade": "B",
+"n": 24,
+"tri": 256
+},
+{
+"name": "nose ring weld bead",
+"mat": "weld",
+"grade": "B",
+"n": 6,
+"tri": 356
+},
+{
+"name": "nose ring weld bead",
+"mat": "weld",
+"grade": "B",
+"n": 6,
+"tri": 356
+},
+{
+"name": "nose ring weld heat tint",
+"mat": "weld",
+"grade": "C",
+"n": 6,
+"tri": 356
+},
+{
+"name": "nose gore panel, tier 2",
+"mat": "skin",
+"grade": "B",
+"n": 8,
+"tri": 808
+},
+{
+"name": "nose gore panel, tier 2",
+"mat": "skin",
+"grade": "B",
+"n": 8,
+"tri": 808
+},
+{
+"name": "nose gore panel, tier 2",
+"mat": "skin",
+"grade": "B",
+"n": 8,
+"tri": 808
+},
+{
+"name": "gore weld bead",
+"mat": "weld",
+"grade": "B",
+"n": 24,
+"tri": 256
+},
+{
+"name": "nose ring weld bead",
+"mat": "weld",
+"grade": "B",
+"n": 6,
+"tri": 356
+},
+{
+"name": "nose ring weld bead",
+"mat": "weld",
+"grade": "B",
+"n": 6,
+"tri": 356
+},
+{
+"name": "nose ring weld heat tint",
+"mat": "weld",
+"grade": "C",
+"n": 6,
+"tri": 356
+},
+{
+"name": "nose gore panel, tier 3",
+"mat": "skin",
+"grade": "B",
+"n": 8,
+"tri": 808
+},
+{
+"name": "nose gore panel, tier 3",
+"mat": "skin",
+"grade": "B",
+"n": 8,
+"tri": 808
+},
+{
+"name": "nose gore panel, tier 3",
+"mat": "skin",
+"grade": "B",
+"n": 8,
+"tri": 808
+},
+{
+"name": "gore weld bead",
+"mat": "weld",
+"grade": "B",
+"n": 24,
+"tri": 256
+},
+{
+"name": "nose ring weld bead",
+"mat": "weld",
+"grade": "B",
+"n": 6,
+"tri": 356
+},
+{
+"name": "nose ring weld bead",
+"mat": "weld",
+"grade": "B",
+"n": 6,
+"tri": 356
+},
+{
+"name": "nose ring weld heat tint",
+"mat": "weld",
+"grade": "C",
+"n": 6,
+"tri": 356
+},
+{
+"name": "nose gore panel, tier 4",
+"mat": "skin",
+"grade": "B",
+"n": 8,
+"tri": 808
+},
+{
+"name": "nose gore panel, tier 4",
+"mat": "skin",
+"grade": "B",
+"n": 8,
+"tri": 808
+},
+{
+"name": "nose gore panel, tier 4",
+"mat": "skin",
+"grade": "B",
+"n": 8,
+"tri": 808
+},
+{
+"name": "gore weld bead",
+"mat": "weld",
+"grade": "B",
+"n": 24,
+"tri": 256
+},
+{
+"name": "nose ring weld bead",
+"mat": "weld",
+"grade": "B",
+"n": 6,
+"tri": 356
+},
+{
+"name": "nose ring weld bead",
+"mat": "weld",
+"grade": "B",
+"n": 6,
+"tri": 356
+},
+{
+"name": "nose ring weld heat tint",
+"mat": "weld",
+"grade": "C",
+"n": 6,
+"tri": 356
+},
+{
+"name": "nose gore panel, tier 5",
+"mat": "skin",
+"grade": "B",
+"n": 4,
+"tri": 808
+},
+{
+"name": "nose gore panel, tier 5",
+"mat": "skin",
+"grade": "B",
+"n": 4,
+"tri": 808
+},
+{
+"name": "nose gore panel, tier 5",
+"mat": "skin",
+"grade": "B",
+"n": 4,
+"tri": 808
+},
+{
+"name": "gore weld bead",
+"mat": "weld",
+"grade": "B",
+"n": 12,
+"tri": 256
+},
+{
+"name": "nose ring weld bead",
+"mat": "weld",
+"grade": "B",
+"n": 6,
+"tri": 356
+},
+{
+"name": "nose ring weld bead",
+"mat": "weld",
+"grade": "B",
+"n": 6,
+"tri": 356
+},
+{
+"name": "nose ring weld heat tint",
+"mat": "weld",
+"grade": "C",
+"n": 6,
+"tri": 356
+},
+{
+"name": "nose gore panel, tier 6",
+"mat": "skin",
+"grade": "B",
+"n": 4,
+"tri": 808
+},
+{
+"name": "nose gore panel, tier 6",
+"mat": "skin",
+"grade": "B",
+"n": 4,
+"tri": 808
+},
+{
+"name": "nose gore panel, tier 6",
+"mat": "skin",
+"grade": "B",
+"n": 4,
+"tri": 808
+},
+{
+"name": "gore weld bead",
+"mat": "weld",
+"grade": "B",
+"n": 12,
+"tri": 256
+},
+{
+"name": "nose ring weld bead",
+"mat": "weld",
+"grade": "B",
+"n": 6,
+"tri": 356
+},
+{
+"name": "nose ring weld bead",
+"mat": "weld",
+"grade": "B",
+"n": 6,
+"tri": 356
+},
+{
+"name": "nose ring weld heat tint",
+"mat": "weld",
+"grade": "C",
+"n": 6,
+"tri": 356
+},
+{
+"name": "nose gore panel, tier 7",
+"mat": "skin",
+"grade": "B",
+"n": 4,
+"tri": 808
+},
+{
+"name": "nose gore panel, tier 7",
+"mat": "skin",
+"grade": "B",
+"n": 4,
+"tri": 808
+},
+{
+"name": "nose gore panel, tier 7",
+"mat": "skin",
+"grade": "B",
+"n": 4,
+"tri": 808
+},
+{
+"name": "gore weld bead",
+"mat": "weld",
+"grade": "B",
+"n": 12,
+"tri": 256
+},
+{
+"name": "nose ring weld bead",
+"mat": "weld",
+"grade": "B",
+"n": 6,
+"tri": 356
+},
+{
+"name": "nose ring weld bead",
+"mat": "weld",
+"grade": "B",
+"n": 6,
+"tri": 356
+},
+{
+"name": "nose tip cap",
+"mat": "machined",
+"grade": "C",
+"n": 1,
+"tri": 256
+},
+{
+"name": "ring weld bead",
+"mat": "weld",
+"grade": "A",
+"n": 62,
+"tri": 456
+},
+{
+"name": "ring weld bead",
+"mat": "weld",
+"grade": "A",
+"n": 62,
+"tri": 456
+},
+{
+"name": "ring weld bead",
+"mat": "weld",
+"grade": "A",
+"n": 62,
+"tri": 456
+},
+{
+"name": "ring weld bead",
+"mat": "weld",
+"grade": "A",
+"n": 62,
+"tri": 456
+},
+{
+"name": "ring weld bead, inside face",
+"mat": "weld",
+"grade": "C",
+"n": 80,
+"tri": 306
+},
+{
+"name": "ring weld bead, up to the door frame",
+"mat": "weld",
+"grade": "B",
+"n": 1,
+"tri": 116
+},
+{
+"name": "ring weld bead, up to the door frame",
+"mat": "weld",
+"grade": "B",
+"n": 1,
+"tri": 116
+},
+{
+"name": "ring weld heat tint",
+"mat": "weld",
+"grade": "B",
+"n": 80,
+"tri": 306
+},
+{
+"name": "ring weld heat tint",
+"mat": "weld",
+"grade": "B",
+"n": 84,
+"tri": 306
+},
+{
+"name": "ring weld heat tint",
+"mat": "weld",
+"grade": "B",
+"n": 80,
+"tri": 306
+},
+{
+"name": "closing weld of a ring sheet",
+"mat": "weld",
+"grade": "B",
+"n": 21,
+"tri": 396
+},
+{
+"name": "zigzag weld stitches",
+"mat": "weld",
+"grade": "A",
+"n": 1,
+"tri": 932
+},
+{
+"name": "seam strip, one ring tall",
+"mat": "cast",
+"grade": "B",
+"n": 1,
+"tri": 416
+},
+{
+"name": "zigzag weld stitches",
+"mat": "weld",
+"grade": "A",
+"n": 1,
+"tri": 932
+},
+{
+"name": "seam strip, one ring tall",
+"mat": "cast",
+"grade": "B",
+"n": 1,
+"tri": 416
+},
+{
+"name": "zigzag weld stitches",
+"mat": "weld",
+"grade": "A",
+"n": 1,
+"tri": 932
+},
+{
+"name": "seam strip, one ring tall",
+"mat": "cast",
+"grade": "B",
+"n": 1,
+"tri": 416
+},
+{
+"name": "zigzag weld stitches",
+"mat": "weld",
+"grade": "A",
+"n": 1,
+"tri": 932
+},
+{
+"name": "seam strip, one ring tall",
+"mat": "cast",
+"grade": "B",
+"n": 1,
+"tri": 416
+},
+{
+"name": "zigzag weld stitches",
+"mat": "weld",
+"grade": "A",
+"n": 1,
+"tri": 932
+},
+{
+"name": "seam strip, one ring tall",
+"mat": "cast",
+"grade": "B",
+"n": 1,
+"tri": 416
+},
+{
+"name": "zigzag weld stitches",
+"mat": "weld",
+"grade": "A",
+"n": 1,
+"tri": 932
+},
+{
+"name": "seam strip, one ring tall",
+"mat": "cast",
+"grade": "B",
+"n": 1,
+"tri": 416
+},
+{
+"name": "zigzag weld stitches",
+"mat": "weld",
+"grade": "A",
+"n": 1,
+"tri": 932
+},
+{
+"name": "seam strip, one ring tall",
+"mat": "cast",
+"grade": "B",
+"n": 1,
+"tri": 416
+},
+{
+"name": "zigzag weld stitches",
+"mat": "weld",
+"grade": "A",
+"n": 1,
+"tri": 932
+},
+{
+"name": "seam strip, one ring tall",
+"mat": "cast",
+"grade": "B",
+"n": 1,
+"tri": 416
+},
+{
+"name": "zigzag weld stitches",
+"mat": "weld",
+"grade": "A",
+"n": 1,
+"tri": 932
+},
+{
+"name": "seam strip, one ring tall",
+"mat": "cast",
+"grade": "B",
+"n": 1,
+"tri": 416
+},
+{
+"name": "zigzag weld stitches",
+"mat": "weld",
+"grade": "A",
+"n": 1,
+"tri": 932
+},
+{
+"name": "seam strip, one ring tall",
+"mat": "cast",
+"grade": "B",
+"n": 1,
+"tri": 416
+},
+{
+"name": "zigzag weld stitches",
+"mat": "weld",
+"grade": "A",
+"n": 1,
+"tri": 932
+},
+{
+"name": "seam strip, one ring tall",
+"mat": "cast",
+"grade": "B",
+"n": 1,
+"tri": 416
+},
+{
+"name": "zigzag weld stitches",
+"mat": "weld",
+"grade": "A",
+"n": 1,
+"tri": 932
+},
+{
+"name": "seam strip, one ring tall",
+"mat": "cast",
+"grade": "B",
+"n": 1,
+"tri": 416
+},
+{
+"name": "zigzag weld stitches",
+"mat": "weld",
+"grade": "A",
+"n": 1,
+"tri": 932
+},
+{
+"name": "seam strip, one ring tall",
+"mat": "cast",
+"grade": "B",
+"n": 1,
+"tri": 416
+},
+{
+"name": "zigzag weld stitches",
+"mat": "weld",
+"grade": "A",
+"n": 1,
+"tri": 932
+},
+{
+"name": "seam strip, one ring tall",
+"mat": "cast",
+"grade": "B",
+"n": 1,
+"tri": 416
+},
+{
+"name": "zigzag weld stitches",
+"mat": "weld",
+"grade": "A",
+"n": 1,
+"tri": 932
+},
+{
+"name": "seam strip, one ring tall",
+"mat": "cast",
+"grade": "B",
+"n": 1,
+"tri": 416
+},
+{
+"name": "zigzag weld stitches",
+"mat": "weld",
+"grade": "A",
+"n": 1,
+"tri": 932
+},
+{
+"name": "seam strip, one ring tall",
+"mat": "cast",
+"grade": "B",
+"n": 1,
+"tri": 416
+},
+{
+"name": "zigzag weld stitches",
+"mat": "weld",
+"grade": "A",
+"n": 1,
+"tri": 932
+},
+{
+"name": "seam strip, one ring tall",
+"mat": "cast",
+"grade": "B",
+"n": 1,
+"tri": 416
+},
+{
+"name": "zigzag weld stitches",
+"mat": "weld",
+"grade": "A",
+"n": 1,
+"tri": 932
+},
+{
+"name": "seam strip, one ring tall",
+"mat": "cast",
+"grade": "B",
+"n": 1,
+"tri": 416
+},
+{
+"name": "zigzag weld stitches",
+"mat": "weld",
+"grade": "A",
+"n": 1,
+"tri": 788
+},
+{
+"name": "seam strip, one ring tall",
+"mat": "cast",
+"grade": "B",
+"n": 1,
+"tri": 300
+},
+{
+"name": "zigzag weld stitches",
+"mat": "weld",
+"grade": "A",
+"n": 1,
+"tri": 630
+},
+{
+"name": "seam strip, one ring tall",
+"mat": "cast",
+"grade": "B",
+"n": 1,
+"tri": 228
+},
+{
+"name": "zigzag weld stitches",
+"mat": "weld",
+"grade": "A",
+"n": 1,
+"tri": 932
+},
+{
+"name": "seam strip, one ring tall",
+"mat": "cast",
+"grade": "B",
+"n": 1,
+"tri": 416
+},
+{
+"name": "seam strip, one ring tall, under the tiles",
+"mat": "cast",
+"grade": "C",
+"n": 21,
+"tri": 416
+},
+{
+"name": "weld dot column, one ring tall",
+"mat": "weld",
+"grade": "A",
+"n": 377,
+"tri": 170
+},
+{
+"name": "weld dot column, one ring tall",
+"mat": "weld",
+"grade": "A",
+"n": 377,
+"tri": 180
+},
+{
+"name": "weld dot column, one ring tall",
+"mat": "weld",
+"grade": "A",
+"n": 376,
+"tri": 170
+},
+{
+"name": "weld dot column, one ring tall",
+"mat": "weld",
+"grade": "A",
+"n": 377,
+"tri": 180
+},
+{
+"name": "nose weld dot column, tier 1",
+"mat": "weld",
+"grade": "B",
+"n": 84,
+"tri": 250
+},
+{
+"name": "nose weld dot column, tier 2",
+"mat": "weld",
+"grade": "B",
+"n": 84,
+"tri": 250
+},
+{
+"name": "nose weld dot column, tier 3",
+"mat": "weld",
+"grade": "B",
+"n": 84,
+"tri": 240
+},
+{
+"name": "nose weld dot column, tier 4",
+"mat": "weld",
+"grade": "B",
+"n": 42,
+"tri": 230
+},
+{
+"name": "nose weld dot column, tier 5",
+"mat": "weld",
+"grade": "B",
+"n": 42,
+"tri": 200
+},
+{
+"name": "outside stringer, aft dome band",
+"mat": "steel",
+"grade": "A",
+"n": 65,
+"tri": 376
+},
+{
+"name": "outside stringer, common dome band",
+"mat": "steel",
+"grade": "A",
+"n": 65,
+"tri": 236
+},
+{
+"name": "outside stringer, forward dome band",
+"mat": "steel",
+"grade": "A",
+"n": 65,
+"tri": 276
+},
+{
+"name": "payload bay stringer, hat section",
+"mat": "steel",
+"grade": "D",
+"n": 100,
+"tri": 76
+},
+{
+"name": "payload bay stringer, hat section",
+"mat": "steel",
+"grade": "D",
+"n": 68,
+"tri": 76
+},
+{
+"name": "payload bay stringer, hat section",
+"mat": "steel",
+"grade": "D",
+"n": 100,
+"tri": 76
+},
+{
+"name": "payload bay stringer, hat section",
+"mat": "steel",
+"grade": "D",
+"n": 100,
+"tri": 76
+},
+{
+"name": "skirt rib, shallow hat section",
+"mat": "steel",
+"grade": "D",
+"n": 100,
+"tri": 76
+},
+{
+"name": "skirt rib, shallow hat section",
+"mat": "steel",
+"grade": "D",
+"n": 100,
+"tri": 76
+},
+{
+"name": "skirt rib, shallow hat section",
+"mat": "steel",
+"grade": "D",
+"n": 100,
+"tri": 76
+},
+{
+"name": "skirt end ring, inside shoe",
+"mat": "machined",
+"grade": "D",
+"n": 12,
+"tri": 156
+},
+{
+"name": "nose stringer, tier 1",
+"mat": "steel",
+"grade": "D",
+"n": 100,
+"tri": 212
+},
+{
+"name": "nose stringer, tier 2",
+"mat": "steel",
+"grade": "D",
+"n": 100,
+"tri": 212
+},
+{
+"name": "nose stringer, tier 3",
+"mat": "steel",
+"grade": "D",
+"n": 100,
+"tri": 212
+},
+{
+"name": "nose stringer, tier 4",
+"mat": "steel",
+"grade": "D",
+"n": 50,
+"tri": 212
+},
+{
+"name": "nose stringer, tier 5",
+"mat": "steel",
+"grade": "D",
+"n": 50,
+"tri": 212
+},
+{
+"name": "nose stringer, tier 6",
+"mat": "steel",
+"grade": "D",
+"n": 25,
+"tri": 212
+},
+{
+"name": "tank wall rib, hat section",
+"mat": "steel",
+"grade": "C",
+"n": 52,
+"tri": 76
+},
+{
+"name": "tank wall rib, hat section",
+"mat": "steel",
+"grade": "C",
+"n": 76,
+"tri": 76
+},
+{
+"name": "tank wall rib, hat section",
+"mat": "steel",
+"grade": "C",
+"n": 52,
+"tri": 76
+},
+{
+"name": "tank wall rib, hat section",
+"mat": "steel",
+"grade": "C",
+"n": 76,
+"tri": 76
+},
+{
+"name": "tank wall rib, hat section",
+"mat": "steel",
+"grade": "C",
+"n": 52,
+"tri": 76
+},
+{
+"name": "tank wall rib, hat section",
+"mat": "steel",
+"grade": "C",
+"n": 76,
+"tri": 76
+},
+{
+"name": "tank wall rib, hat section",
+"mat": "steel",
+"grade": "C",
+"n": 52,
+"tri": 76
+},
+{
+"name": "tank wall rib, hat section",
+"mat": "steel",
+"grade": "C",
+"n": 76,
+"tri": 76
+},
+{
+"name": "tank wall rib, hat section",
+"mat": "steel",
+"grade": "C",
+"n": 52,
+"tri": 76
+},
+{
+"name": "tank wall rib, hat section",
+"mat": "steel",
+"grade": "C",
+"n": 76,
+"tri": 76
+},
+{
+"name": "tank wall rib, hat section",
+"mat": "steel",
+"grade": "C",
+"n": 52,
+"tri": 76
+},
+{
+"name": "tank wall rib, hat section",
+"mat": "steel",
+"grade": "C",
+"n": 76,
+"tri": 76
+},
+{
+"name": "tank wall rib, hat section",
+"mat": "steel",
+"grade": "C",
+"n": 52,
+"tri": 76
+},
+{
+"name": "tank wall rib, hat section",
+"mat": "steel",
+"grade": "C",
+"n": 76,
+"tri": 76
+},
+{
+"name": "tank wall rib, hat section",
+"mat": "steel",
+"grade": "C",
+"n": 76,
+"tri": 76
+},
+{
+"name": "tank wall rib, hat section",
+"mat": "steel",
+"grade": "C",
+"n": 52,
+"tri": 76
+},
+{
+"name": "tank wall rib, hat section",
+"mat": "steel",
+"grade": "C",
+"n": 76,
+"tri": 76
+},
+{
+"name": "tank wall rib, hat section",
+"mat": "steel",
+"grade": "C",
+"n": 52,
+"tri": 76
+},
+{
+"name": "tank wall rib, hat section",
+"mat": "steel",
+"grade": "C",
+"n": 76,
+"tri": 76
+},
+{
+"name": "tank wall rib, hat section",
+"mat": "steel",
+"grade": "C",
+"n": 52,
+"tri": 76
+},
+{
+"name": "tank wall rib, hat section",
+"mat": "steel",
+"grade": "C",
+"n": 76,
+"tri": 76
+},
+{
+"name": "tank wall rib, hat section",
+"mat": "steel",
+"grade": "C",
+"n": 52,
+"tri": 76
+},
+{
+"name": "tank wall rib, hat section",
+"mat": "steel",
+"grade": "C",
+"n": 76,
+"tri": 76
+},
+{
+"name": "payload bay hoop between the ribs",
+"mat": "steel",
+"grade": "D",
+"n": 60,
+"tri": 328
+},
+{
+"name": "nose ring frame, tier 1",
+"mat": "steel",
+"grade": "D",
+"n": 24,
+"tri": 264
+},
+{
+"name": "nose frame splice plate with bolts",
+"mat": "machined",
+"grade": "D",
+"n": 12,
+"tri": 324
+},
+{
+"name": "nose ring frame, tier 1",
+"mat": "steel",
+"grade": "D",
+"n": 24,
+"tri": 264
+},
+{
+"name": "nose frame splice plate with bolts",
+"mat": "machined",
+"grade": "D",
+"n": 12,
+"tri": 324
+},
+{
+"name": "nose ring frame, tier 2",
+"mat": "steel",
+"grade": "D",
+"n": 24,
+"tri": 264
+},
+{
+"name": "nose frame splice plate with bolts",
+"mat": "machined",
+"grade": "D",
+"n": 12,
+"tri": 324
+},
+{
+"name": "nose ring frame, tier 2",
+"mat": "steel",
+"grade": "D",
+"n": 24,
+"tri": 264
+},
+{
+"name": "nose frame splice plate with bolts",
+"mat": "machined",
+"grade": "D",
+"n": 12,
+"tri": 324
+},
+{
+"name": "nose ring frame, tier 3",
+"mat": "steel",
+"grade": "D",
+"n": 24,
+"tri": 264
+},
+{
+"name": "nose frame splice plate with bolts",
+"mat": "machined",
+"grade": "D",
+"n": 12,
+"tri": 324
+},
+{
+"name": "nose ring frame, tier 3",
+"mat": "steel",
+"grade": "D",
+"n": 24,
+"tri": 264
+},
+{
+"name": "nose frame splice plate with bolts",
+"mat": "machined",
+"grade": "D",
+"n": 12,
+"tri": 324
+},
+{
+"name": "nose ring frame, tier 4",
+"mat": "steel",
+"grade": "D",
+"n": 24,
+"tri": 264
+},
+{
+"name": "nose frame splice plate with bolts",
+"mat": "machined",
+"grade": "D",
+"n": 12,
+"tri": 324
+},
+{
+"name": "nose ring frame, tier 5",
+"mat": "steel",
+"grade": "D",
+"n": 24,
+"tri": 212
+},
+{
+"name": "nose frame splice plate with bolts",
+"mat": "machined",
+"grade": "D",
+"n": 12,
+"tri": 324
+},
+{
+"name": "nose ring frame, tier 6",
+"mat": "steel",
+"grade": "D",
+"n": 24,
+"tri": 212
+},
+{
+"name": "nose frame splice plate with bolts",
+"mat": "machined",
+"grade": "D",
+"n": 12,
+"tri": 324
+},
+{
+"name": "large raceway cover segment",
+"mat": "skin",
+"grade": "B",
+"n": 16,
+"tri": 84
+},
+{
+"name": "large raceway thick sleeve",
+"mat": "steel",
+"grade": "B",
+"n": 7,
+"tri": 336
+},
+{
+"name": "large raceway joint strap",
+"mat": "steel",
+"grade": "B",
+"n": 15,
+"tri": 292
+},
+{
+"name": "large raceway flange screws, one segment",
+"mat": "machined",
+"grade": "B",
+"n": 16,
+"tri": 1248
+},
+{
+"name": "large raceway bracket",
+"mat": "galv",
+"grade": "D",
+"n": 32,
+"tri": 48
+},
+{
+"name": "line inside the large raceway",
+"mat": "steel",
+"grade": "D",
+"n": 16,
+"tri": 200
+},
+{
+"name": "line inside the large raceway",
+"mat": "braid",
+"grade": "D",
+"n": 16,
+"tri": 200
+},
+{
+"name": "line inside the large raceway",
+"mat": "cable",
+"grade": "D",
+"n": 16,
+"tri": 200
+},
+{
+"name": "line inside the large raceway",
+"mat": "cable",
+"grade": "D",
+"n": 16,
+"tri": 200
+},
+{
+"name": "line inside the large raceway",
+"mat": "cable",
+"grade": "D",
+"n": 16,
+"tri": 200
+},
+{
+"name": "large raceway top cap",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 100
+},
+{
+"name": "large raceway foot shoe",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 84
+},
+{
+"name": "raceway end doubler plate",
+"mat": "steel",
+"grade": "C",
+"n": 2,
+"tri": 988
+},
+{
+"name": "grounding strap, braided",
+"mat": "copper",
+"grade": "D",
+"n": 14,
+"tri": 344
+},
+{
+"name": "small raceway cover segment",
+"mat": "skin",
+"grade": "B",
+"n": 16,
+"tri": 84
+},
+{
+"name": "small raceway thick sleeve",
+"mat": "steel",
+"grade": "B",
+"n": 7,
+"tri": 336
+},
+{
+"name": "small raceway joint strap",
+"mat": "steel",
+"grade": "B",
+"n": 15,
+"tri": 292
+},
+{
+"name": "small raceway flange screws, one segment",
+"mat": "machined",
+"grade": "B",
+"n": 16,
+"tri": 1248
+},
+{
+"name": "small raceway bracket",
+"mat": "galv",
+"grade": "D",
+"n": 32,
+"tri": 48
+},
+{
+"name": "line inside the small raceway",
+"mat": "steel",
+"grade": "D",
+"n": 16,
+"tri": 200
+},
+{
+"name": "line inside the small raceway",
+"mat": "braid",
+"grade": "D",
+"n": 16,
+"tri": 200
+},
+{
+"name": "line inside the small raceway",
+"mat": "cable",
+"grade": "D",
+"n": 16,
+"tri": 200
+},
+{
+"name": "small raceway top cap",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 106
+},
+{
+"name": "small raceway foot shoe",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 84
+},
+{
+"name": "raceway end doubler plate",
+"mat": "steel",
+"grade": "C",
+"n": 2,
+"tri": 824
+},
+{
+"name": "grounding strap, braided",
+"mat": "copper",
+"grade": "D",
+"n": 14,
+"tri": 344
+},
+{
+"name": "drain line below the raceway",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 280
+},
+{
+"name": "line clamp",
+"mat": "steel",
+"grade": "C",
+"n": 4,
+"tri": 736
+},
+{
+"name": "small tube run beside the raceway",
+"mat": "steel",
+"grade": "C",
+"n": 13,
+"tri": 40
+},
+{
+"name": "small tube coupling",
+"mat": "machined",
+"grade": "C",
+"n": 14,
+"tri": 128
+},
+{
+"name": "small tube run beside the raceway",
+"mat": "steel",
+"grade": "C",
+"n": 13,
+"tri": 40
+},
+{
+"name": "small tube coupling",
+"mat": "machined",
+"grade": "C",
+"n": 14,
+"tri": 128
+},
+{
+"name": "double tube clamp",
+"mat": "steel",
+"grade": "C",
+"n": 26,
+"tri": 192
+},
+{
+"name": "tank hatch doubler, octagonal, stitched",
+"mat": "steel",
+"grade": "C",
+"n": 6,
+"tri": 896
+},
+{
+"name": "tank hatch cover",
+"mat": "machined",
+"grade": "C",
+"n": 6,
+"tri": 796
+},
+{
+"name": "tank hatch bolt",
+"mat": "machined",
+"grade": "C",
+"n": 144,
+"tri": 228
+},
+{
+"name": "port doubler, octagonal, stitched",
+"mat": "steel",
+"grade": "B",
+"n": 18,
+"tri": 568
+},
+{
+"name": "port flange",
+"mat": "machined",
+"grade": "B",
+"n": 18,
+"tri": 288
+},
+{
+"name": "port screen, dark",
+"mat": "paint_black",
+"grade": "C",
+"n": 18,
+"tri": 208
+},
+{
+"name": "port flange bolts, ring of eight",
+"mat": "machined",
+"grade": "C",
+"n": 18,
+"tri": 416
+},
+{
+"name": "pressure tap, screwed",
+"mat": "machined",
+"grade": "D",
+"n": 42,
+"tri": 256
+},
+{
+"name": "horn vent, slant-cut stub",
+"mat": "steel",
+"grade": "B",
+"n": 3,
+"tri": 1734
+},
+{
+"name": "horn vent rolled lip",
+"mat": "steel",
+"grade": "B",
+"n": 3,
+"tri": 512
+},
+{
+"name": "horn vent inside, dark",
+"mat": "paint_black",
+"grade": "C",
+"n": 3,
+"tri": 516
+},
+{
+"name": "horn vent doubler, stitched",
+"mat": "steel",
+"grade": "B",
+"n": 3,
+"tri": 536
+},
+{
+"name": "horn vent gusset",
+"mat": "steel",
+"grade": "D",
+"n": 6,
+"tri": 8
+},
+{
+"name": "flush round vent",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 1212
+},
+{
+"name": "flush round vent, dark back",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 256
+},
+{
+"name": "square dark window plate",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 92
+},
+{
+"name": "window plate frame with screws",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 1024
+},
+{
+"name": "camera housing",
+"mat": "paint_white",
+"grade": "C",
+"n": 8,
+"tri": 372
+},
+{
+"name": "camera lens and hood",
+"mat": "glass",
+"grade": "C",
+"n": 8,
+"tri": 320
+},
+{
+"name": "antenna panel",
+"mat": "paint_grey",
+"grade": "D",
+"n": 4,
+"tri": 364
+},
+{
+"name": "antenna panel frame with screws",
+"mat": "steel",
+"grade": "D",
+"n": 4,
+"tri": 1340
+},
+{
+"name": "serial plate with four screws",
+"mat": "plate",
+"grade": "D",
+"n": 12,
+"tri": 268
+},
+{
+"name": "lift point backing plate, stitched",
+"mat": "steel",
+"grade": "B",
+"n": 4,
+"tri": 872
+},
+{
+"name": "lift point socket",
+"mat": "cast",
+"grade": "C",
+"n": 4,
+"tri": 576
+},
+{
+"name": "lift point blanking plug",
+"mat": "machined",
+"grade": "D",
+"n": 4,
+"tri": 204
+},
+{
+"name": "lift point bolts, ring of ten",
+"mat": "machined",
+"grade": "D",
+"n": 4,
+"tri": 520
+},
+{
+"name": "lift point stiffener",
+"mat": "steel",
+"grade": "D",
+"n": 16,
+"tri": 8
+},
+{
+"name": "catch point backing plate",
+"mat": "steel",
+"grade": "C",
+"n": 2,
+"tri": 816
+},
+{
+"name": "catch point stitch weld",
+"mat": "weld",
+"grade": "D",
+"n": 2,
+"tri": 384
+},
+{
+"name": "catch point pin",
+"mat": "cast",
+"grade": "B",
+"n": 2,
+"tri": 720
+},
+{
+"name": "catch point end cap bolts",
+"mat": "machined",
+"grade": "D",
+"n": 2,
+"tri": 312
+},
+{
+"name": "catch point gusset",
+"mat": "steel",
+"grade": "C",
+"n": 16,
+"tri": 16
+},
+{
+"name": "catch point shear block",
+"mat": "forged",
+"grade": "D",
+"n": 4,
+"tri": 44
+},
+{
+"name": "aft flap hinge pad, thin doubler",
+"mat": "steel",
+"grade": "C",
+"n": 8,
+"tri": 1040
+},
+{
+"name": "aft flap hinge pad, stitch weld",
+"mat": "weld",
+"grade": "C",
+"n": 8,
+"tri": 432
+},
+{
+"name": "forward flap hinge pad, thin doubler",
+"mat": "steel",
+"grade": "C",
+"n": 6,
+"tri": 736
+},
+{
+"name": "forward flap hinge pad, stitch weld",
+"mat": "weld",
+"grade": "C",
+"n": 6,
+"tri": 304
+},
+{
+"name": "forward flap hinge pad, backing beam",
+"mat": "steel",
+"grade": "D",
+"n": 18,
+"tri": 164
+},
+{
+"name": "seam doubler where two welds meet, stitched",
+"mat": "steel",
+"grade": "C",
+"n": 16,
+"tri": 256
+},
+{
+"name": "diamond-shaped lug",
+"mat": "steel",
+"grade": "C",
+"n": 20,
+"tri": 128
+},
+{
+"name": "round stud with washer",
+"mat": "machined",
+"grade": "B",
+"n": 2,
+"tri": 368
+},
+{
+"name": "skirt end ring",
+"mat": "machined",
+"grade": "B",
+"n": 12,
+"tri": 188
+},
+{
+"name": "skirt end ring bolt",
+"mat": "machined",
+"grade": "C",
+"n": 240,
+"tri": 228
+},
+{
+"name": "skirt vent frame with screws",
+"mat": "steel",
+"grade": "B",
+"n": 26,
+"tri": 504
+},
+{
+"name": "skirt vent louvres, dark",
+"mat": "paint_black",
+"grade": "B",
+"n": 26,
+"tri": 152
+},
+{
+"name": "skirt slot vent, dark",
+"mat": "paint_black",
+"grade": "B",
+"n": 28,
+"tri": 92
+},
+{
+"name": "skirt slot vent rim",
+"mat": "steel",
+"grade": "B",
+"n": 28,
+"tri": 192
+},
+{
+"name": "access door frame, stitched",
+"mat": "steel",
+"grade": "C",
+"n": 5,
+"tri": 728
+},
+{
+"name": "access door",
+"mat": "skin",
+"grade": "C",
+"n": 5,
+"tri": 816
+},
+{
+"name": "access door screws",
+"mat": "machined",
+"grade": "C",
+"n": 5,
+"tri": 1352
+},
+{
+"name": "access door latch and grip",
+"mat": "machined",
+"grade": "D",
+"n": 10,
+"tri": 252
+},
+{
+"name": "quick-disconnect doubler, stitched",
+"mat": "steel",
+"grade": "C",
+"n": 2,
+"tri": 1284
+},
+{
+"name": "quick-disconnect plate",
+"mat": "machined",
+"grade": "C",
+"n": 2,
+"tri": 672
+},
+{
+"name": "quick-disconnect plate edge bolts",
+"mat": "machined",
+"grade": "D",
+"n": 2,
+"tri": 1352
+},
+{
+"name": "quick-disconnect coupling, large",
+"mat": "steel",
+"grade": "C",
+"n": 2,
+"tri": 504
+},
+{
+"name": "quick-disconnect coupling, middle",
+"mat": "steel",
+"grade": "C",
+"n": 2,
+"tri": 504
+},
+{
+"name": "quick-disconnect coupling, small",
+"mat": "steel",
+"grade": "D",
+"n": 4,
+"tri": 504
+},
+{
+"name": "quick-disconnect electrical socket",
+"mat": "brass",
+"grade": "D",
+"n": 2,
+"tri": 792
+},
+{
+"name": "coupling cover flap",
+"mat": "steel",
+"grade": "D",
+"n": 2,
+"tri": 236
+},
+{
+"name": "guide pin",
+"mat": "machined",
+"grade": "D",
+"n": 8,
+"tri": 200
+},
+{
+"name": "quick-disconnect rain hood",
+"mat": "steel",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "payload door doubler, stitched edge",
+"mat": "steel",
+"grade": "C",
+"n": 1,
+"tri": 1860
+},
+{
+"name": "payload door jamb",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 1824
+},
+{
+"name": "payload door inside frame",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 1872
+},
+{
+"name": "payload door edge screw",
+"mat": "machined",
+"grade": "D",
+"n": 182,
+"tri": 52
+},
+{
+"name": "payload door jamb bracket",
+"mat": "steel",
+"grade": "D",
+"n": 38,
+"tri": 44
+}
+]

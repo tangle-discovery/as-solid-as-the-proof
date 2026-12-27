@@ -1,0 +1,72 @@
+[
+ {
+  "depth": 1.0,
+  "bar": 0,
+  "falls_to_a_third_in_m": 1.24,
+  "left_at_next_seam": 0.197,
+  "ripple_left_at_next_seam": 0.0
+ },
+ {
+  "depth": 1.0,
+  "bar": 1,
+  "falls_to_a_third_in_m": 0.55,
+  "left_at_next_seam": 0.026,
+  "ripple_left_at_next_seam": 0.0004
+ },
+ {
+  "depth": 1.0,
+  "bar": 2,
+  "falls_to_a_third_in_m": 0.59,
+  "left_at_next_seam": 0.034,
+  "ripple_left_at_next_seam": 0.0023
+ },
+ {
+  "depth": 1.0,
+  "bar": 4,
+  "falls_to_a_third_in_m": 0.73,
+  "left_at_next_seam": 0.063,
+  "ripple_left_at_next_seam": 0.0116
+ },
+ {
+  "depth": 1.0,
+  "bar": 6,
+  "falls_to_a_third_in_m": 0.83,
+  "left_at_next_seam": 0.089,
+  "ripple_left_at_next_seam": 0.0282
+ },
+ {
+  "depth": 2.0,
+  "bar": 0,
+  "falls_to_a_third_in_m": 3.11,
+  "left_at_next_seam": 0.523,
+  "ripple_left_at_next_seam": 0.0
+ },
+ {
+  "depth": 2.0,
+  "bar": 1,
+  "falls_to_a_third_in_m": 0.7,
+  "left_at_next_seam": 0.056,
+  "ripple_left_at_next_seam": 0.0002
+ },
+ {
+  "depth": 2.0,
+  "bar": 2,
+  "falls_to_a_third_in_m": 0.72,
+  "left_at_next_seam": 0.06,
+  "ripple_left_at_next_seam": 0.0006
+ },
+ {
+  "depth": 2.0,
+  "bar": 4,
+  "falls_to_a_third_in_m": 0.83,
+  "left_at_next_seam": 0.089,
+  "ripple_left_at_next_seam": 0.0027
+ },
+ {
+  "depth": 2.0,
+  "bar": 6,
+  "falls_to_a_third_in_m": 0.95,
+  "left_at_next_seam": 0.12,
+  "ripple_left_at_next_seam": 0.0068
+ }
+]

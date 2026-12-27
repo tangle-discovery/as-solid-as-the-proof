@@ -1,0 +1,170 @@
+{
+ "booster_rings": {
+  "value": 35.0,
+  "unit": "rings",
+  "label": "computed",
+  "inputs": "ring height 1.0 mm +- (assumed: laser-trimmed coil edge, large sheet work); girth weld gap and shrinkage 0.7 mm +-, each joint (assumed: butt weld in 4 mm sheet); ring edges out of parallel 0.5 mm +- across 9 m (assumed: trim and fit-up); fit-up step at a joint 1.0 mm +- sideways (assumed: a quarter of the wall); hull radius 6.0 mm +- (assumed: 9 m thin ring, held round by its neighbours and stringers); tile size 0.5 mm +- (assumed: pressed and machined ceramic); pin position 1.0 mm +- (assumed: robot-welded studs); nominal gap 3.0 mm (assumed: our guess; no gap is public. The Shuttle's belly had 1.14 mm +-0.41, Lockheed, printed 1983); hull temperature change -200.0 K (assumed: room temperature to liquid-oxygen-cold skin); steel expansion 1.36e-05 1/K (assumed: mean 90-290 K, austenitic stainless, handbook)",
+  "script": "tolerances/stack.py"
+ },
+ "booster_length_worst": {
+  "value": 59.5,
+  "unit": "mm",
+  "label": "computed",
+  "inputs": "ring height 1.0 mm +- (assumed: laser-trimmed coil edge, large sheet work); girth weld gap and shrinkage 0.7 mm +-, each joint (assumed: butt weld in 4 mm sheet); ring edges out of parallel 0.5 mm +- across 9 m (assumed: trim and fit-up); fit-up step at a joint 1.0 mm +- sideways (assumed: a quarter of the wall); hull radius 6.0 mm +- (assumed: 9 m thin ring, held round by its neighbours and stringers); tile size 0.5 mm +- (assumed: pressed and machined ceramic); pin position 1.0 mm +- (assumed: robot-welded studs); nominal gap 3.0 mm (assumed: our guess; no gap is public. The Shuttle's belly had 1.14 mm +-0.41, Lockheed, printed 1983); hull temperature change -200.0 K (assumed: room temperature to liquid-oxygen-cold skin); steel expansion 1.36e-05 1/K (assumed: mean 90-290 K, austenitic stainless, handbook)",
+  "script": "tolerances/stack.py"
+ },
+ "booster_length_3sigma": {
+  "value": 7.222249900284922,
+  "unit": "mm",
+  "label": "computed",
+  "inputs": "ring height 1.0 mm +- (assumed: laser-trimmed coil edge, large sheet work); girth weld gap and shrinkage 0.7 mm +-, each joint (assumed: butt weld in 4 mm sheet); ring edges out of parallel 0.5 mm +- across 9 m (assumed: trim and fit-up); fit-up step at a joint 1.0 mm +- sideways (assumed: a quarter of the wall); hull radius 6.0 mm +- (assumed: 9 m thin ring, held round by its neighbours and stringers); tile size 0.5 mm +- (assumed: pressed and machined ceramic); pin position 1.0 mm +- (assumed: robot-welded studs); nominal gap 3.0 mm (assumed: our guess; no gap is public. The Shuttle's belly had 1.14 mm +-0.41, Lockheed, printed 1983); hull temperature change -200.0 K (assumed: room temperature to liquid-oxygen-cold skin); steel expansion 1.36e-05 1/K (assumed: mean 90-290 K, austenitic stainless, handbook)",
+  "script": "tolerances/stack.py"
+ },
+ "booster_lean_worst": {
+  "value": 99.19,
+  "unit": "mm",
+  "label": "computed",
+  "inputs": "ring height 1.0 mm +- (assumed: laser-trimmed coil edge, large sheet work); girth weld gap and shrinkage 0.7 mm +-, each joint (assumed: butt weld in 4 mm sheet); ring edges out of parallel 0.5 mm +- across 9 m (assumed: trim and fit-up); fit-up step at a joint 1.0 mm +- sideways (assumed: a quarter of the wall); hull radius 6.0 mm +- (assumed: 9 m thin ring, held round by its neighbours and stringers); tile size 0.5 mm +- (assumed: pressed and machined ceramic); pin position 1.0 mm +- (assumed: robot-welded studs); nominal gap 3.0 mm (assumed: our guess; no gap is public. The Shuttle's belly had 1.14 mm +-0.41, Lockheed, printed 1983); hull temperature change -200.0 K (assumed: room temperature to liquid-oxygen-cold skin); steel expansion 1.36e-05 1/K (assumed: mean 90-290 K, austenitic stainless, handbook)",
+  "script": "tolerances/stack.py"
+ },
+ "booster_lean_99.7pct": {
+  "value": 15.642772344731247,
+  "unit": "mm",
+  "label": "computed",
+  "inputs": "ring height 1.0 mm +- (assumed: laser-trimmed coil edge, large sheet work); girth weld gap and shrinkage 0.7 mm +-, each joint (assumed: butt weld in 4 mm sheet); ring edges out of parallel 0.5 mm +- across 9 m (assumed: trim and fit-up); fit-up step at a joint 1.0 mm +- sideways (assumed: a quarter of the wall); hull radius 6.0 mm +- (assumed: 9 m thin ring, held round by its neighbours and stringers); tile size 0.5 mm +- (assumed: pressed and machined ceramic); pin position 1.0 mm +- (assumed: robot-welded studs); nominal gap 3.0 mm (assumed: our guess; no gap is public. The Shuttle's belly had 1.14 mm +-0.41, Lockheed, printed 1983); hull temperature change -200.0 K (assumed: room temperature to liquid-oxygen-cold skin); steel expansion 1.36e-05 1/K (assumed: mean 90-290 K, austenitic stainless, handbook)",
+  "script": "tolerances/stack.py"
+ },
+ "booster_lean_median": {
+  "value": 5.394137538538526,
+  "unit": "mm",
+  "label": "computed",
+  "inputs": "ring height 1.0 mm +- (assumed: laser-trimmed coil edge, large sheet work); girth weld gap and shrinkage 0.7 mm +-, each joint (assumed: butt weld in 4 mm sheet); ring edges out of parallel 0.5 mm +- across 9 m (assumed: trim and fit-up); fit-up step at a joint 1.0 mm +- sideways (assumed: a quarter of the wall); hull radius 6.0 mm +- (assumed: 9 m thin ring, held round by its neighbours and stringers); tile size 0.5 mm +- (assumed: pressed and machined ceramic); pin position 1.0 mm +- (assumed: robot-welded studs); nominal gap 3.0 mm (assumed: our guess; no gap is public. The Shuttle's belly had 1.14 mm +-0.41, Lockheed, printed 1983); hull temperature change -200.0 K (assumed: room temperature to liquid-oxygen-cold skin); steel expansion 1.36e-05 1/K (assumed: mean 90-290 K, austenitic stainless, handbook)",
+  "script": "tolerances/stack.py"
+ },
+ "ship_rings": {
+  "value": 21.0,
+  "unit": "rings",
+  "label": "computed",
+  "inputs": "ring height 1.0 mm +- (assumed: laser-trimmed coil edge, large sheet work); girth weld gap and shrinkage 0.7 mm +-, each joint (assumed: butt weld in 4 mm sheet); ring edges out of parallel 0.5 mm +- across 9 m (assumed: trim and fit-up); fit-up step at a joint 1.0 mm +- sideways (assumed: a quarter of the wall); hull radius 6.0 mm +- (assumed: 9 m thin ring, held round by its neighbours and stringers); tile size 0.5 mm +- (assumed: pressed and machined ceramic); pin position 1.0 mm +- (assumed: robot-welded studs); nominal gap 3.0 mm (assumed: our guess; no gap is public. The Shuttle's belly had 1.14 mm +-0.41, Lockheed, printed 1983); hull temperature change -200.0 K (assumed: room temperature to liquid-oxygen-cold skin); steel expansion 1.36e-05 1/K (assumed: mean 90-290 K, austenitic stainless, handbook)",
+  "script": "tolerances/stack.py"
+ },
+ "ship_length_worst": {
+  "value": 35.699999999999996,
+  "unit": "mm",
+  "label": "computed",
+  "inputs": "ring height 1.0 mm +- (assumed: laser-trimmed coil edge, large sheet work); girth weld gap and shrinkage 0.7 mm +-, each joint (assumed: butt weld in 4 mm sheet); ring edges out of parallel 0.5 mm +- across 9 m (assumed: trim and fit-up); fit-up step at a joint 1.0 mm +- sideways (assumed: a quarter of the wall); hull radius 6.0 mm +- (assumed: 9 m thin ring, held round by its neighbours and stringers); tile size 0.5 mm +- (assumed: pressed and machined ceramic); pin position 1.0 mm +- (assumed: robot-welded studs); nominal gap 3.0 mm (assumed: our guess; no gap is public. The Shuttle's belly had 1.14 mm +-0.41, Lockheed, printed 1983); hull temperature change -200.0 K (assumed: room temperature to liquid-oxygen-cold skin); steel expansion 1.36e-05 1/K (assumed: mean 90-290 K, austenitic stainless, handbook)",
+  "script": "tolerances/stack.py"
+ },
+ "ship_length_3sigma": {
+  "value": 5.597438188431463,
+  "unit": "mm",
+  "label": "computed",
+  "inputs": "ring height 1.0 mm +- (assumed: laser-trimmed coil edge, large sheet work); girth weld gap and shrinkage 0.7 mm +-, each joint (assumed: butt weld in 4 mm sheet); ring edges out of parallel 0.5 mm +- across 9 m (assumed: trim and fit-up); fit-up step at a joint 1.0 mm +- sideways (assumed: a quarter of the wall); hull radius 6.0 mm +- (assumed: 9 m thin ring, held round by its neighbours and stringers); tile size 0.5 mm +- (assumed: pressed and machined ceramic); pin position 1.0 mm +- (assumed: robot-welded studs); nominal gap 3.0 mm (assumed: our guess; no gap is public. The Shuttle's belly had 1.14 mm +-0.41, Lockheed, printed 1983); hull temperature change -200.0 K (assumed: room temperature to liquid-oxygen-cold skin); steel expansion 1.36e-05 1/K (assumed: mean 90-290 K, austenitic stainless, handbook)",
+  "script": "tolerances/stack.py"
+ },
+ "ship_lean_worst": {
+  "value": 44.53633333333333,
+  "unit": "mm",
+  "label": "computed",
+  "inputs": "ring height 1.0 mm +- (assumed: laser-trimmed coil edge, large sheet work); girth weld gap and shrinkage 0.7 mm +-, each joint (assumed: butt weld in 4 mm sheet); ring edges out of parallel 0.5 mm +- across 9 m (assumed: trim and fit-up); fit-up step at a joint 1.0 mm +- sideways (assumed: a quarter of the wall); hull radius 6.0 mm +- (assumed: 9 m thin ring, held round by its neighbours and stringers); tile size 0.5 mm +- (assumed: pressed and machined ceramic); pin position 1.0 mm +- (assumed: robot-welded studs); nominal gap 3.0 mm (assumed: our guess; no gap is public. The Shuttle's belly had 1.14 mm +-0.41, Lockheed, printed 1983); hull temperature change -200.0 K (assumed: room temperature to liquid-oxygen-cold skin); steel expansion 1.36e-05 1/K (assumed: mean 90-290 K, austenitic stainless, handbook)",
+  "script": "tolerances/stack.py"
+ },
+ "ship_lean_99.7pct": {
+  "value": 8.474282727424718,
+  "unit": "mm",
+  "label": "computed",
+  "inputs": "ring height 1.0 mm +- (assumed: laser-trimmed coil edge, large sheet work); girth weld gap and shrinkage 0.7 mm +-, each joint (assumed: butt weld in 4 mm sheet); ring edges out of parallel 0.5 mm +- across 9 m (assumed: trim and fit-up); fit-up step at a joint 1.0 mm +- sideways (assumed: a quarter of the wall); hull radius 6.0 mm +- (assumed: 9 m thin ring, held round by its neighbours and stringers); tile size 0.5 mm +- (assumed: pressed and machined ceramic); pin position 1.0 mm +- (assumed: robot-welded studs); nominal gap 3.0 mm (assumed: our guess; no gap is public. The Shuttle's belly had 1.14 mm +-0.41, Lockheed, printed 1983); hull temperature change -200.0 K (assumed: room temperature to liquid-oxygen-cold skin); steel expansion 1.36e-05 1/K (assumed: mean 90-290 K, austenitic stainless, handbook)",
+  "script": "tolerances/stack.py"
+ },
+ "ship_lean_median": {
+  "value": 2.9213208339983776,
+  "unit": "mm",
+  "label": "computed",
+  "inputs": "ring height 1.0 mm +- (assumed: laser-trimmed coil edge, large sheet work); girth weld gap and shrinkage 0.7 mm +-, each joint (assumed: butt weld in 4 mm sheet); ring edges out of parallel 0.5 mm +- across 9 m (assumed: trim and fit-up); fit-up step at a joint 1.0 mm +- sideways (assumed: a quarter of the wall); hull radius 6.0 mm +- (assumed: 9 m thin ring, held round by its neighbours and stringers); tile size 0.5 mm +- (assumed: pressed and machined ceramic); pin position 1.0 mm +- (assumed: robot-welded studs); nominal gap 3.0 mm (assumed: our guess; no gap is public. The Shuttle's belly had 1.14 mm +-0.41, Lockheed, printed 1983); hull temperature change -200.0 K (assumed: room temperature to liquid-oxygen-cold skin); steel expansion 1.36e-05 1/K (assumed: mean 90-290 K, austenitic stainless, handbook)",
+  "script": "tolerances/stack.py"
+ },
+ "tile_pitch": {
+  "value": 253.0,
+  "unit": "mm",
+  "label": "computed",
+  "inputs": "ring height 1.0 mm +- (assumed: laser-trimmed coil edge, large sheet work); girth weld gap and shrinkage 0.7 mm +-, each joint (assumed: butt weld in 4 mm sheet); ring edges out of parallel 0.5 mm +- across 9 m (assumed: trim and fit-up); fit-up step at a joint 1.0 mm +- sideways (assumed: a quarter of the wall); hull radius 6.0 mm +- (assumed: 9 m thin ring, held round by its neighbours and stringers); tile size 0.5 mm +- (assumed: pressed and machined ceramic); pin position 1.0 mm +- (assumed: robot-welded studs); nominal gap 3.0 mm (assumed: our guess; no gap is public. The Shuttle's belly had 1.14 mm +-0.41, Lockheed, printed 1983); hull temperature change -200.0 K (assumed: room temperature to liquid-oxygen-cold skin); steel expansion 1.36e-05 1/K (assumed: mean 90-290 K, austenitic stainless, handbook)",
+  "script": "tolerances/stack.py"
+ },
+ "tile_gap_change_from_cold_hull": {
+  "value": -0.6881600000000001,
+  "unit": "mm",
+  "label": "computed",
+  "inputs": "ring height 1.0 mm +- (assumed: laser-trimmed coil edge, large sheet work); girth weld gap and shrinkage 0.7 mm +-, each joint (assumed: butt weld in 4 mm sheet); ring edges out of parallel 0.5 mm +- across 9 m (assumed: trim and fit-up); fit-up step at a joint 1.0 mm +- sideways (assumed: a quarter of the wall); hull radius 6.0 mm +- (assumed: 9 m thin ring, held round by its neighbours and stringers); tile size 0.5 mm +- (assumed: pressed and machined ceramic); pin position 1.0 mm +- (assumed: robot-welded studs); nominal gap 3.0 mm (assumed: our guess; no gap is public. The Shuttle's belly had 1.14 mm +-0.41, Lockheed, printed 1983); hull temperature change -200.0 K (assumed: room temperature to liquid-oxygen-cold skin); steel expansion 1.36e-05 1/K (assumed: mean 90-290 K, austenitic stainless, handbook)",
+  "script": "tolerances/stack.py"
+ },
+ "tile_gap_change_from_hull_radius": {
+  "value": 0.3373333333333333,
+  "unit": "mm",
+  "label": "computed",
+  "inputs": "ring height 1.0 mm +- (assumed: laser-trimmed coil edge, large sheet work); girth weld gap and shrinkage 0.7 mm +-, each joint (assumed: butt weld in 4 mm sheet); ring edges out of parallel 0.5 mm +- across 9 m (assumed: trim and fit-up); fit-up step at a joint 1.0 mm +- sideways (assumed: a quarter of the wall); hull radius 6.0 mm +- (assumed: 9 m thin ring, held round by its neighbours and stringers); tile size 0.5 mm +- (assumed: pressed and machined ceramic); pin position 1.0 mm +- (assumed: robot-welded studs); nominal gap 3.0 mm (assumed: our guess; no gap is public. The Shuttle's belly had 1.14 mm +-0.41, Lockheed, printed 1983); hull temperature change -200.0 K (assumed: room temperature to liquid-oxygen-cold skin); steel expansion 1.36e-05 1/K (assumed: mean 90-290 K, austenitic stainless, handbook)",
+  "script": "tolerances/stack.py"
+ },
+ "tile_gap_worst_min_cold": {
+  "value": -0.5254933333333334,
+  "unit": "mm",
+  "label": "computed",
+  "inputs": "ring height 1.0 mm +- (assumed: laser-trimmed coil edge, large sheet work); girth weld gap and shrinkage 0.7 mm +-, each joint (assumed: butt weld in 4 mm sheet); ring edges out of parallel 0.5 mm +- across 9 m (assumed: trim and fit-up); fit-up step at a joint 1.0 mm +- sideways (assumed: a quarter of the wall); hull radius 6.0 mm +- (assumed: 9 m thin ring, held round by its neighbours and stringers); tile size 0.5 mm +- (assumed: pressed and machined ceramic); pin position 1.0 mm +- (assumed: robot-welded studs); nominal gap 3.0 mm (assumed: our guess; no gap is public. The Shuttle's belly had 1.14 mm +-0.41, Lockheed, printed 1983); hull temperature change -200.0 K (assumed: room temperature to liquid-oxygen-cold skin); steel expansion 1.36e-05 1/K (assumed: mean 90-290 K, austenitic stainless, handbook)",
+  "script": "tolerances/stack.py"
+ },
+ "tile_gap_worst_max_warm": {
+  "value": 5.8373333333333335,
+  "unit": "mm",
+  "label": "computed",
+  "inputs": "ring height 1.0 mm +- (assumed: laser-trimmed coil edge, large sheet work); girth weld gap and shrinkage 0.7 mm +-, each joint (assumed: butt weld in 4 mm sheet); ring edges out of parallel 0.5 mm +- across 9 m (assumed: trim and fit-up); fit-up step at a joint 1.0 mm +- sideways (assumed: a quarter of the wall); hull radius 6.0 mm +- (assumed: 9 m thin ring, held round by its neighbours and stringers); tile size 0.5 mm +- (assumed: pressed and machined ceramic); pin position 1.0 mm +- (assumed: robot-welded studs); nominal gap 3.0 mm (assumed: our guess; no gap is public. The Shuttle's belly had 1.14 mm +-0.41, Lockheed, printed 1983); hull temperature change -200.0 K (assumed: room temperature to liquid-oxygen-cold skin); steel expansion 1.36e-05 1/K (assumed: mean 90-290 K, austenitic stainless, handbook)",
+  "script": "tolerances/stack.py"
+ },
+ "tile_gap_0.15pct_cold": {
+  "value": 0.8009834625785807,
+  "unit": "mm",
+  "label": "computed",
+  "inputs": "ring height 1.0 mm +- (assumed: laser-trimmed coil edge, large sheet work); girth weld gap and shrinkage 0.7 mm +-, each joint (assumed: butt weld in 4 mm sheet); ring edges out of parallel 0.5 mm +- across 9 m (assumed: trim and fit-up); fit-up step at a joint 1.0 mm +- sideways (assumed: a quarter of the wall); hull radius 6.0 mm +- (assumed: 9 m thin ring, held round by its neighbours and stringers); tile size 0.5 mm +- (assumed: pressed and machined ceramic); pin position 1.0 mm +- (assumed: robot-welded studs); nominal gap 3.0 mm (assumed: our guess; no gap is public. The Shuttle's belly had 1.14 mm +-0.41, Lockheed, printed 1983); hull temperature change -200.0 K (assumed: room temperature to liquid-oxygen-cold skin); steel expansion 1.36e-05 1/K (assumed: mean 90-290 K, austenitic stainless, handbook)",
+  "script": "tolerances/stack.py"
+ },
+ "tile_gap_99.85pct_cold": {
+  "value": 3.838205779220644,
+  "unit": "mm",
+  "label": "computed",
+  "inputs": "ring height 1.0 mm +- (assumed: laser-trimmed coil edge, large sheet work); girth weld gap and shrinkage 0.7 mm +-, each joint (assumed: butt weld in 4 mm sheet); ring edges out of parallel 0.5 mm +- across 9 m (assumed: trim and fit-up); fit-up step at a joint 1.0 mm +- sideways (assumed: a quarter of the wall); hull radius 6.0 mm +- (assumed: 9 m thin ring, held round by its neighbours and stringers); tile size 0.5 mm +- (assumed: pressed and machined ceramic); pin position 1.0 mm +- (assumed: robot-welded studs); nominal gap 3.0 mm (assumed: our guess; no gap is public. The Shuttle's belly had 1.14 mm +-0.41, Lockheed, printed 1983); hull temperature change -200.0 K (assumed: room temperature to liquid-oxygen-cold skin); steel expansion 1.36e-05 1/K (assumed: mean 90-290 K, austenitic stainless, handbook)",
+  "script": "tolerances/stack.py"
+ },
+ "tiles_touching_when_cold_per_10000": {
+  "value": 0.05,
+  "unit": "tiles",
+  "label": "computed",
+  "inputs": "ring height 1.0 mm +- (assumed: laser-trimmed coil edge, large sheet work); girth weld gap and shrinkage 0.7 mm +-, each joint (assumed: butt weld in 4 mm sheet); ring edges out of parallel 0.5 mm +- across 9 m (assumed: trim and fit-up); fit-up step at a joint 1.0 mm +- sideways (assumed: a quarter of the wall); hull radius 6.0 mm +- (assumed: 9 m thin ring, held round by its neighbours and stringers); tile size 0.5 mm +- (assumed: pressed and machined ceramic); pin position 1.0 mm +- (assumed: robot-welded studs); nominal gap 3.0 mm (assumed: our guess; no gap is public. The Shuttle's belly had 1.14 mm +-0.41, Lockheed, printed 1983); hull temperature change -200.0 K (assumed: room temperature to liquid-oxygen-cold skin); steel expansion 1.36e-05 1/K (assumed: mean 90-290 K, austenitic stainless, handbook)",
+  "script": "tolerances/stack.py"
+ },
+ "tiles_touching_when_cold_per_10000_at_shuttle_gap_1.14mm": {
+  "value": 1894.75,
+  "unit": "tiles",
+  "label": "computed",
+  "inputs": "ring height 1.0 mm +- (assumed: laser-trimmed coil edge, large sheet work); girth weld gap and shrinkage 0.7 mm +-, each joint (assumed: butt weld in 4 mm sheet); ring edges out of parallel 0.5 mm +- across 9 m (assumed: trim and fit-up); fit-up step at a joint 1.0 mm +- sideways (assumed: a quarter of the wall); hull radius 6.0 mm +- (assumed: 9 m thin ring, held round by its neighbours and stringers); tile size 0.5 mm +- (assumed: pressed and machined ceramic); pin position 1.0 mm +- (assumed: robot-welded studs); nominal gap 3.0 mm (assumed: our guess; no gap is public. The Shuttle's belly had 1.14 mm +-0.41, Lockheed, printed 1983); hull temperature change -200.0 K (assumed: room temperature to liquid-oxygen-cold skin); steel expansion 1.36e-05 1/K (assumed: mean 90-290 K, austenitic stainless, handbook)",
+  "script": "tolerances/stack.py"
+ },
+ "flat_tile_edge_lift_on_curved_hull": {
+  "value": 1.7780277777777778,
+  "unit": "mm",
+  "label": "computed",
+  "inputs": "ring height 1.0 mm +- (assumed: laser-trimmed coil edge, large sheet work); girth weld gap and shrinkage 0.7 mm +-, each joint (assumed: butt weld in 4 mm sheet); ring edges out of parallel 0.5 mm +- across 9 m (assumed: trim and fit-up); fit-up step at a joint 1.0 mm +- sideways (assumed: a quarter of the wall); hull radius 6.0 mm +- (assumed: 9 m thin ring, held round by its neighbours and stringers); tile size 0.5 mm +- (assumed: pressed and machined ceramic); pin position 1.0 mm +- (assumed: robot-welded studs); nominal gap 3.0 mm (assumed: our guess; no gap is public. The Shuttle's belly had 1.14 mm +-0.41, Lockheed, printed 1983); hull temperature change -200.0 K (assumed: room temperature to liquid-oxygen-cold skin); steel expansion 1.36e-05 1/K (assumed: mean 90-290 K, austenitic stainless, handbook)",
+  "script": "tolerances/stack.py"
+ },
+ "hull_shrinks_in_diameter_when_cold": {
+  "value": -24.48,
+  "unit": "mm",
+  "label": "computed",
+  "inputs": "ring height 1.0 mm +- (assumed: laser-trimmed coil edge, large sheet work); girth weld gap and shrinkage 0.7 mm +-, each joint (assumed: butt weld in 4 mm sheet); ring edges out of parallel 0.5 mm +- across 9 m (assumed: trim and fit-up); fit-up step at a joint 1.0 mm +- sideways (assumed: a quarter of the wall); hull radius 6.0 mm +- (assumed: 9 m thin ring, held round by its neighbours and stringers); tile size 0.5 mm +- (assumed: pressed and machined ceramic); pin position 1.0 mm +- (assumed: robot-welded studs); nominal gap 3.0 mm (assumed: our guess; no gap is public. The Shuttle's belly had 1.14 mm +-0.41, Lockheed, printed 1983); hull temperature change -200.0 K (assumed: room temperature to liquid-oxygen-cold skin); steel expansion 1.36e-05 1/K (assumed: mean 90-290 K, austenitic stainless, handbook)",
+  "script": "tolerances/stack.py"
+ },
+ "hull_shrinks_in_length_ship_barrel_when_cold": {
+  "value": -104.75808,
+  "unit": "mm",
+  "label": "computed",
+  "inputs": "ring height 1.0 mm +- (assumed: laser-trimmed coil edge, large sheet work); girth weld gap and shrinkage 0.7 mm +-, each joint (assumed: butt weld in 4 mm sheet); ring edges out of parallel 0.5 mm +- across 9 m (assumed: trim and fit-up); fit-up step at a joint 1.0 mm +- sideways (assumed: a quarter of the wall); hull radius 6.0 mm +- (assumed: 9 m thin ring, held round by its neighbours and stringers); tile size 0.5 mm +- (assumed: pressed and machined ceramic); pin position 1.0 mm +- (assumed: robot-welded studs); nominal gap 3.0 mm (assumed: our guess; no gap is public. The Shuttle's belly had 1.14 mm +-0.41, Lockheed, printed 1983); hull temperature change -200.0 K (assumed: room temperature to liquid-oxygen-cold skin); steel expansion 1.36e-05 1/K (assumed: mean 90-290 K, austenitic stainless, handbook)",
+  "script": "tolerances/stack.py"
+ }
+}

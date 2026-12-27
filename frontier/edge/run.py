@@ -1,0 +1,28 @@
+"""The cases promised in prediction.md. python run.py part N   writes parts/N.json ; python run.py quick (or --quick, 15 s) guards the headline ; python run.py collect  writes results.json
+Parts 0, 1 and 7 (one dent alone: 0.25 and 0.5 walls, other shapes) were stopped as too slow; sweep.py does them with shorter series."""
+import json, math, os, sys, time, numpy as np; from shell import *; H = os.path.dirname(os.path.abspath(__file__)); E, R, t = 200e9, 4.5, .00397; q = q_of(R, t); BAR = lambda p: pbar(p*1e5, E, R, t); L0 = 1.834
+D, PS = (.25, .5, 1., 2.), (0, 1, 2, 4, 6)
+def one(d, p, L, kmax=None, shape=dentA, cell=None):
+    c = cell or (q*L if L else (300. if d < 1 else 150.)); s, mu, ph = Shell(d, c, BAR(p), shape=shape, kmax=kmax or (5. if L else 3.)).strength(phis=(0., math.pi/2, math.pi) if L else (0.,), mus=np.geomspace(.06, 1.6, 24 if L else 16)); return dict(depth=d, bar=p, spacing_m=L, strength=round(float(s), 6), waves_round=round(float(mu*q*R), 1), phase=round(ph/math.pi, 2))
+narrow, wide = (lambda k: dentA(k, .5)), (lambda k: dentA(k, 2.)); SH = {"half width": narrow, "double width": wide, "bell": bell}
+SW = (.4, .5, .6, .7, .8, .9, 1., 1.15, 1.3, 1.5, 1.7, 2., 2.3, 2.7, 3.2, 4.)
+PARTS = [[lambda d=d, p=p: one(d, p, None) for p in PS] for d in D]+[[lambda d=d, p=p: one(d, p, L0) for d in D for p in PS]]+[[lambda L=L, d=d: one(d, 6, L) for d in (.25, 1.) for L in SW]]
+PARTS += [[lambda d=d, p=p, n=n, L=L: dict(one(d, p, L, shape=SH[n]), shape=n) for n in SH for d, p in ((1., 0), (1., 6), (.25, 6)) for L in (L0,)], [lambda d=d, p=p, n=n: dict(one(d, p, None, shape=SH[n]), shape=n) for n in SH for d, p in ((1., 0), (1., 6), (.25, 6))]]
+PARTS += [[lambda: dict(one(1., 6, L0, kmax=3.), mesh="kmax 3"), lambda: dict(one(1., 6, L0, kmax=10.), mesh="kmax 10"), lambda: dict(one(1., 0, L0, kmax=3.), mesh="kmax 3"), lambda: dict(one(1., 0, L0, kmax=10.), mesh="kmax 10"), lambda: dict(one(1., 6, None, kmax=6.), mesh="kmax 6"), lambda: dict(one(1., 6, None, cell=300.), mesh="cell 300"), lambda: dict(one(.25, 6, L0, kmax=10.), mesh="kmax 10"), lambda: dict(one(.25, 6, None, cell=450., kmax=2.5), mesh="cell 450")]]
+if __name__ == "__main__":
+    if sys.argv[1] == "part":
+        n = int(sys.argv[2]); T0 = time.time(); o = [f() for f in PARTS[n]]; os.makedirs(f"{H}/parts", exist_ok=True); json.dump(dict(rows=o, solves=COUNT[0]), open(f"{H}/parts/{n}.json", "w"), indent=0); print(n, len(o), round(time.time()-T0), "s"); [print(r) for r in o]
+    if sys.argv[1].strip("-") == "quick":
+        G = dict(phis=(0., math.pi), mus=np.geomspace(.12, .4, 10)); f = lambda d, p, c, k=3.: float(Shell(d, c, BAR(p), kmax=k).strength(**G)[0]); r = dict(one_wall_0bar_seams=f(1., 0, q*L0), one_wall_0bar_alone=f(1., 0, 75.), one_wall_1bar_seams=f(1., 1, q*L0), one_wall_6bar_seams=f(1., 6, q*L0), hutchinson_check=float(Shell(0, 2*math.pi, 2., nu=1/3, wave=.16).strength(phis=(math.pi,), modes=(-1, 0), mus=np.geomspace(.1, 2, 24))[0]))
+        json.dump(r, open(f"{H}/quick.json", "w"), indent=1); print(r)
+    if sys.argv[1] == "collect":
+        J = lambda n: json.load(open(f"{H}/parts/{n}.json")); A = J("alone")["rows"]+J(2)["rows"]+J(3)["rows"]; al = {(r["depth"], r["bar"]): r["strength"] for r in A}; sp = {(r["depth"], r["bar"]): r["strength"] for r in J(4)["rows"]}; X = J("pressure")["rows"]; al.update({(r["depth"], r["bar"]): r["strength"] for r in X if not r["spacing_m"]}); sp.update({(r["depth"], r["bar"]): r["strength"] for r in X if r["spacing_m"]}); cc = json.load(open(f"{H}/calculix.json")); rt = math.sqrt(R*t); T = []
+        def best(d, p, L):                            # finest mesh for each wave number, then the lowest
+            c = {}; [c.__setitem__(x["waves_round"], x) for x in sorted(cc, key=lambda x: x["elements"]) if (x["depth"], x["bar"], x["spacing_m"], x["thinner"]) == (d, p, L, 1.)]; return min((x["strength"] for x in c.values()), default=None)
+        for d in D:
+            for p in sorted(p for e, p in sp if e == d):
+                a, s = al.get((d, p)), sp[d, p]; ca, cs = best(d, p, None), best(d, p, L0); T.append(dict(dent_walls=d, bar=p, alone=a and round(a, 4), seams=round(s, 4), neighbours_pct=a and round(100*(s/a-1), 1), cost_won_back_pct=round(100*(s-sp[d, 0])/(1-sp[d, 0]), 1) if p else None, calculix_alone=ca, calculix_seams=cs, calculix_neighbours_pct=ca and cs and round(100*(cs/ca-1), 1)))
+        S_ = [dict(dent_walls=r["depth"], bar=r["bar"], spacing_m=r["spacing_m"], spacing_over_sqrt_Rt=round(r["spacing_m"]/rt, 1), strength=r["strength"], against_alone_pct=(r["depth"], r["bar"]) in al and round(100*(r["strength"]/al[r["depth"], r["bar"]]-1), 1)) for r in sorted(J("spacing")["rows"]+J(5)["rows"], key=lambda r: (r["bar"], r["depth"], r["spacing_m"]))]
+        json.dump(dict(what="strength = net squeeze at buckling over the perfect-cylinder value; elastic; dent depths assumed", label="computed", inputs="radius 4.5 m, wall 3.97 mm (inferred), 200 GPa, 0.3; dent exp(-pi x/l)(cos + sin), l = 2.44 sqrt(R t); sqrt(R t) = %.4f m" % rt, by_pressure=T, by_spacing=S_), open(f"{H}/neighbours.json", "w"), indent=0)
+        n = sum(J(i)["solves"] for i in (2, 3, 4, 5, 6, 8, "alone", "spacing", "shapes", "pressure")); V = json.load(open(f"{H}/validation.json"))["solves"]
+        json.dump(dict(what="see neighbours.json for the two main tables", hoop_stress_at_6_bar_MPa=round(6e5*R/t/1e6), perfect_cylinder_squeeze_MPa=round(E*t/R/math.sqrt(3*(1-NU**2))/1e6, 1), shapes_seams=J(6)["rows"], shapes_alone=J("shapes")["rows"], mesh=J(8)["rows"], calculix=cc, solves=dict(ours_cases=n, ours_validation=V, calculix=sum(c["solves"] for c in cc))), open(f"{H}/results.json", "w"), indent=0); [print(list(x.values())) for x in T+S_]

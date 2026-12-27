@@ -1,0 +1,50 @@
+{
+ "what": "a skin of methane ice inside a bare steel fuel pipe in chilled oxygen",
+ "label": "computed, on assumed temperatures and an assumed bare wall",
+ "script": "frontier/edge/icepipe/run.py",
+ "chance_of_ice": 0.901,
+ "ice_mm": [
+  0.0,
+  1.26,
+  7.22
+ ],
+ "ice_kg": [
+  0.0,
+  236.0,
+  1357.0
+ ],
+ "first_ice_s": [
+  0.0,
+  0.0,
+  1260.0
+ ],
+ "methane_cooled_K": [
+  1.1,
+  4.3,
+  10.6
+ ],
+ "middle_case_mm": {
+  "1 min": 0.24,
+  "5 min": 0.37,
+  "10 min": 0.56,
+  "20 min": 1.0,
+  "25 min": 1.26,
+  "40 min": 2.18
+ },
+ "twice_the_time": 2.18,
+ "middle_case_kW_per_m2": 2.9,
+ "pull_of_each_input": {
+  "To": -0.44,
+  "Tm": -0.74,
+  "wall": -0.08,
+  "ks": 0.19,
+  "fo": 0.22,
+  "fm": -0.27,
+  "minutes": 0.23
+ },
+ "bets": {
+  "ice in nine of ten": "too close to call",
+  "middle 1 to 5 mm": "won",
+  "twice the time, less than twice the ice": "lost"
+ }
+}

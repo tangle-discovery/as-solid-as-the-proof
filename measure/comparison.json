@@ -1,0 +1,700 @@
+{
+ "rows": [
+  {
+   "id": "1",
+   "name": "ship length, nose tip to skirt bottom",
+   "m1": 52.1,
+   "e1": 0.6,
+   "m2": 52.5,
+   "e2": 0.35,
+   "diff": 0.4,
+   "pct": 0.8,
+   "within": true,
+   "m1_from": "render",
+   "m2_from": "render"
+  },
+  {
+   "id": "2",
+   "name": "booster length incl. hot-stage ring and engines",
+   "m1": 71.1,
+   "e1": 0.8,
+   "m2": 71.4,
+   "e2": 0.6,
+   "diff": 0.3,
+   "pct": 0.4,
+   "within": true,
+   "m1_from": "render",
+   "m2_from": "render"
+  },
+  {
+   "id": "3",
+   "name": "ring height, booster barrel (mean of 9 rings, 10 seams)",
+   "m1": 1.832,
+   "e1": 0.012,
+   "m2": 1.834,
+   "e2": 0.01,
+   "diff": 0.002,
+   "pct": 0.1,
+   "within": true,
+   "m1_from": "photo",
+   "m2_from": "photo"
+  },
+  {
+   "id": "4",
+   "name": "ring height, ship barrel (mean of 17 rings, 18 seams)",
+   "m1": 1.85,
+   "e1": 0.1,
+   "m2": 1.78,
+   "e2": 0.08,
+   "diff": -0.07,
+   "pct": -3.8,
+   "within": true,
+   "m1_from": "photo",
+   "m2_from": "photo"
+  },
+  {
+   "id": "5",
+   "name": "hot-stage open height, underside of top ring to dome/hull edge",
+   "m1": 2.66,
+   "e1": 0.1,
+   "m2": 2.7,
+   "e2": 0.03,
+   "diff": 0.04,
+   "pct": 1.5,
+   "within": true,
+   "m1_from": "render",
+   "m2_from": "photo"
+  },
+  {
+   "id": "6",
+   "name": "top of booster to first solid hull",
+   "m1": 2.99,
+   "e1": 0.1,
+   "m2": 3.04,
+   "e2": 0.03,
+   "diff": 0.05,
+   "pct": 1.7,
+   "within": true,
+   "m1_from": "render",
+   "m2_from": "photo"
+  },
+  {
+   "id": "7",
+   "name": "truss struts round the ring",
+   "m1": 40.0,
+   "e1": 0.0,
+   "m2": 40.0,
+   "e2": 0.0,
+   "diff": 0.0,
+   "pct": 0.0,
+   "within": true,
+   "m1_from": "render",
+   "m2_from": "photo"
+  },
+  {
+   "id": "8",
+   "name": "grid fin reach, hull skin to outer edge",
+   "m1": 3.98,
+   "e1": 0.15,
+   "m2": 4.07,
+   "e2": 0.1,
+   "diff": 0.09,
+   "pct": 2.3,
+   "within": true,
+   "m1_from": "render",
+   "m2_from": "photo"
+  },
+  {
+   "id": "9",
+   "name": "grid fin width, flat to flat (chordwise)",
+   "m1": 3.5,
+   "e1": 0.15,
+   "m2": 3.53,
+   "e2": 0.1,
+   "diff": 0.03,
+   "pct": 0.9,
+   "within": true,
+   "m1_from": "photo",
+   "m2_from": "photo"
+  },
+  {
+   "id": "10",
+   "name": "grid fin depth at wall intersections",
+   "m1": 0.41,
+   "e1": 0.04,
+   "m2": 0.46,
+   "e2": 0.03,
+   "diff": 0.05,
+   "pct": 12.2,
+   "within": true,
+   "m1_from": "photo",
+   "m2_from": "photo"
+  },
+  {
+   "id": "11",
+   "name": "grid fin mid-plane below top of booster",
+   "m1": 6.45,
+   "e1": 0.15,
+   "m2": 6.68,
+   "e2": 0.05,
+   "diff": 0.23,
+   "pct": 3.6,
+   "within": true,
+   "m1_from": "photo",
+   "m2_from": "photo"
+  },
+  {
+   "id": "12",
+   "name": "grid fin lattice wall spacing (square cells turned 45 deg)",
+   "m1": 0.35,
+   "e1": 0.02,
+   "m2": 0.36,
+   "e2": 0.015,
+   "diff": 0.01,
+   "pct": 2.9,
+   "within": true,
+   "m1_from": "photo",
+   "m2_from": "photo"
+  },
+  {
+   "id": "13",
+   "name": "angles between grid fins: 90 / 90 / 180 deg",
+   "m1": 90.0,
+   "e1": 1.0,
+   "m2": 90.0,
+   "e2": 1.5,
+   "diff": 0.0,
+   "pct": 0.0,
+   "within": true,
+   "m1_from": "render",
+   "m2_from": "photo"
+  },
+  {
+   "id": "13b",
+   "name": "angles between grid fins, second view",
+   "m1": 90.0,
+   "e1": 4.0,
+   "m2": 90.0,
+   "e2": 2.0,
+   "diff": 0.0,
+   "pct": 0.0,
+   "within": true,
+   "m1_from": "photo",
+   "m2_from": "render"
+  },
+  {
+   "id": "14b",
+   "name": "chine length, short pair",
+   "m1": 22.4,
+   "e1": 0.4,
+   "m2": 22.3,
+   "e2": 0.4,
+   "diff": -0.1,
+   "pct": -0.4,
+   "within": true,
+   "m1_from": "render",
+   "m2_from": "render"
+  },
+  {
+   "id": "15",
+   "name": "chine width, radial reach from hull",
+   "m1": 1.23,
+   "e1": 0.08,
+   "m2": 1.07,
+   "e2": 0.07,
+   "diff": -0.16,
+   "pct": -13.0,
+   "within": true,
+   "m1_from": "render",
+   "m2_from": "render"
+  },
+  {
+   "id": "16",
+   "name": "number of chines",
+   "m1": 4.0,
+   "e1": 0.0,
+   "m2": 4.0,
+   "e2": 0.0,
+   "diff": 0.0,
+   "pct": 0.0,
+   "within": true,
+   "m1_from": "render",
+   "m2_from": "render"
+  },
+  {
+   "id": "17",
+   "name": "nosecone height, tangent point to tip",
+   "m1": 13.3,
+   "e1": 0.7,
+   "m2": 12.9,
+   "e2": 0.6,
+   "diff": -0.4,
+   "pct": -3.0,
+   "within": true,
+   "m1_from": "render",
+   "m2_from": "render"
+  },
+  {
+   "id": "18",
+   "name": "forward flap root length (hinge line)",
+   "m1": 6.3,
+   "e1": 0.25,
+   "m2": 6.5,
+   "e2": 0.25,
+   "diff": 0.2,
+   "pct": 3.2,
+   "within": true,
+   "m1_from": "render",
+   "m2_from": "render"
+  },
+  {
+   "id": "19",
+   "name": "forward flap reach from hull",
+   "m1": 2.65,
+   "e1": 0.1,
+   "m2": 3.35,
+   "e2": 0.2,
+   "diff": 0.7,
+   "pct": 26.4,
+   "within": false,
+   "m1_from": "render",
+   "m2_from": "render"
+  },
+  {
+   "id": "20",
+   "name": "aft flap root length, moving part",
+   "m1": 12.06,
+   "e1": 0.15,
+   "m2": 12.1,
+   "e2": 0.2,
+   "diff": 0.04,
+   "pct": 0.3,
+   "within": true,
+   "m1_from": "render",
+   "m2_from": "render"
+  },
+  {
+   "id": "21",
+   "name": "aft flap reach from hull",
+   "m1": 3.66,
+   "e1": 0.1,
+   "m2": 3.65,
+   "e2": 0.12,
+   "diff": -0.01,
+   "pct": -0.3,
+   "within": true,
+   "m1_from": "render",
+   "m2_from": "render"
+  },
+  {
+   "id": "22",
+   "name": "aft flap trailing edge above skirt bottom",
+   "m1": 0.0,
+   "e1": 0.1,
+   "m2": 0.1,
+   "e2": 0.1,
+   "diff": 0.1,
+   "pct": null,
+   "within": true,
+   "m1_from": "render",
+   "m2_from": "render"
+  },
+  {
+   "id": "23",
+   "name": "windward tile boundary, half-angle from windward line, mid barrel",
+   "m1": 77.95,
+   "e1": 0.75,
+   "m2": 78.0,
+   "e2": 1.5,
+   "diff": 0.05,
+   "pct": 0.1,
+   "within": true,
+   "m1_from": "render",
+   "m2_from": "render"
+  },
+  {
+   "id": "24",
+   "name": "ship raceway length (each of two)",
+   "m1": 29.9,
+   "e1": 0.3,
+   "m2": 30.5,
+   "e2": 0.4,
+   "diff": 0.6,
+   "pct": 2.0,
+   "within": true,
+   "m1_from": "render",
+   "m2_from": "render"
+  },
+  {
+   "id": "25",
+   "name": "transfer tube diameter, over its stiffener rings",
+   "m1": 2.92,
+   "e1": 0.12,
+   "m2": 2.95,
+   "e2": 0.1,
+   "diff": 0.03,
+   "pct": 1.0,
+   "within": true,
+   "m1_from": "photo",
+   "m2_from": "photo"
+  },
+  {
+   "id": "26",
+   "name": "transfer tube visible length",
+   "m1": 24.1,
+   "e1": 1.5,
+   "m2": 27.0,
+   "e2": 2.0,
+   "diff": 2.9,
+   "pct": 12.0,
+   "within": true,
+   "m1_from": "photo",
+   "m2_from": "photo"
+  },
+  {
+   "id": "27",
+   "name": "Raptor 3 nozzle exit diameter / overall height",
+   "m1": 0.445,
+   "e1": 0.012,
+   "m2": 0.444,
+   "e2": 0.005,
+   "diff": -0.001,
+   "pct": -0.2,
+   "within": true,
+   "m1_from": "photo",
+   "m2_from": "render"
+  },
+  {
+   "id": "28",
+   "name": "chopstick arm: tip to front corner of tower (Pad 2)",
+   "m1": 27.0,
+   "e1": 5.0,
+   "m2": 24.0,
+   "e2": 2.5,
+   "diff": -3.0,
+   "pct": -11.1,
+   "within": true,
+   "m1_from": "photo",
+   "m2_from": "photo"
+  },
+  {
+   "id": "29",
+   "name": "tower truss bay height (Pad 2)",
+   "m1": 6.0,
+   "e1": 0.4,
+   "m2": 5.5,
+   "e2": 0.3,
+   "diff": -0.5,
+   "pct": -8.3,
+   "within": true,
+   "m1_from": "photo",
+   "m2_from": "photo"
+  },
+  {
+   "id": "31b",
+   "name": "payload slot, width along the hull",
+   "m1": 8.4,
+   "e1": 0.2,
+   "m2": 8.6,
+   "e2": 0.2,
+   "diff": 0.2,
+   "pct": 2.4,
+   "within": true,
+   "m1_from": "render",
+   "m2_from": "render"
+  },
+  {
+   "id": "32",
+   "name": "hex tile pitch, flat to flat incl. gap",
+   "m1": 0.253,
+   "e1": 0.01,
+   "m2": 0.25,
+   "e2": 0.01,
+   "diff": -0.003,
+   "pct": -1.2,
+   "within": true,
+   "m1_from": "photo",
+   "m2_from": "photo"
+  }
+ ],
+ "only": {
+  "m1": [
+   {
+    "id": "1b",
+    "name": "ship length nose tip to skirt bottom, cross-check",
+    "v": 51.7,
+    "e": 0.9,
+    "src": "https://content.spacex.com/cms-assets/assets/20260511_Wet_Dress_Actual_2_259bcb3ae9.jpg",
+    "render": false
+   },
+   {
+    "id": "2b",
+    "name": "full stack nose tip to nozzle exit plane",
+    "v": 125.0,
+    "e": 1.5,
+    "src": "https://content.spacex.com/cms-assets/assets/V3_FS_MOBILE.mp4",
+    "render": true
+   },
+   {
+    "id": "2c",
+    "name": "booster top to launch mount ring (not full length)",
+    "v": 65.9,
+    "e": 0.8,
+    "src": "https://content.spacex.com/cms-assets/assets/20260511_Wet_Dress_Actual_2_259bcb3ae9.jpg",
+    "render": false
+   },
+   {
+    "id": "3b",
+    "name": "ring height, booster barrel, second photo",
+    "v": 1.833,
+    "e": 0.03,
+    "src": "https://content.spacex.com/cms-assets/assets/B19_Transport_2603083576_1cc29f2c4f.jpg",
+    "render": false
+   },
+   {
+    "id": "6b",
+    "name": "top of booster to first solid hull, cross-check",
+    "v": 3.02,
+    "e": 0.1,
+    "src": "https://content.spacex.com/cms-assets/assets/B19_Lift_Pad2_2603083611_083bb17256.jpg",
+    "render": false
+   },
+   {
+    "id": "8b",
+    "name": "grid fin reach from hull, cross-check",
+    "v": 4.01,
+    "e": 0.12,
+    "src": "https://content.spacex.com/cms-assets/assets/B19_Lift_Pad2_2603083611_083bb17256.jpg",
+    "render": false
+   },
+   {
+    "id": "9b",
+    "name": "grid fin width across, cross-check",
+    "v": 3.6,
+    "e": 0.25,
+    "src": "https://content.spacex.com/cms-assets/assets/V3_BOOSTER_MOBILE.mp4",
+    "render": true
+   },
+   {
+    "id": "11b",
+    "name": "grid fin top face below top of booster, render",
+    "v": 4.75,
+    "e": 0.15,
+    "src": "https://content.spacex.com/cms-assets/assets/V3_BOOSTER_MOBILE.mp4",
+    "render": true
+   },
+   {
+    "id": "14a",
+    "name": "chine length, long pair",
+    "v": 31.4,
+    "e": 0.4,
+    "src": "https://content.spacex.com/cms-assets/assets/V3_BOOSTER_MOBILE.mp4",
+    "render": true
+   },
+   {
+    "id": "15b",
+    "name": "chine width, cross-check",
+    "v": 1.27,
+    "e": 0.12,
+    "src": "https://content.spacex.com/cms-assets/assets/20260511_Wet_Dress_Actual_2_259bcb3ae9.jpg",
+    "render": false
+   },
+   {
+    "id": "19b",
+    "name": "forward flap reach from 4.5 m radius, cross-check",
+    "v": 2.5,
+    "e": 0.3,
+    "src": "https://content.spacex.com/cms-assets/assets/S39_6_Engine_Static_Fire_04142600114_d9f1acc588.jpg",
+    "render": false
+   },
+   {
+    "id": "20b",
+    "name": "aft flap fairing top to flap foot, cross-check of 20",
+    "v": 14.0,
+    "e": 0.6,
+    "src": "https://content.spacex.com/cms-assets/assets/S39_6_Engine_Static_Fire_04142600114_d9f1acc588.jpg",
+    "render": false
+   },
+   {
+    "id": "21b",
+    "name": "aft flap reach from hull, cross-check",
+    "v": 3.7,
+    "e": 0.25,
+    "src": "https://content.spacex.com/cms-assets/assets/S39_6_Engine_Static_Fire_04142600114_d9f1acc588.jpg",
+    "render": false
+   },
+   {
+    "id": "23b",
+    "name": "windward tile boundary, tiled angle (deg), cross-check",
+    "v": 208.0,
+    "e": 5.0,
+    "src": "https://content.spacex.com/cms-assets/assets/20260511_Wet_Dress_Actual_2_259bcb3ae9.jpg",
+    "render": false
+   },
+   {
+    "id": "24b",
+    "name": "ship raceway length, cross-check",
+    "v": 30.1,
+    "e": 0.8,
+    "src": "https://content.spacex.com/cms-assets/assets/20260511_Wet_Dress_Actual_2_259bcb3ae9.jpg",
+    "render": false
+   },
+   {
+    "id": "31a",
+    "name": "payload door slot height",
+    "v": 0.9,
+    "e": 0.1,
+    "src": "https://content.spacex.com/cms-assets/assets/V3_SHIP_MOBILE.mp4",
+    "render": true
+   },
+   {
+    "id": "31c",
+    "name": "payload door slot height, cross-check",
+    "v": 0.83,
+    "e": 0.1,
+    "src": "https://content.spacex.com/cms-assets/assets/20260511_Wet_Dress_Actual_2_259bcb3ae9.jpg",
+    "render": false
+   },
+   {
+    "id": "5c",
+    "name": "hot-stage open truss height, cross-check",
+    "v": 2.66,
+    "e": 0.12,
+    "src": "https://content.spacex.com/cms-assets/assets/B19_Lift_Pad2_2603083611_083bb17256.jpg",
+    "render": false
+   },
+   {
+    "id": "14c above mount",
+    "name": "chine top above launch mount ring, left chine, cross-check",
+    "v": 22.1,
+    "e": 0.8,
+    "src": "https://content.spacex.com/cms-assets/assets/20260511_Wet_Dress_Actual_2_259bcb3ae9.jpg",
+    "render": false
+   },
+   {
+    "id": "30 above mount",
+    "name": "tower top above launch mount ring",
+    "v": 126.0,
+    "e": 8.0,
+    "src": "https://content.spacex.com/cms-assets/assets/20260511_Wet_Dress_Actual_2_259bcb3ae9.jpg + https://content.spacex.com/cms-assets/assets/20260415_BOOSTER_19_STATIC_FIRE_924_271042d789.jpg",
+    "render": false
+   }
+  ],
+  "m2": [
+   {
+    "id": "5b",
+    "name": "hot-stage top ring band height",
+    "v": 0.34,
+    "e": 0.02,
+    "src": "B19_Lift_Pad2_2603083611",
+    "render": false
+   },
+   {
+    "id": "14",
+    "name": "chine length, long pair",
+    "v": 31.4,
+    "e": 0.4,
+    "src": "V3_BOOSTER_WEB/MOBILE.mp4 (turntable)",
+    "render": true
+   },
+   {
+    "id": "14c",
+    "name": "chine length, long pair, photo check",
+    "v": 28.5,
+    "e": 1.5,
+    "src": "Flight_13_Website_Desktop_6",
+    "render": false
+   },
+   {
+    "id": "14d",
+    "name": "chine length, short pair, photo check",
+    "v": 22.2,
+    "e": 0.6,
+    "src": "20260511_Wet_Dress_Actual_2 + Flight_13_Website_Desktop_6 + B19_Lift_Pad2",
+    "render": false
+   },
+   {
+    "id": "19p",
+    "name": "forward flap reach from hull, photo check",
+    "v": 3.1,
+    "e": 0.35,
+    "src": "20260511_Wet_Dress_Actual_2 (real S39)",
+    "render": false
+   },
+   {
+    "id": "20p",
+    "name": "aft flap root incl. front fairing, photo check",
+    "v": 12.1,
+    "e": 0.4,
+    "src": "20260511_Wet_Dress_Actual_2 (real S39)",
+    "render": false
+   },
+   {
+    "id": "21p",
+    "name": "aft flap reach from hull, photo check",
+    "v": 3.5,
+    "e": 0.2,
+    "src": "20260511_Wet_Dress_Actual_2 (real S39)",
+    "render": false
+   },
+   {
+    "id": "22p",
+    "name": "aft flap trailing edge above skirt bottom, photo check",
+    "v": 0.2,
+    "e": 0.3,
+    "src": "20260511_Wet_Dress_Actual_2 (real S39)",
+    "render": false
+   },
+   {
+    "id": "23p",
+    "name": "windward tile boundary half-angle, photo check",
+    "v": 79.0,
+    "e": 3.0,
+    "src": "20260511_Wet_Dress_Actual_2 (real S39)",
+    "render": false
+   },
+   {
+    "id": "24p",
+    "name": "ship raceway length, photo check",
+    "v": 30.6,
+    "e": 0.5,
+    "src": "20260511_Wet_Dress_Actual_2 (real S39)",
+    "render": false
+   },
+   {
+    "id": "28b",
+    "name": "chopstick arm: straight top chord only, tip to inner bend",
+    "v": 17.2,
+    "e": 1.0,
+    "src": "B19_Lift_Pad2_2603083611",
+    "render": false
+   },
+   {
+    "id": "30",
+    "name": "tower height, base of steel to roof edge (Pad 2)",
+    "v": 135.0,
+    "e": 6.0,
+    "src": "Flight_13_Website_Desktop_6 (with the other two)",
+    "render": false
+   },
+   {
+    "id": "31",
+    "name": "payload slot, height (outline)",
+    "v": 0.87,
+    "e": 0.08,
+    "src": "V3_SHIP_WEB/MOBILE.mp4 (turntable)",
+    "render": true
+   },
+   {
+    "id": "31p",
+    "name": "payload slot height, photo check",
+    "v": 0.97,
+    "e": 0.15,
+    "src": "20260511_Wet_Dress_Actual_2 (real S39)",
+    "render": false
+   }
+  ]
+ },
+ "n": 32,
+ "within": 31
+}

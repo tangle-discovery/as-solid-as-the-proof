@@ -1,0 +1,165 @@
+{
+"rows": [
+{
+"depth": 1.0,
+"bar": 0.05,
+"spacing_m": 1.834,
+"strength": 0.32325,
+"waves_round": 18.1,
+"phase": 1.0
+},
+{
+"depth": 1.0,
+"bar": 0.05,
+"spacing_m": null,
+"strength": 0.37896,
+"waves_round": 20.1,
+"phase": 0.0
+},
+{
+"depth": 2.0,
+"bar": 0.05,
+"spacing_m": 1.834,
+"strength": 0.20691,
+"waves_round": 14.4,
+"phase": 1.0
+},
+{
+"depth": 2.0,
+"bar": 0.05,
+"spacing_m": null,
+"strength": 0.34815,
+"waves_round": 13.3,
+"phase": 0.0
+},
+{
+"depth": 1.0,
+"bar": 0.2,
+"spacing_m": 1.834,
+"strength": 0.4725,
+"waves_round": 16.4,
+"phase": 1.0
+},
+{
+"depth": 1.0,
+"bar": 0.2,
+"spacing_m": null,
+"strength": 0.51737,
+"waves_round": 19.9,
+"phase": 0.0
+},
+{
+"depth": 2.0,
+"bar": 0.2,
+"spacing_m": 1.834,
+"strength": 0.3298,
+"waves_round": 13.2,
+"phase": 1.0
+},
+{
+"depth": 2.0,
+"bar": 0.2,
+"spacing_m": null,
+"strength": 0.53173,
+"waves_round": 14.2,
+"phase": 0.0
+},
+{
+"depth": 1.0,
+"bar": 0.5,
+"spacing_m": 1.834,
+"strength": 0.63771,
+"waves_round": 13.6,
+"phase": 1.0
+},
+{
+"depth": 1.0,
+"bar": 0.5,
+"spacing_m": null,
+"strength": 0.68654,
+"waves_round": 18.5,
+"phase": 0.0
+},
+{
+"depth": 2.0,
+"bar": 0.5,
+"spacing_m": 1.834,
+"strength": 0.48605,
+"waves_round": 11.5,
+"phase": 1.0
+},
+{
+"depth": 2.0,
+"bar": 0.5,
+"spacing_m": null,
+"strength": 0.68043,
+"waves_round": 15.3,
+"phase": 0.0
+},
+{
+"depth": 1.0,
+"bar": 1.5,
+"spacing_m": 1.834,
+"strength": 0.83593,
+"waves_round": 8.7,
+"phase": 1.0
+},
+{
+"depth": 1.0,
+"bar": 1.5,
+"spacing_m": null,
+"strength": 0.85354,
+"waves_round": 15.7,
+"phase": 0.0
+},
+{
+"depth": 2.0,
+"bar": 1.5,
+"spacing_m": 1.834,
+"strength": 0.71575,
+"waves_round": 8.3,
+"phase": 1.0
+},
+{
+"depth": 2.0,
+"bar": 1.5,
+"spacing_m": null,
+"strength": 0.79639,
+"waves_round": 13.8,
+"phase": 0.0
+},
+{
+"depth": 1.0,
+"bar": 3.0,
+"spacing_m": 1.834,
+"strength": 0.90851,
+"waves_round": 12.0,
+"phase": 0.0
+},
+{
+"depth": 1.0,
+"bar": 3.0,
+"spacing_m": null,
+"strength": 0.91593,
+"waves_round": 12.6,
+"phase": 0.0
+},
+{
+"depth": 2.0,
+"bar": 3.0,
+"spacing_m": 1.834,
+"strength": 0.83615,
+"waves_round": 6.1,
+"phase": 1.0
+},
+{
+"depth": 2.0,
+"bar": 3.0,
+"spacing_m": null,
+"strength": 0.86251,
+"waves_round": 11.4,
+"phase": 0.0
+}
+],
+"solves": 10419
+}

@@ -1,0 +1,1738 @@
+[
+{
+"name": "exit sill plate",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 1364
+},
+{
+"name": "sill screw",
+"mat": "steel",
+"grade": "D",
+"n": 88,
+"tri": 228
+},
+{
+"name": "exit side roller in fork",
+"mat": "machined",
+"grade": "D",
+"n": 10,
+"tri": 324
+},
+{
+"name": "exit side roller beam",
+"mat": "paint_white",
+"grade": "D",
+"n": 2,
+"tri": 220
+},
+{
+"name": "level switch with roller lever",
+"mat": "yellow",
+"grade": "D",
+"n": 84,
+"tri": 236
+},
+{
+"name": "level switch lead",
+"mat": "cable",
+"grade": "D",
+"n": 84,
+"tri": 60
+},
+{
+"name": "post cable loom",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 2880
+},
+{
+"name": "cable tie, small",
+"mat": "plastic",
+"grade": "D",
+"n": 24,
+"tri": 80
+},
+{
+"name": "post loom clip",
+"mat": "steel",
+"grade": "D",
+"n": 12,
+"tri": 132
+},
+{
+"name": "post cable loom",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 2880
+},
+{
+"name": "cable tie, small",
+"mat": "plastic",
+"grade": "D",
+"n": 24,
+"tri": 80
+},
+{
+"name": "post loom clip",
+"mat": "steel",
+"grade": "D",
+"n": 12,
+"tri": 132
+},
+{
+"name": "post cable loom",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 2880
+},
+{
+"name": "cable tie, small",
+"mat": "plastic",
+"grade": "D",
+"n": 24,
+"tri": 80
+},
+{
+"name": "post loom clip",
+"mat": "steel",
+"grade": "D",
+"n": 12,
+"tri": 132
+},
+{
+"name": "post cable loom",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 2880
+},
+{
+"name": "cable tie, small",
+"mat": "plastic",
+"grade": "D",
+"n": 24,
+"tri": 80
+},
+{
+"name": "post loom clip",
+"mat": "steel",
+"grade": "D",
+"n": 12,
+"tri": 132
+},
+{
+"name": "level number plate",
+"mat": "yellow",
+"grade": "D",
+"n": 42,
+"tri": 80
+},
+{
+"name": "stack hold-down arm with screw pad",
+"mat": "red",
+"grade": "D",
+"n": 8,
+"tri": 520
+},
+{
+"name": "wall blanket, quilted",
+"mat": "insul",
+"grade": "D",
+"n": 17,
+"tri": 1152
+},
+{
+"name": "blanket button",
+"mat": "steel",
+"grade": "D",
+"n": 272,
+"tri": 160
+},
+{
+"name": "blanket edge strip",
+"mat": "steel",
+"grade": "D",
+"n": 17,
+"tri": 176
+},
+{
+"name": "rack top stay",
+"mat": "steel",
+"grade": "D",
+"n": 5,
+"tri": 96
+},
+{
+"name": "floor cable tray, ladder type",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 616
+},
+{
+"name": "floor tray loom",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 3600
+},
+{
+"name": "floor cable tray, ladder type",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 616
+},
+{
+"name": "floor tray loom",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 3600
+},
+{
+"name": "dispenser frame weld bead",
+"mat": "weld",
+"grade": "D",
+"n": 18,
+"tri": 176
+},
+{
+"name": "dispenser lifting eye",
+"mat": "yellow",
+"grade": "D",
+"n": 6,
+"tri": 1116
+},
+{
+"name": "floor beam, I section",
+"mat": "galv",
+"grade": "D",
+"n": 11,
+"tri": 44
+},
+{
+"name": "floor cross member, channel",
+"mat": "galv",
+"grade": "D",
+"n": 60,
+"tri": 28
+},
+{
+"name": "beam end cleat with bolts",
+"mat": "steel",
+"grade": "D",
+"n": 120,
+"tri": 544
+},
+{
+"name": "floor edge ring, channel",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 2796
+},
+{
+"name": "floor edge link round the header lines",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 2016
+},
+{
+"name": "floor foot ring, angle",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 1728
+},
+{
+"name": "foot ring bolt",
+"mat": "steel",
+"grade": "D",
+"n": 72,
+"tri": 228
+},
+{
+"name": "floor strut, upright",
+"mat": "steel",
+"grade": "D",
+"n": 23,
+"tri": 144
+},
+{
+"name": "floor strut, sloping",
+"mat": "steel",
+"grade": "D",
+"n": 46,
+"tri": 144
+},
+{
+"name": "strut clevis with pin",
+"mat": "machined",
+"grade": "D",
+"n": 46,
+"tri": 204
+},
+{
+"name": "floor grating panel, cut to the round",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 228
+},
+{
+"name": "floor grating panel, cut to the round",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 348
+},
+{
+"name": "floor grating panel, cut to the round",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 348
+},
+{
+"name": "floor grating panel, cut to the round",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 228
+},
+{
+"name": "floor grating panel, cut to the round",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 132
+},
+{
+"name": "floor grating panel, cut to the round",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 348
+},
+{
+"name": "floor grating panel, cut to the round",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 348
+},
+{
+"name": "floor grating panel, cut to the round",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 132
+},
+{
+"name": "floor grating panel, cut to the round",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 276
+},
+{
+"name": "floor grating panel, cut to the round",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 276
+},
+{
+"name": "floor grating panel, cut to the round",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 336
+},
+{
+"name": "floor grating panel, cut to the round",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 336
+},
+{
+"name": "floor grating panel, cut to the round",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 348
+},
+{
+"name": "floor grating panel, cut to the round",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 348
+},
+{
+"name": "floor grating panel, cut to the round",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 348
+},
+{
+"name": "floor grating panel, cut to the round",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 348
+},
+{
+"name": "floor grating panel, cut to the round",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 336
+},
+{
+"name": "floor grating panel, cut to the round",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 336
+},
+{
+"name": "floor grating panel, cut to the round",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 276
+},
+{
+"name": "floor grating panel, cut to the round",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 276
+},
+{
+"name": "floor grating panel, cut to the round",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 132
+},
+{
+"name": "floor grating panel, cut to the round",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 348
+},
+{
+"name": "floor grating panel, cut to the round",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 348
+},
+{
+"name": "floor grating panel, cut to the round",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 132
+},
+{
+"name": "floor grating panel, cut to the round",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 228
+},
+{
+"name": "floor grating panel, cut to the round",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 348
+},
+{
+"name": "floor grating panel, cut to the round",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 348
+},
+{
+"name": "floor grating panel, cut to the round",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 228
+},
+{
+"name": "floor grating panel",
+"mat": "galv",
+"grade": "D",
+"n": 46,
+"tri": 348
+},
+{
+"name": "grating clip with bolt",
+"mat": "machined",
+"grade": "D",
+"n": 252,
+"tri": 264
+},
+{
+"name": "floor access cover with handles",
+"mat": "plate",
+"grade": "D",
+"n": 1,
+"tri": 4876
+},
+{
+"name": "simulator face plate with raised panels",
+"mat": "satellite",
+"grade": "C",
+"n": 22,
+"tri": 748
+},
+{
+"name": "simulator edge rail, upper and lower with uprights",
+"mat": "steel",
+"grade": "C",
+"n": 22,
+"tri": 1120
+},
+{
+"name": "simulator long rib with lightening holes",
+"mat": "steel",
+"grade": "D",
+"n": 66,
+"tri": 804
+},
+{
+"name": "simulator cross rib",
+"mat": "steel",
+"grade": "D",
+"n": 132,
+"tri": 452
+},
+{
+"name": "simulator ballast block with bolts",
+"mat": "cast",
+"grade": "D",
+"n": 132,
+"tri": 956
+},
+{
+"name": "simulator corner casting",
+"mat": "machined",
+"grade": "D",
+"n": 88,
+"tri": 140
+},
+{
+"name": "simulator lifting eye",
+"mat": "forged",
+"grade": "D",
+"n": 88,
+"tri": 612
+},
+{
+"name": "simulator tie-down pin and cup",
+"mat": "machined",
+"grade": "D",
+"n": 160,
+"tri": 140
+},
+{
+"name": "simulator data plate",
+"mat": "plate",
+"grade": "D",
+"n": 88,
+"tri": 80
+},
+{
+"name": "simulator guide shoe",
+"mat": "plastic",
+"grade": "D",
+"n": 84,
+"tri": 132
+},
+{
+"name": "simulator rail bolt",
+"mat": "steel",
+"grade": "D",
+"n": 528,
+"tri": 228
+},
+{
+"name": "simulator harness",
+"mat": "cable",
+"grade": "D",
+"n": 22,
+"tri": 1200
+},
+{
+"name": "dispenser side frame, welded",
+"mat": "paint_white",
+"grade": "C",
+"n": 2,
+"tri": 672
+},
+{
+"name": "dispenser gusset plate",
+"mat": "paint_white",
+"grade": "D",
+"n": 30,
+"tri": 28
+},
+{
+"name": "dispenser gusset bolt",
+"mat": "steel",
+"grade": "D",
+"n": 180,
+"tri": 228
+},
+{
+"name": "dispenser cross beam",
+"mat": "paint_white",
+"grade": "D",
+"n": 11,
+"tri": 32
+},
+{
+"name": "dispenser knee plate",
+"mat": "paint_white",
+"grade": "D",
+"n": 32,
+"tri": 16
+},
+{
+"name": "dispenser tie rod",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 32
+},
+{
+"name": "dispenser tie rod",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 32
+},
+{
+"name": "dispenser tie rod",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 32
+},
+{
+"name": "dispenser tie rod",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 32
+},
+{
+"name": "dispenser tie rod",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 32
+},
+{
+"name": "dispenser tie rod",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 32
+},
+{
+"name": "dispenser tie rod",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 32
+},
+{
+"name": "dispenser tie rod",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 32
+},
+{
+"name": "dispenser tie rod",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 32
+},
+{
+"name": "dispenser tie rod",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 32
+},
+{
+"name": "dispenser tie rod",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 32
+},
+{
+"name": "dispenser tie rod",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 32
+},
+{
+"name": "dispenser tie rod",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 32
+},
+{
+"name": "dispenser tie rod",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 32
+},
+{
+"name": "dispenser tie rod",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 32
+},
+{
+"name": "dispenser tie rod",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 32
+},
+{
+"name": "dispenser tie rod",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 32
+},
+{
+"name": "dispenser tie rod",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 32
+},
+{
+"name": "dispenser tie rod",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 32
+},
+{
+"name": "dispenser tie rod",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 32
+},
+{
+"name": "dispenser tie rod",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 32
+},
+{
+"name": "dispenser tie rod",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 32
+},
+{
+"name": "dispenser tie rod",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 32
+},
+{
+"name": "dispenser tie rod",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 32
+},
+{
+"name": "dispenser tie rod",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 32
+},
+{
+"name": "dispenser tie rod",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 32
+},
+{
+"name": "dispenser tie rod",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 32
+},
+{
+"name": "dispenser tie rod",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 32
+},
+{
+"name": "dispenser tie rod turnbuckle",
+"mat": "machined",
+"grade": "D",
+"n": 28,
+"tri": 184
+},
+{
+"name": "dispenser tie rod fork with pin",
+"mat": "machined",
+"grade": "D",
+"n": 56,
+"tri": 196
+},
+{
+"name": "dispenser tie rod lug plate",
+"mat": "paint_white",
+"grade": "D",
+"n": 15,
+"tri": 88
+},
+{
+"name": "guide rail, T section",
+"mat": "machined",
+"grade": "D",
+"n": 4,
+"tri": 28
+},
+{
+"name": "guide rail bracket with bolts",
+"mat": "steel",
+"grade": "D",
+"n": 16,
+"tri": 1000
+},
+{
+"name": "lift chain link",
+"mat": "forged",
+"grade": "D",
+"n": 468,
+"tri": 128
+},
+{
+"name": "chain carrier dog",
+"mat": "machined",
+"grade": "D",
+"n": 84,
+"tri": 152
+},
+{
+"name": "chain sprocket",
+"mat": "machined",
+"grade": "D",
+"n": 8,
+"tri": 500
+},
+{
+"name": "chain cross shaft with couplings",
+"mat": "machined",
+"grade": "D",
+"n": 4,
+"tri": 560
+},
+{
+"name": "shaft pillow block",
+"mat": "cast",
+"grade": "D",
+"n": 16,
+"tri": 752
+},
+{
+"name": "pillow block pedestal",
+"mat": "steel",
+"grade": "D",
+"n": 8,
+"tri": 220
+},
+{
+"name": "top shaft beam, channel",
+"mat": "paint_white",
+"grade": "D",
+"n": 4,
+"tri": 28
+},
+{
+"name": "lift drive gearbox",
+"mat": "cast",
+"grade": "D",
+"n": 4,
+"tri": 2020
+},
+{
+"name": "lift drive motor",
+"mat": "paint_grey",
+"grade": "D",
+"n": 4,
+"tri": 3444
+},
+{
+"name": "lift drive base plate",
+"mat": "steel",
+"grade": "D",
+"n": 4,
+"tri": 1044
+},
+{
+"name": "hold latch, spring pawl",
+"mat": "machined",
+"grade": "D",
+"n": 42,
+"tri": 488
+},
+{
+"name": "latch mounting strip",
+"mat": "steel",
+"grade": "D",
+"n": 2,
+"tri": 44
+},
+{
+"name": "exit rail, channel",
+"mat": "machined",
+"grade": "D",
+"n": 8,
+"tri": 28
+},
+{
+"name": "exit rail roller with bearings",
+"mat": "rubber",
+"grade": "D",
+"n": 100,
+"tri": 288
+},
+{
+"name": "roller axle with nuts",
+"mat": "steel",
+"grade": "D",
+"n": 100,
+"tri": 160
+},
+{
+"name": "exit rail leg",
+"mat": "steel",
+"grade": "D",
+"n": 28,
+"tri": 1088
+},
+{
+"name": "pusher bar with pads",
+"mat": "paint_white",
+"grade": "D",
+"n": 1,
+"tri": 396
+},
+{
+"name": "pusher screw",
+"mat": "machined",
+"grade": "D",
+"n": 2,
+"tri": 4840
+},
+{
+"name": "pusher nut block",
+"mat": "brass",
+"grade": "D",
+"n": 2,
+"tri": 1100
+},
+{
+"name": "pusher screw bearing",
+"mat": "cast",
+"grade": "D",
+"n": 4,
+"tri": 752
+},
+{
+"name": "pusher bearing pedestal",
+"mat": "steel",
+"grade": "D",
+"n": 4,
+"tri": 132
+},
+{
+"name": "pusher drive gearbox",
+"mat": "cast",
+"grade": "D",
+"n": 2,
+"tri": 2020
+},
+{
+"name": "pusher drive motor",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 3444
+},
+{
+"name": "pusher drive stand",
+"mat": "steel",
+"grade": "D",
+"n": 2,
+"tri": 44
+},
+{
+"name": "cable chain link",
+"mat": "plastic",
+"grade": "D",
+"n": 59,
+"tri": 208
+},
+{
+"name": "door frame, flanged ring",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 1944
+},
+{
+"name": "door seal, rubber bulb",
+"mat": "rubber",
+"grade": "D",
+"n": 1,
+"tri": 2592
+},
+{
+"name": "door frame bolt",
+"mat": "steel",
+"grade": "D",
+"n": 167,
+"tri": 228
+},
+{
+"name": "slot door panel, curved",
+"mat": "steel",
+"grade": "C",
+"n": 1,
+"tri": 908
+},
+{
+"name": "slot door rim",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 1296
+},
+{
+"name": "slot door stiffener, tee",
+"mat": "steel",
+"grade": "D",
+"n": 25,
+"tri": 88
+},
+{
+"name": "slot door hoop bar",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 776
+},
+{
+"name": "slot door rivet",
+"mat": "steel",
+"grade": "D",
+"n": 50,
+"tri": 228
+},
+{
+"name": "door track, channel",
+"mat": "machined",
+"grade": "D",
+"n": 2,
+"tri": 4528
+},
+{
+"name": "door track roller",
+"mat": "machined",
+"grade": "D",
+"n": 8,
+"tri": 452
+},
+{
+"name": "door end arm",
+"mat": "machined",
+"grade": "D",
+"n": 2,
+"tri": 176
+},
+{
+"name": "door lift screw",
+"mat": "machined",
+"grade": "D",
+"n": 4,
+"tri": 2720
+},
+{
+"name": "door lift nut and bracket",
+"mat": "brass",
+"grade": "D",
+"n": 8,
+"tri": 672
+},
+{
+"name": "door lift gearbox",
+"mat": "cast",
+"grade": "D",
+"n": 4,
+"tri": 2020
+},
+{
+"name": "door lift motor",
+"mat": "paint_grey",
+"grade": "D",
+"n": 4,
+"tri": 3444
+},
+{
+"name": "door drive bracket",
+"mat": "steel",
+"grade": "D",
+"n": 4,
+"tri": 1044
+},
+{
+"name": "door drive line shaft",
+"mat": "machined",
+"grade": "D",
+"n": 3,
+"tri": 40
+},
+{
+"name": "door dog latch",
+"mat": "machined",
+"grade": "D",
+"n": 22,
+"tri": 264
+},
+{
+"name": "bay ring brace, zed section",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 1548
+},
+{
+"name": "bay ring brace, zed section",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 2304
+},
+{
+"name": "bay ring brace, zed section",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 2304
+},
+{
+"name": "bay ring brace, zed section",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 2304
+},
+{
+"name": "bay ring brace, zed section",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 2304
+},
+{
+"name": "ring brace clip",
+"mat": "steel",
+"grade": "D",
+"n": 210,
+"tri": 360
+},
+{
+"name": "ring brace bolt",
+"mat": "steel",
+"grade": "D",
+"n": 205,
+"tri": 228
+},
+{
+"name": "bay wall post, hat section",
+"mat": "steel",
+"grade": "D",
+"n": 20,
+"tri": 44
+},
+{
+"name": "bay wall post, short, over the door",
+"mat": "steel",
+"grade": "D",
+"n": 9,
+"tri": 44
+},
+{
+"name": "wall post rivet",
+"mat": "steel",
+"grade": "D",
+"n": 360,
+"tri": 228
+},
+{
+"name": "ring brace splice plate with bolts",
+"mat": "machined",
+"grade": "D",
+"n": 33,
+"tri": 1412
+},
+{
+"name": "frame brace to hull",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 168
+},
+{
+"name": "frame brace to hull",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 168
+},
+{
+"name": "frame brace to hull",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 168
+},
+{
+"name": "frame brace to hull",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 168
+},
+{
+"name": "frame brace to hull",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 168
+},
+{
+"name": "frame brace to hull",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 168
+},
+{
+"name": "frame brace to hull",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 168
+},
+{
+"name": "frame brace to hull",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 168
+},
+{
+"name": "frame brace to hull",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 168
+},
+{
+"name": "frame brace to hull",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 168
+},
+{
+"name": "frame brace to hull",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 168
+},
+{
+"name": "frame brace to hull",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 168
+},
+{
+"name": "frame brace to hull",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 168
+},
+{
+"name": "frame brace to hull",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 168
+},
+{
+"name": "frame brace to hull",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 168
+},
+{
+"name": "frame brace to hull",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 168
+},
+{
+"name": "frame brace to hull",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 168
+},
+{
+"name": "frame brace to hull",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 168
+},
+{
+"name": "brace clevis with pin",
+"mat": "machined",
+"grade": "D",
+"n": 36,
+"tri": 204
+},
+{
+"name": "cable loom round the wall",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 6636
+},
+{
+"name": "cable tie",
+"mat": "plastic",
+"grade": "D",
+"n": 65,
+"tri": 96
+},
+{
+"name": "loom bracket",
+"mat": "steel",
+"grade": "D",
+"n": 20,
+"tri": 132
+},
+{
+"name": "cable loom round the wall",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 19992
+},
+{
+"name": "cable tie",
+"mat": "plastic",
+"grade": "D",
+"n": 99,
+"tri": 96
+},
+{
+"name": "loom bracket",
+"mat": "steel",
+"grade": "D",
+"n": 29,
+"tri": 132
+},
+{
+"name": "cable loom round the wall",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 13020
+},
+{
+"name": "cable tie",
+"mat": "plastic",
+"grade": "D",
+"n": 64,
+"tri": 96
+},
+{
+"name": "loom bracket",
+"mat": "steel",
+"grade": "D",
+"n": 20,
+"tri": 132
+},
+{
+"name": "cable drop",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 720
+},
+{
+"name": "cable tie, small",
+"mat": "plastic",
+"grade": "D",
+"n": 6,
+"tri": 80
+},
+{
+"name": "cable drop",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 720
+},
+{
+"name": "cable tie, small",
+"mat": "plastic",
+"grade": "D",
+"n": 6,
+"tri": 80
+},
+{
+"name": "cable drop",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 720
+},
+{
+"name": "cable tie, small",
+"mat": "plastic",
+"grade": "D",
+"n": 6,
+"tri": 80
+},
+{
+"name": "cable drop",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 720
+},
+{
+"name": "cable tie, small",
+"mat": "plastic",
+"grade": "D",
+"n": 6,
+"tri": 80
+},
+{
+"name": "cable drop",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 720
+},
+{
+"name": "cable tie, small",
+"mat": "plastic",
+"grade": "D",
+"n": 6,
+"tri": 80
+},
+{
+"name": "cable drop",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 720
+},
+{
+"name": "cable tie, small",
+"mat": "plastic",
+"grade": "D",
+"n": 6,
+"tri": 80
+},
+{
+"name": "cable drop",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 720
+},
+{
+"name": "cable tie, small",
+"mat": "plastic",
+"grade": "D",
+"n": 6,
+"tri": 80
+},
+{
+"name": "cable drop",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 720
+},
+{
+"name": "cable tie, small",
+"mat": "plastic",
+"grade": "D",
+"n": 6,
+"tri": 80
+},
+{
+"name": "cable drop",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 720
+},
+{
+"name": "cable tie, small",
+"mat": "plastic",
+"grade": "D",
+"n": 6,
+"tri": 80
+},
+{
+"name": "cable drop",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 720
+},
+{
+"name": "cable tie, small",
+"mat": "plastic",
+"grade": "D",
+"n": 6,
+"tri": 80
+},
+{
+"name": "cable drop",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 720
+},
+{
+"name": "cable tie, small",
+"mat": "plastic",
+"grade": "D",
+"n": 6,
+"tri": 80
+},
+{
+"name": "junction box with lid and glands",
+"mat": "paint_grey",
+"grade": "D",
+"n": 27,
+"tri": 2056
+},
+{
+"name": "avionics rack frame",
+"mat": "steel",
+"grade": "D",
+"n": 5,
+"tri": 1264
+},
+{
+"name": "avionics box, finned",
+"mat": "paint_grey",
+"grade": "D",
+"n": 45,
+"tri": 1784
+},
+{
+"name": "rack cable jumper set",
+"mat": "cable",
+"grade": "D",
+"n": 5,
+"tri": 1200
+},
+{
+"name": "vent duct, upright",
+"mat": "steel",
+"grade": "D",
+"n": 6,
+"tri": 384
+},
+{
+"name": "vent duct flexible sleeve",
+"mat": "steel",
+"grade": "D",
+"n": 12,
+"tri": 2240
+},
+{
+"name": "vent duct flange pair",
+"mat": "machined",
+"grade": "D",
+"n": 18,
+"tri": 768
+},
+{
+"name": "vent duct flange bolts",
+"mat": "steel",
+"grade": "D",
+"n": 18,
+"tri": 5472
+},
+{
+"name": "vent duct horn, lower end",
+"mat": "steel",
+"grade": "D",
+"n": 6,
+"tri": 348
+},
+{
+"name": "vent duct clamp",
+"mat": "machined",
+"grade": "D",
+"n": 24,
+"tri": 736
+},
+{
+"name": "vent ring main",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 4728
+},
+{
+"name": "vent ring end cap with bolts",
+"mat": "machined",
+"grade": "D",
+"n": 2,
+"tri": 2208
+},
+{
+"name": "vent ring outlet",
+"mat": "machined",
+"grade": "D",
+"n": 22,
+"tri": 224
+},
+{
+"name": "vent ring hanger",
+"mat": "steel",
+"grade": "D",
+"n": 14,
+"tri": 236
+},
+{
+"name": "camera in housing",
+"mat": "paint_white",
+"grade": "D",
+"n": 9,
+"tri": 1372
+},
+{
+"name": "camera lens",
+"mat": "glass",
+"grade": "D",
+"n": 9,
+"tri": 64
+},
+{
+"name": "camera shelf bracket",
+"mat": "steel",
+"grade": "D",
+"n": 7,
+"tri": 88
+},
+{
+"name": "bay lamp housing",
+"mat": "paint_black",
+"grade": "D",
+"n": 17,
+"tri": 832
+},
+{
+"name": "bay lamp glass",
+"mat": "lamp",
+"grade": "D",
+"n": 17,
+"tri": 80
+},
+{
+"name": "lamp bracket arm",
+"mat": "steel",
+"grade": "D",
+"n": 15,
+"tri": 316
+},
+{
+"name": "ladder stile",
+"mat": "galv",
+"grade": "D",
+"n": 4,
+"tri": 44
+},
+{
+"name": "ladder rung",
+"mat": "galv",
+"grade": "D",
+"n": 40,
+"tri": 40
+},
+{
+"name": "ladder stand-off",
+"mat": "galv",
+"grade": "D",
+"n": 16,
+"tri": 316
+}
+]

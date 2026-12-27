@@ -1,0 +1,383 @@
+{
+ "ring_hoop_hand": {
+  "value": 680.1007556675063,
+  "unit": "MPa",
+  "label": "computed",
+  "inputs": "cad/params.json; p_flight_bar=6 (assumed); dome_t_mm=3.97 (assumed); dome_depth_m=2.36 (measured); lap_mm=12 (assumed); E_GPa=200 (assumed); nu=0.3 (assumed)",
+  "script": "analysis/pressure/tank_stress.py"
+ },
+ "ring_hoop_calculix": {
+  "value": 680.1797142857142,
+  "unit": "MPa",
+  "label": "computed",
+  "inputs": "cad/params.json; p_flight_bar=6 (assumed); dome_t_mm=3.97 (assumed); dome_depth_m=2.36 (measured); lap_mm=12 (assumed); E_GPa=200 (assumed); nu=0.3 (assumed)",
+  "script": "analysis/pressure/tank_stress.py"
+ },
+ "ring_hoop_fenicsx": {
+  "value": 680.2451071736,
+  "unit": "MPa",
+  "label": "computed",
+  "inputs": "cad/params.json; p_flight_bar=6 (assumed); dome_t_mm=3.97 (assumed); dome_depth_m=2.36 (measured); lap_mm=12 (assumed); E_GPa=200 (assumed); nu=0.3 (assumed)",
+  "script": "analysis/pressure/tank_stress.py"
+ },
+ "dome_crown_hand": {
+  "value": 647.257581038936,
+  "unit": "MPa",
+  "label": "computed",
+  "inputs": "cad/params.json; p_flight_bar=6 (assumed); dome_t_mm=3.97 (assumed); dome_depth_m=2.36 (measured); lap_mm=12 (assumed); E_GPa=200 (assumed); nu=0.3 (assumed)",
+  "script": "analysis/pressure/tank_stress.py"
+ },
+ "dome_crown_calculix": {
+  "value": 626.01465,
+  "unit": "MPa",
+  "label": "computed",
+  "inputs": "cad/params.json; p_flight_bar=6 (assumed); dome_t_mm=3.97 (assumed); dome_depth_m=2.36 (measured); lap_mm=12 (assumed); E_GPa=200 (assumed); nu=0.3 (assumed)",
+  "script": "analysis/pressure/tank_stress.py"
+ },
+ "dome_crown_fenicsx": {
+  "value": 626.0046767145808,
+  "unit": "MPa",
+  "label": "computed",
+  "inputs": "cad/params.json; p_flight_bar=6 (assumed); dome_t_mm=3.97 (assumed); dome_depth_m=2.36 (measured); lap_mm=12 (assumed); E_GPa=200 (assumed); nu=0.3 (assumed)",
+  "script": "analysis/pressure/tank_stress.py"
+ },
+ "dome_rim_membrane_hoop_hand": {
+  "value": -553.5880163996493,
+  "unit": "MPa",
+  "label": "computed",
+  "inputs": "cad/params.json; p_flight_bar=6 (assumed); dome_t_mm=3.97 (assumed); dome_depth_m=2.36 (measured); lap_mm=12 (assumed); E_GPa=200 (assumed); nu=0.3 (assumed)",
+  "script": "analysis/pressure/tank_stress.py"
+ },
+ "dome_rim_hoop_min_hand": {
+  "value": -528.1476272140796,
+  "unit": "MPa",
+  "label": "computed",
+  "inputs": "cad/params.json; p_flight_bar=6 (assumed); dome_t_mm=3.97 (assumed); dome_depth_m=2.36 (measured); lap_mm=12 (assumed); E_GPa=200 (assumed); nu=0.3 (assumed)",
+  "script": "analysis/pressure/tank_stress.py"
+ },
+ "dome_rim_hoop_min_calculix": {
+  "value": -365.411,
+  "unit": "MPa",
+  "label": "computed",
+  "inputs": "cad/params.json; p_flight_bar=6 (assumed); dome_t_mm=3.97 (assumed); dome_depth_m=2.36 (measured); lap_mm=12 (assumed); E_GPa=200 (assumed); nu=0.3 (assumed)",
+  "script": "analysis/pressure/tank_stress.py"
+ },
+ "dome_rim_hoop_min_fenicsx": {
+  "value": -365.4566220803619,
+  "unit": "MPa",
+  "label": "computed",
+  "inputs": "cad/params.json; p_flight_bar=6 (assumed); dome_t_mm=3.97 (assumed); dome_depth_m=2.36 (measured); lap_mm=12 (assumed); E_GPa=200 (assumed); nu=0.3 (assumed)",
+  "script": "analysis/pressure/tank_stress.py"
+ },
+ "joint_ring_outside_mises_hand": {
+  "value": 619.4975446508087,
+  "unit": "MPa",
+  "label": "computed",
+  "inputs": "cad/params.json; p_flight_bar=6 (assumed); dome_t_mm=3.97 (assumed); dome_depth_m=2.36 (measured); lap_mm=12 (assumed); E_GPa=200 (assumed); nu=0.3 (assumed)",
+  "script": "analysis/pressure/tank_stress.py"
+ },
+ "joint_ring_outside_mises_calculix": {
+  "value": 568.2544079892003,
+  "unit": "MPa",
+  "label": "computed",
+  "inputs": "cad/params.json; p_flight_bar=6 (assumed); dome_t_mm=3.97 (assumed); dome_depth_m=2.36 (measured); lap_mm=12 (assumed); E_GPa=200 (assumed); nu=0.3 (assumed)",
+  "script": "analysis/pressure/tank_stress.py"
+ },
+ "joint_ring_outside_mises_fenicsx": {
+  "value": 569.860421226613,
+  "unit": "MPa",
+  "label": "computed",
+  "inputs": "cad/params.json; p_flight_bar=6 (assumed); dome_t_mm=3.97 (assumed); dome_depth_m=2.36 (measured); lap_mm=12 (assumed); E_GPa=200 (assumed); nu=0.3 (assumed)",
+  "script": "analysis/pressure/tank_stress.py"
+ },
+ "joint_dome_inside_mises_hand": {
+  "value": 759.5286551030147,
+  "unit": "MPa",
+  "label": "computed",
+  "inputs": "cad/params.json; p_flight_bar=6 (assumed); dome_t_mm=3.97 (assumed); dome_depth_m=2.36 (measured); lap_mm=12 (assumed); E_GPa=200 (assumed); nu=0.3 (assumed)",
+  "script": "analysis/pressure/tank_stress.py"
+ },
+ "joint_dome_inside_mises_calculix": {
+  "value": 644.3472646144392,
+  "unit": "MPa",
+  "label": "computed",
+  "inputs": "cad/params.json; p_flight_bar=6 (assumed); dome_t_mm=3.97 (assumed); dome_depth_m=2.36 (measured); lap_mm=12 (assumed); E_GPa=200 (assumed); nu=0.3 (assumed)",
+  "script": "analysis/pressure/tank_stress.py"
+ },
+ "joint_dome_inside_mises_fenicsx": {
+  "value": 644.3838315873923,
+  "unit": "MPa",
+  "label": "computed",
+  "inputs": "cad/params.json; p_flight_bar=6 (assumed); dome_t_mm=3.97 (assumed); dome_depth_m=2.36 (measured); lap_mm=12 (assumed); E_GPa=200 (assumed); nu=0.3 (assumed)",
+  "script": "analysis/pressure/tank_stress.py"
+ },
+ "mesh_convergence": {
+  "value": {
+   "calculix_elements": [
+    880,
+    3516,
+    7902
+   ],
+   "calculix_ring_mises": [
+    566.3661752361442,
+    569.1186143583598,
+    568.2544079892003
+   ],
+   "calculix_dome_mises": [
+    644.300931294337,
+    644.3386588202588,
+    644.3472646144392
+   ],
+   "calculix_hoop": [
+    680.145,
+    680.1704,
+    680.1797142857142
+   ],
+   "fenicsx_cells": [
+    2262,
+    4256
+   ],
+   "fenicsx_ring_mises": [
+    569.3842731116792,
+    569.860421226613
+   ],
+   "fenicsx_dome_mises": [
+    644.4036449153901,
+    644.3838315873923
+   ]
+  },
+  "unit": "MPa",
+  "label": "computed",
+  "inputs": "cad/params.json; p_flight_bar=6 (assumed); dome_t_mm=3.97 (assumed); dome_depth_m=2.36 (measured); lap_mm=12 (assumed); E_GPa=200 (assumed); nu=0.3 (assumed)",
+  "script": "analysis/pressure/tank_stress.py"
+ },
+ "joint_ring_outside_mises_small_displacement_calculix": {
+  "value": 634.8962524185657,
+  "unit": "MPa",
+  "label": "computed",
+  "inputs": "cad/params.json; p_flight_bar=6 (assumed); dome_t_mm=3.97 (assumed); dome_depth_m=2.36 (measured); lap_mm=12 (assumed); E_GPa=200 (assumed); nu=0.3 (assumed)",
+  "script": "analysis/pressure/tank_stress.py"
+ },
+ "joint_ring_outside_mises_small_displacement_hand": {
+  "value": 639.030619044833,
+  "unit": "MPa",
+  "label": "computed",
+  "inputs": "cad/params.json; p_flight_bar=6 (assumed); dome_t_mm=3.97 (assumed); dome_depth_m=2.36 (measured); lap_mm=12 (assumed); E_GPa=200 (assumed); nu=0.3 (assumed)",
+  "script": "analysis/pressure/tank_stress.py"
+ },
+ "curve_hoop_vs_pressure": {
+  "value": {
+   "p_bar": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    8.5,
+    9
+   ],
+   "t_mm": [
+    3.0,
+    3.6,
+    3.97,
+    4.5
+   ],
+   "hoop_MPa": [
+    [
+     150.0,
+     300.0,
+     450.0,
+     600.0,
+     750.0,
+     900.0,
+     1050.0,
+     1200.0,
+     1275.0,
+     1350.0
+    ],
+    [
+     125.0,
+     250.0,
+     375.0,
+     500.0,
+     625.0,
+     750.0,
+     875.0,
+     1000.0,
+     1062.5,
+     1125.0
+    ],
+    [
+     113.4,
+     226.7,
+     340.1,
+     453.4,
+     566.8,
+     680.1,
+     793.5,
+     906.8,
+     963.5,
+     1020.2
+    ],
+    [
+     100.0,
+     200.0,
+     300.0,
+     400.0,
+     500.0,
+     600.0,
+     700.0,
+     800.0,
+     850.0,
+     900.0
+    ]
+   ]
+  },
+  "unit": "MPa",
+  "label": "computed",
+  "inputs": "p R/t",
+  "script": "analysis/pressure/tank_stress.py"
+ },
+ "curve_joint_vs_pressure_hand": {
+  "value": {
+   "p_bar": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    8.5,
+    9
+   ],
+   "ring_mises": [
+    102.4,
+    205.4,
+    308.7,
+    412.2,
+    515.8,
+    619.5,
+    723.3,
+    827.1,
+    879.0,
+    931.0
+   ],
+   "dome_mises": [
+    132.7,
+    260.1,
+    388.3,
+    514.3,
+    638.0,
+    759.5,
+    878.9,
+    996.2,
+    1054.2,
+    1111.7
+   ]
+  },
+  "unit": "MPa",
+  "label": "computed",
+  "inputs": "cad/params.json; p_flight_bar=6 (assumed); dome_t_mm=3.97 (assumed); dome_depth_m=2.36 (measured); lap_mm=12 (assumed); E_GPa=200 (assumed); nu=0.3 (assumed)",
+  "script": "analysis/pressure/tank_stress.py"
+ },
+ "curve_dome_depth": {
+  "value": {
+   "depth_over_radius": [
+    0.4,
+    0.45,
+    0.5,
+    0.5245,
+    0.6,
+    0.7071,
+    0.8,
+    1.0
+   ],
+   "crown_MPa": [
+    849.4,
+    755.0,
+    679.5,
+    647.8,
+    566.3,
+    480.5,
+    424.7,
+    339.8
+   ],
+   "rim_membrane_hoop_MPa": [
+    -1443.9,
+    -998.3,
+    -679.5,
+    -555.5,
+    -264.3,
+    -0.0,
+    148.6,
+    339.8
+   ]
+  },
+  "unit": "MPa",
+  "label": "computed",
+  "inputs": "ellipsoid membrane theory at the assumed flight pressure",
+  "script": "analysis/pressure/tank_stress.py"
+ },
+ "hydrostatic_head": {
+  "value": {
+   "booster_lox": {
+    "static_bar": 4.92,
+    "peak_bar": 7.08,
+    "at_s": 4.0,
+    "at_g": 1.44,
+    "hoop_added_MPa": 802.6
+   },
+   "booster_ch4": {
+    "static_bar": 1.09,
+    "peak_bar": 1.57,
+    "at_s": 4.0,
+    "at_g": 1.44,
+    "hoop_added_MPa": 178.4
+   },
+   "ship_lox": {
+    "static_bar": 2.06,
+    "peak_bar": 4.49,
+    "at_s": 144.0,
+    "at_g": 2.18,
+    "hoop_added_MPa": 509.3
+   },
+   "ship_ch4": {
+    "static_bar": 0.57,
+    "peak_bar": 1.24,
+    "at_s": 144.0,
+    "at_g": 2.18,
+    "hoop_added_MPa": 140.8
+   }
+  },
+  "unit": "bar",
+  "label": "computed",
+  "inputs": "level falls in step with propellant mass (assumed); acceleration from flight/trajectory.json",
+  "script": "analysis/pressure/tank_stress.py"
+ },
+ "ring_hoop_bottom_of_booster_oxygen": {
+  "value": 1482.7007556675062,
+  "unit": "MPa",
+  "label": "computed",
+  "inputs": "cad/params.json; p_flight_bar=6 (assumed); dome_t_mm=3.97 (assumed); dome_depth_m=2.36 (measured); lap_mm=12 (assumed); E_GPa=200 (assumed); nu=0.3 (assumed)",
+  "script": "analysis/pressure/tank_stress.py"
+ },
+ "wall_for_same_hoop_at_bottom_mm": {
+  "value": 8.654599999999999,
+  "unit": "mm",
+  "label": "computed",
+  "inputs": "cad/params.json; p_flight_bar=6 (assumed); dome_t_mm=3.97 (assumed); dome_depth_m=2.36 (measured); lap_mm=12 (assumed); E_GPa=200 (assumed); nu=0.3 (assumed)",
+  "script": "analysis/pressure/tank_stress.py"
+ },
+ "burst_implied_hoop_TT2": {
+  "value": 956.25,
+  "unit": "MPa",
+  "label": "computed",
+  "inputs": "8.5 bar published burst (Wikipedia, List of Starship vehicles, TT2, 29 Jan 2020); 4 mm wall assumed",
+  "script": "analysis/pressure/tank_stress.py"
+ }
+}

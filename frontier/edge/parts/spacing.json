@@ -1,0 +1,485 @@
+{
+"rows": [
+{
+"depth": 1.0,
+"bar": 0,
+"spacing_m": 1.834,
+"strength": 0.24935,
+"waves_round": 18.7,
+"phase": 1.0
+},
+{
+"depth": 1.0,
+"bar": 0,
+"spacing_m": 0.4,
+"strength": 0.36472,
+"waves_round": 27.1,
+"phase": 1.0
+},
+{
+"depth": 1.0,
+"bar": 0,
+"spacing_m": 0.55,
+"strength": 0.25621,
+"waves_round": 25.2,
+"phase": 1.0
+},
+{
+"depth": 1.0,
+"bar": 0,
+"spacing_m": 0.7,
+"strength": 0.24623,
+"waves_round": 24.0,
+"phase": 1.0
+},
+{
+"depth": 1.0,
+"bar": 0,
+"spacing_m": 0.85,
+"strength": 0.24792,
+"waves_round": 22.9,
+"phase": 1.0
+},
+{
+"depth": 1.0,
+"bar": 0,
+"spacing_m": 1.0,
+"strength": 0.24496,
+"waves_round": 21.9,
+"phase": 1.0
+},
+{
+"depth": 1.0,
+"bar": 0,
+"spacing_m": 1.2,
+"strength": 0.24294,
+"waves_round": 21.0,
+"phase": 1.0
+},
+{
+"depth": 1.0,
+"bar": 0,
+"spacing_m": 1.5,
+"strength": 0.24476,
+"waves_round": 19.8,
+"phase": 1.0
+},
+{
+"depth": 1.0,
+"bar": 0,
+"spacing_m": 2.2,
+"strength": 0.25615,
+"waves_round": 17.8,
+"phase": 1.0
+},
+{
+"depth": 1.0,
+"bar": 0,
+"spacing_m": 2.7,
+"strength": 0.26682,
+"waves_round": 16.8,
+"phase": 1.0
+},
+{
+"depth": 1.0,
+"bar": 0,
+"spacing_m": 3.3,
+"strength": 0.28038,
+"waves_round": 15.9,
+"phase": 1.0
+},
+{
+"depth": 1.0,
+"bar": 0,
+"spacing_m": 4.0,
+"strength": 0.29617,
+"waves_round": 15.0,
+"phase": 1.0
+},
+{
+"depth": 1.0,
+"bar": 0,
+"spacing_m": 5.0,
+"strength": 0.30114,
+"waves_round": 18.7,
+"phase": 0.0
+},
+{
+"depth": 1.0,
+"bar": 0,
+"spacing_m": 6.0,
+"strength": 0.30386,
+"waves_round": 18.4,
+"phase": 0.0
+},
+{
+"depth": 1.0,
+"bar": 0,
+"spacing_m": 8.0,
+"strength": 0.30508,
+"waves_round": 18.9,
+"phase": 1.0
+},
+{
+"depth": 2.0,
+"bar": 0,
+"spacing_m": 1.834,
+"strength": 0.15346,
+"waves_round": 15.0,
+"phase": 1.0
+},
+{
+"depth": 2.0,
+"bar": 0,
+"spacing_m": 0.4,
+"strength": 0.26588,
+"waves_round": 22.2,
+"phase": 1.0
+},
+{
+"depth": 2.0,
+"bar": 0,
+"spacing_m": 0.55,
+"strength": 0.17132,
+"waves_round": 19.9,
+"phase": 1.0
+},
+{
+"depth": 2.0,
+"bar": 0,
+"spacing_m": 0.7,
+"strength": 0.15863,
+"waves_round": 19.0,
+"phase": 1.0
+},
+{
+"depth": 2.0,
+"bar": 0,
+"spacing_m": 0.85,
+"strength": 0.1586,
+"waves_round": 18.1,
+"phase": 1.0
+},
+{
+"depth": 2.0,
+"bar": 0,
+"spacing_m": 1.0,
+"strength": 0.15621,
+"waves_round": 17.4,
+"phase": 1.0
+},
+{
+"depth": 2.0,
+"bar": 0,
+"spacing_m": 1.2,
+"strength": 0.15358,
+"waves_round": 16.6,
+"phase": 1.0
+},
+{
+"depth": 2.0,
+"bar": 0,
+"spacing_m": 1.5,
+"strength": 0.1527,
+"waves_round": 15.7,
+"phase": 1.0
+},
+{
+"depth": 2.0,
+"bar": 0,
+"spacing_m": 2.2,
+"strength": 0.15552,
+"waves_round": 14.3,
+"phase": 1.0
+},
+{
+"depth": 2.0,
+"bar": 0,
+"spacing_m": 2.7,
+"strength": 0.15951,
+"waves_round": 13.5,
+"phase": 1.0
+},
+{
+"depth": 2.0,
+"bar": 0,
+"spacing_m": 3.3,
+"strength": 0.16528,
+"waves_round": 12.9,
+"phase": 1.0
+},
+{
+"depth": 2.0,
+"bar": 0,
+"spacing_m": 4.0,
+"strength": 0.17269,
+"waves_round": 12.2,
+"phase": 1.0
+},
+{
+"depth": 2.0,
+"bar": 0,
+"spacing_m": 5.0,
+"strength": 0.18375,
+"waves_round": 11.5,
+"phase": 1.0
+},
+{
+"depth": 2.0,
+"bar": 0,
+"spacing_m": 6.0,
+"strength": 0.19486,
+"waves_round": 10.9,
+"phase": 1.0
+},
+{
+"depth": 2.0,
+"bar": 0,
+"spacing_m": 8.0,
+"strength": 0.21631,
+"waves_round": 10.0,
+"phase": 1.0
+},
+{
+"depth": 0.25,
+"bar": 0,
+"spacing_m": 1.834,
+"strength": 0.56024,
+"waves_round": 21.7,
+"phase": 1.0
+},
+{
+"depth": 0.25,
+"bar": 0,
+"spacing_m": 0.4,
+"strength": 0.61322,
+"waves_round": 31.2,
+"phase": 1.0
+},
+{
+"depth": 0.25,
+"bar": 0,
+"spacing_m": 0.55,
+"strength": 0.5203,
+"waves_round": 30.1,
+"phase": 1.0
+},
+{
+"depth": 0.25,
+"bar": 0,
+"spacing_m": 0.7,
+"strength": 0.5365,
+"waves_round": 28.6,
+"phase": 1.0
+},
+{
+"depth": 0.25,
+"bar": 0,
+"spacing_m": 0.85,
+"strength": 0.54174,
+"waves_round": 27.1,
+"phase": 1.0
+},
+{
+"depth": 0.25,
+"bar": 0,
+"spacing_m": 1.0,
+"strength": 0.53585,
+"waves_round": 26.1,
+"phase": 1.0
+},
+{
+"depth": 0.25,
+"bar": 0,
+"spacing_m": 1.2,
+"strength": 0.53884,
+"waves_round": 24.8,
+"phase": 1.0
+},
+{
+"depth": 0.25,
+"bar": 0,
+"spacing_m": 1.5,
+"strength": 0.54797,
+"waves_round": 23.2,
+"phase": 1.0
+},
+{
+"depth": 0.25,
+"bar": 0,
+"spacing_m": 2.2,
+"strength": 0.57452,
+"waves_round": 20.4,
+"phase": 1.0
+},
+{
+"depth": 0.25,
+"bar": 0,
+"spacing_m": 2.7,
+"strength": 0.57524,
+"waves_round": 25.3,
+"phase": 0.0
+},
+{
+"depth": 0.25,
+"bar": 0,
+"spacing_m": 3.3,
+"strength": 0.57848,
+"waves_round": 25.3,
+"phase": 0.0
+},
+{
+"depth": 0.25,
+"bar": 0,
+"spacing_m": 4.0,
+"strength": 0.57869,
+"waves_round": 25.9,
+"phase": 1.0
+},
+{
+"depth": 0.25,
+"bar": 0,
+"spacing_m": 5.0,
+"strength": 0.57909,
+"waves_round": 26.0,
+"phase": 1.0
+},
+{
+"depth": 0.25,
+"bar": 0,
+"spacing_m": 6.0,
+"strength": 0.57907,
+"waves_round": 26.0,
+"phase": 0.0
+},
+{
+"depth": 0.25,
+"bar": 0,
+"spacing_m": 8.0,
+"strength": 0.57909,
+"waves_round": 26.0,
+"phase": 1.0
+},
+{
+"depth": 1.0,
+"bar": 1,
+"spacing_m": 1.834,
+"strength": 0.77044,
+"waves_round": 10.5,
+"phase": 1.0
+},
+{
+"depth": 1.0,
+"bar": 1,
+"spacing_m": 0.4,
+"strength": 0.60071,
+"waves_round": 20.8,
+"phase": 1.0
+},
+{
+"depth": 1.0,
+"bar": 1,
+"spacing_m": 0.55,
+"strength": 0.56229,
+"waves_round": 18.8,
+"phase": 1.0
+},
+{
+"depth": 1.0,
+"bar": 1,
+"spacing_m": 0.7,
+"strength": 0.62738,
+"waves_round": 17.4,
+"phase": 1.0
+},
+{
+"depth": 1.0,
+"bar": 1,
+"spacing_m": 0.85,
+"strength": 0.6475,
+"waves_round": 15.8,
+"phase": 1.0
+},
+{
+"depth": 1.0,
+"bar": 1,
+"spacing_m": 1.0,
+"strength": 0.65893,
+"waves_round": 14.8,
+"phase": 1.0
+},
+{
+"depth": 1.0,
+"bar": 1,
+"spacing_m": 1.2,
+"strength": 0.6907,
+"waves_round": 13.6,
+"phase": 1.0
+},
+{
+"depth": 1.0,
+"bar": 1,
+"spacing_m": 1.5,
+"strength": 0.72994,
+"waves_round": 12.0,
+"phase": 1.0
+},
+{
+"depth": 1.0,
+"bar": 1,
+"spacing_m": 2.2,
+"strength": 0.80255,
+"waves_round": 16.8,
+"phase": 0.0
+},
+{
+"depth": 1.0,
+"bar": 1,
+"spacing_m": 2.7,
+"strength": 0.80469,
+"waves_round": 16.8,
+"phase": 0.0
+},
+{
+"depth": 1.0,
+"bar": 1,
+"spacing_m": 3.3,
+"strength": 0.80543,
+"waves_round": 17.2,
+"phase": 1.0
+},
+{
+"depth": 1.0,
+"bar": 1,
+"spacing_m": 4.0,
+"strength": 0.80545,
+"waves_round": 17.1,
+"phase": 1.0
+},
+{
+"depth": 1.0,
+"bar": 1,
+"spacing_m": 5.0,
+"strength": 0.80553,
+"waves_round": 17.1,
+"phase": 1.0
+},
+{
+"depth": 1.0,
+"bar": 1,
+"spacing_m": 6.0,
+"strength": 0.80554,
+"waves_round": 17.1,
+"phase": 0.0
+},
+{
+"depth": 1.0,
+"bar": 1,
+"spacing_m": 8.0,
+"strength": 0.80554,
+"waves_round": 17.1,
+"phase": 0.0
+}
+],
+"solves": 34424
+}

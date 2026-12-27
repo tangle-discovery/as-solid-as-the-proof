@@ -1,0 +1,13792 @@
+[
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile",
+"grade": "B",
+"n": 25,
+"tri": 48
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 39,
+"tri": 36
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile_old",
+"grade": "B",
+"n": 13,
+"tri": 48
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 10,
+"tri": 36
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "paint_black",
+"grade": "B",
+"n": 11,
+"tri": 48
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile_old",
+"grade": "B",
+"n": 9,
+"tri": 38
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 74,
+"tri": 24
+},
+{
+"name": "heat-shield tile, fuller crown",
+"mat": "tile",
+"grade": "A",
+"n": 1176,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 6556,
+"tri": 36
+},
+{
+"name": "heat-shield tile, crowned face",
+"mat": "tile",
+"grade": "A",
+"n": 1175,
+"tri": 58
+},
+{
+"name": "heat-shield tile, dished face",
+"mat": "tile",
+"grade": "A",
+"n": 1181,
+"tri": 58
+},
+{
+"name": "heat-shield tile, standard",
+"mat": "paint_black",
+"grade": "A",
+"n": 436,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 1555,
+"tri": 36
+},
+{
+"name": "heat-shield tile, older and greyer",
+"mat": "tile_old",
+"grade": "A",
+"n": 428,
+"tri": 58
+},
+{
+"name": "heat-shield tile, fuller crown",
+"mat": "paint_black",
+"grade": "A",
+"n": 460,
+"tri": 58
+},
+{
+"name": "heat-shield tile, standard",
+"mat": "tile",
+"grade": "A",
+"n": 1229,
+"tri": 58
+},
+{
+"name": "heat-shield tile, dished face",
+"mat": "paint_black",
+"grade": "A",
+"n": 438,
+"tri": 58
+},
+{
+"name": "heat-shield tile, older and greyer",
+"mat": "tile_old",
+"grade": "A",
+"n": 403,
+"tri": 58
+},
+{
+"name": "heat-shield tile, older and greyer",
+"mat": "tile_old",
+"grade": "A",
+"n": 377,
+"tri": 58
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile",
+"grade": "B",
+"n": 53,
+"tri": 38
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 18,
+"tri": 12
+},
+{
+"name": "heat-shield tile, crowned face",
+"mat": "paint_black",
+"grade": "A",
+"n": 442,
+"tri": 58
+},
+{
+"name": "heat-shield tile, older and greyer",
+"mat": "tile_old",
+"grade": "A",
+"n": 426,
+"tri": 58
+},
+{
+"name": "heat-shield tile, pale replacement",
+"mat": "tile_new",
+"grade": "B",
+"n": 7,
+"tri": 58
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile",
+"grade": "B",
+"n": 33,
+"tri": 38
+},
+{
+"name": "heat-shield tile, pale replacement",
+"mat": "tile_new",
+"grade": "B",
+"n": 11,
+"tri": 58
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "paint_black",
+"grade": "B",
+"n": 16,
+"tri": 38
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 67,
+"tri": 12
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "paint_black",
+"grade": "B",
+"n": 14,
+"tri": 38
+},
+{
+"name": "heat-shield tile, pale replacement",
+"mat": "tile_new",
+"grade": "B",
+"n": 7,
+"tri": 58
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile_old",
+"grade": "B",
+"n": 17,
+"tri": 38
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 10,
+"tri": 24
+},
+{
+"name": "heat-shield tile, pale replacement",
+"mat": "tile_new",
+"grade": "B",
+"n": 11,
+"tri": 58
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile",
+"grade": "B",
+"n": 2,
+"tri": 28
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 2,
+"tri": 24
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile",
+"grade": "B",
+"n": 17,
+"tri": 38
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile_old",
+"grade": "B",
+"n": 7,
+"tri": 38
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "paint_black",
+"grade": "B",
+"n": 6,
+"tri": 38
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile",
+"grade": "B",
+"n": 2,
+"tri": 68
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 2,
+"tri": 36
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 48
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 2,
+"tri": 12
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 48
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 48
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 2,
+"tri": 36
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 48
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 38
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 1,
+"tri": 24
+},
+{
+"name": "nose tile, crowned face",
+"mat": "tile",
+"grade": "B",
+"n": 7,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 41,
+"tri": 36
+},
+{
+"name": "nose tile, standard",
+"mat": "tile",
+"grade": "B",
+"n": 5,
+"tri": 58
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "tile",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "paint_black",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "tile",
+"grade": "B",
+"n": 5,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 6,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 5,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 6,
+"tri": 36
+},
+{
+"name": "nose tile, dished face",
+"mat": "paint_black",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 38
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 1,
+"tri": 12
+},
+{
+"name": "nose tile, standard",
+"mat": "tile",
+"grade": "B",
+"n": 7,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 42,
+"tri": 36
+},
+{
+"name": "nose tile, dished face",
+"mat": "tile",
+"grade": "B",
+"n": 6,
+"tri": 58
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "tile",
+"grade": "B",
+"n": 6,
+"tri": 58
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "tile",
+"grade": "B",
+"n": 9,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 5,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 6,
+"tri": 36
+},
+{
+"name": "nose tile, dished face",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 38
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 1,
+"tri": 24
+},
+{
+"name": "nose tile, crowned face",
+"mat": "paint_black",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 39,
+"tri": 36
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "tile",
+"grade": "B",
+"n": 10,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "tile",
+"grade": "B",
+"n": 6,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "tile",
+"grade": "B",
+"n": 6,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 5,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "tile",
+"grade": "B",
+"n": 6,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 7,
+"tri": 36
+},
+{
+"name": "nose tile, standard",
+"mat": "paint_black",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 38
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 1,
+"tri": 12
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "paint_black",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 42,
+"tri": 36
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "tile",
+"grade": "B",
+"n": 8,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "tile",
+"grade": "B",
+"n": 7,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 6,
+"tri": 36
+},
+{
+"name": "nose tile, crowned face",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "tile",
+"grade": "B",
+"n": 11,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "tile",
+"grade": "B",
+"n": 6,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 38
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 1,
+"tri": 24
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 5,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 42,
+"tri": 36
+},
+{
+"name": "nose tile, dished face",
+"mat": "tile",
+"grade": "B",
+"n": 10,
+"tri": 58
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "paint_black",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 5,
+"tri": 36
+},
+{
+"name": "nose tile, crowned face",
+"mat": "paint_black",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "tile",
+"grade": "B",
+"n": 7,
+"tri": 58
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "tile",
+"grade": "B",
+"n": 6,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "tile",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 38
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 1,
+"tri": 12
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "tile",
+"grade": "B",
+"n": 6,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 44,
+"tri": 36
+},
+{
+"name": "nose tile, dished face",
+"mat": "paint_black",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "tile",
+"grade": "B",
+"n": 7,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "tile",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 7,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "paint_black",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 8,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "paint_black",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 4,
+"tri": 36
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 38
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 1,
+"tri": 24
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "tile",
+"grade": "B",
+"n": 6,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 42,
+"tri": 36
+},
+{
+"name": "nose tile, crowned face",
+"mat": "tile",
+"grade": "B",
+"n": 8,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "paint_black",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "tile",
+"grade": "B",
+"n": 6,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 5,
+"tri": 36
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 5,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "tile",
+"grade": "B",
+"n": 5,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 38
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 1,
+"tri": 12
+},
+{
+"name": "nose tile, crowned face",
+"mat": "tile",
+"grade": "B",
+"n": 5,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 4,
+"tri": 36
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 39,
+"tri": 36
+},
+{
+"name": "nose tile, standard",
+"mat": "paint_black",
+"grade": "B",
+"n": 8,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "paint_black",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "tile",
+"grade": "B",
+"n": 5,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 10,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "tile",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "paint_black",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "tile",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 38
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 1,
+"tri": 24
+},
+{
+"name": "nose tile, crowned face",
+"mat": "tile",
+"grade": "B",
+"n": 8,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 44,
+"tri": 36
+},
+{
+"name": "nose tile, dished face",
+"mat": "tile",
+"grade": "B",
+"n": 5,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 9,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "paint_black",
+"grade": "B",
+"n": 5,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 3,
+"tri": 36
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "tile",
+"grade": "B",
+"n": 5,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "paint_black",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "paint_black",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "tile",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 38
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 1,
+"tri": 12
+},
+{
+"name": "nose tile, crowned face",
+"mat": "tile",
+"grade": "B",
+"n": 7,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 43,
+"tri": 36
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "tile",
+"grade": "B",
+"n": 9,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 5,
+"tri": 36
+},
+{
+"name": "nose tile, standard",
+"mat": "tile",
+"grade": "B",
+"n": 9,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "tile",
+"grade": "B",
+"n": 6,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 38
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 1,
+"tri": 24
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "paint_black",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 41,
+"tri": 36
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "tile",
+"grade": "B",
+"n": 8,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "tile",
+"grade": "B",
+"n": 6,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 6,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 7,
+"tri": 36
+},
+{
+"name": "nose tile, crowned face",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "tile",
+"grade": "B",
+"n": 6,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "paint_black",
+"grade": "B",
+"n": 5,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "tile",
+"grade": "B",
+"n": 5,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 38
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 1,
+"tri": 12
+},
+{
+"name": "nose tile, standard",
+"mat": "tile",
+"grade": "B",
+"n": 6,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 37,
+"tri": 36
+},
+{
+"name": "nose tile, crowned face",
+"mat": "tile",
+"grade": "B",
+"n": 8,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "tile",
+"grade": "B",
+"n": 8,
+"tri": 58
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "tile",
+"grade": "B",
+"n": 6,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "paint_black",
+"grade": "B",
+"n": 5,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 5,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 7,
+"tri": 36
+},
+{
+"name": "nose tile, standard",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "paint_black",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 38
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 1,
+"tri": 24
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 40,
+"tri": 36
+},
+{
+"name": "nose tile, dished face",
+"mat": "paint_black",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "tile",
+"grade": "B",
+"n": 12,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 7,
+"tri": 36
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "tile",
+"grade": "B",
+"n": 7,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 6,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "tile",
+"grade": "B",
+"n": 9,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "tile",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "paint_black",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 38
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 1,
+"tri": 12
+},
+{
+"name": "nose tile, standard",
+"mat": "tile",
+"grade": "B",
+"n": 9,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 36,
+"tri": 36
+},
+{
+"name": "nose tile, dished face",
+"mat": "paint_black",
+"grade": "B",
+"n": 5,
+"tri": 58
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "tile",
+"grade": "B",
+"n": 5,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 10,
+"tri": 36
+},
+{
+"name": "nose tile, crowned face",
+"mat": "tile",
+"grade": "B",
+"n": 10,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "tile",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "paint_black",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 38
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 1,
+"tri": 24
+},
+{
+"name": "nose tile, standard",
+"mat": "tile",
+"grade": "B",
+"n": 5,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 9,
+"tri": 36
+},
+{
+"name": "nose tile, dished face",
+"mat": "tile",
+"grade": "B",
+"n": 5,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 37,
+"tri": 36
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "paint_black",
+"grade": "B",
+"n": 5,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "paint_black",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "tile",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "tile",
+"grade": "B",
+"n": 6,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 38
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 1,
+"tri": 12
+},
+{
+"name": "nose tile, crowned face",
+"mat": "tile",
+"grade": "B",
+"n": 7,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 41,
+"tri": 36
+},
+{
+"name": "nose tile, dished face",
+"mat": "tile",
+"grade": "B",
+"n": 10,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "tile",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "paint_black",
+"grade": "B",
+"n": 5,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "tile",
+"grade": "B",
+"n": 6,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 7,
+"tri": 36
+},
+{
+"name": "nose tile, dished face",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 38
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 1,
+"tri": 24
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 5,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 40,
+"tri": 36
+},
+{
+"name": "nose tile, dished face",
+"mat": "tile",
+"grade": "B",
+"n": 8,
+"tri": 58
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "tile",
+"grade": "B",
+"n": 7,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "tile",
+"grade": "B",
+"n": 7,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 6,
+"tri": 36
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 5,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "paint_black",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "tile",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "paint_black",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 38
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 1,
+"tri": 12
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 40,
+"tri": 36
+},
+{
+"name": "nose tile, dished face",
+"mat": "tile",
+"grade": "B",
+"n": 7,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "paint_black",
+"grade": "B",
+"n": 5,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 7,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "paint_black",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "tile",
+"grade": "B",
+"n": 5,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "tile",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 6,
+"tri": 36
+},
+{
+"name": "nose tile, crowned face",
+"mat": "tile",
+"grade": "B",
+"n": 6,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 5,
+"tri": 58
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "paint_black",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 38
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 9,
+"tri": 12
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile",
+"grade": "B",
+"n": 6,
+"tri": 48
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile_old",
+"grade": "B",
+"n": 2,
+"tri": 48
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "paint_black",
+"grade": "B",
+"n": 2,
+"tri": 48
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 2,
+"tri": 12
+},
+{
+"name": "nose tile, dished face",
+"mat": "tile",
+"grade": "B",
+"n": 7,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 33,
+"tri": 36
+},
+{
+"name": "nose tile, standard",
+"mat": "tile",
+"grade": "B",
+"n": 13,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "paint_black",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 5,
+"tri": 36
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "tile",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "tile",
+"grade": "B",
+"n": 5,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 38
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 1,
+"tri": 36
+},
+{
+"name": "nose tile, crowned face",
+"mat": "tile",
+"grade": "B",
+"n": 9,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 29,
+"tri": 36
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "tile",
+"grade": "B",
+"n": 5,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "tile",
+"grade": "B",
+"n": 6,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "tile",
+"grade": "B",
+"n": 9,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 8,
+"tri": 36
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "paint_black",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 1,
+"tri": 24
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 38
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 1,
+"tri": 24
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "tile",
+"grade": "B",
+"n": 5,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 14,
+"tri": 36
+},
+{
+"name": "nose tile, dished face",
+"mat": "tile",
+"grade": "B",
+"n": 6,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "paint_black",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 22,
+"tri": 36
+},
+{
+"name": "nose tile, crowned face",
+"mat": "paint_black",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "tile",
+"grade": "B",
+"n": 8,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "paint_black",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "tile",
+"grade": "B",
+"n": 6,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 38
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 1,
+"tri": 12
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 1,
+"tri": 36
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "tile",
+"grade": "B",
+"n": 8,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 12,
+"tri": 36
+},
+{
+"name": "nose tile, standard",
+"mat": "tile",
+"grade": "B",
+"n": 8,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 25,
+"tri": 36
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "tile",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "paint_black",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "paint_black",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 1,
+"tri": 24
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 38
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 1,
+"tri": 24
+},
+{
+"name": "nose tile, standard",
+"mat": "tile",
+"grade": "B",
+"n": 11,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 5,
+"tri": 36
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "tile",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 32,
+"tri": 36
+},
+{
+"name": "nose tile, crowned face",
+"mat": "paint_black",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "tile",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "paint_black",
+"grade": "B",
+"n": 5,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "tile",
+"grade": "B",
+"n": 7,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 38
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 1,
+"tri": 12
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 1,
+"tri": 36
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 35,
+"tri": 36
+},
+{
+"name": "nose tile, standard",
+"mat": "tile",
+"grade": "B",
+"n": 5,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 2,
+"tri": 36
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "tile",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "tile",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "tile",
+"grade": "B",
+"n": 6,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "paint_black",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "paint_black",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, pale replacement",
+"mat": "tile_new",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 1,
+"tri": 24
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 38
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 1,
+"tri": 24
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 33,
+"tri": 36
+},
+{
+"name": "nose tile, standard",
+"mat": "tile",
+"grade": "B",
+"n": 8,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "tile",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "tile",
+"grade": "B",
+"n": 5,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 5,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "paint_black",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 3,
+"tri": 36
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "tile",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "paint_black",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 38
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 1,
+"tri": 12
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "paint_black",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 31,
+"tri": 36
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "paint_black",
+"grade": "B",
+"n": 5,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "paint_black",
+"grade": "B",
+"n": 6,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "tile",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 4,
+"tri": 36
+},
+{
+"name": "nose tile, crowned face",
+"mat": "tile",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "tile",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "tile",
+"grade": "B",
+"n": 5,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "paint_black",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 1,
+"tri": 24
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 38
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 1,
+"tri": 24
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 32,
+"tri": 36
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "tile",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "tile",
+"grade": "B",
+"n": 7,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "tile",
+"grade": "B",
+"n": 6,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 6,
+"tri": 36
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "paint_black",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "paint_black",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 38
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 1,
+"tri": 12
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 1,
+"tri": 36
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "paint_black",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 33,
+"tri": 36
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "tile",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "paint_black",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "tile",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "tile",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "tile",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "paint_black",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 6,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 3,
+"tri": 36
+},
+{
+"name": "nose tile, dished face",
+"mat": "paint_black",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 1,
+"tri": 24
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 38
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 1,
+"tri": 24
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "tile",
+"grade": "B",
+"n": 9,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 35,
+"tri": 36
+},
+{
+"name": "nose tile, crowned face",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "tile",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "paint_black",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "tile",
+"grade": "B",
+"n": 6,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 2,
+"tri": 36
+},
+{
+"name": "nose tile, standard",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 38
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 1,
+"tri": 12
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 1,
+"tri": 36
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 28,
+"tri": 36
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "paint_black",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "tile",
+"grade": "B",
+"n": 5,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "tile",
+"grade": "B",
+"n": 7,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "tile",
+"grade": "B",
+"n": 5,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 8,
+"tri": 36
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "tile",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, pale replacement",
+"mat": "tile_new",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 1,
+"tri": 24
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 38
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 1,
+"tri": 24
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "tile",
+"grade": "B",
+"n": 6,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 30,
+"tri": 36
+},
+{
+"name": "nose tile, standard",
+"mat": "tile",
+"grade": "B",
+"n": 11,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "tile",
+"grade": "B",
+"n": 7,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 5,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 7,
+"tri": 36
+},
+{
+"name": "nose tile, pale replacement",
+"mat": "tile_new",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "paint_black",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 38
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 1,
+"tri": 12
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 48
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 1,
+"tri": 24
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "tile",
+"grade": "B",
+"n": 6,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 10,
+"tri": 36
+},
+{
+"name": "nose tile, standard",
+"mat": "tile",
+"grade": "B",
+"n": 10,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 27,
+"tri": 36
+},
+{
+"name": "nose tile, standard",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "tile",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "tile",
+"grade": "B",
+"n": 7,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 48
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 1,
+"tri": 12
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile",
+"grade": "B",
+"n": 24,
+"tri": 48
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 34,
+"tri": 12
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile_old",
+"grade": "B",
+"n": 8,
+"tri": 48
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "paint_black",
+"grade": "B",
+"n": 6,
+"tri": 48
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 2,
+"tri": 12
+},
+{
+"name": "tier tile, trimmed to a level line",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 48
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 1,
+"tri": 36
+},
+{
+"name": "tier tile, trimmed to a level line",
+"mat": "tile",
+"grade": "B",
+"n": 21,
+"tri": 48
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 22,
+"tri": 36
+},
+{
+"name": "tier tile, trimmed to a level line",
+"mat": "tile_old",
+"grade": "B",
+"n": 3,
+"tri": 48
+},
+{
+"name": "tier tile, trimmed to a level line",
+"mat": "paint_black",
+"grade": "B",
+"n": 5,
+"tri": 48
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 6,
+"tri": 36
+},
+{
+"name": "tier tile, trimmed to a level line",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 48
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 1,
+"tri": 24
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 38
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 1,
+"tri": 24
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 5,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 24,
+"tri": 36
+},
+{
+"name": "nose tile, standard",
+"mat": "paint_black",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 4,
+"tri": 36
+},
+{
+"name": "nose tile, standard",
+"mat": "tile",
+"grade": "B",
+"n": 5,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "tile",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "tile",
+"grade": "B",
+"n": 5,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 38
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 1,
+"tri": 12
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 1,
+"tri": 24
+},
+{
+"name": "nose tile, standard",
+"mat": "tile",
+"grade": "B",
+"n": 5,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 23,
+"tri": 36
+},
+{
+"name": "nose tile, crowned face",
+"mat": "tile",
+"grade": "B",
+"n": 5,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 5,
+"tri": 36
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "tile",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "tile",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "paint_black",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 1,
+"tri": 12
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "tile",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 25,
+"tri": 36
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 4,
+"tri": 36
+},
+{
+"name": "nose tile, standard",
+"mat": "tile",
+"grade": "B",
+"n": 7,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "tile",
+"grade": "B",
+"n": 6,
+"tri": 58
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "paint_black",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, pale replacement",
+"mat": "tile_new",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 48
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 1,
+"tri": 24
+},
+{
+"name": "nose tile, standard",
+"mat": "tile",
+"grade": "B",
+"n": 5,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 24,
+"tri": 36
+},
+{
+"name": "nose tile, crowned face",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "tile",
+"grade": "B",
+"n": 5,
+"tri": 58
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "tile",
+"grade": "B",
+"n": 6,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 3,
+"tri": 36
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 48
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 1,
+"tri": 12
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 1,
+"tri": 36
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "tile",
+"grade": "B",
+"n": 5,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 4,
+"tri": 36
+},
+{
+"name": "nose tile, dished face",
+"mat": "tile",
+"grade": "B",
+"n": 5,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 22,
+"tri": 36
+},
+{
+"name": "nose tile, standard",
+"mat": "tile",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "tile",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "paint_black",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "paint_black",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 1,
+"tri": 24
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 38
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 1,
+"tri": 24
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 24,
+"tri": 36
+},
+{
+"name": "nose tile, crowned face",
+"mat": "tile",
+"grade": "B",
+"n": 5,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "tile",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 5,
+"tri": 36
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "tile",
+"grade": "B",
+"n": 6,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "tile",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 38
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 1,
+"tri": 12
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 1,
+"tri": 36
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 22,
+"tri": 36
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "tile",
+"grade": "B",
+"n": 7,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 4,
+"tri": 36
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "paint_black",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "tile",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "tile",
+"grade": "B",
+"n": 5,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "paint_black",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 1,
+"tri": 24
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 38
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 1,
+"tri": 24
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "tile",
+"grade": "B",
+"n": 6,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 25,
+"tri": 36
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 4,
+"tri": 36
+},
+{
+"name": "nose tile, crowned face",
+"mat": "tile",
+"grade": "B",
+"n": 6,
+"tri": 58
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "tile",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "tile",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 38
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 1,
+"tri": 12
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 1,
+"tri": 36
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "tile",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 21,
+"tri": 36
+},
+{
+"name": "nose tile, dished face",
+"mat": "tile",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 7,
+"tri": 36
+},
+{
+"name": "nose tile, crowned face",
+"mat": "tile",
+"grade": "B",
+"n": 5,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 5,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "paint_black",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "paint_black",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 1,
+"tri": 24
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 38
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 1,
+"tri": 24
+},
+{
+"name": "nose tile, crowned face",
+"mat": "tile",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 25,
+"tri": 36
+},
+{
+"name": "nose tile, dished face",
+"mat": "tile",
+"grade": "B",
+"n": 5,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "paint_black",
+"grade": "B",
+"n": 5,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "tile",
+"grade": "B",
+"n": 7,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 3,
+"tri": 36
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "tile",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "paint_black",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 38
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 1,
+"tri": 12
+},
+{
+"name": "tier tile, trimmed to a level line",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 48
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 27,
+"tri": 12
+},
+{
+"name": "tier tile, trimmed to a level line",
+"mat": "paint_black",
+"grade": "B",
+"n": 10,
+"tri": 48
+},
+{
+"name": "tier tile, trimmed to a level line",
+"mat": "tile",
+"grade": "B",
+"n": 17,
+"tri": 48
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 2,
+"tri": 12
+},
+{
+"name": "tier tile, trimmed to a level line",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 48
+},
+{
+"name": "tier tile, trimmed to a level line",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 48
+},
+{
+"name": "tier tile, trimmed to a level line",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 38
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 1,
+"tri": 24
+},
+{
+"name": "tier tile, trimmed to a level line",
+"mat": "tile",
+"grade": "B",
+"n": 16,
+"tri": 48
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 12,
+"tri": 36
+},
+{
+"name": "tier tile, trimmed to a level line",
+"mat": "paint_black",
+"grade": "B",
+"n": 6,
+"tri": 48
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 11,
+"tri": 36
+},
+{
+"name": "tier tile, trimmed to a level line",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 48
+},
+{
+"name": "tier tile, trimmed to a level line",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 38
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 1,
+"tri": 12
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 1,
+"tri": 36
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "tile",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 18,
+"tri": 36
+},
+{
+"name": "nose tile, standard",
+"mat": "tile",
+"grade": "B",
+"n": 7,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "tile",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "tile",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 4,
+"tri": 36
+},
+{
+"name": "nose tile, crowned face",
+"mat": "paint_black",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 1,
+"tri": 24
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 38
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 1,
+"tri": 24
+},
+{
+"name": "nose tile, standard",
+"mat": "tile",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 12,
+"tri": 36
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "tile",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 11,
+"tri": 36
+},
+{
+"name": "nose tile, standard",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "tile",
+"grade": "B",
+"n": 5,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "paint_black",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 38
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 1,
+"tri": 12
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "tile",
+"grade": "B",
+"n": 6,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 19,
+"tri": 36
+},
+{
+"name": "nose tile, crowned face",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 3,
+"tri": 36
+},
+{
+"name": "nose tile, dished face",
+"mat": "tile",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "tile",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 1,
+"tri": 12
+},
+{
+"name": "nose tile, dished face",
+"mat": "paint_black",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 22,
+"tri": 36
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "tile",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "tile",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 1,
+"tri": 36
+},
+{
+"name": "nose tile, standard",
+"mat": "tile",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "tile",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 38
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 1,
+"tri": 24
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 19,
+"tri": 36
+},
+{
+"name": "nose tile, dished face",
+"mat": "tile",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "tile",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "tile",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 1,
+"tri": 36
+},
+{
+"name": "nose tile, crowned face",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 38
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 1,
+"tri": 12
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 1,
+"tri": 36
+},
+{
+"name": "nose tile, standard",
+"mat": "tile",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 3,
+"tri": 36
+},
+{
+"name": "nose tile, crowned face",
+"mat": "tile",
+"grade": "B",
+"n": 5,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 18,
+"tri": 36
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "tile",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "paint_black",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 1,
+"tri": 24
+},
+{
+"name": "tier tile, trimmed to a level line",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 38
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 15,
+"tri": 12
+},
+{
+"name": "tier tile, trimmed to a level line",
+"mat": "tile",
+"grade": "B",
+"n": 16,
+"tri": 48
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 6,
+"tri": 12
+},
+{
+"name": "tier tile, trimmed to a level line",
+"mat": "tile_old",
+"grade": "B",
+"n": 4,
+"tri": 48
+},
+{
+"name": "tier tile, trimmed to a level line",
+"mat": "paint_black",
+"grade": "B",
+"n": 2,
+"tri": 48
+},
+{
+"name": "tier tile, trimmed to a level line",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 38
+},
+{
+"name": "tier tile, trimmed to a level line",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 48
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 1,
+"tri": 36
+},
+{
+"name": "tier tile, trimmed to a level line",
+"mat": "paint_black",
+"grade": "B",
+"n": 5,
+"tri": 48
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 14,
+"tri": 36
+},
+{
+"name": "tier tile, trimmed to a level line",
+"mat": "tile_old",
+"grade": "B",
+"n": 3,
+"tri": 48
+},
+{
+"name": "tier tile, trimmed to a level line",
+"mat": "tile",
+"grade": "B",
+"n": 9,
+"tri": 48
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 2,
+"tri": 36
+},
+{
+"name": "tier tile, trimmed to a level line",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 48
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 1,
+"tri": 24
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 38
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 1,
+"tri": 24
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "tile",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 15,
+"tri": 36
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "tile",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "paint_black",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "tile",
+"grade": "B",
+"n": 6,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 2,
+"tri": 36
+},
+{
+"name": "nose tile, dished face",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, pale replacement",
+"mat": "tile_new",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 38
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 1,
+"tri": 12
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 1,
+"tri": 24
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 12,
+"tri": 36
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "tile",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "paint_black",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 4,
+"tri": 36
+},
+{
+"name": "nose tile, crowned face",
+"mat": "tile",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "paint_black",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 1,
+"tri": 12
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 68
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "tile",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 10,
+"tri": 36
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 5,
+"tri": 36
+},
+{
+"name": "nose tile, dished face",
+"mat": "tile",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "tile",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "tile",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 68
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 1,
+"tri": 36
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 38
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 1,
+"tri": 24
+},
+{
+"name": "nose tile, dished face",
+"mat": "tile",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 7,
+"tri": 36
+},
+{
+"name": "nose tile, standard",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 10,
+"tri": 36
+},
+{
+"name": "nose tile, crowned face",
+"mat": "tile",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "tile",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "edge tile, trimmed to the line",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 38
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 1,
+"tri": 12
+},
+{
+"name": "tier tile, trimmed to a level line",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 38
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 32,
+"tri": 12
+},
+{
+"name": "tier tile, trimmed to a level line",
+"mat": "tile",
+"grade": "B",
+"n": 28,
+"tri": 38
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 8,
+"tri": 12
+},
+{
+"name": "tier tile, trimmed to a level line",
+"mat": "paint_black",
+"grade": "B",
+"n": 12,
+"tri": 38
+},
+{
+"name": "tier tile, trimmed to a level line",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 48
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 14,
+"tri": 12
+},
+{
+"name": "tier tile, trimmed to a level line",
+"mat": "tile",
+"grade": "B",
+"n": 11,
+"tri": 48
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 2,
+"tri": 12
+},
+{
+"name": "tier tile, trimmed to a level line",
+"mat": "paint_black",
+"grade": "B",
+"n": 2,
+"tri": 48
+},
+{
+"name": "tier tile, trimmed to a level line",
+"mat": "tile_old",
+"grade": "B",
+"n": 3,
+"tri": 48
+},
+{
+"name": "tier tile, trimmed to a level line",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 48
+},
+{
+"name": "tier tile, trimmed to a level line",
+"mat": "tile",
+"grade": "B",
+"n": 30,
+"tri": 48
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 11,
+"tri": 36
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 36,
+"tri": 36
+},
+{
+"name": "tier tile, trimmed to a level line",
+"mat": "paint_black",
+"grade": "B",
+"n": 11,
+"tri": 48
+},
+{
+"name": "tier tile, trimmed to a level line",
+"mat": "tile_old",
+"grade": "B",
+"n": 7,
+"tri": 48
+},
+{
+"name": "nose tile, dished face",
+"mat": "paint_black",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 38,
+"tri": 36
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 9,
+"tri": 36
+},
+{
+"name": "nose tile, crowned face",
+"mat": "tile",
+"grade": "B",
+"n": 10,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "tile",
+"grade": "B",
+"n": 15,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "tile",
+"grade": "B",
+"n": 5,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "tile",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "paint_black",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "tile",
+"grade": "B",
+"n": 7,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 32,
+"tri": 36
+},
+{
+"name": "nose tile, dished face",
+"mat": "paint_black",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 15,
+"tri": 36
+},
+{
+"name": "nose tile, crowned face",
+"mat": "tile",
+"grade": "B",
+"n": 10,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "paint_black",
+"grade": "B",
+"n": 5,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "tile",
+"grade": "B",
+"n": 7,
+"tri": 58
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "tile",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, pale replacement",
+"mat": "tile_new",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "tile",
+"grade": "B",
+"n": 6,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "paint_black",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 42,
+"tri": 36
+},
+{
+"name": "nose tile, dished face",
+"mat": "tile",
+"grade": "B",
+"n": 10,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 5,
+"tri": 36
+},
+{
+"name": "nose tile, standard",
+"mat": "tile",
+"grade": "B",
+"n": 9,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "tile",
+"grade": "B",
+"n": 6,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "paint_black",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "paint_black",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "paint_black",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "tier tile, trimmed to a level line",
+"mat": "tile_old",
+"grade": "B",
+"n": 11,
+"tri": 48
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 41,
+"tri": 12
+},
+{
+"name": "tier tile, trimmed to a level line",
+"mat": "tile",
+"grade": "B",
+"n": 31,
+"tri": 48
+},
+{
+"name": "tier tile, trimmed to a level line",
+"mat": "paint_black",
+"grade": "B",
+"n": 6,
+"tri": 48
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 6,
+"tri": 12
+},
+{
+"name": "tier tile, trimmed to a level line",
+"mat": "paint_black",
+"grade": "B",
+"n": 8,
+"tri": 48
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 32,
+"tri": 36
+},
+{
+"name": "tier tile, trimmed to a level line",
+"mat": "tile",
+"grade": "B",
+"n": 28,
+"tri": 48
+},
+{
+"name": "tier tile, trimmed to a level line",
+"mat": "tile_old",
+"grade": "B",
+"n": 2,
+"tri": 48
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 4,
+"tri": 36
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "tile",
+"grade": "B",
+"n": 8,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 16,
+"tri": 36
+},
+{
+"name": "nose tile, dished face",
+"mat": "tile",
+"grade": "B",
+"n": 9,
+"tri": 58
+},
+{
+"name": "nose tile, standard",
+"mat": "tile",
+"grade": "B",
+"n": 6,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 21,
+"tri": 36
+},
+{
+"name": "nose tile, standard",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, dished face",
+"mat": "paint_black",
+"grade": "B",
+"n": 2,
+"tri": 58
+},
+{
+"name": "nose tile, fuller crown",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "nose tile, crowned face",
+"mat": "tile",
+"grade": "B",
+"n": 4,
+"tri": 58
+},
+{
+"name": "nose tile, older and greyer",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 58
+},
+{
+"name": "tier tile, trimmed to a level line",
+"mat": "paint_black",
+"grade": "B",
+"n": 10,
+"tri": 48
+},
+{
+"name": "gap seal, three-armed",
+"mat": "rubber",
+"grade": "C",
+"n": 8,
+"tri": 12
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 29,
+"tri": 12
+},
+{
+"name": "tier tile, trimmed to a level line",
+"mat": "tile",
+"grade": "B",
+"n": 22,
+"tri": 48
+},
+{
+"name": "tier tile, trimmed to a level line",
+"mat": "tile_old",
+"grade": "B",
+"n": 6,
+"tri": 48
+},
+{
+"name": "chipped tile",
+"mat": "tile",
+"grade": "C",
+"n": 15,
+"tri": 112
+},
+{
+"name": "chip scar, pale core",
+"mat": "tile_new",
+"grade": "D",
+"n": 15,
+"tri": 128
+},
+{
+"name": "tile with a round plug hole",
+"mat": "tile",
+"grade": "C",
+"n": 93,
+"tri": 136
+},
+{
+"name": "round plug",
+"mat": "tile_old",
+"grade": "C",
+"n": 115,
+"tri": 160
+},
+{
+"name": "sensor tile",
+"mat": "tile_new",
+"grade": "D",
+"n": 9,
+"tri": 152
+},
+{
+"name": "sensor collar",
+"mat": "machined",
+"grade": "D",
+"n": 14,
+"tri": 288
+},
+{
+"name": "sensor face",
+"mat": "paint_black",
+"grade": "D",
+"n": 14,
+"tri": 216
+},
+{
+"name": "cracked tile",
+"mat": "tile",
+"grade": "D",
+"n": 5,
+"tri": 164
+},
+{
+"name": "chipped tile",
+"mat": "tile",
+"grade": "C",
+"n": 8,
+"tri": 102
+},
+{
+"name": "chip scar, pale core",
+"mat": "tile_new",
+"grade": "D",
+"n": 8,
+"tri": 104
+},
+{
+"name": "cracked tile",
+"mat": "tile",
+"grade": "D",
+"n": 8,
+"tri": 164
+},
+{
+"name": "chipped tile",
+"mat": "tile",
+"grade": "C",
+"n": 9,
+"tri": 114
+},
+{
+"name": "chip scar, pale core",
+"mat": "tile_new",
+"grade": "D",
+"n": 9,
+"tri": 124
+},
+{
+"name": "chipped tile",
+"mat": "tile",
+"grade": "C",
+"n": 7,
+"tri": 90
+},
+{
+"name": "chip scar, pale core",
+"mat": "tile_new",
+"grade": "D",
+"n": 7,
+"tri": 72
+},
+{
+"name": "cracked tile",
+"mat": "tile",
+"grade": "D",
+"n": 2,
+"tri": 180
+},
+{
+"name": "chipped tile",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 112
+},
+{
+"name": "chip scar, pale core",
+"mat": "tile_new",
+"grade": "D",
+"n": 1,
+"tri": 128
+},
+{
+"name": "chipped tile",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 126
+},
+{
+"name": "chip scar, pale core",
+"mat": "tile_new",
+"grade": "D",
+"n": 1,
+"tri": 144
+},
+{
+"name": "tile with a round plug hole",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 144
+},
+{
+"name": "tile with a round plug hole",
+"mat": "tile",
+"grade": "C",
+"n": 2,
+"tri": 144
+},
+{
+"name": "cracked tile",
+"mat": "tile",
+"grade": "D",
+"n": 1,
+"tri": 182
+},
+{
+"name": "chipped tile",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 112
+},
+{
+"name": "chip scar, pale core",
+"mat": "tile_new",
+"grade": "D",
+"n": 1,
+"tri": 120
+},
+{
+"name": "tile with a round plug hole",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 144
+},
+{
+"name": "tile with a round plug hole",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 144
+},
+{
+"name": "chipped tile",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 124
+},
+{
+"name": "chip scar, pale core",
+"mat": "tile_new",
+"grade": "D",
+"n": 1,
+"tri": 140
+},
+{
+"name": "sensor tile",
+"mat": "tile_new",
+"grade": "D",
+"n": 1,
+"tri": 160
+},
+{
+"name": "tile with a round plug hole",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 144
+},
+{
+"name": "tile with a round plug hole",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 144
+},
+{
+"name": "tile with a round plug hole",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 144
+},
+{
+"name": "tile with a round plug hole",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 144
+},
+{
+"name": "chipped tile",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 98
+},
+{
+"name": "chip scar, pale core",
+"mat": "tile_new",
+"grade": "D",
+"n": 1,
+"tri": 82
+},
+{
+"name": "sensor tile",
+"mat": "tile_new",
+"grade": "D",
+"n": 1,
+"tri": 160
+},
+{
+"name": "tile with a round plug hole",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 144
+},
+{
+"name": "sensor tile",
+"mat": "tile_new",
+"grade": "D",
+"n": 1,
+"tri": 160
+},
+{
+"name": "tile with a round plug hole",
+"mat": "tile",
+"grade": "C",
+"n": 2,
+"tri": 144
+},
+{
+"name": "tile with a round plug hole",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 144
+},
+{
+"name": "tile with a round plug hole",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 144
+},
+{
+"name": "tile with a round plug hole",
+"mat": "tile",
+"grade": "C",
+"n": 2,
+"tri": 144
+},
+{
+"name": "tile with a round plug hole",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 144
+},
+{
+"name": "chipped tile",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 112
+},
+{
+"name": "chip scar, pale core",
+"mat": "tile_new",
+"grade": "D",
+"n": 1,
+"tri": 120
+},
+{
+"name": "chipped tile",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 100
+},
+{
+"name": "chip scar, pale core",
+"mat": "tile_new",
+"grade": "D",
+"n": 1,
+"tri": 84
+},
+{
+"name": "sensor tile",
+"mat": "tile_new",
+"grade": "D",
+"n": 1,
+"tri": 160
+},
+{
+"name": "tile with a round plug hole",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 144
+},
+{
+"name": "sensor tile",
+"mat": "tile_new",
+"grade": "D",
+"n": 1,
+"tri": 160
+},
+{
+"name": "tile with a round plug hole",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 144
+},
+{
+"name": "tile with a round plug hole",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 144
+},
+{
+"name": "tile with a round plug hole",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 144
+},
+{
+"name": "tile with a round plug hole",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 144
+},
+{
+"name": "tile stud with nut and washer",
+"mat": "machined",
+"grade": "C",
+"n": 24,
+"tri": 332
+},
+{
+"name": "tile seat, three-armed clip",
+"mat": "machined",
+"grade": "D",
+"n": 8,
+"tri": 408
+},
+{
+"name": "felt pad under one tile",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 46
+},
+{
+"name": "bond residue on the felt",
+"mat": "rubber",
+"grade": "D",
+"n": 3,
+"tri": 84
+},
+{
+"name": "broken stump of a tile",
+"mat": "tile_old",
+"grade": "D",
+"n": 1,
+"tri": 38
+},
+{
+"name": "felt pad under one tile",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 46
+},
+{
+"name": "bond residue on the felt",
+"mat": "rubber",
+"grade": "D",
+"n": 3,
+"tri": 84
+},
+{
+"name": "felt pad under one tile",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 46
+},
+{
+"name": "bond residue on the felt",
+"mat": "rubber",
+"grade": "D",
+"n": 2,
+"tri": 84
+},
+{
+"name": "broken stump of a tile",
+"mat": "tile_old",
+"grade": "D",
+"n": 1,
+"tri": 38
+},
+{
+"name": "felt pad under one tile",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 46
+},
+{
+"name": "felt pad under one tile",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 46
+},
+{
+"name": "broken stump of a tile",
+"mat": "tile_old",
+"grade": "D",
+"n": 1,
+"tri": 38
+},
+{
+"name": "felt pad under one tile",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 46
+},
+{
+"name": "felt pad under one tile",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 46
+},
+{
+"name": "broken stump of a tile",
+"mat": "tile_old",
+"grade": "D",
+"n": 1,
+"tri": 38
+},
+{
+"name": "felt pad under one tile",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 46
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 108
+},
+{
+"name": "strip panel screw, sunk head",
+"mat": "paint_black",
+"grade": "D",
+"n": 1668,
+"tri": 132
+},
+{
+"name": "strip panel screw, sunk head",
+"mat": "machined",
+"grade": "D",
+"n": 196,
+"tri": 132
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 108
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 108
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 108
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 108
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 108
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 108
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 108
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 108
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 108
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 108
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 108
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 108
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 108
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 268
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 156
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 156
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 268
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 156
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 156
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 268
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 156
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 156
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 268
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 156
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 156
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 236
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 140
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 140
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 236
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 140
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 140
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 236
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 140
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 140
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 236
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 140
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 140
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 268
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 156
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 156
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 268
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 156
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 156
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 268
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 156
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 156
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 268
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 156
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 156
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 268
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 156
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 156
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 268
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 156
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 156
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 268
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 156
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 156
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 268
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 156
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 156
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 300
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 172
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 172
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 300
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 172
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 172
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 300
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 172
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 172
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 300
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 172
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 172
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 268
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 156
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 156
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 268
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 156
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 156
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 268
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 156
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 156
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 268
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 156
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 156
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 268
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 156
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 156
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 268
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 156
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 156
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 268
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 268
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 268
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 268
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 268
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 268
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 300
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 172
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 172
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 300
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 172
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 172
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 268
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 268
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 268
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 268
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 268
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 268
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 300
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 172
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 172
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 300
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 172
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 172
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 268
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 268
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 268
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 268
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 268
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 268
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 332
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 188
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 188
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 332
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 188
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 188
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 268
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 268
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 268
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 268
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 268
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 268
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 348
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 140
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 140
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 140
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 348
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 140
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 140
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 140
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 268
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 268
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 268
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 268
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 268
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 268
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 348
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 140
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 140
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 140
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 348
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 140
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 140
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 140
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 316
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 172
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 172
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 316
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 172
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 172
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 1004
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 1004
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 1004
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 1004
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 1004
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 1004
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 332
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 276
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 500
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 500
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 108
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 108
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 108
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 332
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 276
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 500
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 500
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 108
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 108
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 108
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 500
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 500
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 500
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 500
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 500
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 500
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 416
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 248
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 248
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 108
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 416
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 248
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 248
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 108
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 1084
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 1084
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 1084
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 1084
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 1084
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 1084
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 956
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 572
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 572
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 108
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 108
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 108
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 956
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 572
+},
+{
+"name": "smooth strip panel, curved",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 572
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 108
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 108
+},
+{
+"name": "tile edge ramp, tapered bar",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 108
+},
+{
+"name": "narrow tile beside the aft flap root",
+"mat": "tile",
+"grade": "C",
+"n": 161,
+"tri": 38
+},
+{
+"name": "narrow tile beside the aft flap root",
+"mat": "tile",
+"grade": "C",
+"n": 85,
+"tri": 38
+},
+{
+"name": "narrow tile beside the aft flap root",
+"mat": "paint_black",
+"grade": "C",
+"n": 50,
+"tri": 38
+},
+{
+"name": "narrow tile beside the aft flap root",
+"mat": "paint_black",
+"grade": "C",
+"n": 20,
+"tri": 38
+},
+{
+"name": "narrow tile beside the aft flap root",
+"mat": "tile_old",
+"grade": "C",
+"n": 57,
+"tri": 38
+},
+{
+"name": "narrow tile beside the aft flap root",
+"mat": "tile_old",
+"grade": "C",
+"n": 23,
+"tri": 38
+},
+{
+"name": "narrow tile beside the aft flap root",
+"mat": "tile_old",
+"grade": "C",
+"n": 2,
+"tri": 38
+},
+{
+"name": "narrow tile beside the aft flap root",
+"mat": "tile",
+"grade": "C",
+"n": 5,
+"tri": 38
+},
+{
+"name": "narrow tile beside the aft flap root",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 116
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 116
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "narrow tile beside the forward flap root",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 38
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 556
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 556
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 556
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 556
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 556
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 556
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 516
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 516
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 516
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 516
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 516
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 516
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 516
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 516
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 516
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 516
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 516
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 516
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 476
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 476
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 476
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 476
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 476
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 476
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 436
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 436
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 436
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 436
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 436
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 436
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 436
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 436
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 436
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 436
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 436
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 436
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 348
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 348
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 348
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 348
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 348
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 348
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 464
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 464
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 464
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 464
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 464
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 464
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 464
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 464
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 396
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 396
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 396
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 396
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 396
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 396
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 396
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 396
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "level closing bar, tapered",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 76
+},
+{
+"name": "level closing bar, tapered",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 76
+},
+{
+"name": "level closing bar, tapered",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 76
+},
+{
+"name": "level closing bar, tapered",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 76
+},
+{
+"name": "level closing bar, tapered",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 76
+},
+{
+"name": "level closing bar, tapered",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 76
+},
+{
+"name": "level closing bar, tapered",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 76
+},
+{
+"name": "level closing bar, tapered",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 76
+},
+{
+"name": "level closing bar, tapered",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 92
+},
+{
+"name": "level closing bar, tapered",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 92
+},
+{
+"name": "level closing bar, tapered",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 92
+},
+{
+"name": "level closing bar, tapered",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 92
+},
+{
+"name": "level closing bar, tapered",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 92
+},
+{
+"name": "level closing bar, tapered",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 92
+},
+{
+"name": "level closing bar, tapered",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 92
+},
+{
+"name": "level closing bar, tapered",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 92
+},
+{
+"name": "level closing bar, tapered",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 92
+},
+{
+"name": "level closing bar, tapered",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 92
+},
+{
+"name": "level closing bar, tapered",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 92
+},
+{
+"name": "level closing bar, tapered",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 92
+},
+{
+"name": "level closing bar, tapered",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 92
+},
+{
+"name": "level closing bar, tapered",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 92
+},
+{
+"name": "level closing bar, tapered",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 92
+},
+{
+"name": "level closing bar, tapered",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 92
+},
+{
+"name": "level closing bar, tapered",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 92
+},
+{
+"name": "level closing bar, tapered",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 92
+},
+{
+"name": "level closing bar, tapered",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 92
+},
+{
+"name": "level closing bar, tapered",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 92
+},
+{
+"name": "level closing bar, tapered",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 92
+},
+{
+"name": "level closing bar, tapered",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 92
+},
+{
+"name": "level closing bar, tapered",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 92
+},
+{
+"name": "level closing bar, tapered",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 92
+},
+{
+"name": "aft edge bar, rounded lip",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 92
+},
+{
+"name": "aft edge bar, rounded lip",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 92
+},
+{
+"name": "aft edge bar, rounded lip",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 92
+},
+{
+"name": "aft edge bar, rounded lip",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 92
+},
+{
+"name": "aft edge bar, rounded lip",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 92
+},
+{
+"name": "aft edge bar, rounded lip",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 92
+},
+{
+"name": "aft edge bar, rounded lip",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 92
+},
+{
+"name": "aft edge bar, rounded lip",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 92
+},
+{
+"name": "aft edge bar, rounded lip",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 92
+},
+{
+"name": "aft edge bar, rounded lip",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 92
+},
+{
+"name": "aft edge bar, rounded lip",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 92
+},
+{
+"name": "aft edge bar, rounded lip",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 92
+},
+{
+"name": "aft edge bar, rounded lip",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 92
+},
+{
+"name": "aft edge bar, rounded lip",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 92
+},
+{
+"name": "aft edge bar, rounded lip",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 92
+},
+{
+"name": "aft edge bar, rounded lip",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 92
+},
+{
+"name": "aft edge bar, rounded lip",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 92
+},
+{
+"name": "aft edge bar, rounded lip",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 92
+},
+{
+"name": "aft edge bar, rounded lip",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 92
+},
+{
+"name": "aft edge bar, rounded lip",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 92
+},
+{
+"name": "aft edge bar, rounded lip",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 92
+},
+{
+"name": "aft edge bar, rounded lip",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 92
+},
+{
+"name": "aft edge bar, rounded lip",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 92
+},
+{
+"name": "aft edge bar, rounded lip",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 92
+},
+{
+"name": "aft edge bar, rounded lip",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 92
+},
+{
+"name": "aft edge bar, rounded lip",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 92
+},
+{
+"name": "aft edge bar, rounded lip",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 92
+},
+{
+"name": "aft edge bar, rounded lip",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 92
+},
+{
+"name": "large nose tile",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 220
+},
+{
+"name": "large nose tile seam seal",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "large nose tile",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 220
+},
+{
+"name": "large nose tile seam seal",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "large nose tile",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 220
+},
+{
+"name": "large nose tile seam seal",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "large nose tile",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 220
+},
+{
+"name": "large nose tile seam seal",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "large nose tile",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 220
+},
+{
+"name": "large nose tile seam seal",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "large nose tile",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 220
+},
+{
+"name": "large nose tile seam seal",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "large nose tile",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 220
+},
+{
+"name": "large nose tile seam seal",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "large nose tile",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 220
+},
+{
+"name": "large nose tile seam seal",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "large nose tile",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 220
+},
+{
+"name": "large nose tile seam seal",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "large nose tile",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 220
+},
+{
+"name": "large nose tile seam seal",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "large nose tile",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 220
+},
+{
+"name": "large nose tile seam seal",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "large nose tile, narrow gore edge",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 220
+},
+{
+"name": "large nose tile seam seal",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "large nose tile",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 220
+},
+{
+"name": "large nose tile seam seal",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "large nose tile",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 220
+},
+{
+"name": "large nose tile seam seal",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "large nose tile",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 220
+},
+{
+"name": "large nose tile seam seal",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "large nose tile",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 220
+},
+{
+"name": "large nose tile seam seal",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "large nose tile",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 220
+},
+{
+"name": "large nose tile seam seal",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "large nose tile",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 220
+},
+{
+"name": "large nose tile seam seal",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "large nose tile",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 220
+},
+{
+"name": "large nose tile seam seal",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "large nose tile",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 220
+},
+{
+"name": "large nose tile seam seal",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "large nose tile seam seal, level",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 576
+},
+{
+"name": "large nose tile",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 220
+},
+{
+"name": "large nose tile seam seal",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "large nose tile",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 220
+},
+{
+"name": "large nose tile seam seal",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "large nose tile",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 220
+},
+{
+"name": "large nose tile seam seal",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "large nose tile",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 220
+},
+{
+"name": "large nose tile seam seal",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "large nose tile",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 220
+},
+{
+"name": "large nose tile seam seal",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "large nose tile",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 220
+},
+{
+"name": "large nose tile seam seal",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "large nose tile",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 220
+},
+{
+"name": "large nose tile seam seal",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "large nose tile",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 220
+},
+{
+"name": "large nose tile seam seal",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "large nose tile",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 220
+},
+{
+"name": "large nose tile seam seal",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "large nose tile",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 220
+},
+{
+"name": "large nose tile seam seal",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "large nose tile",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 220
+},
+{
+"name": "large nose tile seam seal",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "large nose tile",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 220
+},
+{
+"name": "large nose tile seam seal",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "large nose tile",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 220
+},
+{
+"name": "large nose tile seam seal",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "large nose tile",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 220
+},
+{
+"name": "large nose tile seam seal",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "large nose tile",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 220
+},
+{
+"name": "large nose tile seam seal",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "large nose tile",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 220
+},
+{
+"name": "large nose tile seam seal",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "large nose tile, narrow gore edge",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 220
+},
+{
+"name": "large nose tile seam seal",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "large nose tile seam seal, level",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 576
+},
+{
+"name": "large nose tile",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 220
+},
+{
+"name": "large nose tile seam seal",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "large nose tile",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 220
+},
+{
+"name": "large nose tile seam seal",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "large nose tile",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 220
+},
+{
+"name": "large nose tile seam seal",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "large nose tile",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 220
+},
+{
+"name": "large nose tile seam seal",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "large nose tile",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 220
+},
+{
+"name": "large nose tile seam seal",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "large nose tile",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 220
+},
+{
+"name": "large nose tile seam seal",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "large nose tile",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 220
+},
+{
+"name": "large nose tile seam seal",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "large nose tile",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 220
+},
+{
+"name": "large nose tile seam seal",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "large nose tile",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 220
+},
+{
+"name": "large nose tile seam seal",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "large nose tile",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 220
+},
+{
+"name": "large nose tile seam seal",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "large nose tile, narrow gore edge",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 220
+},
+{
+"name": "large nose tile seam seal",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "large nose tile",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 220
+},
+{
+"name": "large nose tile seam seal",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "large nose tile",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 220
+},
+{
+"name": "large nose tile seam seal",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "large nose tile",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 220
+},
+{
+"name": "large nose tile seam seal",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "large nose tile seam seal, level",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 576
+},
+{
+"name": "large nose tile",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 220
+},
+{
+"name": "large nose tile seam seal",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "large nose tile",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 220
+},
+{
+"name": "large nose tile seam seal",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "large nose tile",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 220
+},
+{
+"name": "large nose tile seam seal",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "large nose tile",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 220
+},
+{
+"name": "large nose tile seam seal",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "large nose tile",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 220
+},
+{
+"name": "large nose tile seam seal",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "large nose tile",
+"mat": "tile_old",
+"grade": "C",
+"n": 1,
+"tri": 220
+},
+{
+"name": "large nose tile seam seal",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "large nose tile",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 220
+},
+{
+"name": "large nose tile seam seal",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "large nose tile",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 220
+},
+{
+"name": "large nose tile seam seal",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "large nose tile, narrow gore edge",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 220
+},
+{
+"name": "large nose tile seam seal",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "large nose tile",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 220
+},
+{
+"name": "large nose tile seam seal",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "large nose tile",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 220
+},
+{
+"name": "large nose tile seam seal",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 108
+},
+{
+"name": "large nose tile seam seal, level",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 576
+},
+{
+"name": "nose cap piece",
+"mat": "tile",
+"grade": "C",
+"n": 1,
+"tri": 4992
+},
+{
+"name": "nose cap fixing plug",
+"mat": "tile_old",
+"grade": "D",
+"n": 8,
+"tri": 160
+},
+{
+"name": "pale round dot inside the edge",
+"mat": "tile_new",
+"grade": "B",
+"n": 40,
+"tri": 448
+},
+{
+"name": "tile number plate",
+"mat": "tile_old",
+"grade": "D",
+"n": 420,
+"tri": 44
+},
+{
+"name": "gap-filler strip, standing proud",
+"mat": "rubber",
+"grade": "C",
+"n": 159,
+"tri": 44
+},
+{
+"name": "gap-filler strip, standing proud",
+"mat": "rubber",
+"grade": "C",
+"n": 20,
+"tri": 44
+},
+{
+"name": "gap-filler strip, standing proud",
+"mat": "felt",
+"grade": "C",
+"n": 55,
+"tri": 44
+},
+{
+"name": "gap-filler strip, standing proud",
+"mat": "rubber",
+"grade": "C",
+"n": 12,
+"tri": 44
+},
+{
+"name": "gap-filler strip, standing proud",
+"mat": "felt",
+"grade": "C",
+"n": 7,
+"tri": 44
+},
+{
+"name": "gap-filler strip, standing proud",
+"mat": "felt",
+"grade": "C",
+"n": 7,
+"tri": 44
+},
+{
+"name": "leeward patch tile, trimmed square",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 38
+},
+{
+"name": "leeward patch tile, trimmed square",
+"mat": "paint_black",
+"grade": "B",
+"n": 4,
+"tri": 48
+},
+{
+"name": "leeward patch tile, trimmed square",
+"mat": "tile",
+"grade": "B",
+"n": 23,
+"tri": 48
+},
+{
+"name": "leeward patch tile, trimmed square",
+"mat": "tile",
+"grade": "B",
+"n": 2,
+"tri": 38
+},
+{
+"name": "leeward patch tile",
+"mat": "tile",
+"grade": "B",
+"n": 187,
+"tri": 58
+},
+{
+"name": "gap seal, three-armed",
+"mat": "felt",
+"grade": "C",
+"n": 339,
+"tri": 36
+},
+{
+"name": "leeward patch tile",
+"mat": "tile_old",
+"grade": "B",
+"n": 74,
+"tri": 58
+},
+{
+"name": "leeward patch tile",
+"mat": "paint_black",
+"grade": "B",
+"n": 78,
+"tri": 58
+},
+{
+"name": "leeward patch tile, trimmed square",
+"mat": "tile",
+"grade": "B",
+"n": 16,
+"tri": 38
+},
+{
+"name": "leeward patch tile, trimmed square",
+"mat": "tile",
+"grade": "B",
+"n": 11,
+"tri": 38
+},
+{
+"name": "leeward patch tile, trimmed square",
+"mat": "tile_old",
+"grade": "B",
+"n": 2,
+"tri": 38
+},
+{
+"name": "leeward patch tile, trimmed square",
+"mat": "paint_black",
+"grade": "B",
+"n": 4,
+"tri": 38
+},
+{
+"name": "leeward patch tile, trimmed square",
+"mat": "tile_old",
+"grade": "B",
+"n": 5,
+"tri": 38
+},
+{
+"name": "leeward patch tile, trimmed square",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 38
+},
+{
+"name": "leeward patch tile, trimmed square",
+"mat": "tile",
+"grade": "B",
+"n": 18,
+"tri": 48
+},
+{
+"name": "leeward patch tile, trimmed square",
+"mat": "paint_black",
+"grade": "B",
+"n": 8,
+"tri": 48
+},
+{
+"name": "leeward patch tile, trimmed square",
+"mat": "tile_old",
+"grade": "B",
+"n": 4,
+"tri": 48
+},
+{
+"name": "leeward patch tile, trimmed square",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 38
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 108
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 108
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 108
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 108
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 108
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 108
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 108
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 108
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "leeward patch tile, trimmed square",
+"mat": "tile",
+"grade": "B",
+"n": 1,
+"tri": 38
+},
+{
+"name": "leeward patch tile, trimmed square",
+"mat": "tile_old",
+"grade": "B",
+"n": 5,
+"tri": 48
+},
+{
+"name": "leeward patch tile, trimmed square",
+"mat": "tile",
+"grade": "B",
+"n": 3,
+"tri": 38
+},
+{
+"name": "leeward patch tile, trimmed square",
+"mat": "tile",
+"grade": "B",
+"n": 2,
+"tri": 38
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 108
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 108
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 108
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 108
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 108
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 108
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 108
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 108
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 284
+},
+{
+"name": "leeward patch tile, trimmed square",
+"mat": "tile_old",
+"grade": "B",
+"n": 1,
+"tri": 38
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 108
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 108
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 108
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 108
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 108
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 108
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 108
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 108
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 316
+},
+{
+"name": "leeward patch tile, trimmed square",
+"mat": "paint_black",
+"grade": "B",
+"n": 2,
+"tri": 38
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 60
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 108
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 108
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 108
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 108
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 108
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 108
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 108
+},
+{
+"name": "patch edge ramp",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 108
+},
+{
+"name": "felt blanket panel",
+"mat": "felt",
+"grade": "D",
+"n": 1,
+"tri": 316
+}
+]

@@ -1,0 +1,284 @@
+{
+ "note": "fitted = yes means we tuned our model to the official number, so agreement proves nothing. Flight 12 readings are from the broadcast, read off public pictures. Flight 6 is an older version on another flight.",
+ "dry_mass_floor": {
+  "ring_t": 1.626,
+  "dome_t": 2.81,
+  "nose_t": 7.3,
+  "engines_t": 59.5,
+  "total_t": 174.7,
+  "label": "computed",
+  "inputs": "cad/params.json, steel 7,900 kg/m3, 1,525 kg per engine (published for the sea-level engine, used for all 39)"
+ },
+ "rows": [
+  {
+   "quantity": "Mass at lift-off",
+   "ours": "5,720 t, our build-up",
+   "official": "5,533 t",
+   "gap": "+187 t (+3.4%)",
+   "fitted": "no",
+   "why": "We assumed 270 t for the empty booster, 160 t for the empty ship and 40 t of payload. No empty mass is public. We fly the official figure.",
+   "label": "assumed",
+   "source": "SpaceX EU prospectus, 5 June 2026"
+  },
+  {
+   "quantity": "Empty stages plus payload",
+   "ours": "470 t assumed; at least 175 t counted (56 rings, 6 domes, nose, 39 engines)",
+   "official": "283 t, by subtraction",
+   "gap": "+187 t",
+   "fitted": "no",
+   "why": "5,533 less 3,650 less 1,600 leaves 283 t. The bare steel and engines we can count already take 175 t, so 108 t is left for tiles, stringers, fins, flaps, feed pipes, truss, avionics and payload. Tight. Either the stages are very light, or the tanks are not full at 5,533 t, or the prospectus row is not this version (the table does not name V3).",
+   "label": "computed",
+   "source": "SpaceX EU prospectus, 5 June 2026; spacex.com vehicle page"
+  },
+  {
+   "quantity": "Propellant if our 470 t is right",
+   "ours": "5,063 t loaded",
+   "official": "5,250 t capacity",
+   "gap": "-187 t",
+   "fitted": "no",
+   "why": "The same puzzle read the other way: both official figures hold together with a heavier vehicle only if the tanks are filled to about 96%.",
+   "label": "computed",
+   "source": "SpaceX EU prospectus, 5 June 2026; spacex.com vehicle page"
+  },
+  {
+   "quantity": "Booster propellant from tank volume",
+   "ours": "3,557 t",
+   "official": "3,650 t",
+   "gap": "-93 t (-2.5%)",
+   "fitted": "part",
+   "why": "We used to publish 3,649 t, almost exact. Then photographs showed one ring fewer than we had drawn and the common dome 0.8 m lower, and the match went. That the dome hangs down is now seen, not chosen. How low the bottom dome sits is still inferred. Density and gas space alone move the total between 3,408 and 3,654 t.",
+   "label": "computed",
+   "source": "spacex.com vehicle page"
+  },
+  {
+   "quantity": "Booster oxygen to methane ratio",
+   "ours": "3.48",
+   "official": "about 3.6",
+   "gap": "-0.12",
+   "fitted": "part",
+   "why": "It only comes near if the big feed pipe is counted as methane (115 t of it). Leave the pipe out and the ratio is 4.5.",
+   "label": "computed",
+   "source": "Wikipedia, SpaceX Raptor"
+  },
+  {
+   "quantity": "Ship propellant from tank volume",
+   "ours": "1,572 t",
+   "official": "1,600 t",
+   "gap": "-28 t (-1.8%)",
+   "fitted": "yes",
+   "why": "The model's dome positions were chosen to give about this, so agreement proves nothing. To close the rest: tanks 46 cm taller.",
+   "label": "fitted",
+   "source": "spacex.com vehicle page"
+  },
+  {
+   "quantity": "Booster thrust",
+   "ours": "8,250 tf, 33 x 250",
+   "official": "8,240 tf",
+   "gap": "+10 tf (+0.1%)",
+   "fitted": "no",
+   "why": "Rounding of the per-engine figure.",
+   "label": "computed",
+   "source": "spacex.com vehicle page"
+  },
+  {
+   "quantity": "Ship thrust",
+   "ours": "1,628 tf in vacuum; 1,575 tf by adding the listed engine figures",
+   "official": "1,614 tf",
+   "gap": "+14 tf; -39 tf",
+   "fitted": "no",
+   "why": "The 250 tf is a sea-level figure. In vacuum those three engines push harder. The official total implies 263 tf each; we get 268 from Raptor 2's published efficiency.",
+   "label": "computed",
+   "source": "spacex.com vehicle page"
+  },
+  {
+   "quantity": "Thrust to weight at lift-off",
+   "ours": "1.44 on our mass",
+   "official": "1.49 from official thrust and mass",
+   "gap": "-0.05",
+   "fitted": "no",
+   "why": "Same mass question. SpaceX states thrust and mass, not the ratio.",
+   "label": "computed",
+   "source": "spacex.com vehicle page; SpaceX EU prospectus, 5 June 2026"
+  },
+  {
+   "quantity": "Highest air pressure (max Q)",
+   "ours": "T+0:56, 27 kPa",
+   "official": "T+0:45, planned",
+   "gap": "+11 s",
+   "fitted": "no",
+   "why": "The readings show it speeding up steadily to 0:43 and more slowly to 1:03. At 0:48 the push already beats the most it could have been at 0:45, and at 1:03 it still does (analysis/flight/late.py). No picture we found shows the seconds between, so our 0:56 is a sum. SpaceX's plans for the next two flights say 0:58.",
+   "label": "computed",
+   "source": "SpaceX planned timeline, Flight 12; SpaceX broadcast of Flight 12, read off public pictures (analysis/flight/telemetry_f12.json)"
+  },
+  {
+   "quantity": "Most booster engines off",
+   "ours": "T+2:31, assumed",
+   "official": "T+2:22, planned; seen between 1:03 and 2:33",
+   "gap": "+10 s on the plan",
+   "fitted": "input",
+   "why": "The two stages were seen to part ten seconds later than planned. We moved this with it, keeping the plan's spacing.",
+   "label": "assumed",
+   "source": "SpaceX planned timeline, Flight 12; SpaceX broadcast of Flight 12, read off public pictures (analysis/flight/telemetry_f12.json)"
+  },
+  {
+   "quantity": "Speed and height at 0:48",
+   "ours": "984 km/h, 4.86 km",
+   "official": "993 km/h, 5.0 km",
+   "gap": "-9 km/h",
+   "fitted": "no",
+   "why": "This picture turned up after our flight was fixed, in a stretch where we had none. The clock shows whole seconds, and the rocket gains about 20 km/h in each, so 9 km/h is within the reading. Three more from 0:29 to 0:39 agree as well.",
+   "label": "computed",
+   "source": "SpaceX broadcast of Flight 12, read off public pictures (analysis/flight/telemetry_f12.json)"
+  },
+  {
+   "quantity": "Speed in the climb, 0:01 to 0:43",
+   "ours": "off by 6 km/h on readings kept back from the fit",
+   "official": "0 to 863 km/h",
+   "gap": "",
+   "fitted": "no",
+   "why": "We kept back every fourth clear reading before fitting. But each sits within two seconds of one we fitted, so this tests our reading more than the flight. Those that came in after the split are off by 11. The real tests are at 2:40 to 2:50 and 6:30, and our flight fails both: see the ship's engines, below. The clock shows whole seconds, and the ship gains 20 to 27 km/h in each.",
+   "label": "computed",
+   "source": "SpaceX broadcast of Flight 12, read off public pictures (analysis/flight/telemetry_f12.json)"
+  },
+  {
+   "quantity": "Height in the climb",
+   "ours": "off by 32 m on readings kept back",
+   "official": "0 to 3.8 km",
+   "gap": "",
+   "fitted": "part",
+   "why": "Only after we let the height on screen trail the speed on screen by 2.6 s. Without that the two do not fit each other, whatever the engines do.",
+   "label": "computed",
+   "source": "SpaceX broadcast of Flight 12, read off public pictures (analysis/flight/telemetry_f12.json)"
+  },
+  {
+   "quantity": "Booster propellant left after the climb",
+   "ours": "544 t, 15% of a full load",
+   "official": "13% of the ring, a full load being about 102%",
+   "gap": "+80 t",
+   "fitted": "no",
+   "why": "The ring on screen says it burnt more than the official masses need. A vehicle about 190 t heavier would fit the ring. So this leans, weakly, towards our heavier masses.",
+   "label": "computed",
+   "source": "SpaceX broadcast of Flight 12, read off public pictures (analysis/flight/telemetry_f12.json)"
+  },
+  {
+   "quantity": "Speed at separation",
+   "ours": "5,829 km/h",
+   "official": "5,812 km/h one second before",
+   "gap": "0",
+   "fitted": "yes",
+   "why": "How hard the booster pushed late in the climb was set by this reading. Flight 6 was doing 5,125 km/h at T+2:40.",
+   "label": "fitted",
+   "source": "SpaceX broadcast of Flight 12, read off public pictures (analysis/flight/telemetry_f12.json)"
+  },
+  {
+   "quantity": "Height at separation",
+   "ours": "61 km, climbing at 24 degrees",
+   "official": "not shown",
+   "gap": "none",
+   "fitted": "part",
+   "why": "The climb angle comes from the readings to 0:43, from where the booster was at 6:10, and from a guess at how hard it pushed itself back; twice that push would mean about one degree steeper. It is shallower than Flight 6, which was at 66 km and 33 degrees.",
+   "label": "computed",
+   "source": "SpaceX broadcast of Flight 12, read off public pictures (analysis/flight/telemetry_f12.json)"
+  },
+  {
+   "quantity": "Ship engines off",
+   "ours": "T+9:35 by our fit, but anything from about 9:00 to 9:40",
+   "official": "between 6:30 and 9:48; 8:11 was planned",
+   "gap": "+84 s on the plan",
+   "fitted": "yes",
+   "why": "Nobody's picture shows the moment. SpaceX says one vacuum engine quit about 40 s after parting, so the burn ran long. Our time comes from the speeds at 6:10 and 9:48 and from a nose that comes down smoothly. Let the nose move freely and the earlier times fit too.",
+   "label": "fitted",
+   "source": "SpaceX broadcast of Flight 12, read off public pictures (analysis/flight/telemetry_f12.json); SpaceX planned timeline, Flight 12; SpaceX, Flight 13 page as archived 11 July 2026"
+  },
+  {
+   "quantity": "How hard the ship's engines ran",
+   "ours": "91% of published thrust, if the ship weighs what the official total leaves it",
+   "official": "about 97% from the ring's fall, give or take 3",
+   "gap": "-6 points",
+   "fitted": "no",
+   "why": "Our flight is 55 km/h slow at 2:40 to 2:50 and 146 km/h slow at 6:30, and it holds 96 t more propellant at 6:10 than the ring shows. So the engines were not steady, or the nose did not come down as smoothly as we assumed. The second is enough by itself: with engines steady at 97% and the nose left free, a ship of the official weight meets all these readings (frontier/edge/weigh/steer.py). That has as many free numbers as readings, so it is possible, not shown. On our heavier masses the figure is 95%.",
+   "label": "computed",
+   "source": "SpaceX broadcast of Flight 12, read off public pictures (analysis/flight/telemetry_f12.json)"
+  },
+  {
+   "quantity": "Speed at ship cutoff",
+   "ours": "26,502 km/h",
+   "official": "26,495 km/h while coasting at 9:48",
+   "gap": "0",
+   "fitted": "yes",
+   "why": "Fitted to that reading.",
+   "label": "fitted",
+   "source": "SpaceX broadcast of Flight 12, read off public pictures (analysis/flight/telemetry_f12.json)"
+  },
+  {
+   "quantity": "Height at ship cutoff",
+   "ours": "148 km",
+   "official": "149 km at 9:48",
+   "gap": "0",
+   "fitted": "yes",
+   "why": "Fitted. The highest point of the coast, 190 km, is still Flight 6's.",
+   "label": "fitted",
+   "source": "SpaceX broadcast of Flight 12, read off public pictures (analysis/flight/telemetry_f12.json)"
+  },
+  {
+   "quantity": "Height at 'entry', T+47:47",
+   "ours": "72 km",
+   "official": "not stated",
+   "gap": "none",
+   "fitted": "no",
+   "why": "SpaceX does not say what height counts as entry. Flight 6 was at 79 km at this time.",
+   "label": "computed",
+   "source": "SpaceX planned timeline, Flight 12"
+  },
+  {
+   "quantity": "Slows through the speed of sound",
+   "ours": "T+1:04:16",
+   "official": "T+1:02:29, planned",
+   "gap": "+107 s",
+   "fitted": "no",
+   "why": "Lift taken from Flight 6 and scaled to come down when the real one did. The real ship came down 58 s later than planned, so a late time here is expected. Not seen.",
+   "label": "computed",
+   "source": "SpaceX planned timeline, Flight 12"
+  },
+  {
+   "quantity": "Below the speed of sound",
+   "ours": "T+1:04:33",
+   "official": "T+1:03:08, planned",
+   "gap": "+86 s",
+   "fitted": "no",
+   "why": "We call it Mach 0.8; SpaceX does not say.",
+   "label": "computed",
+   "source": "SpaceX planned timeline, Flight 12"
+  },
+  {
+   "quantity": "Splashdown",
+   "ours": "T+1:06:24",
+   "official": "T+1:06:24, seen, 3 s either way; 1:05:26 was planned",
+   "gap": "0",
+   "fitted": "yes",
+   "why": "Two numbers were turned to match the landing: lift (times 1.60) and weight over drag (times 1.44), both against Flight 6.",
+   "label": "fitted",
+   "source": "SpaceX broadcast of Flight 12, read off public pictures (analysis/flight/telemetry_f12.json)"
+  },
+  {
+   "quantity": "Booster hits the water",
+   "ours": "T+6:15 at 1,267 km/h",
+   "official": "after 6:12 and by 6:30; Wikipedia gives 1,450 km/h",
+   "gap": "-12.6%",
+   "fitted": "part",
+   "why": "Fitted to its height and speed at 6:10. SpaceX says five of the 33 engines had trouble re-lighting and the boostback ended early. That allows up to 28 lit, for a shorter time. We assumed eight for 15 s, which is just one way to give that push: 28 for 4.3 s gives the same, and by our sum a path within 14 km/h and 70 m at 6:10. The reading does not fix the push by itself, because the climb angle at parting trades against it: one degree steeper goes with about twice the push.",
+   "label": "computed",
+   "source": "SpaceX broadcast of Flight 12, read off public pictures (analysis/flight/telemetry_f12.json); Wikipedia, Starship flight test 12; SpaceX, Flight 13 page as archived 11 July 2026"
+  },
+  {
+   "quantity": "Hoop stress at the foot of the booster oxygen tank",
+   "ours": "1,483 MPa in a 3.97 mm wall",
+   "official": "956 MPa when a test tank burst in 2020",
+   "gap": "+55.1%",
+   "fitted": "no",
+   "why": "Impossible as drawn, so an assumption is wrong. Which one? 40.6 m of oxygen pushed at 1.44 g adds 7.08 bar to the 6 bar of gas we assumed: 13.1 bar where 8.4 bar bursts the sheet. Dropping the gas pressure cannot rescue it: only 1.4 bar would be left. So, if the steel is no stronger than the 2020 tank's, the wall cannot be 4 mm all the way down: the lowest rings need at least 6.2 mm, or doublers, before any safety margin.",
+   "label": "computed",
+   "source": "Wikipedia, List of Starship vehicles (TT2, 8.5 bar)"
+  }
+ ]
+}

@@ -1,0 +1,276 @@
+{
+ "radius_over_wall": {
+  "value": 1133.501259445844,
+  "unit": "-",
+  "label": "computed",
+  "inputs": "cad/params.json dia, skin_t; E 200 GPa, nu 0.3 (assumed)",
+  "script": "analysis/buckling/buckling.py"
+ },
+ "perfect_shell_stress_hand": {
+  "value": 106.78903576422869,
+  "unit": "MPa",
+  "label": "computed",
+  "inputs": "cad/params.json dia, skin_t; E 200 GPa, nu 0.3 (assumed)",
+  "script": "analysis/buckling/buckling.py"
+ },
+ "perfect_shell_stress_calculix": {
+  "value": 106.8052,
+  "unit": "MPa",
+  "label": "computed",
+  "inputs": "cad/params.json dia, skin_t; E 200 GPa, nu 0.3 (assumed)",
+  "script": "analysis/buckling/buckling.py"
+ },
+ "perfect_shell_stress_fenicsx": {
+  "value": 106.7902597150608,
+  "unit": "MPa",
+  "label": "computed",
+  "inputs": "cad/params.json dia, skin_t; E 200 GPa, nu 0.3 (assumed)",
+  "script": "analysis/buckling/buckling.py"
+ },
+ "mesh_convergence": {
+  "value": {
+   "calculix_elements": [
+    400,
+    900,
+    1600
+   ],
+   "calculix": [
+    106.755,
+    106.6854,
+    106.8052
+   ],
+   "fenicsx": [
+    107.31011022767407,
+    106.7902597150608
+   ]
+  },
+  "unit": "MPa",
+  "label": "computed",
+  "inputs": "cad/params.json dia, skin_t; E 200 GPa, nu 0.3 (assumed)",
+  "script": "analysis/buckling/buckling.py"
+ },
+ "knockdown_SP8007": {
+  "value": 0.20886868224831534,
+  "unit": "-",
+  "label": "computed",
+  "inputs": "NASA SP-8007 (1968) eq 5",
+  "script": "analysis/buckling/buckling.py"
+ },
+ "bare_allowable_stress": {
+  "value": 22.304885178642664,
+  "unit": "MPa",
+  "label": "computed",
+  "inputs": "cad/params.json dia, skin_t; E 200 GPa, nu 0.3 (assumed)",
+  "script": "analysis/buckling/buckling.py"
+ },
+ "bare_allowable_load_tf": {
+  "value": 255.3066959530044,
+  "unit": "tf",
+  "label": "computed",
+  "inputs": "cad/params.json dia, skin_t; E 200 GPa, nu 0.3 (assumed)",
+  "script": "analysis/buckling/buckling.py"
+ },
+ "stations": {
+  "value": {
+   "columns": [
+    "where",
+    "when",
+    "felt g",
+    "axial load, tf",
+    "load / bare-shell allowable",
+    "pressure needed, bar",
+    "pressurised?"
+   ],
+   "rows": [
+    [
+     "payload bay foot, above the ship's tanks (never pressurised)",
+     "lift-off",
+     1.15,
+     82,
+     0.32,
+     0.0,
+     "no pressure here"
+    ],
+    [
+     "payload bay foot, above the ship's tanks (never pressurised)",
+     "max Q",
+     1.48,
+     228,
+     0.89,
+     0.0,
+     "no pressure here"
+    ],
+    [
+     "payload bay foot, above the ship's tanks (never pressurised)",
+     "booster peak g",
+     2.18,
+     158,
+     0.62,
+     0.0,
+     "no pressure here"
+    ],
+    [
+     "payload bay foot, above the ship's tanks (never pressurised)",
+     "ship peak g",
+     3.5,
+     251,
+     0.98,
+     0.0,
+     "no pressure here"
+    ],
+    [
+     "ship skirt, below the oxygen tank (never pressurised)",
+     "lift-off",
+     1.15,
+     1981,
+     7.76,
+     1.95,
+     "no pressure here"
+    ],
+    [
+     "ship skirt, below the oxygen tank (never pressurised)",
+     "max Q",
+     1.48,
+     2678,
+     10.49,
+     2.98,
+     "no pressure here"
+    ],
+    [
+     "ship skirt, below the oxygen tank (never pressurised)",
+     "booster peak g",
+     2.18,
+     3773,
+     14.78,
+     4.65,
+     "no pressure here"
+    ],
+    [
+     "ship skirt, below the oxygen tank (never pressurised)",
+     "ship peak g",
+     3.5,
+     1220,
+     4.78,
+     0.88,
+     "no pressure here"
+    ],
+    [
+     "booster methane tank, top",
+     "lift-off",
+     1.15,
+     1981,
+     7.76,
+     1.95,
+     "tank"
+    ],
+    [
+     "booster methane tank, top",
+     "max Q",
+     1.48,
+     2678,
+     10.49,
+     2.98,
+     "tank"
+    ],
+    [
+     "booster methane tank, top",
+     "booster peak g",
+     2.18,
+     3773,
+     14.78,
+     4.65,
+     "tank"
+    ],
+    [
+     "booster oxygen tank, bottom",
+     "lift-off",
+     1.15,
+     2958,
+     11.59,
+     3.4,
+     "tank"
+    ],
+    [
+     "booster oxygen tank, bottom",
+     "max Q",
+     1.48,
+     3551,
+     13.91,
+     4.31,
+     "tank"
+    ],
+    [
+     "booster oxygen tank, bottom",
+     "booster peak g",
+     2.18,
+     4247,
+     16.64,
+     5.38,
+     "tank"
+    ]
+   ]
+  },
+  "unit": "-",
+  "label": "computed",
+  "inputs": "masses: published total split by our build-up (assumed); no bending from wind or steering, which would add load; the booster's peak g is worked back from broadcast speeds, the ship's 3.5 g limit is assumed; ring weld and cut-outs ignored",
+  "script": "analysis/buckling/buckling.py"
+ },
+ "worst_ratio_unpressurised": {
+  "value": 14.78,
+  "unit": "-",
+  "label": "computed",
+  "inputs": "cad/params.json dia, skin_t; E 200 GPa, nu 0.3 (assumed)",
+  "script": "analysis/buckling/buckling.py"
+ },
+ "worst_ratio_tank": {
+  "value": 16.64,
+  "unit": "-",
+  "label": "computed",
+  "inputs": "cad/params.json dia, skin_t; E 200 GPa, nu 0.3 (assumed)",
+  "script": "analysis/buckling/buckling.py"
+ },
+ "max_pressure_needed_in_tanks_bar": {
+  "value": 5.38,
+  "unit": "bar",
+  "label": "computed",
+  "inputs": "cad/params.json dia, skin_t; E 200 GPa, nu 0.3 (assumed)",
+  "script": "analysis/buckling/buckling.py"
+ },
+ "plain_wall_needed_at_ship_skirt_mm": {
+  "value": 11.592830192602682,
+  "unit": "mm",
+  "label": "computed",
+  "inputs": "cad/params.json dia, skin_t; E 200 GPa, nu 0.3 (assumed)",
+  "script": "analysis/buckling/buckling.py"
+ },
+ "curve_allowable_vs_pressure": {
+  "value": {
+   "p_bar": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "load_tf": [
+    255,
+    1313,
+    2015,
+    2694,
+    3349,
+    4001,
+    4652,
+    5301,
+    5950
+   ]
+  },
+  "unit": "tf",
+  "label": "computed",
+  "inputs": "SP-8007 eq 34 form, figure 6",
+  "script": "analysis/buckling/buckling.py"
+ }
+}

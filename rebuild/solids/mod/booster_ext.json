@@ -1,0 +1,2172 @@
+[
+{
+"name": "chine side panel, ribbed",
+"mat": "steel",
+"grade": "B",
+"n": 16,
+"tri": 2876
+},
+{
+"name": "chine side panel, ribbed, removable",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 2876
+},
+{
+"name": "chine side panel, ribbed",
+"mat": "steel",
+"grade": "B",
+"n": 16,
+"tri": 2876
+},
+{
+"name": "chine side panel, ribbed, removable",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 2876
+},
+{
+"name": "chine side panel, ribbed",
+"mat": "steel",
+"grade": "B",
+"n": 16,
+"tri": 2876
+},
+{
+"name": "chine side panel, ribbed, removable",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 2876
+},
+{
+"name": "chine side panel, ribbed",
+"mat": "steel",
+"grade": "B",
+"n": 16,
+"tri": 2876
+},
+{
+"name": "chine side panel, ribbed, removable",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 2876
+},
+{
+"name": "chine side panel, ribbed",
+"mat": "steel",
+"grade": "B",
+"n": 15,
+"tri": 2876
+},
+{
+"name": "chine side panel, ribbed, removable",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 2876
+},
+{
+"name": "chine side panel, ribbed",
+"mat": "steel",
+"grade": "B",
+"n": 15,
+"tri": 2876
+},
+{
+"name": "chine side panel, ribbed, removable",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 2876
+},
+{
+"name": "chine cover panel, folded edges",
+"mat": "steel",
+"grade": "B",
+"n": 11,
+"tri": 1256
+},
+{
+"name": "chine cover panel, removable",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 1256
+},
+{
+"name": "chine cover panel, folded edges",
+"mat": "steel",
+"grade": "B",
+"n": 10,
+"tri": 1256
+},
+{
+"name": "chine cover panel, folded edges",
+"mat": "steel",
+"grade": "B",
+"n": 7,
+"tri": 1256
+},
+{
+"name": "chine cover panel, removable",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 1256
+},
+{
+"name": "chine cover panel, folded edges",
+"mat": "steel",
+"grade": "B",
+"n": 10,
+"tri": 1256
+},
+{
+"name": "chine cover panel with door",
+"mat": "steel",
+"grade": "D",
+"n": 9,
+"tri": 794
+},
+{
+"name": "chine cover panel with door, removable",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 794
+},
+{
+"name": "panel screw",
+"mat": "machined",
+"grade": "B",
+"n": 2091,
+"tri": 48
+},
+{
+"name": "foot flange screw",
+"mat": "machined",
+"grade": "C",
+"n": 1128,
+"tri": 48
+},
+{
+"name": "joint strap over chine",
+"mat": "skin",
+"grade": "B",
+"n": 52,
+"tri": 428
+},
+{
+"name": "joint strap screw",
+"mat": "machined",
+"grade": "B",
+"n": 1768,
+"tri": 48
+},
+{
+"name": "panel screw, removable",
+"mat": "machined",
+"grade": "B",
+"n": 153,
+"tri": 48
+},
+{
+"name": "foot flange screw, removable",
+"mat": "machined",
+"grade": "C",
+"n": 72,
+"tri": 48
+},
+{
+"name": "joint strap over chine, removable",
+"mat": "skin",
+"grade": "B",
+"n": 2,
+"tri": 428
+},
+{
+"name": "joint strap screw, removable",
+"mat": "machined",
+"grade": "B",
+"n": 68,
+"tri": 48
+},
+{
+"name": "round inspection cover",
+"mat": "machined",
+"grade": "D",
+"n": 64,
+"tri": 704
+},
+{
+"name": "round inspection cover, removable",
+"mat": "machined",
+"grade": "D",
+"n": 4,
+"tri": 704
+},
+{
+"name": "foot seam bead",
+"mat": "weld",
+"grade": "C",
+"n": 50,
+"tri": 40
+},
+{
+"name": "access door frame",
+"mat": "steel",
+"grade": "D",
+"n": 9,
+"tri": 64
+},
+{
+"name": "door seal",
+"mat": "rubber",
+"grade": "D",
+"n": 9,
+"tri": 64
+},
+{
+"name": "access door",
+"mat": "steel",
+"grade": "D",
+"n": 9,
+"tri": 120
+},
+{
+"name": "door latch",
+"mat": "machined",
+"grade": "D",
+"n": 72,
+"tri": 136
+},
+{
+"name": "door hinge",
+"mat": "machined",
+"grade": "D",
+"n": 27,
+"tri": 104
+},
+{
+"name": "door frame screw",
+"mat": "machined",
+"grade": "D",
+"n": 216,
+"tri": 48
+},
+{
+"name": "data plate",
+"mat": "plate",
+"grade": "D",
+"n": 9,
+"tri": 252
+},
+{
+"name": "access door frame, removable",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 64
+},
+{
+"name": "door seal, removable",
+"mat": "rubber",
+"grade": "D",
+"n": 1,
+"tri": 64
+},
+{
+"name": "access door, removable",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 120
+},
+{
+"name": "door latch, removable",
+"mat": "machined",
+"grade": "D",
+"n": 8,
+"tri": 136
+},
+{
+"name": "door hinge, removable",
+"mat": "machined",
+"grade": "D",
+"n": 3,
+"tri": 104
+},
+{
+"name": "door frame screw, removable",
+"mat": "machined",
+"grade": "D",
+"n": 24,
+"tri": 48
+},
+{
+"name": "data plate, removable",
+"mat": "plate",
+"grade": "D",
+"n": 1,
+"tri": 252
+},
+{
+"name": "chine rib, web with holes",
+"mat": "galv",
+"grade": "D",
+"n": 54,
+"tri": 452
+},
+{
+"name": "rib edge flange",
+"mat": "steel",
+"grade": "D",
+"n": 54,
+"tri": 60
+},
+{
+"name": "half-bay hoop, hat section",
+"mat": "steel",
+"grade": "D",
+"n": 40,
+"tri": 300
+},
+{
+"name": "corner longeron",
+"mat": "galv",
+"grade": "D",
+"n": 100,
+"tri": 20
+},
+{
+"name": "hull rail, angle",
+"mat": "galv",
+"grade": "D",
+"n": 100,
+"tri": 20
+},
+{
+"name": "side stringer, channel",
+"mat": "galv",
+"grade": "D",
+"n": 200,
+"tri": 28
+},
+{
+"name": "longeron splice plate with bolts",
+"mat": "machined",
+"grade": "D",
+"n": 108,
+"tri": 780
+},
+{
+"name": "weld-on foot",
+"mat": "steel",
+"grade": "D",
+"n": 216,
+"tri": 56
+},
+{
+"name": "foot weld bead",
+"mat": "weld",
+"grade": "D",
+"n": 216,
+"tri": 200
+},
+{
+"name": "foot bolt",
+"mat": "machined",
+"grade": "D",
+"n": 864,
+"tri": 92
+},
+{
+"name": "pressure bottle, wound body",
+"mat": "plastic",
+"grade": "D",
+"n": 80,
+"tri": 3120
+},
+{
+"name": "bottle winding bands",
+"mat": "cable",
+"grade": "D",
+"n": 80,
+"tri": 720
+},
+{
+"name": "bottle boss",
+"mat": "machined",
+"grade": "D",
+"n": 80,
+"tri": 504
+},
+{
+"name": "bottle label",
+"mat": "plate",
+"grade": "D",
+"n": 80,
+"tri": 252
+},
+{
+"name": "bottle strap with bolt",
+"mat": "machined",
+"grade": "D",
+"n": 160,
+"tri": 500
+},
+{
+"name": "strap liner",
+"mat": "rubber",
+"grade": "D",
+"n": 160,
+"tri": 320
+},
+{
+"name": "bottle saddle",
+"mat": "galv",
+"grade": "D",
+"n": 80,
+"tri": 144
+},
+{
+"name": "bottle saddle, other hand",
+"mat": "galv",
+"grade": "D",
+"n": 80,
+"tri": 144
+},
+{
+"name": "saddle bolt",
+"mat": "machined",
+"grade": "D",
+"n": 320,
+"tri": 92
+},
+{
+"name": "bottle valve block",
+"mat": "machined",
+"grade": "D",
+"n": 80,
+"tri": 696
+},
+{
+"name": "bottle branch pipe",
+"mat": "steel",
+"grade": "D",
+"n": 40,
+"tri": 832
+},
+{
+"name": "manifold pipe",
+"mat": "steel",
+"grade": "D",
+"n": 50,
+"tri": 56
+},
+{
+"name": "manifold pipe, small",
+"mat": "steel",
+"grade": "D",
+"n": 50,
+"tri": 224
+},
+{
+"name": "manifold tee",
+"mat": "machined",
+"grade": "D",
+"n": 40,
+"tri": 320
+},
+{
+"name": "manifold union",
+"mat": "machined",
+"grade": "D",
+"n": 50,
+"tri": 96
+},
+{
+"name": "manifold clamp bracket",
+"mat": "galv",
+"grade": "D",
+"n": 150,
+"tri": 680
+},
+{
+"name": "cross bar",
+"mat": "galv",
+"grade": "D",
+"n": 150,
+"tri": 44
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "D",
+"n": 100,
+"tri": 1284
+},
+{
+"name": "cable loom, braided",
+"mat": "braid",
+"grade": "D",
+"n": 100,
+"tri": 816
+},
+{
+"name": "cable tie",
+"mat": "wire",
+"grade": "D",
+"n": 800,
+"tri": 120
+},
+{
+"name": "avionics tray",
+"mat": "galv",
+"grade": "D",
+"n": 10,
+"tri": 116
+},
+{
+"name": "tray stand-off",
+"mat": "machined",
+"grade": "D",
+"n": 90,
+"tri": 240
+},
+{
+"name": "avionics box, finned",
+"mat": "paint_grey",
+"grade": "D",
+"n": 10,
+"tri": 232
+},
+{
+"name": "box connector",
+"mat": "machined",
+"grade": "D",
+"n": 40,
+"tri": 260
+},
+{
+"name": "box data plate",
+"mat": "plate",
+"grade": "D",
+"n": 10,
+"tri": 252
+},
+{
+"name": "box bolt",
+"mat": "machined",
+"grade": "D",
+"n": 40,
+"tri": 92
+},
+{
+"name": "box cable",
+"mat": "cable",
+"grade": "D",
+"n": 10,
+"tri": 480
+},
+{
+"name": "avionics box, finned",
+"mat": "machined",
+"grade": "D",
+"n": 10,
+"tri": 256
+},
+{
+"name": "box connector",
+"mat": "machined",
+"grade": "D",
+"n": 40,
+"tri": 260
+},
+{
+"name": "box data plate",
+"mat": "plate",
+"grade": "D",
+"n": 10,
+"tri": 252
+},
+{
+"name": "box bolt",
+"mat": "machined",
+"grade": "D",
+"n": 40,
+"tri": 92
+},
+{
+"name": "box cable",
+"mat": "braid",
+"grade": "D",
+"n": 10,
+"tri": 480
+},
+{
+"name": "avionics box, finned",
+"mat": "paint_black",
+"grade": "D",
+"n": 10,
+"tri": 208
+},
+{
+"name": "box connector",
+"mat": "machined",
+"grade": "D",
+"n": 40,
+"tri": 260
+},
+{
+"name": "box data plate",
+"mat": "plate",
+"grade": "D",
+"n": 10,
+"tri": 252
+},
+{
+"name": "box bolt",
+"mat": "machined",
+"grade": "D",
+"n": 40,
+"tri": 92
+},
+{
+"name": "box cable",
+"mat": "cable",
+"grade": "D",
+"n": 10,
+"tri": 480
+},
+{
+"name": "avionics box, finned",
+"mat": "paint_grey",
+"grade": "D",
+"n": 10,
+"tri": 268
+},
+{
+"name": "box connector",
+"mat": "machined",
+"grade": "D",
+"n": 40,
+"tri": 260
+},
+{
+"name": "box data plate",
+"mat": "plate",
+"grade": "D",
+"n": 10,
+"tri": 252
+},
+{
+"name": "box bolt",
+"mat": "machined",
+"grade": "D",
+"n": 40,
+"tri": 92
+},
+{
+"name": "box cable",
+"mat": "braid",
+"grade": "D",
+"n": 10,
+"tri": 480
+},
+{
+"name": "avionics box, finned",
+"mat": "machined",
+"grade": "D",
+"n": 10,
+"tri": 232
+},
+{
+"name": "box connector",
+"mat": "machined",
+"grade": "D",
+"n": 40,
+"tri": 260
+},
+{
+"name": "box data plate",
+"mat": "plate",
+"grade": "D",
+"n": 10,
+"tri": 252
+},
+{
+"name": "box bolt",
+"mat": "machined",
+"grade": "D",
+"n": 40,
+"tri": 92
+},
+{
+"name": "box cable",
+"mat": "cable",
+"grade": "D",
+"n": 10,
+"tri": 480
+},
+{
+"name": "avionics box, finned",
+"mat": "paint_black",
+"grade": "D",
+"n": 10,
+"tri": 196
+},
+{
+"name": "box connector",
+"mat": "machined",
+"grade": "D",
+"n": 40,
+"tri": 260
+},
+{
+"name": "box data plate",
+"mat": "plate",
+"grade": "D",
+"n": 10,
+"tri": 252
+},
+{
+"name": "box bolt",
+"mat": "machined",
+"grade": "D",
+"n": 40,
+"tri": 92
+},
+{
+"name": "box cable",
+"mat": "braid",
+"grade": "D",
+"n": 10,
+"tri": 480
+},
+{
+"name": "chine nose fairing, lower",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 1616
+},
+{
+"name": "chine nose fairing, tip",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 1616
+},
+{
+"name": "nose tip cap",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 52
+},
+{
+"name": "nose fairing screw",
+"mat": "machined",
+"grade": "C",
+"n": 64,
+"tri": 48
+},
+{
+"name": "nose inner rib",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 96
+},
+{
+"name": "chine tail fairing",
+"mat": "steel",
+"grade": "C",
+"n": 1,
+"tri": 968
+},
+{
+"name": "tail closing plate with slots",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 348
+},
+{
+"name": "tail fairing screw",
+"mat": "machined",
+"grade": "C",
+"n": 26,
+"tri": 48
+},
+{
+"name": "vent, louvred",
+"mat": "steel",
+"grade": "D",
+"n": 2,
+"tri": 284
+},
+{
+"name": "shelf over quick-disconnect",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 84
+},
+{
+"name": "chine nose fairing, lower",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 1616
+},
+{
+"name": "chine nose fairing, tip",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 1616
+},
+{
+"name": "nose tip cap",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 52
+},
+{
+"name": "nose fairing screw",
+"mat": "machined",
+"grade": "C",
+"n": 64,
+"tri": 48
+},
+{
+"name": "nose inner rib",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 96
+},
+{
+"name": "chine tail fairing",
+"mat": "steel",
+"grade": "C",
+"n": 1,
+"tri": 968
+},
+{
+"name": "tail closing plate with slots",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 348
+},
+{
+"name": "tail fairing screw",
+"mat": "machined",
+"grade": "C",
+"n": 26,
+"tri": 48
+},
+{
+"name": "vent, louvred",
+"mat": "steel",
+"grade": "D",
+"n": 2,
+"tri": 284
+},
+{
+"name": "shelf over quick-disconnect",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 84
+},
+{
+"name": "chine nose fairing, lower",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 1616
+},
+{
+"name": "chine nose fairing, tip",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 1616
+},
+{
+"name": "nose tip cap",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 52
+},
+{
+"name": "nose fairing screw",
+"mat": "machined",
+"grade": "C",
+"n": 64,
+"tri": 48
+},
+{
+"name": "nose inner rib",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 96
+},
+{
+"name": "chine tail fairing",
+"mat": "steel",
+"grade": "C",
+"n": 1,
+"tri": 968
+},
+{
+"name": "tail closing plate with slots",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 348
+},
+{
+"name": "tail fairing screw",
+"mat": "machined",
+"grade": "C",
+"n": 16,
+"tri": 48
+},
+{
+"name": "vent, louvred",
+"mat": "steel",
+"grade": "D",
+"n": 2,
+"tri": 284
+},
+{
+"name": "chine nose fairing, lower",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 1616
+},
+{
+"name": "chine nose fairing, tip",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 1616
+},
+{
+"name": "nose tip cap",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 52
+},
+{
+"name": "nose fairing screw",
+"mat": "machined",
+"grade": "C",
+"n": 64,
+"tri": 48
+},
+{
+"name": "nose inner rib",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 96
+},
+{
+"name": "chine tail fairing",
+"mat": "steel",
+"grade": "C",
+"n": 1,
+"tri": 968
+},
+{
+"name": "tail closing plate with slots",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 348
+},
+{
+"name": "tail fairing screw",
+"mat": "machined",
+"grade": "C",
+"n": 16,
+"tri": 48
+},
+{
+"name": "vent, louvred",
+"mat": "steel",
+"grade": "D",
+"n": 2,
+"tri": 284
+},
+{
+"name": "raceway cover segment",
+"mat": "skin",
+"grade": "A",
+"n": 5,
+"tri": 920
+},
+{
+"name": "raceway cover segment",
+"mat": "skin",
+"grade": "A",
+"n": 4,
+"tri": 920
+},
+{
+"name": "raceway cover segment",
+"mat": "skin",
+"grade": "A",
+"n": 4,
+"tri": 920
+},
+{
+"name": "raceway cover segment, short",
+"mat": "skin",
+"grade": "B",
+"n": 1,
+"tri": 920
+},
+{
+"name": "raceway cover screw",
+"mat": "machined",
+"grade": "B",
+"n": 322,
+"tri": 48
+},
+{
+"name": "raceway joint clamp plate",
+"mat": "machined",
+"grade": "B",
+"n": 16,
+"tri": 332
+},
+{
+"name": "clamp plate bolt",
+"mat": "machined",
+"grade": "B",
+"n": 96,
+"tri": 92
+},
+{
+"name": "raceway bracket",
+"mat": "galv",
+"grade": "C",
+"n": 54,
+"tri": 512
+},
+{
+"name": "raceway cable, black",
+"mat": "cable",
+"grade": "C",
+"n": 18,
+"tri": 1056
+},
+{
+"name": "raceway cable, braided",
+"mat": "braid",
+"grade": "C",
+"n": 18,
+"tri": 528
+},
+{
+"name": "raceway cable, copper sleeve",
+"mat": "copper",
+"grade": "C",
+"n": 18,
+"tri": 176
+},
+{
+"name": "raceway cable strap",
+"mat": "wire",
+"grade": "C",
+"n": 7,
+"tri": 312
+},
+{
+"name": "crumpled foil wrap",
+"mat": "skin",
+"grade": "B",
+"n": 1,
+"tri": 2284
+},
+{
+"name": "small tube beside raceway",
+"mat": "steel",
+"grade": "B",
+"n": 14,
+"tri": 72
+},
+{
+"name": "small tube clip",
+"mat": "machined",
+"grade": "B",
+"n": 55,
+"tri": 104
+},
+{
+"name": "small tube bypass",
+"mat": "steel",
+"grade": "C",
+"n": 1,
+"tri": 936
+},
+{
+"name": "lower raceway housing, lower cone",
+"mat": "skin",
+"grade": "B",
+"n": 1,
+"tri": 584
+},
+{
+"name": "lower raceway housing, barrel",
+"mat": "skin",
+"grade": "B",
+"n": 1,
+"tri": 1844
+},
+{
+"name": "lower raceway housing, upper cone",
+"mat": "skin",
+"grade": "B",
+"n": 1,
+"tri": 752
+},
+{
+"name": "housing weld hoop",
+"mat": "weld",
+"grade": "B",
+"n": 13,
+"tri": 164
+},
+{
+"name": "housing clamp band",
+"mat": "machined",
+"grade": "B",
+"n": 2,
+"tri": 164
+},
+{
+"name": "housing flange screw",
+"mat": "machined",
+"grade": "B",
+"n": 98,
+"tri": 48
+},
+{
+"name": "housing tip cap",
+"mat": "steel",
+"grade": "C",
+"n": 1,
+"tri": 32
+},
+{
+"name": "upper raceway housing, lower cone",
+"mat": "skin",
+"grade": "B",
+"n": 1,
+"tri": 584
+},
+{
+"name": "upper raceway housing, barrel",
+"mat": "skin",
+"grade": "B",
+"n": 1,
+"tri": 1844
+},
+{
+"name": "upper raceway housing, upper cone",
+"mat": "skin",
+"grade": "B",
+"n": 1,
+"tri": 752
+},
+{
+"name": "housing weld hoop",
+"mat": "weld",
+"grade": "B",
+"n": 8,
+"tri": 164
+},
+{
+"name": "housing flange screw",
+"mat": "machined",
+"grade": "B",
+"n": 74,
+"tri": 48
+},
+{
+"name": "housing tip cap",
+"mat": "steel",
+"grade": "C",
+"n": 1,
+"tri": 32
+},
+{
+"name": "raceway end fairing",
+"mat": "steel",
+"grade": "C",
+"n": 1,
+"tri": 16
+},
+{
+"name": "cross duct to chine",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 152
+},
+{
+"name": "cross duct strap",
+"mat": "machined",
+"grade": "D",
+"n": 6,
+"tri": 328
+},
+{
+"name": "cross duct to chine",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 152
+},
+{
+"name": "cross duct strap",
+"mat": "machined",
+"grade": "D",
+"n": 6,
+"tri": 328
+},
+{
+"name": "pressure line",
+"mat": "skin",
+"grade": "A",
+"n": 1,
+"tri": 4256
+},
+{
+"name": "second pressure line",
+"mat": "skin",
+"grade": "B",
+"n": 1,
+"tri": 3648
+},
+{
+"name": "third line, small",
+"mat": "steel",
+"grade": "C",
+"n": 1,
+"tri": 1248
+},
+{
+"name": "pressure line saddle, black",
+"mat": "paint_black",
+"grade": "B",
+"n": 13,
+"tri": 1296
+},
+{
+"name": "saddle strap bolt",
+"mat": "machined",
+"grade": "B",
+"n": 130,
+"tri": 92
+},
+{
+"name": "pressure line flange pair",
+"mat": "machined",
+"grade": "B",
+"n": 6,
+"tri": 768
+},
+{
+"name": "flange gasket",
+"mat": "rubber",
+"grade": "C",
+"n": 6,
+"tri": 224
+},
+{
+"name": "pressure line flange bolt",
+"mat": "machined",
+"grade": "B",
+"n": 60,
+"tri": 208
+},
+{
+"name": "pressure line flange pair",
+"mat": "machined",
+"grade": "B",
+"n": 6,
+"tri": 768
+},
+{
+"name": "flange gasket",
+"mat": "rubber",
+"grade": "C",
+"n": 6,
+"tri": 224
+},
+{
+"name": "pressure line flange bolt",
+"mat": "machined",
+"grade": "B",
+"n": 60,
+"tri": 208
+},
+{
+"name": "thick pipe collar",
+"mat": "machined",
+"grade": "B",
+"n": 3,
+"tri": 560
+},
+{
+"name": "thick pipe collar",
+"mat": "machined",
+"grade": "B",
+"n": 3,
+"tri": 560
+},
+{
+"name": "pipe weld collar",
+"mat": "weld",
+"grade": "B",
+"n": 10,
+"tri": 280
+},
+{
+"name": "pipe weld collar",
+"mat": "weld",
+"grade": "B",
+"n": 10,
+"tri": 280
+},
+{
+"name": "octagonal port plate",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 308
+},
+{
+"name": "stitch weld on port",
+"mat": "weld",
+"grade": "B",
+"n": 40,
+"tri": 16
+},
+{
+"name": "port bolt",
+"mat": "machined",
+"grade": "C",
+"n": 12,
+"tri": 92
+},
+{
+"name": "elbow collar",
+"mat": "machined",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "elbow weld ring",
+"mat": "weld",
+"grade": "B",
+"n": 2,
+"tri": 280
+},
+{
+"name": "octagonal port plate",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 308
+},
+{
+"name": "stitch weld on port",
+"mat": "weld",
+"grade": "B",
+"n": 40,
+"tri": 16
+},
+{
+"name": "port bolt",
+"mat": "machined",
+"grade": "C",
+"n": 12,
+"tri": 92
+},
+{
+"name": "elbow collar",
+"mat": "machined",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "elbow weld ring",
+"mat": "weld",
+"grade": "B",
+"n": 2,
+"tri": 280
+},
+{
+"name": "octagonal port plate",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 308
+},
+{
+"name": "stitch weld on port",
+"mat": "weld",
+"grade": "B",
+"n": 40,
+"tri": 16
+},
+{
+"name": "port bolt",
+"mat": "machined",
+"grade": "C",
+"n": 12,
+"tri": 92
+},
+{
+"name": "elbow collar",
+"mat": "machined",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "elbow weld ring",
+"mat": "weld",
+"grade": "B",
+"n": 2,
+"tri": 280
+},
+{
+"name": "octagonal port plate",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 308
+},
+{
+"name": "stitch weld on port",
+"mat": "weld",
+"grade": "B",
+"n": 40,
+"tri": 16
+},
+{
+"name": "port bolt",
+"mat": "machined",
+"grade": "C",
+"n": 12,
+"tri": 92
+},
+{
+"name": "elbow collar",
+"mat": "machined",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "elbow weld ring",
+"mat": "weld",
+"grade": "B",
+"n": 2,
+"tri": 280
+},
+{
+"name": "octagonal port plate",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 308
+},
+{
+"name": "stitch weld on port",
+"mat": "weld",
+"grade": "B",
+"n": 40,
+"tri": 16
+},
+{
+"name": "port bolt",
+"mat": "machined",
+"grade": "C",
+"n": 12,
+"tri": 92
+},
+{
+"name": "elbow collar",
+"mat": "machined",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "octagonal port plate",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 308
+},
+{
+"name": "stitch weld on port",
+"mat": "weld",
+"grade": "B",
+"n": 40,
+"tri": 16
+},
+{
+"name": "port bolt",
+"mat": "machined",
+"grade": "C",
+"n": 12,
+"tri": 92
+},
+{
+"name": "elbow collar",
+"mat": "machined",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "quick-disconnect plate",
+"mat": "machined",
+"grade": "C",
+"n": 2,
+"tri": 1420
+},
+{
+"name": "quick-disconnect rim",
+"mat": "steel",
+"grade": "D",
+"n": 2,
+"tri": 64
+},
+{
+"name": "plate seal",
+"mat": "rubber",
+"grade": "D",
+"n": 2,
+"tri": 64
+},
+{
+"name": "coupling body",
+"mat": "steel",
+"grade": "D",
+"n": 2,
+"tri": 448
+},
+{
+"name": "coupling seal",
+"mat": "red",
+"grade": "D",
+"n": 2,
+"tri": 224
+},
+{
+"name": "coupling cap",
+"mat": "machined",
+"grade": "D",
+"n": 2,
+"tri": 280
+},
+{
+"name": "coupling bolt",
+"mat": "machined",
+"grade": "D",
+"n": 28,
+"tri": 92
+},
+{
+"name": "coupling back pipe",
+"mat": "steel",
+"grade": "D",
+"n": 2,
+"tri": 392
+},
+{
+"name": "coupling body",
+"mat": "steel",
+"grade": "D",
+"n": 2,
+"tri": 448
+},
+{
+"name": "coupling seal",
+"mat": "rubber",
+"grade": "D",
+"n": 2,
+"tri": 224
+},
+{
+"name": "coupling cap",
+"mat": "machined",
+"grade": "D",
+"n": 2,
+"tri": 280
+},
+{
+"name": "coupling bolt",
+"mat": "machined",
+"grade": "D",
+"n": 12,
+"tri": 92
+},
+{
+"name": "coupling back pipe",
+"mat": "steel",
+"grade": "D",
+"n": 2,
+"tri": 392
+},
+{
+"name": "coupling body",
+"mat": "steel",
+"grade": "D",
+"n": 2,
+"tri": 448
+},
+{
+"name": "coupling seal",
+"mat": "rubber",
+"grade": "D",
+"n": 2,
+"tri": 224
+},
+{
+"name": "coupling cap",
+"mat": "machined",
+"grade": "D",
+"n": 2,
+"tri": 280
+},
+{
+"name": "coupling bolt",
+"mat": "machined",
+"grade": "D",
+"n": 12,
+"tri": 92
+},
+{
+"name": "coupling back pipe",
+"mat": "steel",
+"grade": "D",
+"n": 2,
+"tri": 392
+},
+{
+"name": "coupling body",
+"mat": "steel",
+"grade": "D",
+"n": 2,
+"tri": 448
+},
+{
+"name": "coupling seal",
+"mat": "rubber",
+"grade": "D",
+"n": 2,
+"tri": 224
+},
+{
+"name": "coupling cap",
+"mat": "machined",
+"grade": "D",
+"n": 2,
+"tri": 280
+},
+{
+"name": "coupling bolt",
+"mat": "machined",
+"grade": "D",
+"n": 12,
+"tri": 92
+},
+{
+"name": "coupling back pipe",
+"mat": "steel",
+"grade": "D",
+"n": 2,
+"tri": 392
+},
+{
+"name": "coupling body",
+"mat": "steel",
+"grade": "D",
+"n": 2,
+"tri": 448
+},
+{
+"name": "coupling seal",
+"mat": "rubber",
+"grade": "D",
+"n": 2,
+"tri": 224
+},
+{
+"name": "coupling cap",
+"mat": "machined",
+"grade": "D",
+"n": 2,
+"tri": 280
+},
+{
+"name": "coupling bolt",
+"mat": "machined",
+"grade": "D",
+"n": 12,
+"tri": 92
+},
+{
+"name": "coupling back pipe",
+"mat": "steel",
+"grade": "D",
+"n": 2,
+"tri": 392
+},
+{
+"name": "coupling body",
+"mat": "steel",
+"grade": "D",
+"n": 2,
+"tri": 448
+},
+{
+"name": "coupling seal",
+"mat": "rubber",
+"grade": "D",
+"n": 2,
+"tri": 224
+},
+{
+"name": "coupling cap",
+"mat": "machined",
+"grade": "D",
+"n": 2,
+"tri": 280
+},
+{
+"name": "coupling bolt",
+"mat": "machined",
+"grade": "D",
+"n": 12,
+"tri": 92
+},
+{
+"name": "coupling back pipe",
+"mat": "steel",
+"grade": "D",
+"n": 2,
+"tri": 392
+},
+{
+"name": "coupling body",
+"mat": "steel",
+"grade": "D",
+"n": 2,
+"tri": 448
+},
+{
+"name": "coupling seal",
+"mat": "rubber",
+"grade": "D",
+"n": 2,
+"tri": 224
+},
+{
+"name": "coupling cap",
+"mat": "machined",
+"grade": "D",
+"n": 2,
+"tri": 280
+},
+{
+"name": "coupling bolt",
+"mat": "machined",
+"grade": "D",
+"n": 12,
+"tri": 92
+},
+{
+"name": "coupling back pipe",
+"mat": "steel",
+"grade": "D",
+"n": 2,
+"tri": 252
+},
+{
+"name": "coupling body",
+"mat": "steel",
+"grade": "D",
+"n": 2,
+"tri": 448
+},
+{
+"name": "coupling seal",
+"mat": "rubber",
+"grade": "D",
+"n": 2,
+"tri": 224
+},
+{
+"name": "coupling cap",
+"mat": "machined",
+"grade": "D",
+"n": 2,
+"tri": 280
+},
+{
+"name": "coupling bolt",
+"mat": "machined",
+"grade": "D",
+"n": 12,
+"tri": 92
+},
+{
+"name": "coupling back pipe",
+"mat": "steel",
+"grade": "D",
+"n": 2,
+"tri": 252
+},
+{
+"name": "coupling body",
+"mat": "steel",
+"grade": "D",
+"n": 2,
+"tri": 448
+},
+{
+"name": "coupling seal",
+"mat": "rubber",
+"grade": "D",
+"n": 2,
+"tri": 224
+},
+{
+"name": "coupling cap",
+"mat": "machined",
+"grade": "D",
+"n": 2,
+"tri": 280
+},
+{
+"name": "coupling bolt",
+"mat": "machined",
+"grade": "D",
+"n": 12,
+"tri": 92
+},
+{
+"name": "coupling back pipe",
+"mat": "steel",
+"grade": "D",
+"n": 2,
+"tri": 252
+},
+{
+"name": "coupling body",
+"mat": "steel",
+"grade": "D",
+"n": 2,
+"tri": 448
+},
+{
+"name": "coupling seal",
+"mat": "rubber",
+"grade": "D",
+"n": 2,
+"tri": 224
+},
+{
+"name": "coupling cap",
+"mat": "machined",
+"grade": "D",
+"n": 2,
+"tri": 280
+},
+{
+"name": "coupling bolt",
+"mat": "machined",
+"grade": "D",
+"n": 12,
+"tri": 92
+},
+{
+"name": "coupling back pipe",
+"mat": "steel",
+"grade": "D",
+"n": 2,
+"tri": 252
+},
+{
+"name": "coupling body",
+"mat": "steel",
+"grade": "D",
+"n": 2,
+"tri": 448
+},
+{
+"name": "coupling seal",
+"mat": "rubber",
+"grade": "D",
+"n": 2,
+"tri": 224
+},
+{
+"name": "coupling cap",
+"mat": "machined",
+"grade": "D",
+"n": 2,
+"tri": 280
+},
+{
+"name": "coupling bolt",
+"mat": "machined",
+"grade": "D",
+"n": 12,
+"tri": 92
+},
+{
+"name": "coupling back pipe",
+"mat": "steel",
+"grade": "D",
+"n": 2,
+"tri": 252
+},
+{
+"name": "coupling body",
+"mat": "steel",
+"grade": "D",
+"n": 2,
+"tri": 448
+},
+{
+"name": "coupling seal",
+"mat": "rubber",
+"grade": "D",
+"n": 2,
+"tri": 224
+},
+{
+"name": "coupling cap",
+"mat": "machined",
+"grade": "D",
+"n": 2,
+"tri": 280
+},
+{
+"name": "coupling bolt",
+"mat": "machined",
+"grade": "D",
+"n": 12,
+"tri": 92
+},
+{
+"name": "coupling back pipe",
+"mat": "steel",
+"grade": "D",
+"n": 2,
+"tri": 252
+},
+{
+"name": "alignment pin",
+"mat": "machined",
+"grade": "D",
+"n": 4,
+"tri": 200
+},
+{
+"name": "electrical connector",
+"mat": "brass",
+"grade": "D",
+"n": 8,
+"tri": 260
+},
+{
+"name": "connector plate",
+"mat": "steel",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "plate bolt",
+"mat": "machined",
+"grade": "D",
+"n": 26,
+"tri": 92
+},
+{
+"name": "quick-disconnect data plate",
+"mat": "plate",
+"grade": "D",
+"n": 2,
+"tri": 252
+},
+{
+"name": "quick-disconnect box side",
+"mat": "steel",
+"grade": "D",
+"n": 4,
+"tri": 344
+},
+{
+"name": "quick-disconnect box lid",
+"mat": "steel",
+"grade": "D",
+"n": 4,
+"tri": 32
+},
+{
+"name": "box edge angle",
+"mat": "galv",
+"grade": "D",
+"n": 4,
+"tri": 20
+},
+{
+"name": "box weld bead",
+"mat": "weld",
+"grade": "D",
+"n": 2,
+"tri": 384
+},
+{
+"name": "patch antenna",
+"mat": "paint_white",
+"grade": "D",
+"n": 8,
+"tri": 248
+},
+{
+"name": "blade antenna",
+"mat": "paint_white",
+"grade": "D",
+"n": 8,
+"tri": 248
+},
+{
+"name": "camera housing",
+"mat": "paint_grey",
+"grade": "D",
+"n": 6,
+"tri": 392
+},
+{
+"name": "camera lens",
+"mat": "glass",
+"grade": "D",
+"n": 6,
+"tri": 128
+},
+{
+"name": "antenna conduit",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 428
+},
+{
+"name": "conduit clip",
+"mat": "machined",
+"grade": "D",
+"n": 10,
+"tri": 152
+},
+{
+"name": "conduit riser",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 48
+},
+{
+"name": "antenna conduit",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 508
+},
+{
+"name": "conduit clip",
+"mat": "machined",
+"grade": "D",
+"n": 12,
+"tri": 152
+},
+{
+"name": "conduit riser",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 48
+},
+{
+"name": "antenna conduit",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 428
+},
+{
+"name": "conduit clip",
+"mat": "machined",
+"grade": "D",
+"n": 10,
+"tri": 152
+},
+{
+"name": "conduit riser",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 48
+},
+{
+"name": "antenna conduit",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 508
+},
+{
+"name": "conduit clip",
+"mat": "machined",
+"grade": "D",
+"n": 12,
+"tri": 152
+},
+{
+"name": "conduit riser",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 48
+}
+]

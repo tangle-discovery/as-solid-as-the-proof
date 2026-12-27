@@ -1,0 +1,450 @@
+# part(s),comma separated | claim | value | grade | label | source | exact quote, or for photos what was measured | reasoning | alternative
+# ---- SpaceX V3 design notes: existence
+booster.gridfins.fin|exists|yes|A|published|sx-v3|The number of grid fins has been reduced from four to three
+booster.gridfins.fin|count|3|A|published|sx-v3|The number of grid fins has been reduced from four to three
+booster.gridfins.fin|size, relative|50% larger than the earlier fin|A|published|sx-v3|each fin now 50% larger and significantly stronger
+booster.gridfins.shaft,booster.gridfins.actuator,booster.gridfins.fixed-structure|exists|yes|A|published|sx-v3|the grid fin shaft, actuator, and fixed structure have been moved inside the booster’s main fuel tank
+booster.gridfins.shaft,booster.gridfins.actuator,booster.gridfins.fixed-structure|zone|inside the main fuel tank|A|published|sx-v3|have been moved inside the booster’s main fuel tank for better protection
+booster.gridfins.shaft,booster.gridfins.actuator,booster.gridfins.fixed-structure|count|3|C|assumed|sx-v3|The number of grid fins has been reduced from four to three|One set for each of three fins.|Two actuators on a fin, or one shared support.
+booster.catch.fin-catch-point|exists|yes|A|published|sx-v3|These fins include a new catch point
+booster.catch.fin-catch-point|count|2|C|published|wp-booster|Two of these fins have hardpoints, which are used for lifting the vehicle onto the launch mount|Encyclopedia statement; two arms need two points.|All three fins carry the fitting and only two are used.
+booster.staging.integrated-hot-stage|exists|yes|A|published|sx-v3|An integrated hot stage replaces the previous single-use protective interstage
+booster.staging.integrated-hot-stage|count|1|A|published|sx-v3|An integrated hot stage replaces the previous single-use protective interstage
+booster.tanks.forward-dome|exists|yes|A|published|sx-v3|The forward dome of the booster fuel tank is now directly exposed to the Starship upper stage’s Raptor engines upon ignition
+booster.tanks.forward-dome|count|1|A|published|sx-v3|The forward dome of the booster fuel tank
+booster.staging.dome-steel-layer|count|1|A|published|sx-v3|a non-structural layer of steel protecting it
+booster.staging.dome-steel-layer|exists|yes|A|published|sx-v3|a non-structural layer of steel protecting it during stage separation
+booster.staging.dome-steel-layer|material|steel|A|published|sx-v3|a non-structural layer of steel protecting it
+booster.staging.interstage-actuators|exists|yes|A|published|sx-v3|the actuators on the interstage that connect the ship and booster now retract after separation
+booster.plumbing.transfer-tube|exists|yes|A|published|sx-v3|The fuel transfer tube, which channels cryogenic fuel from the main tank to the 33 Raptor engines
+booster.plumbing.transfer-tube|count|1|A|published|sx-v3|The fuel transfer tube, which channels cryogenic fuel
+booster.plumbing.transfer-tube|size, relative|roughly a Falcon 9 first stage|A|published|sx-v3|is now roughly the size of a Falcon 9 first stage
+booster.engines.aft-shielding,booster.engines.tvc-hardware,booster.engines.tvc-shielding|exists|yes|A|published|sx-v3|shielding has been added to the surface area between engines and around the thrust vector control hardware on the inner 13 engines
+booster.engines.tvc-hardware|count|13 engines steer|A|published|sx-vehicle|with 13 maneuverable engines in the center
+booster.plumbing.qd-lox,booster.plumbing.qd-methane|exists|yes|A|published|sx-v3|the booster has gone from a single quick disconnect, which is the primary path for loading fuel and oxidizer into the vehicle, to two physically separated connection points
+booster.plumbing.qd-lox,booster.plumbing.qd-methane|count|1|C|computed|sx-v3|two physically separated connection points|SpaceX says two points; the pad side is split into methane and oxygen, so one each.|Both points could carry both liquids.
+booster.plumbing.qd-lox,booster.plumbing.qd-methane|shape|flat connector face|C|assumed|rw-paint|avoiding the chines, and the booster quick disconnect faces|The paint outline leaves the connector faces bare.|A recessed socket behind a door.
+booster.plumbing.qd-lox,booster.plumbing.qd-methane|position|low on the hull, both on one side|C|assumed|sx-v3|have been moved to the opposite side of the mount and split into separate methane and oxygen mechanisms|The mount carries both on one side, so the booster ports face it.|Ports spread wider round the hull.
+ship.flaps.aft|exists|yes|A|published|sx-v3|The aft flap actuation system has also been upgraded from two actuators per flap to a single actuator with three motors
+ship.flaps.fwd,ship.flaps.aft|count|2|A|computed|sx-f12|Starship then guided itself using its four flaps||
+ship.flaps.fwd|exists|yes|A|published|sx-f12|Starship then guided itself using its four flaps
+ship.flaps.aft-actuator|exists|yes|A|published|sx-v3|from two actuators per flap to a single actuator with three motors
+ship.flaps.aft-actuator|count|2|A|computed|sx-v3|from two actuators per flap to a single actuator with three motors
+ship.flaps.aft-motor|exists|yes|A|published|sx-v3|to a single actuator with three motors
+ship.flaps.aft-motor|count|6|A|computed|sx-v3|to a single actuator with three motors
+ship.payload.dispenser|exists|yes|A|published|sx-v3|The Starlink PEZ Dispenser mechanism has been enhanced with new actuators and inverters
+ship.plumbing.gas-isolation-valves|exists|yes|A|published|sx-v3|isolation valves for high-pressure gases
+ship.plumbing.header-feed|exists|yes|A|published|sx-v3|100% vacuum jacketing coverage of the header feed system
+ship.plumbing.recirculation|exists|yes|A|published|sx-v3|a high-voltage electrically actuated cryogenic recirculation system
+ship.plumbing.coast-propellant-system|exists|yes|A|published|sx-v3|a dedicated system for managing cryogenic propellant interactions with the engines during extended coasts in space
+ship.payload.drogues|exists|yes|A|published|sx-v3|Four docking drogues have also been added on the leeward side
+ship.payload.drogues|count|4|A|published|sx-v3|Four docking drogues have also been added on the leeward side
+ship.payload.drogues|zone|leeward side|A|published|sx-v3|Four docking drogues have also been added on the leeward side
+ship.plumbing.transfer-connections|exists|yes|A|published|sx-v3|along with propellant feed connections for ship-to-ship propellant transfer
+stack.avionics-units|exists|yes|A|published|sx-v3|approximately 60 custom avionics units integrate batteries, inverters, and high-voltage electrical distribution into single assemblies
+stack.avionics-units|count|about 60|A|published|sx-v3|approximately 60 custom avionics units
+stack.batteries,stack.power-electronics|exists|yes|A|published|sx-v3|integrate batteries, inverters, and high-voltage electrical distribution into single assemblies
+stack.avionics-units|peak power|about 9 MW across both vehicles|A|published|sx-v3|capable of delivering ~9MW of peak power across the vehicles
+stack.nav-sensors|exists|yes|A|published|sx-v3|The upgraded multi-sensor navigation is designed for precision autonomous flight
+ship.avionics.prop-level-sensors|exists|yes|A|published|sx-v3|New precision radio frequency sensors for measuring propellant levels in microgravity
+stack.cameras|exists|yes|A|published|sx-v3|upgraded cameras will provide approximately 50 views
+stack.cameras|count|about 50 views|A|published|sx-v3|upgraded cameras will provide approximately 50 views
+ship.avionics.starlink-antennas,booster.avionics.starlink-antennas|exists|yes|A|published|sx-v3|480Mbps of redundant high-speed and low-latency Starlink real-time connectivity
+ship.avionics.rcs|exists|yes|A|published|sx-v3|improve the reaction control system used for steering while in flight
+stack.raptor3.controllers|exists|yes|A|published|sx-v3|Sensors and controllers are now internally integrated and covered by engine thermal protection
+stack.raptor3.controllers|zone|inside the engine|A|published|sx-v3|Sensors and controllers are now internally integrated
+ship.tanks.header-sump|exists|yes|C|published|rw-nose|A conical sump now directs the liquid propellant towards the transfer tube|Seen on Block 2 header tanks.|V3 changed the outlet.
+ground.pad.chopsticks|exists|yes|A|published|sx-v3|On the launch tower, the chopsticks are now shorter
+ground.pad.tower|exists|yes|A|published|sx-v3|On the launch tower, the chopsticks are now shorter
+ground.pad.tower|count|1|A|published|sx-v3|On the launch tower, the chopsticks are now shorter
+ground.pad.chopstick-actuators|exists|yes|A|published|sx-v3|Their main actuators have been changed from hydraulic to electromechanical
+ground.pad.sqd-arm|exists|yes|A|published|sx-v3|The quick disconnect arm for loading propellant into the Starship upper stage has been strengthened
+ground.pad.sqd-arm|count|1|A|published|sx-v3|The quick disconnect arm for loading propellant into the Starship upper stage
+ground.pad.mount|exists|yes|A|published|sx-v3|The launch mount structure and hold-downs have been completely redesigned
+ground.pad.mount|count|1|A|published|sx-v3|The launch mount structure and hold-downs have been completely redesigned
+ground.pad.support-arms|exists|yes|A|published|sx-v3|The launch mount structure and hold-downs have been completely redesigned
+ground.pad.flame-diverter|exists|yes|A|published|sx-v3|a new bidirectional flame diverter
+ground.pad.flame-diverter|count|1|A|published|sx-v3|a new bidirectional flame diverter
+ground.pad.flame-diverter|zone|inside the mount|A|published|sx-v3|Inside the mount, a new bidirectional flame diverter
+ground.pad.deck-deflector|exists|yes|A|published|sx-v3|top-deck flame deflector are designed to eliminate ablation
+ground.pad.deck-deflector,ground.pad.mount-deck|zone|top deck|A|published|sx-v3|top-deck flame deflector
+ground.pad.mount-deck|exists|yes|A|published|sx-v3|top-deck flame deflector are designed to eliminate ablation
+ground.pad.bqd-methane,ground.pad.bqd-oxygen|exists|yes|A|published|sx-v3|split into separate methane and oxygen mechanisms
+ground.pad.bqd-methane,ground.pad.bqd-oxygen|count|1|A|published|sx-v3|split into separate methane and oxygen mechanisms
+ground.pad.bqd-methane,ground.pad.bqd-oxygen|shape|hooded housings at the edge of the deck|C|assumed|ph-sf33|Tall hooded housing on the near face of the mount in the 33-engine test photo|Two such housings appear at the deck edge in photos of Pad 2.|The housings are for hoses only and the connector is hidden.
+ground.pad.bqd-methane,ground.pad.bqd-oxygen|position|deck edge, against the booster base|C|assumed|sx-v3|have been moved to the opposite side of the mount|Moved to the opposite side of the mount from the old pad.|One each side of a corner.
+ground.pad.service-bunker|exists|yes|A|published|sx-v3|have been relocated into a hardened bunker on the side of the launch mount
+ground.pad.service-bunker|count|1|A|published|sx-v3|a hardened bunker on the side of the launch mount
+ground.pad.service-bunker|zone|side of the launch mount|A|published|sx-v3|a hardened bunker on the side of the launch mount
+ground.pad.service-bunker|shape|sloped concrete-looking block with doors|C|assumed|ph-sf33|Sloping wall with two doors below the mount in the 33-engine test photo|The block with doors under the deck fits the words hardened bunker.|That face is only the mount wall and the bunker is elsewhere.
+ground.pad.service-bunker|position|below the deck, on the side of the mount|C|published|sx-v3|a hardened bunker on the side of the launch mount|Side stated, which side not stated.|The far side of the mount.
+# ---- vehicle page and prospectus
+stack.vehicle|exists|yes|A|published|sx-vehicle|collectively referred to as Starship
+stack.vehicle|count|1|A|published|sx-f12|This was the first flight of the Starship and Super Heavy V3 vehicles
+stack.vehicle|height|124 m|A|published|sx-vehicle|124 m\n / 407 ft
+stack.vehicle|height, prospectus|124.4 m|C|published|sx-prospectus|124.4 m / 408 ft|Official, but about Starship in general, not V3 by name.|V3 differs from the general statement.
+stack.vehicle|mass|5,533,000 kg|C|published|sx-prospectus|5,533,000 kg / 12,198,177 lbs|Official, but about Starship in general, not V3 by name.|V3 differs from the general statement.
+stack.vehicle|shape|cylinder 9 m across, 124 m tall, pointed top (envelope only)|A|published|sx-vehicle|Height\n124 m\n / 407 ft\nDiameter\n9 m\n / 29.5 ft
+stack.vehicle|position|ship on top of booster|A|published|sx-vehicle|Starship is the spacecraft and upper stage of the overall Starship system
+stack.vehicle,ship.structure.airframe|material|primarily stainless steel|C|published|faa-2026|Starship is constructed primarily of stainless steel|Official, but about Starship in general, not V3 by name.|V3 differs from the general statement.
+ship.structure.airframe|exists|yes|A|published|sx-vehicle|Starship is the spacecraft and upper stage of the overall Starship system
+ship.structure.airframe,booster.structure.airframe|count|1|A|published|sx-f12|This was the first flight of the Starship and Super Heavy V3 vehicles
+ship.structure.airframe|shape|9 m across, 52 m long (envelope only)|A|published|sx-vehicle|Height\n52 m\n / 171 ft\nDiameter\n9 m\n / 29.5 ft
+ship.structure.airframe|position|upper stage, on the booster|A|published|sx-vehicle|Starship is the spacecraft and upper stage of the overall Starship system
+booster.structure.airframe|exists|yes|A|published|sx-vehicle|Super Heavy is the first stage, or booster, of the Starship launch system
+booster.structure.airframe|shape|9 m across, 72 m long (envelope only)|A|published|sx-vehicle|Height\n72 m\n / 236 ft\nDiameter\n9 m\n / 29.5 ft
+booster.structure.airframe|position|bottom of the stack|A|published|sx-vehicle|Super Heavy is the first stage, or booster, of the Starship launch system
+booster.structure.airframe,booster.structure.barrel,booster.structure.ring,booster.tanks.main-set,booster.tanks.ch4-main,booster.tanks.lox-main,booster.tanks.common-dome,booster.tanks.aft-dome,booster.structure.section-cx,booster.structure.section-lox,booster.structure.section-ax,booster.structure.section-ch4,booster.structure.section-fx|material|stainless steel|C|published|wp-booster|The manufacturing process starts with rolls of stainless steel|General text on Super Heavy, not specific to V3.|A different steel grade in domes than in rings.
+ship.tanks.main-set|exists|yes|A|published|sx-v3|increase propellant tank volume
+ship.structure.barrel|exists,shape|plain round cylinder|B|measured|ph-wdr|Straight hull of Ship 39 in view, 11 May 2026 photo; scale: 9 m hull; error 0.5 m
+booster.tanks.main-set|exists|yes|C|published|wp-booster|The two cryogenic propellant tanks on Super Heavy are separated by a common bulkhead|SpaceX gives 3,650 t of propellant and names the fuel tank, but no page of its V3 text names both tanks.|
+booster.structure.barrel|exists,shape|plain round cylinder|B|measured|ph-lift|Straight hull of Booster 19 in view; scale: 9 m hull; error 0.1 m
+ship.structure.barrel,booster.structure.barrel|count|1|C|assumed|sx-vehicle|9 m\n / 29.5 ft\nPropellant capacity|One hull each; the page does not count it.|
+ship.structure.barrel,booster.structure.barrel|diameter|9 m|A|published|sx-vehicle|9 m\n / 29.5 ft\nPropellant capacity
+ship.tanks.main-set|propellant|1,600 t|A|published|sx-vehicle|Propellant capacity\n1,600 t
+booster.tanks.main-set|propellant|3,650 t|A|published|sx-vehicle|Propellant capacity\n3,650 t
+ship.structure.airframe|thrust, six engines|1,614 tf|A|published|sx-vehicle|1,614 tf
+booster.structure.airframe|thrust, 33 engines|8,240 tf|A|published|sx-vehicle|8,240 tf
+booster.engines.raptor3-center,booster.engines.raptor3-outer|exists|yes|A|published|sx-vehicle|Super Heavy is powered by 33 Raptor engines, with 13 maneuverable engines in the center and the remaining 20 around the perimeter
+booster.engines.raptor3-center|count|13|A|published|sx-vehicle|with 13 maneuverable engines in the center
+booster.engines.raptor3-outer|count|20|A|published|sx-vehicle|the remaining 20 around the perimeter of the booster's aft end
+booster.engines.raptor3-center,booster.engines.raptor3-outer,ship.engines.raptor3-sl|shape|1.3 m across, 2.9 m tall (envelope only)|A|published|sx-vehicle|Diameter\n1.3 m\n / 4.2 ft\nHeight\n2.9 m\n / 9.5 ft
+booster.engines.raptor3-center,booster.engines.raptor3-outer,ship.engines.raptor3-sl|mass|1,525 kg|A|published|sx-v3|Mass of the Raptor sea-level engines has been reduced to 1,525 kg from 1,630 kg
+booster.engines.raptor3-center,booster.engines.raptor3-outer,ship.engines.raptor3-sl|thrust|250 tf|A|published|sx-v3|sea-level variants now producing 250 tf (551,000 lbf)
+booster.engines.raptor3-center|position|rings of 3 and 10 in the middle|C|published|rw-propb|On Super Heavy, the engines are arranged in a 20-10-3 pattern|SpaceX says 13 in the centre; the 3 and 10 split and ring sizes come from older boosters.|Ring diameters changed on V3.
+ship.engines.raptor3-sl,ship.engines.raptor3-vac|exists|yes|A|published|sx-vehicle|Starship is powered by six engines, three Raptor engines, and three Raptor Vacuum (RVac) engines
+ship.engines.raptor3-sl,ship.engines.raptor3-vac|count|3|A|published|sx-vehicle|three Raptor engines, and three Raptor Vacuum (RVac) engines
+ship.engines.raptor3-vac|shape|2.3 m across, 4.4 m tall (envelope only)|A|published|sx-vehicle|Diameter\n2.3 m\n / 7.5 ft\nHeight\n4.4 m\n / 14.4 ft
+ship.engines.raptor3-vac|thrust|275 tf|A|published|sx-v3|vacuum engines produce 275 tf (606,000 lbf)
+ship.engines.raptor3-sl|position|group of three in the centre|C|published|wp-ship|The three sea level engines are mounted on the thrust puck, which forms the bottom of the aft dome|Written for older ships; V3 keeps three and three.|Spacing changed on V3.
+ship.engines.raptor3-vac|position|three round the edge, 120 degrees apart|C|published|wp-ship|The RVac engines are mounted directly to the aft dome|Outer group of three on every ship so far; the photo of the stack shows their bells through the truss.|Closer in or turned relative to the flaps.
+ship.engines.tvc-hardware|exists|yes|C|published|wp-ship|The sea-level engines are equipped with gimbal actuators|The landing flip needs steering engines.|None credible; details of the V3 parts are unknown.
+ship.engines.tvc-hardware|count|3 engines steer|C|published|wp-ship|The sea-level engines are equipped with gimbal actuators|There are three sea-level engines.|
+stack.raptor3.ox-turbopump,stack.raptor3.fuel-turbopump|exists|yes|C|published|wp-raptor|An oxygen-rich turbine powers an oxygen turbopump, and a fuel-rich turbine powers a methane turbopump|Written about Raptor in general; SpaceX says only that the cycle is full-flow staged combustion.|
+stack.raptor3.preburners|exists|yes|C|published|wp-raptor|uses both oxidizer-rich and fuel-rich preburners|Written about Raptor in general.|
+stack.raptor3.ox-turbopump,stack.raptor3.fuel-turbopump|count|39|C|computed|wp-raptor|An oxygen-rich turbine powers an oxygen turbopump, and a fuel-rich turbine powers a methane turbopump|One of each in 39 engines.|
+stack.raptor3.preburners|count|78|C|computed|wp-raptor|uses both oxidizer-rich and fuel-rich preburners|Two in each of 39 engines.|More than one of a kind per engine.
+stack.raptor3.main-chamber|exists|yes|C|published|wp-raptor|before they enter the combustion chamber|Written about Raptor in general; every such engine has one.|
+stack.raptor3.nozzle|exists|yes|A|published|sx-vehicle|features a larger exhaust section and a larger expansion nozzle
+stack.raptor3.main-chamber|count|39|C|computed|sx-vehicle|Super Heavy is powered by 33 Raptor engines|One in each of 33 + 6 engines.|
+stack.raptor3.nozzle|count|39|A|computed|sx-vehicle|Super Heavy is powered by 33 Raptor engines
+stack.raptor3.nozzle|shape|bell|B|measured|ph-raptor|Bell outline in the test-stand photo; scale: 1.3 m exit; error 0.1 m
+stack.raptor3.nozzle|widest diameter|1.3 m, or 2.3 m on the vacuum engine|A|published|sx-vehicle|Diameter\n1.3 m\n / 4.2 ft\nHeight\n2.9 m\n / 9.5 ft
+stack.raptor3.nozzle|position|bottom of each engine|B|measured|ph-raptor|Bell is the lower part of the engine in the test-stand photo; scale: 1.3 m exit; error 0.1 m
+stack.raptor3.main-chamber|position|above the nozzle, in the engine axis|C|assumed|wp-raptor|before they enter the combustion chamber|Every bell-nozzle engine puts the chamber on the nozzle axis.|
+stack.raptor3.ox-turbopump,stack.raptor3.fuel-turbopump,stack.raptor3.preburners|position|upper half of the engine|C|assumed|wp-raptor|a twin-shaft staged combustion cycle|Pumps sit above the chamber on staged-combustion engines.|One pump slung beside the chamber.
+ship.hs.tile-hex|exists|yes|B|measured|ph-wdr|Hexagon tiles plain on Ship 39, 11 May 2026 photo; scale: 9 m hull; error 0.05 m
+ship.hs.tile-hex|made at|SpaceX's Florida tile plant|C|published|sx-prospectus|where we produce Starship heatshield tiles in the Bakery|Official, but about Starship in general, not V3 by name.|V3 differs from the general statement.
+ship.hs.tile-hex|material|silica|C|published|faa-2026|thermal heat tiles composed of silica|Official, but about Starship in general, not V3 by name.|V3 differs from the general statement.
+ship.hs.tile-hex|count|about 18,000|C|published|rw-tps33|The upgraded ship has approximately 18,500 tiles|Counted by a fan group on the Block 2 ship; Wikipedia also says eighteen thousand.|40,000: quoted from Elon Musk by Space.com. Smaller tiles, or a loose figure.
+ship.hs.tile-hex|count, Musk|40,000|C|published|space-com|you can't do this laborious inspection of 40,000 tiles type of thing|Spoken figure, relayed by Space.com.|About 18,000, as counted.
+ship.hs.tile-hex|size|a bit under 0.30 m across|C|published|rw-tps30|a bit under 30cm across|Older ship; V3 photos show similar tiles.|A slightly smaller V3 tile.
+ship.hs.felt|exists|yes|C|published|faa-2026|Thermal tiles and matting are made of silica|Official, but about Starship in general, not V3 by name.|V3 differs from the general statement.
+ship.hs.felt|material|silica|C|published|faa-2026|Thermal tiles and matting are made of silica|Official, but about Starship in general, not V3 by name.|V3 differs from the general statement.
+ship.hs.adhesive|exists|yes|C|published|faa-2026|cork, plastic, and adhesive|Official, but about Starship in general, not V3 by name.|V3 differs from the general statement.
+ship.plumbing.copvs|exists|yes|C|published|faa-2026|Composite Overwrapped Pressure Vessels (COPVs)|Official, but about Starship in general, not V3 by name.|V3 differs from the general statement.
+ship.plumbing.copvs|material|composite wrap on a metal liner|C|published|faa-2026|composite material wrapped around a \nmetallic liner|Official, but about Starship in general, not V3 by name.|V3 differs from the general statement.
+ship.tanks.lox-header,ship.tanks.ch4-header|exists|yes|C|published|faa-2026|approximately 31 metric tons of propellant \nremaining in the header tanks|Official, but about Starship in general, not V3 by name.|V3 differs from the general statement.
+ship.tanks.lox-header|count|1|C|published|rw-s39|The first part spotted for Ship 39 was its liquid oxygen header tank|One seen going into Ship 39.|
+ship.tanks.ch4-header|count|1|C|published|wp-ship|with the methane header tank attached directly below it|Two header tanks on every ship so far, one for each liquid.|
+ground.pad.chopsticks|count|2|B|measured|ph-lift|One arm each side of Booster 19, both in view; scale: 9 m hull; error 0 (counted)
+# ---- flight records
+ship.payload.simulators|exists|yes|A|published|sx-f12|deployed all 20 Starlink simulators and two modified Starlink satellites that imaged Starship in space
+ship.payload.simulators|count|20|A|published|sx-f12|deployed all 20 Starlink simulators
+ship.payload.inspector-sats|exists|yes|A|published|sx-f12|two modified Starlink satellites that imaged Starship in space
+ship.payload.inspector-sats|count|2|A|published|sx-f12|two modified Starlink satellites that imaged Starship in space
+ship.payload.simulators,ship.payload.inspector-sats|position|stacked in the dispenser|C|published|rw-s39|It was loaded with 20 Starlink simulators along with 2 modified Starlinks|Loaded before roll-out; the dispenser is what ejects them.|Order in the stack unknown.
+ship.payload.simulators,ship.payload.inspector-sats|shape|flat slab, size of a next-generation Starlink|C|assumed|rw-pez33|these flat satellites|The rack only takes flat satellites of that size.|Dummies thinner than the real satellite.
+ship.payload.bay|exists|yes|C|published|sx-prospectus|payload bay volume rivaling the pressurized sections of the International Space Station|Official, but about Starship in general, not V3 by name.|V3 differs from the general statement.
+ship.payload.bay|count|1|C|published|sx-prospectus|payload bay volume|Official, but about Starship in general, not V3 by name.|V3 differs from the general statement.
+ship.payload.door|exists,count,shape|one wide slot with round ends|B|measured|ph-wdr|Outline in the bare steel of Ship 39, 11 May 2026 photo; scale: 9 m hull; error 0.3 m
+ship.catch.catch-point,ship.structure.lift-sockets|exists|yes|C|published|sx-catch|catch Starship on its two catch fittings just below the forward flaps|SpaceX says this of a later V3 ship; Ship 39 had catch-load squeeze tests.|Ship 39 carried dummy fittings only.
+ship.catch.catch-point,ship.structure.lift-sockets|count|2|C|published|sx-catch|its two catch fittings just below the forward flaps|Later V3 ship of the same design.|
+ship.engines.attic|exists|yes, but far smaller than on older ships|C|published|sx-f7rep|Raptor 3 engine, reducing the attic volume|SpaceX on Block 2, looking ahead to Raptor 3.|Gone altogether on V3.
+ship.engines.attic|count|1|C|published|sx-f7rep|commonly referred to as the attic, is an unpressurized area|One space.|
+ship.engines.attic|position|between oxygen tank bottom and engine floor|C|published|sx-f7rep|between the bottom of the liquid oxygen tank and the aft heatshield|Written about a Block 2 ship.|
+ship.engines.attic|shape|ring-shaped gap under the dome, much smaller on V3|C|published|sx-v3|the large aft close-out volume|SpaceX says the large closed-off volume was deleted.|Nothing left that deserves the name.
+ship.tanks.fuel-diffuser|exists|yes|C|published|sx-f9rep|located inside the nosecone volume on the forward dome of the main fuel tank|SpaceX described it on a Block 2 ship; any gas-pressed tank needs one.|V3 pressurises the tank another way.
+ship.tanks.fuel-diffuser|position|on top of the forward dome|C|published|sx-f9rep|located inside the nosecone volume on the forward dome of the main fuel tank|Block 2 position.|Moved on V3.
+ship.tanks.fuel-diffuser|shape|small canister|C|published|sx-f9rep|visible failure on the fuel diffuser canister|SpaceX calls it a canister.|Redesigned after Flight 9.
+stack.flight-termination|exists|yes|C|published|sx-f14|the Super Heavy’s flight termination system was triggered in a demonstration of the safety hardware|SpaceX says this of a later V3 vehicle.|V3 differs from the general statement.
+ship.avionics.fts-box|exists|yes|C|published|rw-tanks|The new box is slightly larger and has a different shape|Block 2 ship; every ship needs the system.|Moved or built in on V3.
+ship.avionics.fts-box|position|outside the methane tank|C|published|rw-tanks|Functionally, it still appears to split open a ring on the methane tank|Block 2 ship.|Elsewhere on V3.
+booster.plumbing.copvs|exists|yes|C|published|wp-f12|a composite overwrapped pressure vessel in one of the chines failed|Said of Booster 18, the sister ship of Booster 19.|Moved after that failure.
+booster.plumbing.copvs|position|inside the chines|C|published|wp-f12|a composite overwrapped pressure vessel in one of the chines failed|Booster 18.|Moved after that failure.
+booster.plumbing.copvs,ship.plumbing.copvs|shape|round-ended cylinder|C|published|faa-2026|COPVs are cylindrical structures|Official, but about Starship in general, not V3 by name.|V3 differs from the general statement.
+ship.plumbing.copvs|position|nosecone and payload bay|C|published|sx-f9rep|(COPV) in Starship’s payload bay section|SpaceX on Ship 36, a Block 2 ship.|Moved on V3.
+booster.plumbing.copvs|material|composite wrap on a metal liner|C|published|faa-2026|composite material wrapped around a \nmetallic liner|Official, but about Starship in general, not V3 by name.|V3 differs from the general statement.
+# ---- build log (Starship Desk)
+ship.structure.section-pl|exists|yes|C|published|desk|Ship 39 nosecone stacked on the payload bay, creating N:3.|Build log kept by watchers of public cameras; the count N:3 gives three rings.|A mislabelled section.
+ship.structure.section-fx|exists|yes|C|published|desk|Ship 39 FX:4 stacked in Mega Bay 2, creating N:7.|Build log.|A mislabelled section.
+ship.structure.section-cx|exists|yes|C|published|desk|Ship 39 CX:3 stacked in Mega Bay 2, creating N:10.|Build log.|A mislabelled section.
+ship.structure.section-a2|exists|yes|C|published|desk|Ship 39 A2:3 stacked in Mega Bay 2, creating N:13.|Build log.|A mislabelled section.
+ship.structure.section-a3|exists|yes|C|published|desk|Ship 39 A3:4 stacked in Mega Bay 2, creating N:17.|Build log.|A mislabelled section.
+ship.structure.section-ax|exists|yes|C|published|desk|Ship 39 stacking completed in Mega Bay 2 with the AX:4 section.|Build log.|A mislabelled section.
+booster.structure.section-cx|exists|yes|C|published|desk|Booster 19 CX:3 was stacked in Mega Bay 1, creating M:7.|Build log.|A mislabelled section.
+booster.structure.section-lox|exists|yes|C|published|desk|Booster 19 A6:4 was stacked in Mega Bay 1, creating M:23.|Build log lists A2 to A6, four rings each.|A mislabelled section.
+booster.structure.section-ax|exists|yes|C|published|desk|Booster 19 AX:2 was stacked in Mega Bay 1, creating A:25.|Build log.|A mislabelled section.
+booster.structure.section-ch4|exists|yes|C|published|desk|Booster 19 F3:4 was stacked in Mega Bay 1, creating F:11.|Build log lists F2 and F3.|A mislabelled section.
+booster.structure.section-fx|exists|yes|C|published|desk|Booster 19 FX:3 was stacked in Mega Bay 1, creating F:7.|Build log.|A mislabelled section.
+ship.structure.section-pl,ship.structure.section-fx,ship.structure.section-cx,ship.structure.section-a2,ship.structure.section-a3,ship.structure.section-ax|count,shape,position|1; stack of 1.83 m rings; order from the log|C|computed|desk|Ship 39 A3:4 stacked in Mega Bay 2, creating N:17.|Ring counts and order from the log times 1.83 m ring height.|Ring height differs a little in some sections.
+booster.structure.section-cx,booster.structure.section-ax,booster.structure.section-fx|count,shape,position|1; stack of 1.83 m rings; order from the log|C|computed|desk|Booster 19 AX:2 was stacked in Mega Bay 1, creating A:25.|Ring counts and order from the log times 1.83 m.|Shorter rings in the aft section, as on older boosters.
+booster.structure.section-lox|count,shape,position|5; four rings each|C|computed|desk|Booster 19 A6:4 was stacked in Mega Bay 1, creating M:23.|Order from the log.|
+booster.structure.section-ch4|count,shape,position|2; four rings each|C|computed|desk|Booster 19 F3:4 was stacked in Mega Bay 1, creating F:11.|Order from the log.|
+ship.structure.ring|exists|yes|C|published|wp-ship|Twenty-one such rings are used in the Starship spacecraft|And the seams are visible in photos.|
+ship.structure.ring|count|21|C|computed|desk|Ship 39 A3:4 stacked in Mega Bay 2, creating N:17.|17 in the log at that step, plus AX:4.|
+booster.structure.ring|count|35|B|measured|ph-f13|Two AI agents counted 34 full rings below the hull top and the start of a 35th, on weld strips one ring tall; pipe brackets in the Flight 12 photo carry the count to Booster 19; scale: ring 1.834 m; error 1 ring. The build log adds up to 36.
+ship.structure.ring|shape,position|hoop 9 m across, 1.83 m tall|C|published|wp-ship|1.83 m (6.00 ft) tall, and 3.97 mm (0.156 in) thick|Older vehicles; section heights on V3 fit it.|V3 uses another thickness: no V3 figure is public.
+ship.structure.ring|material|301 stainless steel|C|published|wp-ship|The manufacturing process starts with rolls of 301 stainless steel|Written for the ship in general.|304L: TechTimes says so. A SpaceX alloy of its own.
+ship.structure.section-joints|exists,count,position|6|C|computed|desk|Ship 39 stacking completed in Mega Bay 2 with the AX:4 section.|Nosecone plus six sections make seven pieces and six joints.|The nosecone joint counted apart: five.
+booster.structure.section-joints|exists,count,position|9|C|computed|desk|Booster 19 stacking completed.|Ten sections make nine joints.|
+ship.structure.section-joints,booster.structure.section-joints|shape|circular weld round the hull|C|published|wp-ship|These rings are stacked and robotically welded along their edges|General text.|
+booster.tanks.lox-header|exists|yes|C|published|desk|Booster 19 LOX landing tank moved into Mega Bay 1.|Build log for Booster 19 itself.|
+booster.tanks.ch4-landing|exists|yes|C|published|desk|Booster 19 CH4 landing tank moved into Mega Bay 1.|Build log for Booster 19 itself.|
+booster.tanks.lox-header,booster.tanks.ch4-landing|count|1|C|published|desk|Booster 19 CH4 landing tank moved into Mega Bay 1.|One of each seen.|
+booster.tanks.lox-header|shape|sleeve-like tank round the transfer tube|C|published|rw-propb|This landing tank surrounds the Liquid Methane downcomer|Older boosters.|A separate tank beside the tube, as V3's tube is far wider.
+booster.tanks.lox-header|position|bottom of the oxygen tank|C|published|rw-propb|The Liquid Oxygen landing tank is a 3-meter-wide tank that sits inside the frustum-shaped component|Older boosters; the 3 m width cannot hold around a tube of about 3 m.|Higher up the tube.
+ship.payload.dispenser|count|1|C|published|desk|Ship 39 PEZ dispenser installed inside N:3.|Build log for Ship 39.|
+# ---- tanks and domes
+ship.tanks.ch4-main,ship.tanks.lox-main|exists|yes|C|published|faa-2026|70 metric tons remaining in the main tanks|Official, but about Starship in general, not V3 by name.|V3 differs from the general statement.
+ship.tanks.main-set,booster.tanks.main-set|count|2|C|published|wp-booster|The two cryogenic propellant tanks on Super Heavy are separated by a common bulkhead|Same arrangement on both stages.|
+ship.tanks.ch4-main,ship.tanks.lox-main,booster.tanks.ch4-main,booster.tanks.lox-main|count|1|C|published|wp-booster|The two cryogenic propellant tanks on Super Heavy are separated by a common bulkhead|One for each liquid, on both stages.|
+ship.tanks.main-set,ship.tanks.ch4-main,ship.tanks.lox-main|shape,position|cylinders closed by domes, methane on top|C|published|rw-tanks|Essentially, methane is above the dome and oxygen is below the dome|Block 2; the frost bands on Ship 39 agree.|V3 moved the domes a little, as SpaceX says tank volume grew.
+booster.tanks.ch4-main|exists|yes|A|published|sx-v3|have been moved inside the booster’s main fuel tank
+booster.tanks.lox-main|exists|yes|C|published|sx-f14|burn through the remaining liquid oxygen inside the booster’s main tank|SpaceX says this of a later V3 vehicle.|V3 differs from the general statement.
+booster.tanks.main-set,booster.tanks.ch4-main,booster.tanks.lox-main|shape,position|cylinders closed by domes, methane on top|C|published|wp-booster|in ascending order: the engines, the liquid oxygen tank, the liquid methane tank, and the interstage|Frost band at the common dome on Booster 19 agrees.|
+booster.tanks.ch4-main|propellant|790 t|C|published|wp-booster|790 t (1,740,000 lb) of liquid methane|Encyclopedia split of a total SpaceX confirms.|A split set by the 3.6 mixture ratio gives 793 t.
+booster.tanks.lox-main|propellant|2,860 t|C|published|wp-booster|2,860 t (6,310,000 lb) of liquid oxygen|As above.|2,857 t at a ratio of 3.6.
+ship.tanks.forward-dome,ship.tanks.common-dome|exists|yes|C|published|rw-tanks|Starship's new forward and common domes are formed out of 18 stretch-formed panels|Block 2; Ship 39's log names both dome sections.|A new panel count on V3.
+ship.tanks.forward-dome,ship.tanks.common-dome|count|1|C|published|desk|Ship 39 CX:3 moved into Mega Bay 2.|One section for each dome.|
+ship.tanks.forward-dome,ship.tanks.common-dome|shape|flattened ellipse|C|published|rw-tanks|referring to the distinct ellipsoid shape compared to the older design|Block 2. No depth is published.|A deeper or shallower V3 dome.
+ship.tanks.forward-dome|position|near the bottom of the top ring of FX|C|published|rw-tanks|The new design is a four-ring barrel section with the dome attached near the bottom of the uppermost ring|Block 2, same FX:4 section on Ship 39.|Moved on V3 for more fuel.
+ship.tanks.common-dome|position|middle ring of CX|C|published|rw-tanks|The new design is a three-ring barrel section with the dome near the middle of the centermost ring|Block 2, same CX:3 on Ship 39.|Moved on V3.
+ship.tanks.aft-dome|exists|yes|C|published|wp-ship|the thrust puck, which forms the bottom of the aft dome|The tank must end somewhere above the engines.|
+ship.tanks.aft-dome|count|1|C|published|wp-ship|the thrust puck, which forms the bottom of the aft dome|One tank bottom.|
+ship.tanks.aft-dome|shape|cone-like dome with a flat middle|C|published|rw-props|This dome has a much more conical shape compared to Super Heavy's|Older ships.|V3's engine bay redesign changed the dome.
+ship.tanks.aft-dome|position|high in the aft section, about 7 m above the skirt edge|C|published|rw-aft|At nearly four rings in height, or just over seven meters, the engine skirt is a gigantic unpressurized region|Block 2; the frost line on Ship 39 is at a similar height.|Lower on V3, to gain tank volume.
+booster.tanks.common-dome|exists|yes|B|measured|ph-tube|The dished steel surface inside Booster 18's section, with the fuel pipe going through it; scale: 9 m rim; error 0.5 m
+booster.tanks.common-dome,booster.tanks.aft-dome|count|1|C|published|wp-booster|the common dome is composed of a single part, and is more elliptical than the forward and aft domes|One of each.|
+booster.tanks.common-dome|shape|bowl hanging down, about 2.4 to 3.1 m deep|B|measured|ph-tube|Weld lines on the surface inside Booster 18 fit a bowl to 2 pixels or better, for two AI agents separately; bulging up misses by 36 to 45; scale: 9 m rim; error 0.5 m in depth
+booster.tanks.common-dome|position|edge level with the rib band, 1.9 m below the top of its section|B|measured|ph-tube|Edge fitted 1.9 m below the section rim, level with the outside ribs; scale: 9 m rim; error 0.4 m
+booster.tanks.aft-dome|exists|yes|C|published|wp-booster|The aft dome has a third component|The oxygen tank must end above the engines.|
+booster.tanks.aft-dome|position|inside section AX|C|published|rw-propb|we see the aft dome, which has a combined 66 feed holes|Older boosters; AX is the bottom section on Booster 19.|
+booster.tanks.aft-dome|shape|shallow dome with a flat middle plate|C|published|rw-prop29|There are three main parts of the dome that we recognize|Older boosters. V3's aft end was redesigned and has no public view of the dome.|A different V3 shape, tied to the missing aft cavity.
+ship.tanks.lox-header|shape,position|tip of the nose, funnel at the bottom|C|published|rw-nose|it still uses the nosecone's tip as part of the tank wall|Block 2; a header tank was seen going into Ship 39's nose.|A separate tank below the tip.
+ship.tanks.ch4-header|shape,position|sphere with a funnel, under the oxygen header|C|published|rw-nose|the rest of the tank retains the same spherical shape as before|Block 2.|A larger tank on V3.
+ship.tanks.ch4-header-cone|exists,count,shape,position|1 cone, welded inside the nose|C|published|rw-nose|these struts have been replaced by a large conical structure|Block 2 ship.|V3 hangs the tank another way.
+ship.tanks.header-sump|count,shape,position|2 cones at the tank bottoms|C|published|rw-nose|A conical sump now directs the liquid propellant towards the transfer tube|Block 2: both tanks.|
+ship.tanks.ch4-baffles|exists,count,shape,position|3 rings of baffle, just under two hull rings apart|C|published|rw-tanks|The new design has three slosh baffles due to the tank extension|Block 2.|A different number on V3, whose tanks are larger.
+ship.tanks.lox-baffles|exists,count,shape,position|3 rings of baffle in the lower half|C|published|rw-tanks|the new ship has baffles confined to the lower half of the liquid oxygen tank, with an additional baffle|Block 2.|A different number on V3.
+# ---- ship structure
+ship.structure.nosecone|exists|yes|B|measured|ph-wdr|Nose in full view on Ship 39; scale: 9 m hull; error 0.5 m
+ship.structure.nosecone|count|1|C|published|rw-s39|Ship 39's nosecone was stacked on its payload bay section|One nose.|
+ship.structure.nosecone|height|about 14 m|C|published|rw-nose|Starship's nosecone is approximately fourteen meters tall at its highest point|Block 2; 52 m less 21 rings of 1.83 m gives 13.6 m.|13.6 m.
+ship.structure.nosecone,ship.structure.barrel,ship.structure.section-pl,ship.structure.section-fx,ship.structure.section-cx,ship.structure.section-a2,ship.structure.section-a3,ship.structure.section-ax,ship.tanks.main-set,ship.tanks.ch4-main,ship.tanks.lox-main,ship.tanks.forward-dome,ship.tanks.common-dome,ship.tanks.aft-dome|material|stainless steel|C|published|faa-2026|Starship is constructed primarily of stainless steel|FAA says primarily; that these parts are included is our reading.|A few pieces in another alloy.
+ship.structure.nosecone-stringers|exists,shape,position|long and short strips inside the wall|C|published|rw-nose|SpaceX now uses low-profile internal stringers to axially reinforce the nosecone|Block 2.|A different layout on V3.
+ship.structure.nosecone-stringers|material|steel|C|published|rw-nose|stringers are essentially long U-shaped pieces of steel|Block 2.|
+ship.structure.payload-bay-stringers|exists,count,shape,position|about 120|C|published|rw-pez33|there are approximately 120 columns of internal stringers|Block 2, same three-ring bay.|A different count on V3.
+ship.structure.payload-bay-hoops|exists,count,shape,position|1|C|published|rw-pez33|The new payload bay appears to have a single hoop stiffener across the middle|Block 2.|More hoops on V3.
+ship.structure.ext-stringers-fwd|count|about 215|C|published|rw-tanks|There are approximately 215 stringers in this area|Block 2; Ship 39 shows the same band.|A new count on V3.
+ship.structure.ext-stringers-common|count|about 106|C|published|rw-tanks|There are approximately 106 stringers in this area|Block 2; Ship 39 shows the same band.|A new count on V3.
+ship.structure.ext-stringers-aft|count|about 231|C|published|rw-tanks|there are approximately 231 stringers crossing over the dome weld|Block 2; Ship 39 shows the same band.|A new count on V3.
+ship.structure.skirt-stringers|exists,count,shape,position|about 156|C|published|rw-aft|The new ship appears to have 156 columns of internal stringers inside the skirt|Block 2; their weld marks show as fine lines on Ship 39's skirt.|A new count on V3.
+ship.structure.stabiliser-sockets|exists,count,shape,position|2, beside the common dome|C|published|rw-nose|now found directly beside the ship's common bulkhead|Block 2.|Moved on V3.
+ship.structure.tank-hatches|exists,shape,position|round holes with a stiffening plate|C|published|rw-tanks|To access the interior of the tanks, SpaceX adds hatches on the side of the ship|Block 2.|Moved on V3.
+ship.structure.livery|exists,count,shape,position|X and S39 on the nosecone|C|published|rw-paint|The SpaceX “X” was added to the ship’s nosecone, in addition to the “S39” designation decals|Photo captioned by Ringwatchers; not measured.|
+ship.staging.clamp-points|exists,count,shape,position|6 round the skirt edge|C|published|rw-aft|the ship has six clamping points in total, three of which are used in flight|Block 2.|V3's new retracting actuators may grip differently.
+ship.structure.lift-sockets|shape|round socket in a stiffened plate|C|published|rw-nose|Functionally, these sockets were very similar to a keyhole slot|Block 2.|On V3 the catch pin does both jobs.
+ship.catch.catch-point|shape|stub pin|C|published|rw-tps37|Ship 34's non-structural catch fitting|Seen on Block 2 ships.|Folding fitting.
+# ---- photographs: ship (turntable frame at 1.0 s; scale 0.0355 m per half-pixel from the 52 m length)
+ship.structure.nosecone|shape|smooth pointed curve|B|measured|ph-wdr|Outline of Ship 39, 11 May 2026 photo; scale: 9 m hull; error 0.5 m
+ship.structure.nosecone|position|top {m1:17} of the ship|B|measured|vid-ship|m1 row 17; the start of the curve is soft; scale: 9 m hull; error 0.7 m
+ship.structure.barrel|position|skirt edge to about 38.7 m|B|measured|vid-ship|52 m less the nosecone (m1 row 17); scale: 9 m hull; error 0.7 m
+ship.structure.section-pl|cross-check|payload door at 34.9 m falls inside rings 19 to 21|B|measured|vid-ship|Door centre at 34.9 m at 1.0 s; scale: 52 m ship length; error 0.7 m
+ship.flaps.fwd|shape|swept, outer corner cut|B|measured|ph-wdr|Both flaps in view, 11 May 2026 photo; scale: 9 m hull; error 0.5 m
+ship.flaps.fwd|position|root {m1:18} long, about 41.8 to 48.6 m up|B|measured|vid-ship|m1 row 18 for length, heights at 1.0 s; scale: 9 m hull; error 0.7 m
+ship.flaps.aft|shape|sloped top, straight outer edge|B|measured|ph-wdr|Near rear flap in view, 11 May 2026 photo; scale: 9 m hull; error 0.5 m
+ship.flaps.aft|position|root and its fairing {m2:20p} long, foot level with the skirt edge|B|measured|ph-wdr|m2 rows 20p and 22p, on Ship 39 itself; scale: 9 m hull; error 0.4 m
+ship.flaps.hinge-fwd|exists,count,shape,position|3 per flap, at 42.8, 44.5 and 47.3 m|B|measured|vid-ship|Three dark brackets on each front flap at 1.0 s; scale: 52 m ship length; error 0.7 m
+ship.flaps.hinge-fwd|exists,count,shape|3 on the flap in view|B|measured|ph-wdr|Three brackets on the near front flap, 11 May 2026 photo; scale: 9 m hull; error 0.3 m
+ship.flaps.hinge-aft|exists,count,shape,position|4 per flap, at 0.6, 3.9, 8.1 and 11.3 m|B|measured|vid-ship|Four dark brackets on each rear flap at 1.0 s; scale: 52 m ship length; error 0.7 m
+ship.payload.door|position|centre 34.9 m up; {m1:31a} tall, {m1:31b} round the hull|B|measured|vid-ship|m1 rows 31a and 31b, height at 1.0 s; scale: 9 m hull; error 0.7 m
+ship.avionics.raceway|exists,count,shape|2 long covers|B|measured|ph-wdr|Both in view on Ship 39, 11 May 2026 photo; scale: 9 m hull; error 0.3 m
+ship.avionics.raceway|position|{m2:24p} long, 3.4 to 34.0 m up|B|measured|ph-wdr|m2 row 24p, on Ship 39 itself; scale: 9 m hull; error 0.5 m
+ship.plumbing.qd-plates|exists,count,shape,position|two small plates side by side, 3.8 m up between the raceways|B|measured|vid-ship|Two outlined plates at 1.0 s; scale: 52 m ship length; error 0.7 m. Their purpose is our reading.
+ship.catch.catch-point,ship.structure.lift-sockets|position|about 41 m up, just under the front flap|B|measured|vid-ship|Box in the tiles below the flap at 1.0 s; scale: 52 m ship length; error 0.7 m. Matches SpaceX's words.
+ship.hs.tile-hex|shape|hexagon|B|measured|ph-wdr|Hexagons are plain on the aft flap and side patches; scale: 9 m hull; error 0.05 m on size
+ship.hs.tile-hex|position|belly side and the whole nose tip|B|measured|ph-wdr|Tile edges of Ship 39 in view, 11 May 2026 photo; scale: 9 m hull; error 0.5 m
+ship.hs.tile-hex|coverage|156 degrees of the hull|B|measured|vid-ship|m1 row 23; scale: turn rate 0.72 degrees a frame; error 1.5 degrees
+ship.structure.ext-stringers-fwd,ship.structure.ext-stringers-common,ship.structure.ext-stringers-aft|exists,shape,position|three bands of short upright ribs|B|measured|ph-wdr|Teeth stand out of the frost at three heights on 11 May 2026; scale: 9 m hull; error 1 m on height
+ship.hs.leeward-patches|exists,count,shape,position|at least 4, in two rows about 13 and 28 m up|B|measured|ph-wdr|Dark hexagon-tiled rectangles beside the raceways; scale: 9 m hull; error 1 m. The far side is not in view.
+ship.payload.drogues|shape|short tilted cup standing off the hull|C|measured|ph-wdr|Three open-ended cups in view, two under the door and one near the skirt|SpaceX says four drogues on this side; these are the only cups there, and a fourth would be hidden.|They are gas vents and the drogues are flush.
+ship.payload.drogues|position|two about 34 m up, two about 4 m up|C|measured|ph-wdr|Cups at two heights; scale: 9 m hull; error 1 m|As above; one of the lower pair is behind the arm.|As above.
+ship.flaps.aft-holes|exists,count,shape,position|19 round holes in four staggered rows|B|measured|ph-wdr|Counted on the near rear flap; scale: 9 m hull; error 1 hole
+ship.hs.tile-aftflap|exists|yes|B|measured|ph-wdr|Hexagon tiles cover the upper part of the rear flap's outer face; scale: 9 m hull; error 0.1 m
+ship.hs.tile-aftflap|shape,position|hexagons on both faces, bare strip at the foot|B|measured|ph-wdr|As seen on 11 May 2026; scale: 9 m hull; error 0.3 m
+ship.hs.tile-nosetip|exists|yes|B|measured|ph-wdr|Nose tip is tiled all round; scale: 9 m hull; error 0.5 m
+ship.hs.tile-nosetip|position|all round the tip, just above the front flaps' top hinge|B|measured|ph-wdr|Lower edge of the dark cap on Ship 39, 11 May 2026 photo; scale: 9 m hull; error 0.5 m
+ship.hs.tile-nosetip|shape|small shaped tiles|C|assumed|rw-tps33|they must progressively shrink and taper|Geometry forces smaller tiles near a point.|One moulded cap.
+ship.engines.raptor3-vac|seen|bells visible through the truss|B|measured|ph-wdr|Two wide bells behind the struts; scale: 9 m hull; error 0.5 m
+ship.plumbing.nose-vents|exists|yes|C|published|rw-nose|there appear to be two for each header tank now|Block 2. Ship 39 shows one dark opening on the bare side of the nose.|That opening is a camera or antenna.
+ship.plumbing.nose-vents|shape,position|small openings high on the nose|C|published|rw-nose|there appear to be two for each header tank now|Block 2 had two pairs; Ship 39 shows one opening nearby.|Cameras or antennas.
+ship.flaps.fwd-aero,ship.flaps.aft-aero|exists|yes|C|published|wp-ship|The flap's hinges are sealed in aerocovers|Dark fairings follow the hinge line on the V3 turntable.|
+ship.flaps.fwd-aero,ship.flaps.aft-aero|shape,position|narrow fairing along the hinge line|C|assumed|rw-nose|the panel that protects the hinge and bridges the gap between the nosecone and the flap|Block 2; similar outline on V3.|Changed on V3.
+ship.flaps.fwd-aero,ship.flaps.aft-aero|count|1 per flap|C|assumed|rw-nose|the panel that protects the hinge and bridges the gap between the nosecone and the flap|One hinge line for each flap.|
+ship.flaps.fwd-actuator|exists|yes|C|published|rw-nose|there are separate control arms that actuate the flap, which are connected to electric motors|A moving flap needs one.|
+ship.flaps.fwd-actuator|count|1 per flap|C|published|rw-nose|it more than likely only has one motor connected to each forward flap|Block 2, and marked as a guess there.|Several motors, as at the rear.
+ship.flaps.fwd-actuator|position|at the middle hinge|C|published|rw-nose|A control arm extends from in between the two triangular pieces at the central hinge|Block 2.|
+ship.flaps.aft-actuator,ship.flaps.aft-motor|position|inside the skirt at the third hinge from the top|C|published|rw-aft|This is the bulkier hinge that has the actuation systems for the flap|Block 2.|Moved with V3's single actuator.
+ship.flaps.body-gap-fill|exists,position|along the hinge line|C|published|rw-tps33|The seal tiles on both the forward and aft flaps|Block 2.|
+ship.engines.skirt-vents|exists,count,shape,position|10 rectangular openings|C|published|rw-aft|The new design has ten rectangular vents|Block 2.|Fewer on V3, since the closed-off volume was deleted.
+ship.engines.thrust-puck|exists,count,shape,position|1, middle of the aft dome|C|published|wp-ship|The three sea level engines are mounted on the thrust puck|Older ships.|One piece with the dome on V3.
+# ---- ship tiles layers
+ship.hs.tile-pin|exists|yes|C|published|wp-ship|The silica-based tiles are attached to Starship with pins|General text.|
+ship.hs.tile-pin|count|3 per tile|C|published|rw-tps30|arranged in groupings of three per tile|Older ship.|A new V3 pin layout.
+ship.hs.tile-pin|position|under every pinned tile|C|assumed|wp-ship|Heat tile pins are added to the ring stacks|Follows the tiles.|
+ship.hs.tile-tiny|exists,shape,position|small hexagons over the ribbed bands|C|published|rw-tps33|The tiny tiles are primarily used on the areas of Starship where SpaceX uses external stringers|Block 2; Ship 39 has the same ribbed bands.|V3 smoothed the ribs on the belly side.
+ship.hs.tile-metal|exists|on Ship 37 only|D|published|rw-tps37|on Ship 37's payload bay sat three metallic tiles
+ship.hs.tile-white|exists|yes|C|published|space-com|Several tiles on Starship have been painted white|Space.com quotes SpaceX's own mission description.|
+ship.hs.edge-band|exists,shape,position|smooth black strip from about 79 to 103 degrees from the windward line|B|measured|ph-wdr|Strip in view on one side of Ship 39; two AI agents read its outer edge at 103 and 104 degrees; scale: 9 m hull; error 5 degrees
+ship.hs.edge-band|material|ablative paint or sheet|C|published|rw-paint|The ablative line was extended, and is now applied to all ships|Written about recent ships; a dark smooth edge shows on Ship 39.|Paint only.
+ship.hs.gap-filler|exists,position|between tiles, over most of the shield|C|published|rw-tps37|photographs show that tiles with gap filler are now covering areas|Seen on Ship 39's nose before flight.|
+ship.hs.gap-filler|material|felt|C|published|rw-tps37|a layer of insulative felt packed into the gaps between the tiles|Block 2.|
+ship.hs.gap-filler|shape|thin strip in each gap|C|assumed|rw-tps37|a layer of insulative felt packed into the gaps between the tiles|Follows the gaps.|
+ship.hs.ablative|exists|yes|C|published|rw-tps37|the ablative is present beneath the primary heat shield|Said with reference to Ship 39.|
+ship.hs.ablative|shape,position|thin sheet under tiles and felt|C|published|rw-tps33|This black ablative layer is found beneath the white insulation|Block 2.|
+ship.hs.felt|shape,position|thin sheet between tile and backup layer|C|published|rw-tps33|This black ablative layer is found beneath the white insulation|Block 2.|
+# ---- ship plumbing from Block 2
+ship.plumbing.methane-downcomer|exists|yes|C|published|desk|Ship 39 lifted onto the downcomer installation jig.|Build log for Ship 39 itself.|
+ship.plumbing.methane-downcomer|count,shape,position|1 large pipe on the centre line|C|published|rw-tanks|The larger central tube, which connects to the bottom of the "beehive" component|Block 2.|Resized on V3.
+ship.plumbing.rvac-downcomers|exists,count,shape,position|3 pipes to the outer engines|C|published|rw-tanks|These serve as the connections for three additional transfer tubes|Block 2.|V3's clean-sheet propulsion went back to one pipe.
+ship.plumbing.lox-header-line|exists,count,shape,position|1 pipe down the belly side|C|published|rw-tanks|it continues directly down the belly before reaching the aft section of the ship|Block 2.|Rerouted on V3.
+ship.plumbing.ch4-header-line|exists,count,shape,position|1 pipe, nose to common dome|C|published|rw-tanks|it passes through at an angle and begins travelling directly to the middle of the common dome|Block 2.|Rerouted on V3.
+ship.plumbing.lox-manifold|exists,count,shape,position|1, wrapped round the methane pipe|C|published|rw-props|a large manifold is placed on top of these, which wraps around the Liquid Methane downcomer pipe|Older ships.|Gone with V3's clean-sheet propulsion.
+ship.plumbing.ch4-vents|exists,count,shape,position|4, in two pairs below the forward dome|C|published|rw-tanks|The new design has four vents separated into two distinct pairs|Block 2; the V3 turntable shows two pairs of small ports about 30.5 m up.|Those ports are thrusters.
+ship.plumbing.lox-vents|exists,count,shape,position|2, one each side|C|published|rw-tanks|There are still two large vents on the new liquid oxygen tank|Block 2; the V3 turntable shows one port each side about 21.3 m up.|Those ports are thrusters.
+ship.plumbing.chill-vents|exists,shape,position|pipes at the skirt, behind the flap covers|C|published|rw-aft|These pipes are now located behind the static aero for the aft flaps|Block 2.|Moved on V3.
+ship.avionics.rcs|shape,position|small nozzles fed from the tanks|C|published|wp-ship|Four such thrusters are located just below the payload bay, and two on the oxygen tank|Older ships.|V3's improved system has new places.
+ship.avionics.starlink-antennas|count,position|4 on the nosecone|C|published|wp-ship|Four Starlink antennas are located within the nosecone|Older ships.|More or fewer on V3; Ringwatchers counts six on Ship 33.
+ship.avionics.starlink-antennas|shape|flat panel|C|assumed|wp-ship|Four Starlink antennas are located within the nosecone|Starlink terminals are flat panels.|A specially shaped cover.
+booster.avionics.starlink-antennas|position|top of the chines|C|published|rw-b9|to the top of all 4 chines|Booster 9.|Moved on V3.
+ship.avionics.prop-level-sensors|position|inside the main tanks|C|assumed|sx-moon|use radio frequency measurements to accurately measure propellant levels while in microgravity|They measure liquid, so they look into the tanks.|In the header tanks only.
+stack.cameras|position|hinges, tanks, payload bay|C|published|rw-cams|There are four cameras that observe the hinges of each flap|Older ships.|
+ship.payload.dispenser-camera|exists,position|top of the dispenser|C|published|rw-cams|there is a camera mounted to the top of the PEZ dispenser|Seen on Flight 3.|Moved on V3.
+# ---- payload
+ship.payload.bay|shape,position|three rings and the lower nose, above the forward dome|C|published|rw-pez33|the new payload barrel is a mere three rings tall|Block 2; Ship 39's log also has three rings.|
+ship.payload.dispenser|shape,position|tall open rack on the bay floor|C|published|rw-pez33|the PEZ dispenser entering the nosecone volume|Block 2.|V3's enhanced one looks different.
+ship.payload.dispenser.lifts|exists,count,shape,position|4, one at each satellite end|C|published|rw-pez33|there are once again four lifting assemblies|Block 2.|
+ship.payload.dispenser.drives|exists,count,shape,position|2 parallel chains|C|published|rw-pez33|This system utilizes two parallel chain drives|Block 2.|
+ship.payload.dispenser.retainer|exists,shape,position|frame on top of the stack|C|published|wp-ship|the dispenser locks the satellites in position using a "retention frame"|Older ships.|
+ship.payload.dispenser.columns|exists,count,shape,position|one at each corner|C|published|rw-pez33|there are columns situated on each corner of the dispenser|Block 2.|
+ship.payload.access-hatch|exists,shape,position|in the payload section|C|published|rw-pez33|now also has the raceway connections, the access hatch|Block 2.|
+# ---- booster photographs (turntable frame at 1.0 s; 0.0486 m per half-pixel from the 72 m length)
+booster.structure.barrel|position|top edge {m2:6} below the top of the booster|B|measured|ph-lift|m2 row 6. The lower end is known only from the render; scale: 9 m hull; error 0.1 m
+booster.structure.ring|exists|yes|B|measured|ph-lift|Circular seams at even spacing on Booster 19; scale: 9 m hull; error 0.1 m
+booster.structure.ring|shape|hoops {m2:3} tall|B|measured|ph-lift|Ten seams, nine rings (m2 row 3); scale: 9 m hull; error 0.01 m
+booster.structure.ring|position|35 rings from the top hull edge down, ending 4.8 m above the engine exits|B|measured|ph-f13|Weld strip ends fit 34 even rings to 0.3 pixel at about 17 pixels a ring; scale: ring 1.834 m; error 0.1 m for a seam, one ring for the bottom edge
+booster.structure.ring|thickness|3.97 mm|C|published|wp-booster|3.97 mm (0.156 in) thick|Older vehicles.|No V3 figure is public.
+booster.structure.stringers|exists|yes|B|measured|ph-transport|Regular upright rows of weld marks on the hull; scale: 9 m hull; error 0.1 m
+booster.structure.stringers|count|about 74 per tank|C|published|wp-booster|Each tank possesses roughly 74 stringers for structural reinforcement, attached to their interior walls|Older boosters.|More on V3: the weld rows look closer.
+booster.structure.stringers|shape,position|upright strips inside the wall|C|published|wp-booster|attached to their interior walls|Weld rows on Booster 19 agree.|
+booster.structure.external-stringers|exists,shape,position|band of upright ribs at the common dome; full-height ribs at the bottom|B|measured|ph-tube|Seen on the V3 boosters standing in the hall; scale: 9 m hull; error 1 m
+booster.structure.seam-doublers|exists,shape,position|narrow upright strip in each ring|B|measured|ph-lift|Zigzag-edged strips one above another; scale: 9 m hull; error 0.1 m
+booster.structure.chines|exists,count,shape,position|4: two {m1:14a} long from 4.8 to 36.2 m, two {m1:14b} long from 4.8 to 27.2 m|B|measured|vid-booster|m1 rows 14 to 16. A photo of Booster 20 reads the long pair as 28.5 m, unresolved; scale: 9 m hull; error 0.4 m
+booster.structure.chines|exists,shape|tall boxes with a sloped top and ribbed sides|B|measured|ph-wdr|Three in view on Booster 19; scale: 9 m hull; error 0.5 m
+booster.structure.aft-paint|exists,shape,position|black band up to about 6.5 m in SpaceX's computer image; in the Flight 12 photograph the steel is clearly dark only below about 4.7 m|B|measured|vid-booster|Dark band at 1.0 s; scale: 72 m booster length; error 0.7 m
+booster.structure.closeout|exists|yes|B|measured|ph-f12|The bright steel turns dark about 4.7 m above the engine exits, and dark shapes with a few gaps fill the space below it; scale: 9 m hull; error 0.6 m
+booster.structure.aft-paint|material|paint|C|published|rw-paint|The paint was now applied to the entirety of the booster’s aft section|Named as paint by Ringwatchers.|A thin protective coating.
+booster.structure.aft-paint|count|1|C|published|rw-paint|The paint was now applied to the entirety of the booster’s aft section|One band.|
+booster.tanks.forward-dome|shape,position|low dome rising inside the truss from the top hull seam|B|measured|ph-transport|Outline behind the struts; scale: 9 m hull; error 0.3 m
+booster.tanks.forward-dome|material|steel|C|assumed|sx-v3|a non-structural layer of steel protecting it|The layer is stated to be steel; the dome under it is part of a steel tank.|
+booster.staging.dome-steel-layer|shape,position|overlapping plates over the crown, fixed by rows of short slots|B|measured|ph-transport|Slotted plates cover the upper half of the dome; scale: 9 m hull; error 0.3 m
+booster.gridfins.fin|shape|eight-sided grid, {m2:8} long and {m2:9} wide, scalloped lower edge|B|measured|ph-lift|m2 rows 8 to 12, fitted with the transport photo; scale: 9 m hull; error 0.1 m
+booster.gridfins.fin|position|65.3 m above the engine exits|B|measured|ph-lift|Mid-plane {m2:11} below the top of the booster (m2 row 11), from 72 m; scale: 9 m hull; error 0.1 m
+booster.gridfins.fin|material|steel|C|published|tesla-oracle|optimized stainless steel|A news site relaying SpaceX's post.|A nickel alloy with dark coating.
+booster.gridfins.fin|layout|90, 90 and 180 degrees apart|B|measured|ph-lift|m2 row 13; scale: angle on the fitted cylinder; error 1.5 degrees
+booster.gridfins.shaft|shape,position|round, through a stiffened hole in the hull|B|measured|ph-transport|Round socket with a toothed collar at the fin root; scale: 9 m hull; error 0.2 m
+booster.gridfins.actuator|position|inside the tank wall behind each fin|C|assumed|sx-v3|have been moved inside the booster’s main fuel tank|It must reach the shaft.|In a sealed pocket in the tank wall.
+booster.gridfins.fixed-structure|shape,position|round housing behind each fin|C|assumed|ph-transport|Round socket with a toothed collar at the fin root|The visible collar is the outer end of it.|A beam from wall to wall.
+booster.catch.fin-catch-point|position|under the root of a side fin|C|measured|ph-lift|Arm end sits right under the fin at the hull|The arms hold the booster there in the photo.|The pin is further out on the fin.
+booster.staging.integrated-hot-stage|shape,position|open truss, {m2:6} from top of booster to the hull|B|measured|ph-lift|m2 row 6; scale: 9 m hull; error 0.03 m
+booster.staging.truss-struts|exists,shape,position|tapered tubes in V pairs|B|measured|ph-transport|All front struts in view; scale: 9 m hull; error 0.1 m
+booster.staging.truss-struts|count|{m2:7#}, in 20 V pairs|B|measured|ph-lift|20 V tops every 18.0 degrees, perspective corrected by m2 and recounted by the skeptic; scale: 9 m hull; error 0, though only the front 145 degrees is counted directly
+booster.staging.truss-ring|exists,count,shape,position|1 flat ring joining the strut tips|B|measured|ph-transport|Whole ring in view; scale: 9 m hull; error 0.1 m
+booster.staging.truss-feet|exists,shape,position|20 dark two-pronged feet|B|measured|ph-transport|One foot under each V; scale: 9 m hull; error 0.1 m
+booster.staging.truss-feet|count|20|B|measured|ph-lift|One foot for each V. 20 V tops every 18.0 degrees, perspective corrected by m2 and recounted by the skeptic; scale: 9 m hull; error 0
+booster.staging.integrated-hot-stage,booster.staging.truss-struts,booster.staging.truss-ring|material|steel|C|assumed|sx-v3|a non-structural layer of steel protecting it|The bare metal looks like the hull. SpaceX does not name it.|A heat-resistant nickel alloy.
+booster.staging.interstage-actuators|position|at the top ring|C|assumed|ph-transport|Small brackets stand on the inside of the top ring|The words "on the interstage", and brackets seen on the ring.|Lower, on the truss.
+booster.avionics.raceway|exists,count,shape,position|1 with two wider parts, from 27.8 to 68 m|B|measured|vid-booster|Covered channel between the tall chines at 1.0 s; scale: 72 m booster length; error 0.7 m
+booster.avionics.raceway|exists,shape|covered channel with a pointed top|B|measured|ph-transport|Upper end in view on Booster 19; scale: 9 m hull; error 0.1 m
+booster.plumbing.press-line|exists,count,shape,position|1 pipe from 4.4 to 67.5 m, elbow at the top|B|measured|vid-booster|Thin pipe beside the raceway at 1.0 s, elbow seen in the transport photo; scale: 72 m booster length; error 0.7 m
+booster.plumbing.press-line|exists,shape|round pipe on brackets with an elbow at the top|B|measured|ph-transport|Upper end in view on Booster 19; scale: 9 m hull; error 0.1 m
+booster.plumbing.forward-ports|exists,count,shape|at least 4, in the top hull ring|B|measured|ph-transport|Four round ports with stiffened rims, one feeding the outside pipe; scale: 9 m hull; error 0.5 m. The far side is not in view.
+booster.plumbing.forward-ports|position|drawn evenly round the hull|C|assumed|ph-transport|Four ports in view|Height is seen; the spacing round the hull is ours, because the far side is not in view|Bunched on one side.
+booster.engines.raptor3-outer|position|ring of 20 at the hull edge|B|measured|vid-booster|Outer bells at the hull line, lowest 4.6 m; scale: 72 m booster length; error 0.7 m
+booster.engines.aft-shielding,booster.engines.tvc-shielding|shape,position|floor between the engines|C|assumed|sx-v3|the surface area between engines|SpaceX says where; no public view of it on Booster 19 was found.|Separate plates on each engine.
+booster.engines.tvc-hardware|position|at the inner 13 engines|C|assumed|sx-v3|around the thrust vector control hardware on the inner 13 engines|SpaceX says which engines.|
+booster.engines.thrust-plate|exists,count,shape,position|1, middle of the aft dome|C|published|wp-booster|the "thrust puck", which supports the inner thirteen engines|Older boosters.|Merged with the dome on V3.
+booster.plumbing.transfer-tube|shape|round tube {m2:25} across its hoops|B|measured|ph-tube|m2 row 25, on Booster 18 where the tube crosses the tank rim; scale: 9 m hull; error 0.1 m
+booster.plumbing.transfer-tube|position|centre line, common dome to the engines|C|published|wp-booster|Fuel is fed to the engines via a single liquid downcomer|Only possible route; ends not public.|The top end stands up into the fuel tank.
+booster.plumbing.transfer-tube|material|bright steel|C|assumed|ph-tube|Bright bare metal, like the hull beside it|Looks like the hull.|Another alloy.
+booster.plumbing.methane-manifold|exists,count,shape,position|1, at the tube's foot|C|published|wp-booster|channeled into distribution manifolds of the engines|33 engines share one tube.|Several manifolds.
+booster.avionics.chine-units|exists,position|in the chines|C|published|rw-b9|relocation of some batteries|Booster 9.|Moved on V3.
+booster.plumbing.methane-vents|exists,position|high on the methane tank|C|published|rw-b9|4 new pressure vents for the Liquid Methane tank were added, which are positioned much higher up on the Booster|Booster 9; Booster 19 has round ports in the same region.|The ports are something else.
+booster.plumbing.pressurisation-manifolds|exists|yes|C|published|rw-tanks|A similar design is used on the Super Heavy booster|A tank this size must be fed gas as it drains.|
+# ---- pad
+ground.pad.mount|shape,position|flat-topped block with sloping sides, hole in the middle|B|measured|ph-sf33|Seen from the front in the 33-engine test; scale: 9 m hull; error 2 m
+ground.pad.mount-deck|shape,position|flat deck round the booster's foot|B|measured|ph-wdr|Deck in view at the foot of the booster; scale: 9 m hull; error 1 m
+ground.pad.mount-deck|count|1|C|published|wp-starbase|the inclusion of a water-cooled steel plate on the upper most level|One deck.|
+ground.pad.mount-deck|material|steel, water-cooled|C|published|wp-starbase|the inclusion of a water-cooled steel plate on the upper most level|Encyclopedia.|
+ground.pad.arm-doors|exists,shape,position|ring of tilted plates round the booster's foot|B|measured|ph-wdr|About nine frames on the visible side; scale: 9 m hull; error 0.5 m. That they guard the arms is our reading.
+ground.pad.support-arms|count|20|C|published|wp-starbase|The OLM has twenty clamps to hold the booster in place before liftoff|Pad 1 figure; Pad 2 plates are spaced about right for 20.|Another number: SpaceX says the hold-downs are all new.
+ground.pad.support-arms|position|round the hole in the mount|C|assumed|ph-wdr|Ring of plates round the booster's foot|They must grip the bottom edge.|
+ground.pad.mount-columns|position|under the mount|C|assumed|wp-starbase|The launch mount was rolled to the launch site on May 6, 2025, and lifted into place on May 12|Something holds it up.|
+ground.pad.sqd-arm|shape,position|cranked truss from tower to ship skirt, walkway on top|B|measured|ph-wdr|Whole arm in view on 11 May 2026; scale: 9 m hull; error 1 m
+ground.pad.sqd-extension|exists,shape,position|sloping outer truss|B|measured|ph-wdr|Outer part of the arm is a separate-looking truss; scale: 9 m hull; error 1 m
+ground.pad.sqd-extension|count|1|C|assumed|ph-wdr|Outer part of the arm|One arm.|
+ground.pad.sqd-plate|exists|yes|C|assumed|sx-v3|The quick disconnect arm for loading propellant into the Starship upper stage|An arm that loads propellant must end in a connector.|
+ground.pad.sqd-plate|count,position|1, at the arm's end|C|assumed|sx-v3|The quick disconnect arm for loading propellant into the Starship upper stage|As above.|Two plates, to match the two on the ship.
+ground.pad.tower|shape|square truss with four columns|B|measured|ph-wdr|Tower in view for most of its height; scale: 9 m hull; error 2 m
+ground.pad.tower|position|27 m from the booster's centre|C|assumed|ph-wdr|Tower in view|The distance is not measured: two readings of the tower disagree by metres|Could stand several metres nearer or farther.
+ground.pad.tower|material|steel|C|published|wp-starbase|The tower is constructed of dark gray steel truss sections|Pad 1 text; Pad 2 is a sister tower.|
+ground.pad.chopsticks|shape|two truss arms of large dark tubes|B|measured|ph-lift|Arm ends and trusses in full view holding Booster 19; scale: 9 m hull; error 0.5 m on the arm ends
+ground.pad.chopsticks|position|24.7 m arms from a tower at 27 m|C|assumed|ph-lift|Arms in view|Length follows from the tower distance, which is not measured. Two AI agents read 27 +-5 and 24 +-2.5 m|A few metres longer or shorter.
+ground.pad.catch-rails|exists,shape,position|rail beam along the top inner edge of each arm|B|measured|ph-lift|Box beam at each arm end beside the hull; scale: 9 m hull; error 0.3 m
+ground.pad.catch-rails|count|2|C|published|wp-starbase|Tracks are mounted on top of the arms, which are used to position the booster or spacecraft|One each arm.|
+ground.pad.chopstick-carriage|exists,count,position|1 on the tower|C|published|wp-starbase|arms are attached to a carriage and controlled by a pulley at the top of the tower|Pad 1 text; dark frame round the Pad 2 tower agrees.|
+ground.pad.chopstick-carriage|shape|open steel frame on three sides of the tower|B|measured|ph-sf33|Dark frame wrapped round the tower at arm height; scale: 9 m hull; error 1 m
+ground.pad.tower-cables|exists,shape,position|vertical cables in front of the tower|B|measured|ph-lift|Two double cables run up the frame; scale: 9 m hull; error 0.3 m
+ground.pad.chopstick-actuators|position|between carriage and arm roots|C|assumed|sx-v3|Their main actuators have been changed from hydraulic to electromechanical|They must swing the arms.|
+ground.pad.flame-diverter|shape,position|two-way wedge under the mount|C|published|sx-v3|bidirectional flame diverter|SpaceX says inside the mount and two-way; fire leaves both sides in the test photo.|
+ground.pad.flame-trench|exists|yes|C|published|sx-v3|bidirectional flame diverter|Flame leaves low on two sides in the 33-engine test photo.|
+ground.pad.flame-trench|count,shape,position|1, open at both ends under the mount|C|assumed|ph-sf33|Fire leaves on both sides at ground level|A two-way diverter needs a channel each way.|Open ground instead of a trench.
+ground.pad.deck-deflector|shape,position|part of the deck|C|assumed|sx-v3|top-deck flame deflector|Only the name is public.|A separate plate.
+ground.pad.booster-transport-stand|exists|yes|C|assumed|rw-s39|Booster 19 was lifted on the thrust simulator on January 31st, and would roll out on February 1st|A booster rolled upright needs a stand under it.|
+ground.pad.booster-transport-stand|position|under the booster on the road|C|assumed|rw-s39|Booster 19 rolled out to the launch site|As above.|
+# ---- where official figures disagree
+stack.vehicle|engine count in the FAA's "upgraded" vehicle|9 on the ship and 35 on the booster: a later design, not Ship 39 and Booster 19|C|published|faa-es|Number of Engines 6 37 9 35|The FAA describes a planned vehicle, not this one.|V3 differs from the general statement.
+ship.structure.airframe|thrust added up from single engines|1,575 tf, 39 tf less than the stated 1,614|C|computed|sx-v3|vacuum engines produce 275 tf (606,000 lbf)|3 x 250 + 3 x 275. The sea-level engines may give about 263 tf each in vacuum, which would close the gap.|The two pages use engine figures from different dates.
+booster.structure.airframe|thrust added up from single engines|8,250 tf, 10 tf more than the stated 8,240|C|computed|sx-v3|sea-level variants now producing 250 tf (551,000 lbf)|33 x 250; the gap is 0.1%, so rounding.|Small loss from outward-tilted engines.
+# ---- hull skin as drawn, ring by ring
+booster.skin.ring|exists|yes|B|measured|ph-lift|Eleven seam lines between the truss and the picture edge on Booster 19; scale: 9 m hull; error 0.01 m
+booster.skin.ring|shape|hoop {m2:3} tall; the top one is 1.81 m|B|measured|ph-lift|m2 row 3, nine rings; scale: 9 m hull; error 0.01 m
+booster.skin.ring|position, top ten rings|from 68.96 m down to 50.6 m above the engine exits|B|measured|ph-lift|Seams counted down from the hull edge, itself {m2:6} below the 72 m top; scale: 9 m hull; error 0.1 m
+booster.skin.ring|count|35|B|measured|ph-f13|Two AI agents counted 34 full rings below the hull top and the start of a 35th, on weld strips one ring tall; pipe brackets in the Flight 12 photo carry the count to Booster 19; scale: ring 1.834 m; error 1 ring. The build log adds up to 36.
+booster.skin.ring|position|34 seams placed; the bottom edge of the 35th is hidden by the pad|B|measured|ph-f13|Seams counted on Booster 20, the next one built; two readers; scale: ring 1.834 m; error 0.1 m
+ship.skin.ring|exists|yes|B|measured|ph-wdr|The seam above the lowest ring is plain on Ship 39; scale: 9 m hull; error 0.1 m
+ship.skin.ring|height, lowest ring|{m1:4}|B|measured|ph-wdr|m1 row 4, one ring only; scale: 9 m hull; error 0.1 m
+ship.skin.ring|count|21|C|computed|desk|Ship 39 A3:4 stacked in Mega Bay 2, creating N:17.|17 at that step, plus the four of AX.|
+ship.skin.ring|shape|hoops of one height, 1.83 m|C|published|wp-ship|1.83 m (6.00 ft) tall|Only the lowest ring of Ship 39 is measured. Frost or tiles hide the rest in our photos.|Some rings cut shorter where the domes sit.
+ship.skin.ring|position|lowest ring seen, the 20 above extrapolated|C|computed|desk|Ship 39 stacking completed in Mega Bay 2 with the AX:4 section.|21 rings of 1.83 m end 38.5 m up; the nose curve starts near there in the render.|Seams off by up to a few tenths of a metre.
+booster.skin.ring,ship.skin.ring|diameter|9 m|A|published|sx-vehicle|9 m\n / 29.5 ft\nPropellant capacity
+booster.skin.ring|material|stainless steel|C|published|wp-booster|The manufacturing process starts with rolls of stainless steel|General text on Super Heavy.|A different steel grade on V3.
+ship.skin.ring|material|301 stainless steel|C|published|wp-ship|The manufacturing process starts with rolls of 301 stainless steel|Written for the ship in general.|304L, or a SpaceX alloy of its own.
+# ---- what SpaceX's pages said for a few weeks and then replaced (Internet Archive)
+ship.hs.tile-hex|left off on purpose|one tile|A|published|sx-f12-may|a single heat shield tile has been intentionally removed to measure the aerodynamic load differences on adjacent tiles when there is a tile missing
+ship.hs.tile-hex|flat or curved|not stated; curved ones flown later, on Flight 14|C|published|sx-f14-sep|flying multiple areas with a curved tile design that has shown the ability to reduce heating in the gaps between tiles|Curved tiles are described as a change, which suggests the usual tile was flat.|All of them were already slightly curved, and these are more so.
+ship.engines.raptor3-vac|one lost in flight|about 40 s after stage separation|A|published|sx-f13-jul|Approximately 40 seconds after stage separation, Starship lost one of its three Raptor vacuum optimized engines
+booster.engines.raptor3-outer|trouble relighting after staging|5 of 33, which ones is not stated|A|published|sx-f13-jul|Five of its 33 engines experienced issues when attempting to re-light causing the boostback burn to end early
+booster.staging.integrated-hot-stage|direction of the booster's turn|about 90 degrees off|A|published|sx-f13-jul|slight differences in engine startup on the ship caused the directional flip of the booster to be off by approximately 90 degrees
+booster.plumbing.transfer-tube|the older kind failed in flight|Flight 9, May 2025|C|published|sx-f9rep|vehicle loads exceeded the capabilities of the transfer tube which is believed to have experienced a structural failure|SpaceX's own finding, about the version before this one.|Another part gave way first and the tube followed.

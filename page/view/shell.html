@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#04060a">
+<title>%%NAME%%: the edge of what is known</title><meta name="description" content="%%TAGLINE%% Every piece drawn as solid as the evidence for it."><link rel="icon" href="data:,"><style>/*CSS*/
+#poster{background-image:url(%%STILL_WIDE%%)}@media(max-aspect-ratio:4/5){#poster{background-image:url(%%STILL_TALL%%)}}#hero{--pic:url(%%HERO%%)}</style></head><body%%BODY%%>
+<div id="poster"></div><canvas id="c" tabindex="0" aria-label="%%NAME%% in three dimensions. Swipe up or down to move through time, sideways to turn, tap a piece for its proof."></canvas>
+<div id="hero" role="img" aria-label="%%NAME%% on its pad as the engines light, rendered from our own solid model"><i></i><p><b>%%NAME%%</b><span>%%TAGLINE%%</span><small>Rendered from our own solid model. Frost, steam, light and the person are drawn by eye. %%DISCLAIMER%%</small></p></div>
+<div id="title"><div><h1>%%NAME%%</h1><p class="tag">%%TAGLINE%%</p></div><div><p class="lead">Solid metal is what the public record shows.<br>Thin lines are inferred. Amber dashes: <em>we found no public proof.</em></p><p class="own">%%DISCLAIMER%%</p></div></div>
+<div id="now"><div id="date"></div><div id="say"></div><div id="sub"></div></div>
+<div id="flt" hidden></div>
+<button id="voice"></button>
+<div id="key"></div>
+<button id="more" aria-label="Numbers, method and all parts">Numbers and method</button>
+<div id="line"><div id="ticks"></div><div id="knob" role="slider" tabindex="0" aria-orientation="vertical" aria-label="Time" aria-valuemin="0" aria-valuemax="100"></div></div>
+<button id="play" aria-label="Pause"><i></i></button>
+<aside id="card" hidden></aside>
+<script id="film-wide" type="text/plain">%%POSTER_WIDE%%</script><script id="film-tall" type="text/plain">%%POSTER_TALL%%</script>
+<script>/* the small still above is painted first; then the same scene starts to move, while everything below is still loading */
+requestAnimationFrame(function(){setTimeout(function(){var t=document.getElementById(innerWidth<innerHeight*.8?'film-tall':'film-wide').textContent,m=new Image;if(t.length<99||matchMedia('(prefers-reduced-motion:reduce)').matches)return;m.onload=function(){document.getElementById('poster').style.backgroundImage='url('+t+')';window.__film=performance.now()};m.src=t},30)})</script>
+<script id="head" type="text/plain">%%HEAD%%</script><script id="mesh" type="text/plain">%%MESH%%</script><script id="text" type="text/plain">%%TEXT%%</script><script>/*JS*/</script></body></html>

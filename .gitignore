@@ -1,0 +1,13 @@
+node_modules/
+__pycache__/
+*.pyc
+cad/out/starship.step
+analysis/**/mesh_cache/
+sources/raw/
+page/src/gen/
+renders/*.oso
+rebuild/solids/block/
+rebuild/solids/cut/
+rebuild/solids/pics/
+rebuild/solids/steam*
+frontier/edge/icepipe/nist-*.tsv

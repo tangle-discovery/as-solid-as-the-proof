@@ -1,0 +1,76 @@
+{
+ "what": "our fixed path against broadcast readings it never saw",
+ "label": "computed against measured",
+ "script": "analysis/flight/unseen.py",
+ "rows": [
+  {
+   "clock_s": 29,
+   "legible": "clear",
+   "broadcast_kmh": 497,
+   "ours_kmh": 500,
+   "ours_within_the_second_kmh": [
+    489,
+    512
+   ],
+   "inside_the_second": true,
+   "broadcast_km": 1.5,
+   "ours_km": 1.37
+  },
+  {
+   "clock_s": 34,
+   "legible": "clear",
+   "broadcast_kmh": 620,
+   "ours_kmh": 619,
+   "ours_within_the_second_kmh": [
+    607,
+    631
+   ],
+   "inside_the_second": true,
+   "broadcast_km": 2.2,
+   "ours_km": 2.06
+  },
+  {
+   "clock_s": 39,
+   "legible": "clear",
+   "broadcast_kmh": 754,
+   "ours_kmh": 748,
+   "ours_within_the_second_kmh": [
+    735,
+    762
+   ],
+   "inside_the_second": true,
+   "broadcast_km": 3.1,
+   "ours_km": 2.91
+  },
+  {
+   "clock_s": 48,
+   "legible": "clear",
+   "broadcast_kmh": 993,
+   "ours_kmh": 984,
+   "ours_within_the_second_kmh": [
+    974,
+    994
+   ],
+   "inside_the_second": true,
+   "broadcast_km": 5.0,
+   "ours_km": 4.86
+  },
+  {
+   "clock_s": 586,
+   "legible": "partly",
+   "broadcast_kmh": 26496,
+   "ours_kmh": 26496,
+   "ours_within_the_second_kmh": [
+    26496,
+    26496
+   ],
+   "inside_the_second": true,
+   "broadcast_km": 149,
+   "ours_km": 148.5
+  }
+ ],
+ "climb_worst_speed_miss_kmh": 9,
+ "climb_worst_height_miss_km": 0.19,
+ "climb_inside_the_second": "4 of 4",
+ "note": "The clock shows whole seconds, so a reading may be up to a second older than it looks. The late reading at T+9:46 is after the engines stopped, two seconds before one the path did use, so it proves little."
+}

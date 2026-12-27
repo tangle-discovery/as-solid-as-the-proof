@@ -1,0 +1,6121 @@
+{
+ "steps": [
+  {
+   "id": "S39.rings.PL",
+   "name": "Steel coil cut and closed into 3 rings (S39 PL)",
+   "vehicle": "ship",
+   "parts": [
+    "SPL",
+    "ship.structure.ring"
+   ],
+   "place": "Starfactory",
+   "after": [],
+   "start": "2025-07-12",
+   "end": "2025-07-19",
+   "duration_days": 7,
+   "duration_basis": "assumed",
+   "grade": "D",
+   "source": "NASASpaceflight, From Steel Rolls to Starship, 13 Mar 2026",
+   "url": "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/"
+   ],
+   "parallel_with": [
+    "B19.rings.A6",
+    "S39.nosepins",
+    "B18.build",
+    "G.masseys"
+   ],
+   "why": "Every section starts as a roll of stainless steel, cut by robots and welded into hoops.",
+   "edge_kind": {},
+   "guessed": true,
+   "date_note": "Date assumed by rule: finished 7 days before the section's first logged move, 21 days of welding and fitting out, 7 days of ring making and 14 of dome making before that. Dated factory-window footage would settle it.",
+   "float_days": 46
+  },
+  {
+   "id": "S39.section.PL",
+   "name": "3 rings joined into a barrel and fitted out, tiles included (S39 PL)",
+   "vehicle": "ship",
+   "parts": [
+    "SPL",
+    "ship.structure.section-pl"
+   ],
+   "place": "Starfactory",
+   "after": [
+    "S39.rings.PL"
+   ],
+   "start": "2025-07-19",
+   "end": "2025-08-09",
+   "duration_days": 21,
+   "duration_basis": "assumed",
+   "grade": "D",
+   "source": "NASASpaceflight, V3 build and test timelines, 1 Dec 2026; NASASpaceflight, From Steel Rolls to Starship, 13 Mar 2026",
+   "url": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+    "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/"
+   ],
+   "parallel_with": [
+    "B19.rings.A6",
+    "B19.section.A6",
+    "S39.nosepins",
+    "B18.build",
+    "G.masseys"
+   ],
+   "why": "Barrels get stiffeners, domes and tiles in the factory because it is far easier there than up in the bay.",
+   "edge_kind": {
+    "S39.rings.PL": "physical"
+   },
+   "guessed": true,
+   "date_note": "Date assumed by rule: finished 7 days before the section's first logged move, 21 days of welding and fitting out, 7 days of ring making and 14 of dome making before that. Dated factory-window footage would settle it.",
+   "first_logged_move": "2025-08-16",
+   "float_days": 46
+  },
+  {
+   "id": "S39.rings.FX",
+   "name": "Steel coil cut and closed into 4 rings (S39 FX)",
+   "vehicle": "ship",
+   "parts": [
+    "SFX",
+    "ship.structure.ring"
+   ],
+   "place": "Starfactory",
+   "after": [],
+   "start": "2025-09-15",
+   "end": "2025-09-22",
+   "duration_days": 7,
+   "duration_basis": "assumed",
+   "grade": "D",
+   "source": "NASASpaceflight, From Steel Rolls to Starship, 13 Mar 2026",
+   "url": "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/"
+   ],
+   "parallel_with": [
+    "S39.dome.FX",
+    "S39.dome.CX",
+    "S39.n3tiles",
+    "B18.build",
+    "G.masseys"
+   ],
+   "why": "Every section starts as a roll of stainless steel, cut by robots and welded into hoops.",
+   "edge_kind": {},
+   "guessed": true,
+   "date_note": "Date assumed by rule: finished 7 days before the section's first logged move, 21 days of welding and fitting out, 7 days of ring making and 14 of dome making before that. Dated factory-window footage would settle it.",
+   "float_days": 54
+  },
+  {
+   "id": "S39.dome.FX",
+   "name": "Forward dome made (S39 FX)",
+   "vehicle": "ship",
+   "parts": [
+    "SFX",
+    "ship.tanks.forward-dome"
+   ],
+   "place": "Starfactory",
+   "after": [],
+   "start": "2025-09-08",
+   "end": "2025-09-22",
+   "duration_days": 14,
+   "duration_basis": "assumed",
+   "grade": "D",
+   "source": "NASASpaceflight, V3 build and test timelines, 1 Dec 2026; NASASpaceflight, From Steel Rolls to Starship, 13 Mar 2026",
+   "url": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+    "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/"
+   ],
+   "parallel_with": [
+    "S39.rings.FX",
+    "S39.dome.CX",
+    "S39.n3tiles",
+    "B18.build",
+    "G.masseys"
+   ],
+   "why": "The dome is made separately and then fitted inside its barrel, so both must exist first.",
+   "edge_kind": {},
+   "guessed": true,
+   "date_note": "Date assumed by rule: finished 7 days before the section's first logged move, 21 days of welding and fitting out, 7 days of ring making and 14 of dome making before that. Dated factory-window footage would settle it.",
+   "float_days": 54
+  },
+  {
+   "id": "S39.section.FX",
+   "name": "4 rings joined into a barrel and fitted out, tiles included (S39 FX)",
+   "vehicle": "ship",
+   "parts": [
+    "SFX",
+    "ship.structure.section-fx"
+   ],
+   "place": "Starfactory",
+   "after": [
+    "S39.rings.FX",
+    "S39.dome.FX"
+   ],
+   "start": "2025-09-22",
+   "end": "2025-10-13",
+   "duration_days": 21,
+   "duration_basis": "assumed",
+   "grade": "D",
+   "source": "NASASpaceflight, V3 build and test timelines, 1 Dec 2026; NASASpaceflight, From Steel Rolls to Starship, 13 Mar 2026",
+   "url": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+    "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/"
+   ],
+   "parallel_with": [
+    "S39.rings.CX",
+    "S39.dome.CX",
+    "S39.section.CX",
+    "S39.rings.A2",
+    "S39.section.A2",
+    "S39.rings.A3",
+    "S39.section.A3",
+    "S39.rings.AX",
+    "S39.dome.AX",
+    "S39.n3tiles",
+    "S39.fwdflaps",
+    "S39.pez",
+    "B18.build",
+    "G.masseys"
+   ],
+   "why": "Barrels get stiffeners, domes and tiles in the factory because it is far easier there than up in the bay.",
+   "edge_kind": {
+    "S39.rings.FX": "physical",
+    "S39.dome.FX": "physical"
+   },
+   "guessed": true,
+   "date_note": "Date assumed by rule: finished 7 days before the section's first logged move, 21 days of welding and fitting out, 7 days of ring making and 14 of dome making before that. Dated factory-window footage would settle it.",
+   "first_logged_move": "2025-10-20",
+   "float_days": 54
+  },
+  {
+   "id": "S39.rings.CX",
+   "name": "Steel coil cut and closed into 3 rings (S39 CX)",
+   "vehicle": "ship",
+   "parts": [
+    "SCX",
+    "ship.structure.ring"
+   ],
+   "place": "Starfactory",
+   "after": [],
+   "start": "2025-09-23",
+   "end": "2025-09-30",
+   "duration_days": 7,
+   "duration_basis": "assumed",
+   "grade": "D",
+   "source": "NASASpaceflight, From Steel Rolls to Starship, 13 Mar 2026",
+   "url": "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/"
+   ],
+   "parallel_with": [
+    "S39.section.FX",
+    "S39.dome.CX",
+    "S39.rings.A2",
+    "S39.n3tiles",
+    "S39.fwdflaps",
+    "B18.build",
+    "G.masseys"
+   ],
+   "why": "Every section starts as a roll of stainless steel, cut by robots and welded into hoops.",
+   "edge_kind": {},
+   "guessed": true,
+   "date_note": "Date assumed by rule: finished 7 days before the section's first logged move, 21 days of welding and fitting out, 7 days of ring making and 14 of dome making before that. Dated factory-window footage would settle it.",
+   "float_days": 53
+  },
+  {
+   "id": "S39.dome.CX",
+   "name": "Common dome made (S39 CX)",
+   "vehicle": "ship",
+   "parts": [
+    "SCX",
+    "ship.tanks.common-dome"
+   ],
+   "place": "Starfactory",
+   "after": [],
+   "start": "2025-09-16",
+   "end": "2025-09-30",
+   "duration_days": 14,
+   "duration_basis": "assumed",
+   "grade": "D",
+   "source": "NASASpaceflight, V3 build and test timelines, 1 Dec 2026; NASASpaceflight, From Steel Rolls to Starship, 13 Mar 2026",
+   "url": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+    "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/"
+   ],
+   "parallel_with": [
+    "S39.rings.FX",
+    "S39.dome.FX",
+    "S39.section.FX",
+    "S39.rings.CX",
+    "S39.rings.A2",
+    "S39.n3tiles",
+    "S39.fwdflaps",
+    "B18.build",
+    "G.masseys"
+   ],
+   "why": "The dome is made separately and then fitted inside its barrel, so both must exist first.",
+   "edge_kind": {},
+   "guessed": true,
+   "date_note": "Date assumed by rule: finished 7 days before the section's first logged move, 21 days of welding and fitting out, 7 days of ring making and 14 of dome making before that. Dated factory-window footage would settle it.",
+   "float_days": 53
+  },
+  {
+   "id": "S39.section.CX",
+   "name": "3 rings joined into a barrel and fitted out, tiles included (S39 CX)",
+   "vehicle": "ship",
+   "parts": [
+    "SCX",
+    "ship.structure.section-cx"
+   ],
+   "place": "Starfactory",
+   "after": [
+    "S39.rings.CX",
+    "S39.dome.CX"
+   ],
+   "start": "2025-09-30",
+   "end": "2025-10-21",
+   "duration_days": 21,
+   "duration_basis": "assumed",
+   "grade": "D",
+   "source": "NASASpaceflight, V3 build and test timelines, 1 Dec 2026; NASASpaceflight, From Steel Rolls to Starship, 13 Mar 2026",
+   "url": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+    "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/"
+   ],
+   "parallel_with": [
+    "S39.section.FX",
+    "S39.rings.A2",
+    "S39.section.A2",
+    "S39.rings.A3",
+    "S39.section.A3",
+    "S39.rings.AX",
+    "S39.dome.AX",
+    "S39.section.AX",
+    "B19.dome.CX",
+    "S39.n3tiles",
+    "S39.fwdflaps",
+    "S39.pez",
+    "B18.build",
+    "G.masseys"
+   ],
+   "why": "Barrels get stiffeners, domes and tiles in the factory because it is far easier there than up in the bay.",
+   "edge_kind": {
+    "S39.rings.CX": "physical",
+    "S39.dome.CX": "physical"
+   },
+   "guessed": true,
+   "date_note": "Date assumed by rule: finished 7 days before the section's first logged move, 21 days of welding and fitting out, 7 days of ring making and 14 of dome making before that. Dated factory-window footage would settle it.",
+   "first_logged_move": "2025-10-28",
+   "float_days": 53
+  },
+  {
+   "id": "S39.rings.A2",
+   "name": "Steel coil cut and closed into 3 rings (S39 A2)",
+   "vehicle": "ship",
+   "parts": [
+    "SA2",
+    "ship.structure.ring"
+   ],
+   "place": "Starfactory",
+   "after": [],
+   "start": "2025-09-27",
+   "end": "2025-10-04",
+   "duration_days": 7,
+   "duration_basis": "assumed",
+   "grade": "D",
+   "source": "NASASpaceflight, From Steel Rolls to Starship, 13 Mar 2026",
+   "url": "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/"
+   ],
+   "parallel_with": [
+    "S39.section.FX",
+    "S39.rings.CX",
+    "S39.dome.CX",
+    "S39.section.CX",
+    "S39.rings.A3",
+    "S39.n3tiles",
+    "S39.fwdflaps",
+    "B18.build",
+    "G.masseys"
+   ],
+   "why": "Every section starts as a roll of stainless steel, cut by robots and welded into hoops.",
+   "edge_kind": {},
+   "guessed": true,
+   "date_note": "Date assumed by rule: finished 7 days before the section's first logged move, 21 days of welding and fitting out, 7 days of ring making and 14 of dome making before that. Dated factory-window footage would settle it.",
+   "float_days": 53
+  },
+  {
+   "id": "S39.section.A2",
+   "name": "3 rings joined into a barrel and fitted out, tiles included (S39 A2)",
+   "vehicle": "ship",
+   "parts": [
+    "SA2",
+    "ship.structure.section-a2"
+   ],
+   "place": "Starfactory",
+   "after": [
+    "S39.rings.A2"
+   ],
+   "start": "2025-10-04",
+   "end": "2025-10-25",
+   "duration_days": 21,
+   "duration_basis": "assumed",
+   "grade": "D",
+   "source": "NASASpaceflight, V3 build and test timelines, 1 Dec 2026; NASASpaceflight, From Steel Rolls to Starship, 13 Mar 2026",
+   "url": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+    "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/"
+   ],
+   "parallel_with": [
+    "S39.section.FX",
+    "S39.section.CX",
+    "S39.rings.A3",
+    "S39.section.A3",
+    "S39.rings.AX",
+    "S39.dome.AX",
+    "S39.section.AX",
+    "B19.rings.CX",
+    "B19.dome.CX",
+    "B19.rings.A2",
+    "B19.rings.A3",
+    "S39.n3tiles",
+    "S39.fwdflaps",
+    "S39.pez",
+    "S39.N7",
+    "B18.build",
+    "G.masseys"
+   ],
+   "why": "Barrels get stiffeners, domes and tiles in the factory because it is far easier there than up in the bay.",
+   "edge_kind": {
+    "S39.rings.A2": "physical"
+   },
+   "guessed": true,
+   "date_note": "Date assumed by rule: finished 7 days before the section's first logged move, 21 days of welding and fitting out, 7 days of ring making and 14 of dome making before that. Dated factory-window footage would settle it.",
+   "first_logged_move": "2025-11-01",
+   "float_days": 53
+  },
+  {
+   "id": "S39.rings.A3",
+   "name": "Steel coil cut and closed into 4 rings (S39 A3)",
+   "vehicle": "ship",
+   "parts": [
+    "SA3",
+    "ship.structure.ring"
+   ],
+   "place": "Starfactory",
+   "after": [],
+   "start": "2025-09-30",
+   "end": "2025-10-07",
+   "duration_days": 7,
+   "duration_basis": "assumed",
+   "grade": "D",
+   "source": "NASASpaceflight, From Steel Rolls to Starship, 13 Mar 2026",
+   "url": "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/"
+   ],
+   "parallel_with": [
+    "S39.section.FX",
+    "S39.section.CX",
+    "S39.rings.A2",
+    "S39.section.A2",
+    "S39.dome.AX",
+    "S39.n3tiles",
+    "S39.fwdflaps",
+    "B18.build",
+    "G.masseys"
+   ],
+   "why": "Every section starts as a roll of stainless steel, cut by robots and welded into hoops.",
+   "edge_kind": {},
+   "guessed": true,
+   "date_note": "Date assumed by rule: finished 7 days before the section's first logged move, 21 days of welding and fitting out, 7 days of ring making and 14 of dome making before that. Dated factory-window footage would settle it.",
+   "float_days": 54
+  },
+  {
+   "id": "S39.section.A3",
+   "name": "4 rings joined into a barrel and fitted out, tiles included (S39 A3)",
+   "vehicle": "ship",
+   "parts": [
+    "SA3",
+    "ship.structure.section-a3"
+   ],
+   "place": "Starfactory",
+   "after": [
+    "S39.rings.A3"
+   ],
+   "start": "2025-10-07",
+   "end": "2025-10-28",
+   "duration_days": 21,
+   "duration_basis": "assumed",
+   "grade": "D",
+   "source": "NASASpaceflight, V3 build and test timelines, 1 Dec 2026; NASASpaceflight, From Steel Rolls to Starship, 13 Mar 2026",
+   "url": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+    "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/"
+   ],
+   "parallel_with": [
+    "S39.section.FX",
+    "S39.section.CX",
+    "S39.section.A2",
+    "S39.rings.AX",
+    "S39.dome.AX",
+    "S39.section.AX",
+    "B19.rings.CX",
+    "B19.dome.CX",
+    "B19.rings.A2",
+    "B19.rings.A3",
+    "B19.rings.A4",
+    "S39.n3tiles",
+    "S39.pez",
+    "S39.N7",
+    "B18.build",
+    "G.masseys"
+   ],
+   "why": "Barrels get stiffeners, domes and tiles in the factory because it is far easier there than up in the bay.",
+   "edge_kind": {
+    "S39.rings.A3": "physical"
+   },
+   "guessed": true,
+   "date_note": "Date assumed by rule: finished 7 days before the section's first logged move, 21 days of welding and fitting out, 7 days of ring making and 14 of dome making before that. Dated factory-window footage would settle it.",
+   "first_logged_move": "2025-11-04",
+   "float_days": 54
+  },
+  {
+   "id": "S39.rings.AX",
+   "name": "Steel coil cut and closed into 4 rings (S39 AX)",
+   "vehicle": "ship",
+   "parts": [
+    "SAX",
+    "ship.structure.ring"
+   ],
+   "place": "Starfactory",
+   "after": [],
+   "start": "2025-10-11",
+   "end": "2025-10-18",
+   "duration_days": 7,
+   "duration_basis": "assumed",
+   "grade": "D",
+   "source": "NASASpaceflight, From Steel Rolls to Starship, 13 Mar 2026",
+   "url": "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/"
+   ],
+   "parallel_with": [
+    "S39.section.FX",
+    "S39.section.CX",
+    "S39.section.A2",
+    "S39.section.A3",
+    "S39.dome.AX",
+    "B19.dome.CX",
+    "S39.n3tiles",
+    "S39.pez",
+    "B18.build",
+    "G.masseys"
+   ],
+   "why": "Every section starts as a roll of stainless steel, cut by robots and welded into hoops.",
+   "edge_kind": {},
+   "guessed": true,
+   "date_note": "Date assumed by rule: finished 7 days before the section's first logged move, 21 days of welding and fitting out, 7 days of ring making and 14 of dome making before that. Dated factory-window footage would settle it.",
+   "float_days": 53
+  },
+  {
+   "id": "S39.dome.AX",
+   "name": "Aft dome made (S39 AX)",
+   "vehicle": "ship",
+   "parts": [
+    "SAX",
+    "ship.tanks.aft-dome"
+   ],
+   "place": "Starfactory",
+   "after": [],
+   "start": "2025-10-04",
+   "end": "2025-10-18",
+   "duration_days": 14,
+   "duration_basis": "assumed",
+   "grade": "D",
+   "source": "NASASpaceflight, V3 build and test timelines, 1 Dec 2026; NASASpaceflight, From Steel Rolls to Starship, 13 Mar 2026",
+   "url": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+    "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/"
+   ],
+   "parallel_with": [
+    "S39.section.FX",
+    "S39.section.CX",
+    "S39.section.A2",
+    "S39.rings.A3",
+    "S39.section.A3",
+    "S39.rings.AX",
+    "B19.dome.CX",
+    "S39.n3tiles",
+    "S39.fwdflaps",
+    "S39.pez",
+    "B18.build",
+    "G.masseys"
+   ],
+   "why": "The dome is made separately and then fitted inside its barrel, so both must exist first.",
+   "edge_kind": {},
+   "guessed": true,
+   "date_note": "Date assumed by rule: finished 7 days before the section's first logged move, 21 days of welding and fitting out, 7 days of ring making and 14 of dome making before that. Dated factory-window footage would settle it.",
+   "float_days": 53
+  },
+  {
+   "id": "S39.section.AX",
+   "name": "4 rings joined into a barrel and fitted out, tiles included (S39 AX)",
+   "vehicle": "ship",
+   "parts": [
+    "SAX",
+    "ship.structure.section-ax"
+   ],
+   "place": "Starfactory",
+   "after": [
+    "S39.rings.AX",
+    "S39.dome.AX"
+   ],
+   "start": "2025-10-18",
+   "end": "2025-11-08",
+   "duration_days": 21,
+   "duration_basis": "assumed",
+   "grade": "D",
+   "source": "NASASpaceflight, V3 build and test timelines, 1 Dec 2026; NASASpaceflight, From Steel Rolls to Starship, 13 Mar 2026",
+   "url": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+    "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/"
+   ],
+   "parallel_with": [
+    "S39.section.CX",
+    "S39.section.A2",
+    "S39.section.A3",
+    "B19.rings.CX",
+    "B19.dome.CX",
+    "B19.section.CX",
+    "B19.rings.A2",
+    "B19.section.A2",
+    "B19.rings.A3",
+    "B19.section.A3",
+    "B19.rings.A4",
+    "B19.section.A4",
+    "B19.rings.A5",
+    "B19.section.A5",
+    "B19.dome.AX",
+    "B19.dome.FX",
+    "S39.N7",
+    "S39.N10",
+    "S39.N13",
+    "S39.N17",
+    "S39.downcomer",
+    "B18.build",
+    "G.masseys"
+   ],
+   "why": "Barrels get stiffeners, domes and tiles in the factory because it is far easier there than up in the bay.",
+   "edge_kind": {
+    "S39.rings.AX": "physical",
+    "S39.dome.AX": "physical"
+   },
+   "guessed": true,
+   "date_note": "Date assumed by rule: finished 7 days before the section's first logged move, 21 days of welding and fitting out, 7 days of ring making and 14 of dome making before that. Dated factory-window footage would settle it.",
+   "first_logged_move": "2025-11-15",
+   "float_days": 53
+  },
+  {
+   "id": "B19.rings.CX",
+   "name": "Steel coil cut and closed into 3 rings (B19 CX)",
+   "vehicle": "booster",
+   "parts": [
+    "BCX",
+    "booster.structure.ring"
+   ],
+   "place": "Starfactory",
+   "after": [],
+   "start": "2025-10-22",
+   "end": "2025-10-29",
+   "duration_days": 7,
+   "duration_basis": "assumed",
+   "grade": "D",
+   "source": "NASASpaceflight, From Steel Rolls to Starship, 13 Mar 2026",
+   "url": "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/"
+   ],
+   "parallel_with": [
+    "S39.section.A2",
+    "S39.section.A3",
+    "S39.section.AX",
+    "B19.dome.CX",
+    "B19.rings.A2",
+    "B19.section.A2",
+    "B19.rings.A3",
+    "B19.rings.A4",
+    "B19.rings.A5",
+    "S39.N7",
+    "S39.N10",
+    "B18.build",
+    "G.masseys"
+   ],
+   "why": "Every section starts as a roll of stainless steel, cut by robots and welded into hoops.",
+   "edge_kind": {},
+   "guessed": true,
+   "date_note": "Date assumed by rule: finished 7 days before the section's first logged move, 21 days of welding and fitting out, 7 days of ring making and 14 of dome making before that. Dated factory-window footage would settle it.",
+   "float_days": 6
+  },
+  {
+   "id": "B19.dome.CX",
+   "name": "Common dome made (B19 CX)",
+   "vehicle": "booster",
+   "parts": [
+    "BCX",
+    "booster.tanks.common-dome"
+   ],
+   "place": "Starfactory",
+   "after": [],
+   "start": "2025-10-15",
+   "end": "2025-10-29",
+   "duration_days": 14,
+   "duration_basis": "assumed",
+   "grade": "D",
+   "source": "NASASpaceflight, V3 build and test timelines, 1 Dec 2026; NASASpaceflight, From Steel Rolls to Starship, 13 Mar 2026",
+   "url": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+    "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/"
+   ],
+   "parallel_with": [
+    "S39.section.CX",
+    "S39.section.A2",
+    "S39.section.A3",
+    "S39.rings.AX",
+    "S39.dome.AX",
+    "S39.section.AX",
+    "B19.rings.CX",
+    "B19.rings.A2",
+    "B19.section.A2",
+    "B19.rings.A3",
+    "B19.rings.A4",
+    "B19.rings.A5",
+    "S39.N7",
+    "S39.N10",
+    "B18.build",
+    "G.masseys"
+   ],
+   "why": "The dome is made separately and then fitted inside its barrel, so both must exist first.",
+   "edge_kind": {},
+   "guessed": true,
+   "date_note": "Date assumed by rule: finished 7 days before the section's first logged move, 21 days of welding and fitting out, 7 days of ring making and 14 of dome making before that. Dated factory-window footage would settle it.",
+   "float_days": 6
+  },
+  {
+   "id": "B19.section.CX",
+   "name": "3 rings joined into a barrel and fitted out (B19 CX)",
+   "vehicle": "booster",
+   "parts": [
+    "BCX",
+    "booster.structure.section-cx"
+   ],
+   "place": "Starfactory",
+   "after": [
+    "B19.rings.CX",
+    "B19.dome.CX"
+   ],
+   "start": "2025-10-29",
+   "end": "2025-11-19",
+   "duration_days": 21,
+   "duration_basis": "assumed",
+   "grade": "D",
+   "source": "NASASpaceflight, V3 build and test timelines, 1 Dec 2026; NASASpaceflight, From Steel Rolls to Starship, 13 Mar 2026",
+   "url": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+    "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/"
+   ],
+   "parallel_with": [
+    "S39.section.AX",
+    "B19.section.A2",
+    "B19.rings.A3",
+    "B19.section.A3",
+    "B19.rings.A4",
+    "B19.section.A4",
+    "B19.rings.A5",
+    "B19.section.A5",
+    "B19.rings.AX",
+    "B19.dome.AX",
+    "B19.section.AX",
+    "B19.rings.F2",
+    "B19.section.F2",
+    "B19.rings.F3",
+    "B19.rings.FX",
+    "B19.dome.FX",
+    "S39.N10",
+    "S39.N13",
+    "S39.N17",
+    "S39.downcomer",
+    "S39.stacked",
+    "B18.build",
+    "G.masseys"
+   ],
+   "why": "Barrels get stiffeners, domes in the factory because it is far easier there than up in the bay.",
+   "edge_kind": {
+    "B19.rings.CX": "physical",
+    "B19.dome.CX": "physical"
+   },
+   "guessed": true,
+   "date_note": "Date assumed by rule: finished 7 days before the section's first logged move, 21 days of welding and fitting out, 7 days of ring making and 14 of dome making before that. Dated factory-window footage would settle it.",
+   "first_logged_move": "2025-11-26",
+   "float_days": 6
+  },
+  {
+   "id": "B19.rings.A2",
+   "name": "Steel coil cut and closed into 4 rings (B19 A2)",
+   "vehicle": "booster",
+   "parts": [
+    "BA2",
+    "booster.structure.ring"
+   ],
+   "place": "Starfactory",
+   "after": [],
+   "start": "2025-10-21",
+   "end": "2025-10-28",
+   "duration_days": 7,
+   "duration_basis": "assumed",
+   "grade": "D",
+   "source": "NASASpaceflight, From Steel Rolls to Starship, 13 Mar 2026",
+   "url": "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/"
+   ],
+   "parallel_with": [
+    "S39.section.A2",
+    "S39.section.A3",
+    "S39.section.AX",
+    "B19.rings.CX",
+    "B19.dome.CX",
+    "B19.rings.A3",
+    "B19.rings.A4",
+    "S39.N7",
+    "B18.build",
+    "G.masseys"
+   ],
+   "why": "Every section starts as a roll of stainless steel, cut by robots and welded into hoops.",
+   "edge_kind": {},
+   "guessed": true,
+   "date_note": "Date assumed by rule: finished 7 days before the section's first logged move, 21 days of welding and fitting out, 7 days of ring making and 14 of dome making before that. Dated factory-window footage would settle it.",
+   "float_days": 7
+  },
+  {
+   "id": "B19.section.A2",
+   "name": "4 rings joined into a barrel and fitted out (B19 A2)",
+   "vehicle": "booster",
+   "parts": [
+    "BA2",
+    "booster.structure.section-lox"
+   ],
+   "place": "Starfactory",
+   "after": [
+    "B19.rings.A2"
+   ],
+   "start": "2025-10-28",
+   "end": "2025-11-18",
+   "duration_days": 21,
+   "duration_basis": "assumed",
+   "grade": "D",
+   "source": "NASASpaceflight, V3 build and test timelines, 1 Dec 2026; NASASpaceflight, From Steel Rolls to Starship, 13 Mar 2026",
+   "url": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+    "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/"
+   ],
+   "parallel_with": [
+    "S39.section.AX",
+    "B19.rings.CX",
+    "B19.dome.CX",
+    "B19.section.CX",
+    "B19.rings.A3",
+    "B19.section.A3",
+    "B19.rings.A4",
+    "B19.section.A4",
+    "B19.rings.A5",
+    "B19.section.A5",
+    "B19.rings.AX",
+    "B19.dome.AX",
+    "B19.section.AX",
+    "B19.rings.F2",
+    "B19.rings.F3",
+    "B19.rings.FX",
+    "B19.dome.FX",
+    "S39.N10",
+    "S39.N13",
+    "S39.N17",
+    "S39.downcomer",
+    "S39.stacked",
+    "B18.build",
+    "G.masseys"
+   ],
+   "why": "Barrels get stiffeners, domes in the factory because it is far easier there than up in the bay.",
+   "edge_kind": {
+    "B19.rings.A2": "physical"
+   },
+   "guessed": true,
+   "date_note": "Date assumed by rule: finished 7 days before the section's first logged move, 21 days of welding and fitting out, 7 days of ring making and 14 of dome making before that. Dated factory-window footage would settle it.",
+   "first_logged_move": "2025-11-25",
+   "float_days": 7
+  },
+  {
+   "id": "B19.rings.A3",
+   "name": "Steel coil cut and closed into 4 rings (B19 A3)",
+   "vehicle": "booster",
+   "parts": [
+    "BA3",
+    "booster.structure.ring"
+   ],
+   "place": "Starfactory",
+   "after": [],
+   "start": "2025-10-24",
+   "end": "2025-10-31",
+   "duration_days": 7,
+   "duration_basis": "assumed",
+   "grade": "D",
+   "source": "NASASpaceflight, From Steel Rolls to Starship, 13 Mar 2026",
+   "url": "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/"
+   ],
+   "parallel_with": [
+    "S39.section.A2",
+    "S39.section.A3",
+    "S39.section.AX",
+    "B19.rings.CX",
+    "B19.dome.CX",
+    "B19.section.CX",
+    "B19.rings.A2",
+    "B19.section.A2",
+    "B19.rings.A4",
+    "B19.rings.A5",
+    "S39.N7",
+    "S39.N10",
+    "B18.build",
+    "G.masseys"
+   ],
+   "why": "Every section starts as a roll of stainless steel, cut by robots and welded into hoops.",
+   "edge_kind": {},
+   "guessed": true,
+   "date_note": "Date assumed by rule: finished 7 days before the section's first logged move, 21 days of welding and fitting out, 7 days of ring making and 14 of dome making before that. Dated factory-window footage would settle it.",
+   "float_days": 7
+  },
+  {
+   "id": "B19.section.A3",
+   "name": "4 rings joined into a barrel and fitted out (B19 A3)",
+   "vehicle": "booster",
+   "parts": [
+    "BA3",
+    "booster.structure.section-lox"
+   ],
+   "place": "Starfactory",
+   "after": [
+    "B19.rings.A3"
+   ],
+   "start": "2025-10-31",
+   "end": "2025-11-21",
+   "duration_days": 21,
+   "duration_basis": "assumed",
+   "grade": "D",
+   "source": "NASASpaceflight, V3 build and test timelines, 1 Dec 2026; NASASpaceflight, From Steel Rolls to Starship, 13 Mar 2026",
+   "url": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+    "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/"
+   ],
+   "parallel_with": [
+    "S39.section.AX",
+    "B19.section.CX",
+    "B19.section.A2",
+    "B19.rings.A4",
+    "B19.section.A4",
+    "B19.rings.A5",
+    "B19.section.A5",
+    "B19.rings.AX",
+    "B19.dome.AX",
+    "B19.section.AX",
+    "B19.rings.F2",
+    "B19.section.F2",
+    "B19.rings.F3",
+    "B19.rings.FX",
+    "B19.dome.FX",
+    "B19.section.FX",
+    "S39.N10",
+    "S39.N13",
+    "S39.N17",
+    "S39.downcomer",
+    "S39.stacked",
+    "B18.build",
+    "B18.roll",
+    "G.masseys"
+   ],
+   "why": "Barrels get stiffeners, domes in the factory because it is far easier there than up in the bay.",
+   "edge_kind": {
+    "B19.rings.A3": "physical"
+   },
+   "guessed": true,
+   "date_note": "Date assumed by rule: finished 7 days before the section's first logged move, 21 days of welding and fitting out, 7 days of ring making and 14 of dome making before that. Dated factory-window footage would settle it.",
+   "first_logged_move": "2025-11-28",
+   "float_days": 7
+  },
+  {
+   "id": "B19.rings.A4",
+   "name": "Steel coil cut and closed into 4 rings (B19 A4)",
+   "vehicle": "booster",
+   "parts": [
+    "BA4",
+    "booster.structure.ring"
+   ],
+   "place": "Starfactory",
+   "after": [],
+   "start": "2025-10-26",
+   "end": "2025-11-02",
+   "duration_days": 7,
+   "duration_basis": "assumed",
+   "grade": "D",
+   "source": "NASASpaceflight, From Steel Rolls to Starship, 13 Mar 2026",
+   "url": "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/"
+   ],
+   "parallel_with": [
+    "S39.section.A3",
+    "S39.section.AX",
+    "B19.rings.CX",
+    "B19.dome.CX",
+    "B19.section.CX",
+    "B19.rings.A2",
+    "B19.section.A2",
+    "B19.rings.A3",
+    "B19.section.A3",
+    "B19.rings.A5",
+    "B19.dome.AX",
+    "S39.N7",
+    "S39.N10",
+    "S39.N13",
+    "B18.build",
+    "G.masseys"
+   ],
+   "why": "Every section starts as a roll of stainless steel, cut by robots and welded into hoops.",
+   "edge_kind": {},
+   "guessed": true,
+   "date_note": "Date assumed by rule: finished 7 days before the section's first logged move, 21 days of welding and fitting out, 7 days of ring making and 14 of dome making before that. Dated factory-window footage would settle it.",
+   "float_days": 7
+  },
+  {
+   "id": "B19.section.A4",
+   "name": "4 rings joined into a barrel and fitted out (B19 A4)",
+   "vehicle": "booster",
+   "parts": [
+    "BA4",
+    "booster.structure.section-lox"
+   ],
+   "place": "Starfactory",
+   "after": [
+    "B19.rings.A4"
+   ],
+   "start": "2025-11-02",
+   "end": "2025-11-23",
+   "duration_days": 21,
+   "duration_basis": "assumed",
+   "grade": "D",
+   "source": "NASASpaceflight, V3 build and test timelines, 1 Dec 2026; NASASpaceflight, From Steel Rolls to Starship, 13 Mar 2026",
+   "url": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+    "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/"
+   ],
+   "parallel_with": [
+    "S39.section.AX",
+    "B19.section.CX",
+    "B19.section.A2",
+    "B19.section.A3",
+    "B19.rings.A5",
+    "B19.section.A5",
+    "B19.rings.AX",
+    "B19.dome.AX",
+    "B19.section.AX",
+    "B19.rings.F2",
+    "B19.section.F2",
+    "B19.rings.F3",
+    "B19.section.F3",
+    "B19.rings.FX",
+    "B19.dome.FX",
+    "B19.section.FX",
+    "S39.N13",
+    "S39.N17",
+    "S39.downcomer",
+    "S39.stacked",
+    "B18.build",
+    "B18.roll",
+    "B18.loss",
+    "G.masseys"
+   ],
+   "why": "Barrels get stiffeners, domes in the factory because it is far easier there than up in the bay.",
+   "edge_kind": {
+    "B19.rings.A4": "physical"
+   },
+   "guessed": true,
+   "date_note": "Date assumed by rule: finished 7 days before the section's first logged move, 21 days of welding and fitting out, 7 days of ring making and 14 of dome making before that. Dated factory-window footage would settle it.",
+   "first_logged_move": "2025-11-30",
+   "float_days": 7
+  },
+  {
+   "id": "B19.rings.A5",
+   "name": "Steel coil cut and closed into 4 rings (B19 A5)",
+   "vehicle": "booster",
+   "parts": [
+    "BA5",
+    "booster.structure.ring"
+   ],
+   "place": "Starfactory",
+   "after": [],
+   "start": "2025-10-28",
+   "end": "2025-11-04",
+   "duration_days": 7,
+   "duration_basis": "assumed",
+   "grade": "D",
+   "source": "NASASpaceflight, From Steel Rolls to Starship, 13 Mar 2026",
+   "url": "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/"
+   ],
+   "parallel_with": [
+    "S39.section.AX",
+    "B19.rings.CX",
+    "B19.dome.CX",
+    "B19.section.CX",
+    "B19.section.A2",
+    "B19.rings.A3",
+    "B19.section.A3",
+    "B19.rings.A4",
+    "B19.section.A4",
+    "B19.dome.AX",
+    "S39.N10",
+    "S39.N13",
+    "B18.build",
+    "G.masseys"
+   ],
+   "why": "Every section starts as a roll of stainless steel, cut by robots and welded into hoops.",
+   "edge_kind": {},
+   "guessed": true,
+   "date_note": "Date assumed by rule: finished 7 days before the section's first logged move, 21 days of welding and fitting out, 7 days of ring making and 14 of dome making before that. Dated factory-window footage would settle it.",
+   "float_days": 7
+  },
+  {
+   "id": "B19.section.A5",
+   "name": "4 rings joined into a barrel and fitted out (B19 A5)",
+   "vehicle": "booster",
+   "parts": [
+    "BA5",
+    "booster.structure.section-lox"
+   ],
+   "place": "Starfactory",
+   "after": [
+    "B19.rings.A5"
+   ],
+   "start": "2025-11-04",
+   "end": "2025-11-25",
+   "duration_days": 21,
+   "duration_basis": "assumed",
+   "grade": "D",
+   "source": "NASASpaceflight, V3 build and test timelines, 1 Dec 2026; NASASpaceflight, From Steel Rolls to Starship, 13 Mar 2026",
+   "url": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+    "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/"
+   ],
+   "parallel_with": [
+    "S39.section.AX",
+    "B19.section.CX",
+    "B19.section.A2",
+    "B19.section.A3",
+    "B19.section.A4",
+    "B19.rings.AX",
+    "B19.dome.AX",
+    "B19.section.AX",
+    "B19.rings.F2",
+    "B19.section.F2",
+    "B19.rings.F3",
+    "B19.section.F3",
+    "B19.rings.FX",
+    "B19.dome.FX",
+    "B19.section.FX",
+    "S39.N13",
+    "S39.N17",
+    "S39.downcomer",
+    "S39.stacked",
+    "B18.build",
+    "B18.roll",
+    "B18.loss",
+    "G.masseys"
+   ],
+   "why": "Barrels get stiffeners, domes in the factory because it is far easier there than up in the bay.",
+   "edge_kind": {
+    "B19.rings.A5": "physical"
+   },
+   "guessed": true,
+   "date_note": "Date assumed by rule: finished 7 days before the section's first logged move, 21 days of welding and fitting out, 7 days of ring making and 14 of dome making before that. Dated factory-window footage would settle it.",
+   "first_logged_move": "2025-12-02",
+   "float_days": 7
+  },
+  {
+   "id": "B19.rings.A6",
+   "name": "Steel coil cut and closed into 4 rings (B19 A6)",
+   "vehicle": "booster",
+   "parts": [
+    "BA6",
+    "booster.structure.ring"
+   ],
+   "place": "Starfactory",
+   "after": [],
+   "start": "2025-07-14",
+   "end": "2025-07-21",
+   "duration_days": 7,
+   "duration_basis": "assumed",
+   "grade": "D",
+   "source": "NASASpaceflight, From Steel Rolls to Starship, 13 Mar 2026",
+   "url": "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/"
+   ],
+   "parallel_with": [
+    "S39.rings.PL",
+    "S39.section.PL",
+    "S39.nosepins",
+    "B18.build",
+    "G.masseys"
+   ],
+   "why": "Every section starts as a roll of stainless steel, cut by robots and welded into hoops.",
+   "edge_kind": {},
+   "guessed": true,
+   "date_note": "Date assumed by rule: finished 7 days before the section's first logged move, 21 days of welding and fitting out, 7 days of ring making and 14 of dome making before that. Dated factory-window footage would settle it.",
+   "float_days": 115
+  },
+  {
+   "id": "B19.section.A6",
+   "name": "4 rings joined into a barrel and fitted out (B19 A6)",
+   "vehicle": "booster",
+   "parts": [
+    "BA6",
+    "booster.structure.section-lox"
+   ],
+   "place": "Starfactory",
+   "after": [
+    "B19.rings.A6"
+   ],
+   "start": "2025-07-21",
+   "end": "2025-08-11",
+   "duration_days": 21,
+   "duration_basis": "assumed",
+   "grade": "C",
+   "source": "Ringwatchers, The History of S39 & B19",
+   "url": "https://ringwatchers.com/article/s39-b19-history",
+   "urls": [
+    "https://ringwatchers.com/article/s39-b19-history",
+    "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/"
+   ],
+   "parallel_with": [
+    "S39.section.PL",
+    "S39.nosepins",
+    "B18.build",
+    "G.masseys"
+   ],
+   "why": "Barrels get stiffeners, domes in the factory because it is far easier there than up in the bay.",
+   "edge_kind": {
+    "B19.rings.A6": "physical"
+   },
+   "guessed": true,
+   "date_note": "End date is the first sighting of this section, 11 August 2025 (Ringwatchers): it existed by then. Start is assumed.",
+   "first_logged_move": "2025-12-04",
+   "float_days": 115
+  },
+  {
+   "id": "B19.rings.AX",
+   "name": "Steel coil cut and closed into 2 rings (B19 AX)",
+   "vehicle": "booster",
+   "parts": [
+    "BAX",
+    "booster.structure.ring"
+   ],
+   "place": "Starfactory",
+   "after": [],
+   "start": "2025-11-08",
+   "end": "2025-11-15",
+   "duration_days": 7,
+   "duration_basis": "assumed",
+   "grade": "D",
+   "source": "NASASpaceflight, From Steel Rolls to Starship, 13 Mar 2026",
+   "url": "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/"
+   ],
+   "parallel_with": [
+    "B19.section.CX",
+    "B19.section.A2",
+    "B19.section.A3",
+    "B19.section.A4",
+    "B19.section.A5",
+    "B19.dome.AX",
+    "B19.rings.F2",
+    "B19.rings.FX",
+    "B19.dome.FX",
+    "S39.downcomer",
+    "G.masseys"
+   ],
+   "why": "Every section starts as a roll of stainless steel, cut by robots and welded into hoops.",
+   "edge_kind": {},
+   "guessed": true,
+   "date_note": "Date assumed by rule: finished 7 days before the section's first logged move, 21 days of welding and fitting out, 7 days of ring making and 14 of dome making before that. Dated factory-window footage would settle it.",
+   "float_days": 7
+  },
+  {
+   "id": "B19.dome.AX",
+   "name": "Aft dome made (B19 AX)",
+   "vehicle": "booster",
+   "parts": [
+    "BAX",
+    "booster.tanks.aft-dome"
+   ],
+   "place": "Starfactory",
+   "after": [],
+   "start": "2025-11-01",
+   "end": "2025-11-15",
+   "duration_days": 14,
+   "duration_basis": "assumed",
+   "grade": "D",
+   "source": "NASASpaceflight, V3 build and test timelines, 1 Dec 2026; NASASpaceflight, From Steel Rolls to Starship, 13 Mar 2026",
+   "url": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+    "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/"
+   ],
+   "parallel_with": [
+    "S39.section.AX",
+    "B19.section.CX",
+    "B19.section.A2",
+    "B19.section.A3",
+    "B19.rings.A4",
+    "B19.section.A4",
+    "B19.rings.A5",
+    "B19.section.A5",
+    "B19.rings.AX",
+    "B19.rings.F2",
+    "B19.rings.FX",
+    "B19.dome.FX",
+    "S39.N13",
+    "S39.N17",
+    "S39.downcomer",
+    "B18.build",
+    "G.masseys"
+   ],
+   "why": "The dome is made separately and then fitted inside its barrel, so both must exist first.",
+   "edge_kind": {},
+   "guessed": true,
+   "date_note": "Date assumed by rule: finished 7 days before the section's first logged move, 21 days of welding and fitting out, 7 days of ring making and 14 of dome making before that. Dated factory-window footage would settle it.",
+   "float_days": 7
+  },
+  {
+   "id": "B19.section.AX",
+   "name": "2 rings joined into a barrel and fitted out (B19 AX)",
+   "vehicle": "booster",
+   "parts": [
+    "BAX",
+    "booster.structure.section-ax"
+   ],
+   "place": "Starfactory",
+   "after": [
+    "B19.rings.AX",
+    "B19.dome.AX"
+   ],
+   "start": "2025-11-15",
+   "end": "2025-12-06",
+   "duration_days": 21,
+   "duration_basis": "assumed",
+   "grade": "D",
+   "source": "NASASpaceflight, V3 build and test timelines, 1 Dec 2026; NASASpaceflight, From Steel Rolls to Starship, 13 Mar 2026",
+   "url": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+    "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/"
+   ],
+   "parallel_with": [
+    "B19.section.CX",
+    "B19.section.A2",
+    "B19.section.A3",
+    "B19.section.A4",
+    "B19.section.A5",
+    "B19.rings.F2",
+    "B19.section.F2",
+    "B19.rings.F3",
+    "B19.section.F3",
+    "B19.rings.FX",
+    "B19.dome.FX",
+    "B19.section.FX",
+    "B18.roll",
+    "B18.loss",
+    "B19.M7",
+    "B19.M11",
+    "B19.M15",
+    "B19.M19",
+    "B19.M23",
+    "B19.ch4landing",
+    "G.masseys",
+    "G.s391"
+   ],
+   "why": "Barrels get stiffeners, domes in the factory because it is far easier there than up in the bay.",
+   "edge_kind": {
+    "B19.rings.AX": "physical",
+    "B19.dome.AX": "physical"
+   },
+   "guessed": true,
+   "date_note": "Date assumed by rule: finished 7 days before the section's first logged move, 21 days of welding and fitting out, 7 days of ring making and 14 of dome making before that. Dated factory-window footage would settle it.",
+   "first_logged_move": "2025-12-13",
+   "float_days": 7
+  },
+  {
+   "id": "B19.rings.F2",
+   "name": "Steel coil cut and closed into 4 rings (B19 F2)",
+   "vehicle": "booster",
+   "parts": [
+    "BF2",
+    "booster.structure.ring"
+   ],
+   "place": "Starfactory",
+   "after": [],
+   "start": "2025-11-11",
+   "end": "2025-11-18",
+   "duration_days": 7,
+   "duration_basis": "assumed",
+   "grade": "D",
+   "source": "NASASpaceflight, From Steel Rolls to Starship, 13 Mar 2026",
+   "url": "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/"
+   ],
+   "parallel_with": [
+    "B19.section.CX",
+    "B19.section.A2",
+    "B19.section.A3",
+    "B19.section.A4",
+    "B19.section.A5",
+    "B19.rings.AX",
+    "B19.dome.AX",
+    "B19.section.AX",
+    "B19.rings.F3",
+    "B19.rings.FX",
+    "B19.dome.FX",
+    "S39.stacked",
+    "G.masseys"
+   ],
+   "why": "Every section starts as a roll of stainless steel, cut by robots and welded into hoops.",
+   "edge_kind": {},
+   "guessed": true,
+   "date_note": "Date assumed by rule: finished 7 days before the section's first logged move, 21 days of welding and fitting out, 7 days of ring making and 14 of dome making before that. Dated factory-window footage would settle it.",
+   "float_days": 7
+  },
+  {
+   "id": "B19.section.F2",
+   "name": "4 rings joined into a barrel and fitted out (B19 F2)",
+   "vehicle": "booster",
+   "parts": [
+    "BF2",
+    "booster.structure.section-ch4"
+   ],
+   "place": "Starfactory",
+   "after": [
+    "B19.rings.F2"
+   ],
+   "start": "2025-11-18",
+   "end": "2025-12-09",
+   "duration_days": 21,
+   "duration_basis": "assumed",
+   "grade": "D",
+   "source": "NASASpaceflight, V3 build and test timelines, 1 Dec 2026; NASASpaceflight, From Steel Rolls to Starship, 13 Mar 2026",
+   "url": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+    "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/"
+   ],
+   "parallel_with": [
+    "B19.section.CX",
+    "B19.section.A3",
+    "B19.section.A4",
+    "B19.section.A5",
+    "B19.section.AX",
+    "B19.rings.F3",
+    "B19.section.F3",
+    "B19.rings.FX",
+    "B19.dome.FX",
+    "B19.section.FX",
+    "B18.roll",
+    "B18.loss",
+    "B19.M7",
+    "B19.M11",
+    "B19.M15",
+    "B19.M19",
+    "B19.M23",
+    "B19.ch4landing",
+    "B19.tube",
+    "G.masseys",
+    "G.s391"
+   ],
+   "why": "Barrels get stiffeners, domes in the factory because it is far easier there than up in the bay.",
+   "edge_kind": {
+    "B19.rings.F2": "physical"
+   },
+   "guessed": true,
+   "date_note": "Date assumed by rule: finished 7 days before the section's first logged move, 21 days of welding and fitting out, 7 days of ring making and 14 of dome making before that. Dated factory-window footage would settle it.",
+   "first_logged_move": "2025-12-16",
+   "float_days": 7
+  },
+  {
+   "id": "B19.rings.F3",
+   "name": "Steel coil cut and closed into 4 rings (B19 F3)",
+   "vehicle": "booster",
+   "parts": [
+    "BF3",
+    "booster.structure.ring"
+   ],
+   "place": "Starfactory",
+   "after": [],
+   "start": "2025-11-15",
+   "end": "2025-11-22",
+   "duration_days": 7,
+   "duration_basis": "assumed",
+   "grade": "D",
+   "source": "NASASpaceflight, From Steel Rolls to Starship, 13 Mar 2026",
+   "url": "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/"
+   ],
+   "parallel_with": [
+    "B19.section.CX",
+    "B19.section.A2",
+    "B19.section.A3",
+    "B19.section.A4",
+    "B19.section.A5",
+    "B19.section.AX",
+    "B19.rings.F2",
+    "B19.section.F2",
+    "B19.rings.FX",
+    "B19.dome.FX",
+    "B19.section.FX",
+    "B18.roll",
+    "B18.loss",
+    "G.masseys"
+   ],
+   "why": "Every section starts as a roll of stainless steel, cut by robots and welded into hoops.",
+   "edge_kind": {},
+   "guessed": true,
+   "date_note": "Date assumed by rule: finished 7 days before the section's first logged move, 21 days of welding and fitting out, 7 days of ring making and 14 of dome making before that. Dated factory-window footage would settle it.",
+   "float_days": 7
+  },
+  {
+   "id": "B19.section.F3",
+   "name": "4 rings joined into a barrel and fitted out (B19 F3)",
+   "vehicle": "booster",
+   "parts": [
+    "BF3",
+    "booster.structure.section-ch4"
+   ],
+   "place": "Starfactory",
+   "after": [
+    "B19.rings.F3"
+   ],
+   "start": "2025-11-22",
+   "end": "2025-12-13",
+   "duration_days": 21,
+   "duration_basis": "assumed",
+   "grade": "D",
+   "source": "NASASpaceflight, V3 build and test timelines, 1 Dec 2026; NASASpaceflight, From Steel Rolls to Starship, 13 Mar 2026",
+   "url": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+    "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/"
+   ],
+   "parallel_with": [
+    "B19.section.A4",
+    "B19.section.A5",
+    "B19.section.AX",
+    "B19.section.F2",
+    "B19.section.FX",
+    "B19.M7",
+    "B19.M11",
+    "B19.M15",
+    "B19.M19",
+    "B19.M23",
+    "B19.ch4landing",
+    "B19.tube",
+    "B19.loxlanding",
+    "G.masseys",
+    "G.s391",
+    "S39.copv"
+   ],
+   "why": "Barrels get stiffeners, domes in the factory because it is far easier there than up in the bay.",
+   "edge_kind": {
+    "B19.rings.F3": "physical"
+   },
+   "guessed": true,
+   "date_note": "Date assumed by rule: finished 7 days before the section's first logged move, 21 days of welding and fitting out, 7 days of ring making and 14 of dome making before that. Dated factory-window footage would settle it.",
+   "first_logged_move": "2025-12-20",
+   "float_days": 7
+  },
+  {
+   "id": "B19.rings.FX",
+   "name": "Steel coil cut and closed into 3 rings (B19 FX)",
+   "vehicle": "booster",
+   "parts": [
+    "BFX",
+    "booster.structure.ring"
+   ],
+   "place": "Starfactory",
+   "after": [],
+   "start": "2025-11-13",
+   "end": "2025-11-20",
+   "duration_days": 7,
+   "duration_basis": "assumed",
+   "grade": "D",
+   "source": "NASASpaceflight, From Steel Rolls to Starship, 13 Mar 2026",
+   "url": "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/"
+   ],
+   "parallel_with": [
+    "B19.section.CX",
+    "B19.section.A2",
+    "B19.section.A3",
+    "B19.section.A4",
+    "B19.section.A5",
+    "B19.rings.AX",
+    "B19.dome.AX",
+    "B19.section.AX",
+    "B19.rings.F2",
+    "B19.section.F2",
+    "B19.rings.F3",
+    "B19.dome.FX",
+    "S39.stacked",
+    "G.masseys"
+   ],
+   "why": "Every section starts as a roll of stainless steel, cut by robots and welded into hoops.",
+   "edge_kind": {},
+   "guessed": true,
+   "date_note": "Date assumed by rule: finished 7 days before the section's first logged move, 21 days of welding and fitting out, 7 days of ring making and 14 of dome making before that. Dated factory-window footage would settle it.",
+   "float_days": 5
+  },
+  {
+   "id": "B19.dome.FX",
+   "name": "Forward dome made (B19 FX)",
+   "vehicle": "booster",
+   "parts": [
+    "BFX",
+    "booster.tanks.forward-dome"
+   ],
+   "place": "Starfactory",
+   "after": [],
+   "start": "2025-11-06",
+   "end": "2025-11-20",
+   "duration_days": 14,
+   "duration_basis": "assumed",
+   "grade": "D",
+   "source": "NASASpaceflight, V3 build and test timelines, 1 Dec 2026; NASASpaceflight, From Steel Rolls to Starship, 13 Mar 2026",
+   "url": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+    "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/"
+   ],
+   "parallel_with": [
+    "S39.section.AX",
+    "B19.section.CX",
+    "B19.section.A2",
+    "B19.section.A3",
+    "B19.section.A4",
+    "B19.section.A5",
+    "B19.rings.AX",
+    "B19.dome.AX",
+    "B19.section.AX",
+    "B19.rings.F2",
+    "B19.section.F2",
+    "B19.rings.F3",
+    "B19.rings.FX",
+    "S39.N17",
+    "S39.downcomer",
+    "S39.stacked",
+    "G.masseys"
+   ],
+   "why": "The dome is made separately and then fitted inside its barrel, so both must exist first.",
+   "edge_kind": {},
+   "guessed": true,
+   "date_note": "Date assumed by rule: finished 7 days before the section's first logged move, 21 days of welding and fitting out, 7 days of ring making and 14 of dome making before that. Dated factory-window footage would settle it.",
+   "float_days": 5
+  },
+  {
+   "id": "B19.section.FX",
+   "name": "3 rings joined into a barrel and fitted out with the built-in hot stage (B19 FX)",
+   "vehicle": "booster",
+   "parts": [
+    "BFX",
+    "booster.structure.section-fx"
+   ],
+   "place": "Starfactory",
+   "after": [
+    "B19.rings.FX",
+    "B19.dome.FX"
+   ],
+   "start": "2025-11-20",
+   "end": "2025-12-11",
+   "duration_days": 21,
+   "duration_basis": "assumed",
+   "grade": "D",
+   "source": "NASASpaceflight, V3 build and test timelines, 1 Dec 2026; NASASpaceflight, From Steel Rolls to Starship, 13 Mar 2026",
+   "url": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+    "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/"
+   ],
+   "parallel_with": [
+    "B19.section.A3",
+    "B19.section.A4",
+    "B19.section.A5",
+    "B19.section.AX",
+    "B19.section.F2",
+    "B19.rings.F3",
+    "B19.section.F3",
+    "B18.loss",
+    "B19.M7",
+    "B19.M11",
+    "B19.M15",
+    "B19.M19",
+    "B19.M23",
+    "B19.ch4landing",
+    "B19.tube",
+    "G.masseys",
+    "G.s391",
+    "S39.copv"
+   ],
+   "why": "Barrels get stiffeners, domes in the factory because it is far easier there than up in the bay.",
+   "edge_kind": {
+    "B19.rings.FX": "physical",
+    "B19.dome.FX": "physical"
+   },
+   "guessed": true,
+   "date_note": "Date assumed by rule: finished 7 days before the section's first logged move, 21 days of welding and fitting out, 7 days of ring making and 14 of dome making before that. Dated factory-window footage would settle it.",
+   "first_logged_move": "2025-12-18",
+   "float_days": 5
+  },
+  {
+   "id": "S39.ch4header",
+   "name": "Methane header tank first recorded",
+   "vehicle": "ship",
+   "parts": [
+    "ship.tanks.ch4-header"
+   ],
+   "place": "Starfactory",
+   "after": [],
+   "start": "2025-01-11",
+   "end": "2025-01-11",
+   "duration_days": 0,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "Starship Desk, build history",
+   "url": "https://starshipdesk.com/strips/",
+   "urls": [
+    "https://starshipdesk.com/strips/"
+   ],
+   "parallel_with": [],
+   "why": "The small landing-fuel tank is one of the first parts made, because the nose is closed around it.",
+   "edge_kind": {},
+   "guessed": false,
+   "float_days": 134
+  },
+  {
+   "id": "S39.loxheader",
+   "name": "Oxygen header tank seen, labelled V3 LOX CONE",
+   "vehicle": "ship",
+   "parts": [
+    "ship.tanks.lox-header"
+   ],
+   "place": "Starfactory",
+   "after": [],
+   "start": "2025-03-16",
+   "end": "2025-03-16",
+   "duration_days": 0,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "Wikipedia, Starship flight test 12 (saved copy); Starship Desk, build history",
+   "url": "https://en.wikipedia.org/wiki/Starship_flight_test_12",
+   "urls": [
+    "https://en.wikipedia.org/wiki/Starship_flight_test_12",
+    "https://starshipdesk.com/strips/"
+   ],
+   "parallel_with": [
+    "S39.nosecone"
+   ],
+   "why": "This tank forms the landing oxygen supply in the nose and is the first part anyone tied to a V3 ship.",
+   "edge_kind": {},
+   "guessed": false,
+   "other_dates": [
+    {
+     "date": "2025-04-07",
+     "source": "Ringwatchers, The History of S39 & B19",
+     "use": "Kept as the next event: on 7 April the tank moved to the nosecone line, which is when Ringwatchers first saw it."
+    }
+   ],
+   "float_days": 68
+  },
+  {
+   "id": "S39.nosecone",
+   "name": "Nosecone bent, formed and welded from coil",
+   "vehicle": "ship",
+   "parts": [
+    "SN",
+    "ship.structure.nosecone"
+   ],
+   "place": "Starfactory",
+   "after": [],
+   "start": "2025-03-10",
+   "end": "2025-04-07",
+   "duration_days": 28,
+   "duration_basis": "assumed",
+   "grade": "D",
+   "source": "NASASpaceflight, From Steel Rolls to Starship, 13 Mar 2026; Starship Desk, build history",
+   "url": "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/",
+    "https://starshipdesk.com/strips/"
+   ],
+   "parallel_with": [
+    "S39.loxheader"
+   ],
+   "why": "The header tanks need a nosecone to go into.",
+   "edge_kind": {},
+   "guessed": true,
+   "date_note": "Seen in the factory on 9 April 2025 (Starship Desk). The four weeks before the tank arrived are assumed.",
+   "float_days": 46
+  },
+  {
+   "id": "S39.lox_in_nose",
+   "name": "Oxygen header tank moved to the nose line and fitted",
+   "vehicle": "ship",
+   "parts": [
+    "ship.tanks.lox-header",
+    "ship.structure.nosecone"
+   ],
+   "place": "Starfactory",
+   "after": [
+    "S39.loxheader",
+    "S39.nosecone"
+   ],
+   "start": "2025-04-07",
+   "end": "2025-04-09",
+   "duration_days": 2,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "Wikipedia, Starship flight test 12 (saved copy); Starship Desk, build history; Ringwatchers, The History of S39 & B19",
+   "url": "https://en.wikipedia.org/wiki/Starship_flight_test_12",
+   "urls": [
+    "https://en.wikipedia.org/wiki/Starship_flight_test_12",
+    "https://starshipdesk.com/strips/",
+    "https://ringwatchers.com/article/s39-b19-history"
+   ],
+   "parallel_with": [],
+   "why": "It goes in while the nose is still open and reachable.",
+   "edge_kind": {
+    "S39.loxheader": "physical",
+    "S39.nosecone": "physical"
+   },
+   "guessed": false,
+   "float_days": 46
+  },
+  {
+   "id": "S39.ch4_in_nose",
+   "name": "Methane header tank and its gas bottles fitted",
+   "vehicle": "ship",
+   "parts": [
+    "ship.tanks.ch4-header",
+    "ship.tanks.header-struts"
+   ],
+   "place": "Starfactory",
+   "after": [
+    "S39.ch4header",
+    "S39.nosecone",
+    "S39.lox_in_nose"
+   ],
+   "start": "2025-04-09",
+   "end": "2025-04-23",
+   "duration_days": 14,
+   "duration_basis": "assumed",
+   "grade": "D",
+   "source": "NASASpaceflight, From Steel Rolls to Starship, 13 Mar 2026",
+   "url": "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/"
+   ],
+   "parallel_with": [],
+   "why": "Both header tanks go in at the same factory stand before the tile pins.",
+   "edge_kind": {
+    "S39.ch4header": "physical",
+    "S39.nosecone": "physical",
+    "S39.lox_in_nose": "resource"
+   },
+   "guessed": true,
+   "date_note": "Only the order is reported; two weeks assumed.",
+   "float_days": 46
+  },
+  {
+   "id": "S39.nosepins",
+   "name": "Tile pins, backup layer and first tiles on the nosecone",
+   "vehicle": "ship",
+   "parts": [
+    "ship.hs.tile-pin",
+    "ship.hs.ablative",
+    "ship.hs.tile-hex"
+   ],
+   "place": "Starfactory",
+   "after": [
+    "S39.ch4_in_nose"
+   ],
+   "start": "2025-04-23",
+   "end": "2025-08-16",
+   "duration_days": 115,
+   "duration_basis": "assumed",
+   "grade": "D",
+   "source": "NASASpaceflight, From Steel Rolls to Starship, 13 Mar 2026",
+   "url": "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/"
+   ],
+   "parallel_with": [
+    "S39.rings.PL",
+    "S39.section.PL",
+    "B19.rings.A6",
+    "B19.section.A6",
+    "B18.build",
+    "G.s36loss",
+    "G.masseys"
+   ],
+   "why": "Pins must be set before tiles can clip on.",
+   "edge_kind": {
+    "S39.ch4_in_nose": "physical"
+   },
+   "guessed": true,
+   "date_note": "Window between two dated events; the real work may be much shorter.",
+   "float_days": 46
+  },
+  {
+   "id": "S39.N3",
+   "name": "Nosecone stacked on the payload bay (piece N:3, nose plus 3 rings)",
+   "vehicle": "ship",
+   "parts": [
+    "SN",
+    "SPL"
+   ],
+   "place": "Starfactory",
+   "after": [
+    "S39.lox_in_nose",
+    "S39.ch4_in_nose",
+    "S39.section.PL",
+    "S39.nosecone"
+   ],
+   "start": "2025-08-16",
+   "end": "2025-08-16",
+   "duration_days": 0,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "Ringwatchers, The History of S39 & B19; Starship Desk, build history; Wikipedia, Starship flight test 12 (saved copy)",
+   "url": "https://ringwatchers.com/article/s39-b19-history",
+   "urls": [
+    "https://ringwatchers.com/article/s39-b19-history",
+    "https://starshipdesk.com/strips/",
+    "https://en.wikipedia.org/wiki/Starship_flight_test_12"
+   ],
+   "parallel_with": [
+    "B18.build",
+    "G.masseys"
+   ],
+   "why": "First join of the ship, done indoors in the factory.",
+   "edge_kind": {
+    "S39.lox_in_nose": "physical",
+    "S39.ch4_in_nose": "physical",
+    "S39.section.PL": "physical",
+    "S39.nosecone": "physical"
+   },
+   "guessed": false,
+   "float_days": 46
+  },
+  {
+   "id": "S39.n3tiles",
+   "name": "Heat shield completed on nose and payload bay",
+   "vehicle": "ship",
+   "parts": [
+    "ship.hs.tile-hex",
+    "ship.hs.tile-nosetip"
+   ],
+   "place": "Starfactory",
+   "after": [
+    "S39.N3",
+    "S39.nosepins"
+   ],
+   "start": "2025-08-16",
+   "end": "2025-10-12",
+   "duration_days": 57,
+   "duration_basis": "computed",
+   "grade": "C",
+   "source": "NASASpaceflight, Sep 2025; Starship Desk, build history",
+   "url": "https://www.nasaspaceflight.com/2025/09/ship-38-pad-1-static-fire-masseys-rebuild/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2025/09/ship-38-pad-1-static-fire-masseys-rebuild/",
+    "https://starshipdesk.com/strips/"
+   ],
+   "parallel_with": [
+    "S39.rings.FX",
+    "S39.dome.FX",
+    "S39.section.FX",
+    "S39.rings.CX",
+    "S39.dome.CX",
+    "S39.section.CX",
+    "S39.rings.A2",
+    "S39.section.A2",
+    "S39.rings.A3",
+    "S39.section.A3",
+    "S39.rings.AX",
+    "S39.dome.AX",
+    "S39.fwdflaps",
+    "B18.build",
+    "G.masseys"
+   ],
+   "why": "Finishing the shield across the new joint is easier indoors.",
+   "edge_kind": {
+    "S39.N3": "physical",
+    "S39.nosepins": "physical"
+   },
+   "guessed": false,
+   "date_note": "NASASpaceflight saw the work under way in late September. End is an upper bound: the piece left the factory on 13 October.",
+   "float_days": 46
+  },
+  {
+   "id": "S39.fwdflaps",
+   "name": "Forward flaps and their covers fitted",
+   "vehicle": "ship",
+   "parts": [
+    "ship.flaps.fwd",
+    "ship.flaps.fwd-aero",
+    "ship.flaps.fwd-actuator"
+   ],
+   "place": "Starfactory",
+   "after": [
+    "S39.N3"
+   ],
+   "start": "2025-09-22",
+   "end": "2025-10-06",
+   "duration_days": 14,
+   "duration_basis": "assumed",
+   "grade": "D",
+   "source": "NASASpaceflight, From Steel Rolls to Starship, 13 Mar 2026; NASASpaceflight, 3 Feb 2026",
+   "url": "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/",
+    "https://www.nasaspaceflight.com/2026/02/booster-19-masseys-cryogenic-testing/"
+   ],
+   "parallel_with": [
+    "S39.section.FX",
+    "S39.rings.CX",
+    "S39.dome.CX",
+    "S39.section.CX",
+    "S39.rings.A2",
+    "S39.section.A2",
+    "S39.rings.A3",
+    "S39.dome.AX",
+    "S39.n3tiles",
+    "B18.build",
+    "G.masseys"
+   ],
+   "why": "The nose is within easy reach on the factory floor.",
+   "edge_kind": {
+    "S39.N3": "physical"
+   },
+   "guessed": true,
+   "date_note": "No date found. They were on by 3 February 2026. Placed in the factory because the described flow puts them there; Ship 40 got its flaps after the same join.",
+   "float_days": 152
+  },
+  {
+   "id": "S39.pez",
+   "name": "Nose piece moved to the bay and satellite dispenser put inside",
+   "vehicle": "ship",
+   "parts": [
+    "ship.payload.dispenser",
+    "SPL",
+    "SN"
+   ],
+   "place": "Mega Bay 2",
+   "after": [
+    "S39.N3",
+    "S39.n3tiles"
+   ],
+   "start": "2025-10-12",
+   "end": "2025-10-13",
+   "duration_days": 1,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "Starship Desk, build history; NASASpaceflight, V3 build and test timelines, 1 Dec 2026",
+   "url": "https://starshipdesk.com/strips/",
+   "urls": [
+    "https://starshipdesk.com/strips/",
+    "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/"
+   ],
+   "parallel_with": [
+    "S39.section.FX",
+    "S39.section.CX",
+    "S39.section.A2",
+    "S39.section.A3",
+    "S39.rings.AX",
+    "S39.dome.AX",
+    "B18.build",
+    "G.masseys"
+   ],
+   "why": "The dispenser goes in from below, before the forward dome closes the payload bay.",
+   "edge_kind": {
+    "S39.N3": "physical",
+    "S39.n3tiles": "resource"
+   },
+   "guessed": false,
+   "float_days": 46
+  },
+  {
+   "id": "S39.N7",
+   "name": "Forward dome section joined to the nose piece (section FX:4, makes N:7)",
+   "vehicle": "ship",
+   "parts": [
+    "SFX"
+   ],
+   "place": "Mega Bay 2",
+   "after": [
+    "S39.pez",
+    "S39.section.FX"
+   ],
+   "start": "2025-10-21",
+   "end": "2025-10-28",
+   "duration_days": 7,
+   "duration_basis": "computed",
+   "grade": "C",
+   "source": "Starship Desk, build history; NASASpaceflight, V3 build and test timelines, 1 Dec 2026; NASASpaceflight, From Steel Rolls to Starship, 13 Mar 2026",
+   "url": "https://starshipdesk.com/strips/",
+   "urls": [
+    "https://starshipdesk.com/strips/",
+    "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+    "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/"
+   ],
+   "parallel_with": [
+    "S39.section.A2",
+    "S39.section.A3",
+    "S39.section.AX",
+    "B19.rings.CX",
+    "B19.dome.CX",
+    "B19.rings.A2",
+    "B19.rings.A3",
+    "B19.rings.A4",
+    "B18.build",
+    "G.masseys"
+   ],
+   "why": "Each new section is lifted to the bottom of the hanging stack and welded on a turntable.",
+   "edge_kind": {
+    "S39.pez": "physical",
+    "S39.section.FX": "physical"
+   },
+   "guessed": false,
+   "other_dates": [
+    {
+     "date": "2025-10-20",
+     "source": "NASASpaceflight, V3 build and test timelines, 1 Dec 2026",
+     "use": "Rolled out 20 October, stacked 21 October; we use the stacking date."
+    }
+   ],
+   "float_days": 46
+  },
+  {
+   "id": "S39.N10",
+   "name": "Section with the dome between the two tanks joined (common dome CX:3, makes N:10)",
+   "vehicle": "ship",
+   "parts": [
+    "SCX"
+   ],
+   "place": "Mega Bay 2",
+   "after": [
+    "S39.N7",
+    "S39.section.CX"
+   ],
+   "start": "2025-10-28",
+   "end": "2025-11-01",
+   "duration_days": 4,
+   "duration_basis": "computed",
+   "grade": "C",
+   "source": "Starship Desk, build history; NASASpaceflight, V3 build and test timelines, 1 Dec 2026",
+   "url": "https://starshipdesk.com/strips/",
+   "urls": [
+    "https://starshipdesk.com/strips/",
+    "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/"
+   ],
+   "parallel_with": [
+    "S39.section.AX",
+    "B19.rings.CX",
+    "B19.dome.CX",
+    "B19.section.CX",
+    "B19.section.A2",
+    "B19.rings.A3",
+    "B19.section.A3",
+    "B19.rings.A4",
+    "B19.rings.A5",
+    "B18.build",
+    "G.masseys"
+   ],
+   "why": "This dome closes the methane tank and starts the oxygen tank.",
+   "edge_kind": {
+    "S39.N7": "physical",
+    "S39.section.CX": "physical"
+   },
+   "guessed": false,
+   "float_days": 46
+  },
+  {
+   "id": "S39.N13",
+   "name": "First oxygen tank barrel joined (A2:3, makes N:13)",
+   "vehicle": "ship",
+   "parts": [
+    "SA2"
+   ],
+   "place": "Mega Bay 2",
+   "after": [
+    "S39.N10",
+    "S39.section.A2"
+   ],
+   "start": "2025-11-01",
+   "end": "2025-11-05",
+   "duration_days": 4,
+   "duration_basis": "computed",
+   "grade": "C",
+   "source": "Starship Desk, build history; NASASpaceflight, V3 build and test timelines, 1 Dec 2026",
+   "url": "https://starshipdesk.com/strips/",
+   "urls": [
+    "https://starshipdesk.com/strips/",
+    "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/"
+   ],
+   "parallel_with": [
+    "S39.section.AX",
+    "B19.section.CX",
+    "B19.section.A2",
+    "B19.section.A3",
+    "B19.rings.A4",
+    "B19.section.A4",
+    "B19.rings.A5",
+    "B19.section.A5",
+    "B19.dome.AX",
+    "B18.build",
+    "G.masseys"
+   ],
+   "why": "Next barrel of the oxygen tank.",
+   "edge_kind": {
+    "S39.N10": "physical",
+    "S39.section.A2": "physical"
+   },
+   "guessed": false,
+   "float_days": 46
+  },
+  {
+   "id": "S39.N17",
+   "name": "Second oxygen tank barrel joined (A3:4, makes N:17)",
+   "vehicle": "ship",
+   "parts": [
+    "SA3"
+   ],
+   "place": "Mega Bay 2",
+   "after": [
+    "S39.N13",
+    "S39.section.A3"
+   ],
+   "start": "2025-11-05",
+   "end": "2025-11-07",
+   "duration_days": 2,
+   "duration_basis": "computed",
+   "grade": "C",
+   "source": "Starship Desk, build history; NASASpaceflight, V3 build and test timelines, 1 Dec 2026",
+   "url": "https://starshipdesk.com/strips/",
+   "urls": [
+    "https://starshipdesk.com/strips/",
+    "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/"
+   ],
+   "parallel_with": [
+    "S39.section.AX",
+    "B19.section.CX",
+    "B19.section.A2",
+    "B19.section.A3",
+    "B19.section.A4",
+    "B19.section.A5",
+    "B19.dome.AX",
+    "B19.dome.FX",
+    "G.masseys"
+   ],
+   "why": "Last plain barrel before the pipe goes in.",
+   "edge_kind": {
+    "S39.N13": "physical",
+    "S39.section.A3": "physical"
+   },
+   "guessed": false,
+   "other_dates": [
+    {
+     "date": "2025-11-04",
+     "source": "NASASpaceflight, V3 build and test timelines, 1 Dec 2026",
+     "use": "One day earlier; two dated entries at Starship Desk say 5 November."
+    }
+   ],
+   "float_days": 46
+  },
+  {
+   "id": "S39.downcomer",
+   "name": "Long methane pipe put through the oxygen tank (downcomer)",
+   "vehicle": "ship",
+   "parts": [
+    "ship.plumbing.methane-downcomer"
+   ],
+   "place": "Mega Bay 2",
+   "after": [
+    "S39.N17"
+   ],
+   "start": "2025-11-07",
+   "end": "2025-11-09",
+   "duration_days": 2,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "Starship Desk, build history; NASASpaceflight, V3 build and test timelines, 1 Dec 2026",
+   "url": "https://starshipdesk.com/strips/",
+   "urls": [
+    "https://starshipdesk.com/strips/",
+    "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/"
+   ],
+   "parallel_with": [
+    "S39.section.AX",
+    "B19.section.CX",
+    "B19.section.A2",
+    "B19.section.A3",
+    "B19.section.A4",
+    "B19.section.A5",
+    "B19.rings.AX",
+    "B19.dome.AX",
+    "B19.dome.FX",
+    "G.masseys"
+   ],
+   "why": "The long fuel pipe must go up through the oxygen tank before the aft dome closes it.",
+   "edge_kind": {
+    "S39.N17": "physical"
+   },
+   "guessed": false,
+   "other_dates": [
+    {
+     "date": "2025-11-08",
+     "source": "Starship Desk, build history",
+     "use": "Lifted clear of the jig on the 8th; NASASpaceflight gives the 9th. We span both."
+    }
+   ],
+   "float_days": 46
+  },
+  {
+   "id": "S39.stacked",
+   "name": "Engine section joined: Ship 39 fully stacked (AX:4)",
+   "vehicle": "ship",
+   "parts": [
+    "SAX"
+   ],
+   "place": "Mega Bay 2",
+   "after": [
+    "S39.downcomer",
+    "S39.section.AX"
+   ],
+   "start": "2025-11-15",
+   "end": "2025-11-15",
+   "duration_days": 0,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "NASASpaceflight, V3 build and test timelines, 1 Dec 2026; NASASpaceflight, 21 Nov 2025; Starship Desk, build history",
+   "url": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+    "https://www.nasaspaceflight.com/2025/11/booster-18-anomaly-proof-testing/",
+    "https://starshipdesk.com/strips/"
+   ],
+   "parallel_with": [
+    "B19.section.CX",
+    "B19.section.A2",
+    "B19.section.A3",
+    "B19.section.A4",
+    "B19.section.A5",
+    "B19.rings.F2",
+    "B19.rings.FX",
+    "B19.dome.FX",
+    "G.masseys"
+   ],
+   "why": "The engine end goes on last and closes the oxygen tank.",
+   "edge_kind": {
+    "S39.downcomer": "physical",
+    "S39.section.AX": "physical"
+   },
+   "guessed": false,
+   "other_dates": [
+    {
+     "date": "2025-11-13",
+     "source": "Ringwatchers, The History of S39 & B19",
+     "use": "Not used: four NASASpaceflight articles and Starship Desk say 15 November. The 13th may be the section arriving."
+    }
+   ],
+   "float_days": 46
+  },
+  {
+   "id": "B18.build",
+   "name": "Booster 18, the booster first meant for this flight, is built",
+   "vehicle": "B18",
+   "parts": [],
+   "place": "Mega Bay 1",
+   "after": [],
+   "start": "2025-05-19",
+   "end": "2025-11-05",
+   "duration_days": 170,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "Starship Desk, build history; NASASpaceflight, V3 build and test timelines, 1 Dec 2026; NASASpaceflight, 21 Nov 2025",
+   "url": "https://starshipdesk.com/strips/",
+   "urls": [
+    "https://starshipdesk.com/strips/",
+    "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+    "https://www.nasaspaceflight.com/2025/11/booster-18-anomaly-proof-testing/"
+   ],
+   "parallel_with": [
+    "S39.rings.PL",
+    "S39.section.PL",
+    "S39.rings.FX",
+    "S39.dome.FX",
+    "S39.section.FX",
+    "S39.rings.CX",
+    "S39.dome.CX",
+    "S39.section.CX",
+    "S39.rings.A2",
+    "S39.section.A2",
+    "S39.rings.A3",
+    "S39.section.A3",
+    "S39.rings.AX",
+    "S39.dome.AX",
+    "S39.section.AX",
+    "B19.rings.CX",
+    "B19.dome.CX",
+    "B19.section.CX",
+    "B19.rings.A2",
+    "B19.section.A2",
+    "B19.rings.A3",
+    "B19.section.A3",
+    "B19.rings.A4",
+    "B19.section.A4",
+    "B19.rings.A5",
+    "B19.section.A5",
+    "B19.rings.A6",
+    "B19.section.A6",
+    "B19.dome.AX",
+    "S39.nosepins",
+    "S39.N3",
+    "S39.n3tiles",
+    "S39.fwdflaps",
+    "S39.pez",
+    "S39.N7",
+    "S39.N10",
+    "S39.N13",
+    "G.s36loss",
+    "G.masseys"
+   ],
+   "why": "Flight 12 was planned as Ship 39 on Booster 18.",
+   "edge_kind": {},
+   "guessed": false,
+   "other_dates": [
+    {
+     "date": "2025-05-14",
+     "source": "NASASpaceflight, V3 build and test timelines, 1 Dec 2026",
+     "use": "First section rolled in on 14 May; first join about 19-20 May."
+    }
+   ],
+   "float_days": 0
+  },
+  {
+   "id": "B18.roll",
+   "name": "Booster 18 goes to Massey's for proof testing",
+   "vehicle": "B18",
+   "parts": [],
+   "place": "Massey's test site",
+   "after": [
+    "B18.build"
+   ],
+   "start": "2025-11-20",
+   "end": "2025-11-20",
+   "duration_days": 0,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "NASASpaceflight, 21 Nov 2025; Wikipedia, Starship flight test 12 (saved copy); Starship Desk, build history",
+   "url": "https://www.nasaspaceflight.com/2025/11/booster-18-anomaly-proof-testing/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2025/11/booster-18-anomaly-proof-testing/",
+    "https://en.wikipedia.org/wiki/Starship_flight_test_12",
+    "https://starshipdesk.com/strips/"
+   ],
+   "parallel_with": [
+    "B19.section.A3",
+    "B19.section.A4",
+    "B19.section.A5",
+    "B19.section.AX",
+    "B19.section.F2",
+    "B19.rings.F3",
+    "G.masseys"
+   ],
+   "why": "A booster is proof tested before its engines go in.",
+   "edge_kind": {
+    "B18.build": "physical"
+   },
+   "guessed": false,
+   "float_days": 0
+  },
+  {
+   "id": "B18.loss",
+   "name": "Booster 18 is destroyed in a gas pressure test",
+   "vehicle": "B18",
+   "parts": [],
+   "place": "Massey's test site",
+   "after": [
+    "B18.roll"
+   ],
+   "start": "2025-11-21",
+   "end": "2025-11-21",
+   "duration_days": 0,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "NASASpaceflight, 21 Nov 2025; Wikipedia, Starship flight test 12 (saved copy)",
+   "url": "https://www.nasaspaceflight.com/2025/11/booster-18-anomaly-proof-testing/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2025/11/booster-18-anomaly-proof-testing/",
+    "https://en.wikipedia.org/wiki/Starship_flight_test_12"
+   ],
+   "parallel_with": [
+    "B19.section.A4",
+    "B19.section.A5",
+    "B19.section.AX",
+    "B19.section.F2",
+    "B19.rings.F3",
+    "B19.section.FX",
+    "G.masseys"
+   ],
+   "why": "Its oxygen tank burst; a pressure bottle in a chine is the suspected cause. Booster 19 became the Flight 12 booster.",
+   "edge_kind": {
+    "B18.roll": "physical"
+   },
+   "guessed": false,
+   "spacex_says": "22 Nov 2025: 'The Starbase team plans to have the next Super Heavy booster stacked in December' (post quoted by NASASpaceflight)",
+   "float_days": 0
+  },
+  {
+   "id": "B19.M7",
+   "name": "First oxygen barrel and the dome between the tanks joined (A2:4 and CX:3, makes M:7)",
+   "vehicle": "booster",
+   "parts": [
+    "BA2",
+    "BCX"
+   ],
+   "place": "Mega Bay 1",
+   "after": [
+    "B18.loss",
+    "B19.section.A2",
+    "B19.section.CX"
+   ],
+   "start": "2025-11-25",
+   "end": "2025-11-28",
+   "duration_days": 3,
+   "duration_basis": "computed",
+   "grade": "C",
+   "source": "Starship Desk, build history; Ringwatchers, The History of S39 & B19; NASASpaceflight, 28 Nov 2025; Wikipedia, Starship flight test 12 (saved copy)",
+   "url": "https://starshipdesk.com/strips/",
+   "urls": [
+    "https://starshipdesk.com/strips/",
+    "https://ringwatchers.com/article/s39-b19-history",
+    "https://www.nasaspaceflight.com/2025/11/booster-19-stacking-spacex-forward/",
+    "https://en.wikipedia.org/wiki/Starship_flight_test_12"
+   ],
+   "parallel_with": [
+    "B19.section.AX",
+    "B19.section.F2",
+    "B19.section.F3",
+    "B19.section.FX",
+    "G.masseys",
+    "G.s391"
+   ],
+   "why": "The oxygen tank is built from its top dome downwards.",
+   "edge_kind": {
+    "B18.loss": "role",
+    "B19.section.A2": "physical",
+    "B19.section.CX": "physical"
+   },
+   "guessed": false,
+   "other_dates": [
+    {
+     "date": "2025-11-25",
+     "source": "NASASpaceflight, V3 build and test timelines, 1 Dec 2026",
+     "use": "First section moved in. Used as the start."
+    },
+    {
+     "date": "2025-11-26",
+     "source": "Ringwatchers, The History of S39 & B19",
+     "use": "Common dome moved in, called the start of stacking."
+    },
+    {
+     "date": "2025-11-27",
+     "source": "Wikipedia, Starship flight test 12 (saved copy); Starship Desk, build history",
+     "use": "Used as the date of the first join."
+    }
+   ],
+   "date_note": "Three events, not one disagreement. Start is the logged lift. End is the next lift, by which time the weld must have been finished, so the length is an upper bound.",
+   "float_days": 0
+  },
+  {
+   "id": "B19.M11",
+   "name": "Next oxygen tank barrel joined (A3:4, makes M:11)",
+   "vehicle": "booster",
+   "parts": [
+    "BA3"
+   ],
+   "place": "Mega Bay 1",
+   "after": [
+    "B19.M7",
+    "B19.section.A3"
+   ],
+   "start": "2025-11-28",
+   "end": "2025-11-30",
+   "duration_days": 2,
+   "duration_basis": "computed",
+   "grade": "C",
+   "source": "Starship Desk, build history; NASASpaceflight, From Steel Rolls to Starship, 13 Mar 2026",
+   "url": "https://starshipdesk.com/strips/",
+   "urls": [
+    "https://starshipdesk.com/strips/",
+    "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/"
+   ],
+   "parallel_with": [
+    "B19.section.AX",
+    "B19.section.F2",
+    "B19.section.F3",
+    "B19.section.FX",
+    "G.masseys",
+    "G.s391"
+   ],
+   "why": "The stack is lifted, the next barrel goes underneath and is welded.",
+   "edge_kind": {
+    "B19.M7": "physical",
+    "B19.section.A3": "physical"
+   },
+   "guessed": false,
+   "float_days": 0
+  },
+  {
+   "id": "B19.M15",
+   "name": "Next oxygen tank barrel joined (A4:4, makes M:15)",
+   "vehicle": "booster",
+   "parts": [
+    "BA4"
+   ],
+   "place": "Mega Bay 1",
+   "after": [
+    "B19.M11",
+    "B19.section.A4"
+   ],
+   "start": "2025-11-30",
+   "end": "2025-12-02",
+   "duration_days": 2,
+   "duration_basis": "computed",
+   "grade": "C",
+   "source": "Starship Desk, build history; NASASpaceflight, From Steel Rolls to Starship, 13 Mar 2026",
+   "url": "https://starshipdesk.com/strips/",
+   "urls": [
+    "https://starshipdesk.com/strips/",
+    "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/"
+   ],
+   "parallel_with": [
+    "B19.section.AX",
+    "B19.section.F2",
+    "B19.section.F3",
+    "B19.section.FX",
+    "G.masseys",
+    "G.s391"
+   ],
+   "why": "The stack is lifted, the next barrel goes underneath and is welded.",
+   "edge_kind": {
+    "B19.M11": "physical",
+    "B19.section.A4": "physical"
+   },
+   "guessed": false,
+   "float_days": 0
+  },
+  {
+   "id": "B19.M19",
+   "name": "Next oxygen tank barrel joined (A5:4, makes M:19)",
+   "vehicle": "booster",
+   "parts": [
+    "BA5"
+   ],
+   "place": "Mega Bay 1",
+   "after": [
+    "B19.M15",
+    "B19.section.A5"
+   ],
+   "start": "2025-12-02",
+   "end": "2025-12-04",
+   "duration_days": 2,
+   "duration_basis": "computed",
+   "grade": "C",
+   "source": "Starship Desk, build history; NASASpaceflight, From Steel Rolls to Starship, 13 Mar 2026",
+   "url": "https://starshipdesk.com/strips/",
+   "urls": [
+    "https://starshipdesk.com/strips/",
+    "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/"
+   ],
+   "parallel_with": [
+    "B19.section.AX",
+    "B19.section.F2",
+    "B19.section.F3",
+    "B19.section.FX",
+    "G.masseys",
+    "G.s391"
+   ],
+   "why": "The stack is lifted, the next barrel goes underneath and is welded.",
+   "edge_kind": {
+    "B19.M15": "physical",
+    "B19.section.A5": "physical"
+   },
+   "guessed": false,
+   "float_days": 0
+  },
+  {
+   "id": "B19.M23",
+   "name": "Next oxygen tank barrel joined (A6:4, makes M:23)",
+   "vehicle": "booster",
+   "parts": [
+    "BA6"
+   ],
+   "place": "Mega Bay 1",
+   "after": [
+    "B19.M19",
+    "B19.section.A6"
+   ],
+   "start": "2025-12-04",
+   "end": "2025-12-06",
+   "duration_days": 2,
+   "duration_basis": "computed",
+   "grade": "C",
+   "source": "Starship Desk, build history; NASASpaceflight, From Steel Rolls to Starship, 13 Mar 2026",
+   "url": "https://starshipdesk.com/strips/",
+   "urls": [
+    "https://starshipdesk.com/strips/",
+    "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/"
+   ],
+   "parallel_with": [
+    "B19.section.AX",
+    "B19.section.F2",
+    "B19.section.F3",
+    "B19.section.FX",
+    "B19.ch4landing",
+    "G.masseys",
+    "G.s391"
+   ],
+   "why": "The stack is lifted, the next barrel goes underneath and is welded.",
+   "edge_kind": {
+    "B19.M19": "physical",
+    "B19.section.A6": "physical"
+   },
+   "guessed": false,
+   "float_days": 0
+  },
+  {
+   "id": "B19.ch4landing",
+   "name": "Methane landing tank delivered and fitted",
+   "vehicle": "booster",
+   "parts": [
+    "booster.tanks.ch4-landing"
+   ],
+   "place": "Mega Bay 1",
+   "after": [
+    "B19.M19"
+   ],
+   "start": "2025-12-04",
+   "end": "2025-12-11",
+   "duration_days": 7,
+   "duration_basis": "computed",
+   "grade": "C",
+   "source": "Starship Desk, build history; NASASpaceflight, 23 Dec 2025",
+   "url": "https://starshipdesk.com/strips/",
+   "urls": [
+    "https://starshipdesk.com/strips/",
+    "https://www.nasaspaceflight.com/2025/12/flight-12-vehicles-2026/"
+   ],
+   "parallel_with": [
+    "B19.section.AX",
+    "B19.section.F2",
+    "B19.section.F3",
+    "B19.section.FX",
+    "B19.M23",
+    "B19.tube",
+    "G.masseys",
+    "G.s391",
+    "S39.copv"
+   ],
+   "why": "It sits inside the oxygen tank, so it goes in before the bottom is closed.",
+   "edge_kind": {
+    "B19.M19": "resource"
+   },
+   "guessed": false,
+   "date_note": "Only the delivery is logged. End is an upper bound.",
+   "float_days": 2
+  },
+  {
+   "id": "B19.tube",
+   "name": "Giant fuel pipe put through the oxygen tank (transfer tube)",
+   "vehicle": "booster",
+   "parts": [
+    "booster.plumbing.transfer-tube"
+   ],
+   "place": "Mega Bay 1",
+   "after": [
+    "B19.M23"
+   ],
+   "start": "2025-12-06",
+   "end": "2025-12-11",
+   "duration_days": 5,
+   "duration_basis": "computed",
+   "grade": "C",
+   "source": "Starship Desk, build history; NASASpaceflight, From Steel Rolls to Starship, 13 Mar 2026; NASASpaceflight, 23 Dec 2025",
+   "url": "https://starshipdesk.com/strips/",
+   "urls": [
+    "https://starshipdesk.com/strips/",
+    "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/",
+    "https://www.nasaspaceflight.com/2025/12/flight-12-vehicles-2026/"
+   ],
+   "parallel_with": [
+    "B19.section.F2",
+    "B19.section.F3",
+    "B19.section.FX",
+    "B19.ch4landing",
+    "G.masseys",
+    "G.s391",
+    "S39.copv"
+   ],
+   "why": "It runs the full length of the oxygen tank and must be in place before the aft section closes it.",
+   "edge_kind": {
+    "B19.M23": "physical"
+   },
+   "guessed": false,
+   "date_note": "Delivery logged 6 December. End is an upper bound: the oxygen landing tank came next, on the 11th.",
+   "float_days": 0
+  },
+  {
+   "id": "B19.loxlanding",
+   "name": "Oxygen landing tank installed",
+   "vehicle": "booster",
+   "parts": [
+    "booster.tanks.lox-header"
+   ],
+   "place": "Mega Bay 1",
+   "after": [
+    "B19.M23",
+    "B19.tube"
+   ],
+   "start": "2025-12-11",
+   "end": "2025-12-13",
+   "duration_days": 2,
+   "duration_basis": "computed",
+   "grade": "C",
+   "source": "Starship Desk, build history; NASASpaceflight, From Steel Rolls to Starship, 13 Mar 2026",
+   "url": "https://starshipdesk.com/strips/",
+   "urls": [
+    "https://starshipdesk.com/strips/",
+    "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/"
+   ],
+   "parallel_with": [
+    "B19.section.F3",
+    "G.masseys",
+    "G.s391",
+    "S39.copv"
+   ],
+   "why": "Mounted to the 23-ring stack before the aft section.",
+   "edge_kind": {
+    "B19.M23": "physical",
+    "B19.tube": "resource"
+   },
+   "guessed": false,
+   "float_days": 0
+  },
+  {
+   "id": "B19.A25",
+   "name": "Engine section joined: oxygen tank complete (AX:2, makes A:25)",
+   "vehicle": "booster",
+   "parts": [
+    "BAX"
+   ],
+   "place": "Mega Bay 1",
+   "after": [
+    "B19.M23",
+    "B19.tube",
+    "B19.ch4landing",
+    "B19.loxlanding",
+    "B19.section.AX"
+   ],
+   "start": "2025-12-13",
+   "end": "2025-12-16",
+   "duration_days": 3,
+   "duration_basis": "computed",
+   "grade": "C",
+   "source": "Starship Desk, build history; NASASpaceflight, From Steel Rolls to Starship, 13 Mar 2026",
+   "url": "https://starshipdesk.com/strips/",
+   "urls": [
+    "https://starshipdesk.com/strips/",
+    "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/"
+   ],
+   "parallel_with": [
+    "G.masseys",
+    "G.s391",
+    "S39.copv"
+   ],
+   "why": "The 23-ring tank is craned over the engine section; only one turntable in the bay can carry it.",
+   "edge_kind": {
+    "B19.M23": "physical",
+    "B19.tube": "physical",
+    "B19.ch4landing": "physical",
+    "B19.loxlanding": "physical",
+    "B19.section.AX": "physical"
+   },
+   "guessed": false,
+   "float_days": 0
+  },
+  {
+   "id": "B19.F7",
+   "name": "Methane tank begun: top section set on its first barrel (FX:3 on F2:4, makes F:7)",
+   "vehicle": "booster",
+   "parts": [
+    "BF2",
+    "BFX",
+    "booster.staging.integrated-hot-stage"
+   ],
+   "place": "Mega Bay 1",
+   "after": [
+    "B19.A25",
+    "B19.section.F2",
+    "B19.section.FX"
+   ],
+   "start": "2025-12-16",
+   "end": "2025-12-20",
+   "duration_days": 4,
+   "duration_basis": "computed",
+   "grade": "C",
+   "source": "Starship Desk, build history; NASASpaceflight, From Steel Rolls to Starship, 13 Mar 2026; NASASpaceflight, V3 build and test timelines, 1 Dec 2026",
+   "url": "https://starshipdesk.com/strips/",
+   "urls": [
+    "https://starshipdesk.com/strips/",
+    "https://www.nasaspaceflight.com/2026/03/steel-rolls-to-starship/",
+    "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/"
+   ],
+   "parallel_with": [
+    "G.masseys",
+    "G.s391",
+    "S39.copv"
+   ],
+   "why": "The methane tank starts from its top, which carries the built-in hot stage. The factory account puts it after the oxygen tank.",
+   "edge_kind": {
+    "B19.A25": "resource",
+    "B19.section.F2": "physical",
+    "B19.section.FX": "physical"
+   },
+   "guessed": false,
+   "other_dates": [
+    {
+     "date": "2025-12-17",
+     "source": "Fan wiki (Fandom), seen only as a search summary by an earlier team; not re-read",
+     "use": "F2:4 arriving on the 17th; we use the 16th from the log we opened."
+    }
+   ],
+   "float_days": 0
+  },
+  {
+   "id": "B19.F11",
+   "name": "Last barrel joined: methane tank complete (F3:4, makes F:11)",
+   "vehicle": "booster",
+   "parts": [
+    "BF3"
+   ],
+   "place": "Mega Bay 1",
+   "after": [
+    "B19.F7",
+    "B19.section.F3"
+   ],
+   "start": "2025-12-20",
+   "end": "2025-12-23",
+   "duration_days": 3,
+   "duration_basis": "computed",
+   "grade": "C",
+   "source": "Starship Desk, build history; NASASpaceflight, 23 Dec 2025",
+   "url": "https://starshipdesk.com/strips/",
+   "urls": [
+    "https://starshipdesk.com/strips/",
+    "https://www.nasaspaceflight.com/2025/12/flight-12-vehicles-2026/"
+   ],
+   "parallel_with": [
+    "G.masseys",
+    "G.s391",
+    "S39.copv"
+   ],
+   "why": "Last barrel; it goes underneath the other two.",
+   "edge_kind": {
+    "B19.F7": "physical",
+    "B19.section.F3": "physical"
+   },
+   "guessed": false,
+   "float_days": 0
+  },
+  {
+   "id": "B19.stacked",
+   "name": "Methane tank set on oxygen tank: Booster 19 fully stacked",
+   "vehicle": "booster",
+   "parts": [
+    "BF3",
+    "BCX"
+   ],
+   "place": "Mega Bay 1",
+   "after": [
+    "B19.A25",
+    "B19.F11"
+   ],
+   "start": "2025-12-23",
+   "end": "2025-12-24",
+   "duration_days": 1,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "NASASpaceflight, 23 Dec 2025; Ringwatchers, The History of S39 & B19; Starship Desk, build history; Wikipedia, Starship flight test 12 (saved copy)",
+   "url": "https://www.nasaspaceflight.com/2025/12/flight-12-vehicles-2026/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2025/12/flight-12-vehicles-2026/",
+    "https://ringwatchers.com/article/s39-b19-history",
+    "https://starshipdesk.com/strips/",
+    "https://en.wikipedia.org/wiki/Starship_flight_test_12"
+   ],
+   "parallel_with": [
+    "G.masseys",
+    "G.s391"
+   ],
+   "why": "The two halves meet and are welded by hand.",
+   "edge_kind": {
+    "B19.A25": "physical",
+    "B19.F11": "physical"
+   },
+   "guessed": false,
+   "other_dates": [
+    {
+     "date": "2025-12-23",
+     "source": "Ringwatchers, The History of S39 & B19; Starship Desk, build history",
+     "use": "Used as the start of the join."
+    },
+    {
+     "date": "2025-12-24",
+     "source": "Wikipedia, Starship flight test 12 (saved copy); NASASpaceflight, V3 build and test timelines, 1 Dec 2026",
+     "use": "Used as the end."
+    },
+    {
+     "date": "2025-12-26",
+     "source": "NASASpaceflight, 3 Feb 2026",
+     "use": "Given as the start of outfitting."
+    }
+   ],
+   "date_note": "At 16:21 local time on the 23rd NASASpaceflight posted that the lifting stand had just moved in; SpaceX posted 'Stack complete' at 10:53 on the 24th. Times computed from the post numbers. The join falls between them.",
+   "spacex_says": "24 Dec 2025: 'Stack complete'",
+   "float_days": 0
+  },
+  {
+   "id": "B19.chines",
+   "name": "Long side covers and gas bottles fitted (chines and COPVs)",
+   "vehicle": "booster",
+   "parts": [
+    "booster.structure.chines",
+    "booster.plumbing.copvs",
+    "booster.avionics.chine-units"
+   ],
+   "place": "Mega Bay 1",
+   "after": [
+    "B19.stacked"
+   ],
+   "start": "2025-12-24",
+   "end": "2026-01-30",
+   "duration_days": 37,
+   "duration_basis": "computed",
+   "grade": "C",
+   "source": "Ringwatchers, The History of S39 & B19; NASASpaceflight, 3 Feb 2026",
+   "url": "https://ringwatchers.com/article/s39-b19-history",
+   "urls": [
+    "https://ringwatchers.com/article/s39-b19-history",
+    "https://www.nasaspaceflight.com/2026/02/booster-19-masseys-cryogenic-testing/"
+   ],
+   "parallel_with": [
+    "B19.outfit",
+    "G.masseys",
+    "G.s391",
+    "S39.aftflaps"
+   ],
+   "why": "The chines run across the joint between the tanks, so they follow stacking.",
+   "edge_kind": {
+    "B19.stacked": "physical"
+   },
+   "guessed": false,
+   "date_note": "Window only. Ringwatchers says chines and other hardware were fitted between stacking and testing.",
+   "float_days": 0
+  },
+  {
+   "id": "B19.outfit",
+   "name": "Other outfitting for the proof test",
+   "vehicle": "booster",
+   "parts": [
+    "booster.plumbing.aft-lines",
+    "booster.avionics.raceway"
+   ],
+   "place": "Mega Bay 1",
+   "after": [
+    "B19.stacked"
+   ],
+   "start": "2025-12-24",
+   "end": "2026-01-30",
+   "duration_days": 37,
+   "duration_basis": "computed",
+   "grade": "C",
+   "source": "NASASpaceflight, 3 Feb 2026; Ringwatchers, The History of S39 & B19",
+   "url": "https://www.nasaspaceflight.com/2026/02/booster-19-masseys-cryogenic-testing/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2026/02/booster-19-masseys-cryogenic-testing/",
+    "https://ringwatchers.com/article/s39-b19-history"
+   ],
+   "parallel_with": [
+    "B19.chines",
+    "G.masseys",
+    "G.s391",
+    "S39.aftflaps"
+   ],
+   "why": "Lines, wiring and valves must be in before the tanks can be pressurised.",
+   "edge_kind": {
+    "B19.stacked": "physical"
+   },
+   "guessed": false,
+   "date_note": "Window only; it may contain waiting. NASASpaceflight thought the extra time was care taken after Booster 18.",
+   "float_days": 1
+  },
+  {
+   "id": "B19.sim",
+   "name": "Booster 19 lifted onto the stand that imitates engine thrust (thrust simulator)",
+   "vehicle": "booster",
+   "parts": [],
+   "place": "Mega Bay 1",
+   "after": [
+    "B19.chines",
+    "B19.outfit"
+   ],
+   "start": "2026-01-31",
+   "end": "2026-01-31",
+   "duration_days": 0,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "Ringwatchers, The History of S39 & B19; Starship Desk, build history",
+   "url": "https://ringwatchers.com/article/s39-b19-history",
+   "urls": [
+    "https://ringwatchers.com/article/s39-b19-history",
+    "https://starshipdesk.com/strips/"
+   ],
+   "parallel_with": [
+    "G.masseys",
+    "G.s391"
+   ],
+   "why": "The stand pushes on the engine section to imitate thrust.",
+   "edge_kind": {
+    "B19.chines": "physical",
+    "B19.outfit": "physical"
+   },
+   "guessed": false,
+   "float_days": 0
+  },
+  {
+   "id": "B19.roll1",
+   "name": "First trip out: Booster 19 to the proof site (rollout 1, Massey's)",
+   "vehicle": "booster",
+   "parts": [],
+   "place": "Massey's test site",
+   "after": [
+    "B19.sim"
+   ],
+   "start": "2026-02-01",
+   "end": "2026-02-01",
+   "duration_days": 0,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "Ringwatchers, The History of S39 & B19; NASASpaceflight, 3 Feb 2026; Starship Desk, build history; Wikipedia, Starship flight test 12 (saved copy)",
+   "url": "https://ringwatchers.com/article/s39-b19-history",
+   "urls": [
+    "https://ringwatchers.com/article/s39-b19-history",
+    "https://www.nasaspaceflight.com/2026/02/booster-19-masseys-cryogenic-testing/",
+    "https://starshipdesk.com/strips/",
+    "https://en.wikipedia.org/wiki/Starship_flight_test_12"
+   ],
+   "parallel_with": [
+    "G.masseys",
+    "G.s391"
+   ],
+   "why": "Proof testing happens away from the factory.",
+   "edge_kind": {
+    "B19.sim": "physical"
+   },
+   "guessed": false,
+   "float_days": 0
+  },
+  {
+   "id": "B19.ambient",
+   "name": "Gas pressure test at room temperature (ambient test)",
+   "vehicle": "booster",
+   "parts": [],
+   "place": "Massey's test site",
+   "after": [
+    "B19.roll1"
+   ],
+   "start": "2026-02-01",
+   "end": "2026-02-02",
+   "duration_days": 1,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "NASASpaceflight, 3 Feb 2026; Starship Desk, build history",
+   "url": "https://www.nasaspaceflight.com/2026/02/booster-19-masseys-cryogenic-testing/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2026/02/booster-19-masseys-cryogenic-testing/",
+    "https://starshipdesk.com/strips/"
+   ],
+   "parallel_with": [
+    "G.masseys",
+    "G.s391"
+   ],
+   "why": "Leaks and valves are checked with gas first. This is the test that destroyed Booster 18.",
+   "edge_kind": {
+    "B19.roll1": "physical"
+   },
+   "guessed": false,
+   "other_dates": [
+    {
+     "date": "2026-02-01",
+     "source": "Starship Desk, build history",
+     "use": "Start; NASASpaceflight says 2 February. We span both."
+    }
+   ],
+   "float_days": 0
+  },
+  {
+   "id": "B19.cryo1",
+   "name": "Cold strength test 1, part full (cryogenic proof)",
+   "vehicle": "booster",
+   "parts": [],
+   "place": "Massey's test site",
+   "after": [
+    "B19.ambient"
+   ],
+   "start": "2026-02-02",
+   "end": "2026-02-02",
+   "duration_days": 0,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "Ringwatchers, The History of S39 & B19; Starship Desk, build history",
+   "url": "https://ringwatchers.com/article/s39-b19-history",
+   "urls": [
+    "https://ringwatchers.com/article/s39-b19-history",
+    "https://starshipdesk.com/strips/"
+   ],
+   "parallel_with": [
+    "G.masseys",
+    "G.s391"
+   ],
+   "why": "A small cold load before a full one. A chine panel near where Booster 18 failed was removed and refitted just before.",
+   "edge_kind": {
+    "B19.ambient": "test sequence"
+   },
+   "guessed": false,
+   "float_days": 0
+  },
+  {
+   "id": "B19.cryo2",
+   "name": "Cold strength test 2, both tanks full (cryogenic proof)",
+   "vehicle": "booster",
+   "parts": [],
+   "place": "Massey's test site",
+   "after": [
+    "B19.cryo1"
+   ],
+   "start": "2026-02-04",
+   "end": "2026-02-04",
+   "duration_days": 0,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "Ringwatchers, The History of S39 & B19; Starship Desk, build history",
+   "url": "https://ringwatchers.com/article/s39-b19-history",
+   "urls": [
+    "https://ringwatchers.com/article/s39-b19-history",
+    "https://starshipdesk.com/strips/"
+   ],
+   "parallel_with": [
+    "G.masseys",
+    "G.s391"
+   ],
+   "why": "First full cold load.",
+   "edge_kind": {
+    "B19.cryo1": "test sequence"
+   },
+   "guessed": false,
+   "float_days": 0
+  },
+  {
+   "id": "B19.cryo3",
+   "name": "Cold strength test 3 (cryogenic proof)",
+   "vehicle": "booster",
+   "parts": [],
+   "place": "Massey's test site",
+   "after": [
+    "B19.cryo2"
+   ],
+   "start": "2026-02-06",
+   "end": "2026-02-06",
+   "duration_days": 0,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "Ringwatchers, The History of S39 & B19; Starship Desk, build history",
+   "url": "https://ringwatchers.com/article/s39-b19-history",
+   "urls": [
+    "https://ringwatchers.com/article/s39-b19-history",
+    "https://starshipdesk.com/strips/"
+   ],
+   "parallel_with": [
+    "G.masseys",
+    "G.s391"
+   ],
+   "why": "Repeat with simulated thrust.",
+   "edge_kind": {
+    "B19.cryo2": "test sequence"
+   },
+   "guessed": false,
+   "float_days": 0
+  },
+  {
+   "id": "B19.cryo4",
+   "name": "Cold strength test 4 (cryogenic proof)",
+   "vehicle": "booster",
+   "parts": [],
+   "place": "Massey's test site",
+   "after": [
+    "B19.cryo3"
+   ],
+   "start": "2026-02-07",
+   "end": "2026-02-07",
+   "duration_days": 0,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "Ringwatchers, The History of S39 & B19; Starship Desk, build history",
+   "url": "https://ringwatchers.com/article/s39-b19-history",
+   "urls": [
+    "https://ringwatchers.com/article/s39-b19-history",
+    "https://starshipdesk.com/strips/"
+   ],
+   "parallel_with": [
+    "G.masseys",
+    "G.s391"
+   ],
+   "why": "Last proof load.",
+   "edge_kind": {
+    "B19.cryo3": "test sequence"
+   },
+   "guessed": false,
+   "spacex_says": "'Cryoproof operations complete for the first time with a Super Heavy V3 booster'",
+   "float_days": 0
+  },
+  {
+   "id": "B19.back1",
+   "name": "Booster 19 back to its bay (rollback 1, Mega Bay 1)",
+   "vehicle": "booster",
+   "parts": [],
+   "place": "Mega Bay 1",
+   "after": [
+    "B19.cryo4"
+   ],
+   "start": "2026-02-08",
+   "end": "2026-02-09",
+   "duration_days": 1,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "Ringwatchers, The History of S39 & B19; NASASpaceflight, 11 Feb 2026; Starship Desk, build history",
+   "url": "https://ringwatchers.com/article/s39-b19-history",
+   "urls": [
+    "https://ringwatchers.com/article/s39-b19-history",
+    "https://www.nasaspaceflight.com/2026/02/booster-19-testing-upgraded-masseys/",
+    "https://starshipdesk.com/strips/"
+   ],
+   "parallel_with": [
+    "G.masseys",
+    "G.s391"
+   ],
+   "why": "Engines and fins go on after the tanks are proven.",
+   "edge_kind": {
+    "B19.cryo4": "test sequence"
+   },
+   "guessed": false,
+   "other_dates": [
+    {
+     "date": "2026-02-08",
+     "source": "Ringwatchers, The History of S39 & B19",
+     "use": "An overnight move: left on the 8th, home by the morning of the 9th."
+    }
+   ],
+   "float_days": 0
+  },
+  {
+   "id": "B19.fins",
+   "name": "Three grid fins fitted",
+   "vehicle": "booster",
+   "parts": [
+    "booster.gridfins.fin",
+    "booster.gridfins.shaft"
+   ],
+   "place": "Mega Bay 1",
+   "after": [
+    "B19.back1"
+   ],
+   "start": "2026-02-13",
+   "end": "2026-02-27",
+   "duration_days": 14,
+   "duration_basis": "assumed",
+   "grade": "C",
+   "source": "NASASpaceflight, 27 Feb 2026; NASASpaceflight, 9 Mar 2026; Ringwatchers, The History of S39 & B19",
+   "url": "https://www.nasaspaceflight.com/2026/02/ship-39-masseys-testing/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2026/02/ship-39-masseys-testing/",
+    "https://www.nasaspaceflight.com/2026/03/spacexs-booster-19-pad-2/",
+    "https://ringwatchers.com/article/s39-b19-history"
+   ],
+   "parallel_with": [
+    "B19.eng10",
+    "G.pad2ready",
+    "G.masseys",
+    "G.s391",
+    "S39.roll1"
+   ],
+   "why": "They were not needed for the proof test.",
+   "edge_kind": {
+    "B19.back1": "physical"
+   },
+   "guessed": true,
+   "date_note": "Not on during proof testing, all on by 8 March; a fin was seen being lifted shortly before 27 February. The window within that is assumed.",
+   "float_days": 9
+  },
+  {
+   "id": "B19.eng10",
+   "name": "First ten engines fitted (Raptor 3)",
+   "vehicle": "booster",
+   "parts": [
+    "booster.engines.raptor3-center",
+    "booster.engines.raptor3-outer"
+   ],
+   "place": "Mega Bay 1",
+   "after": [
+    "B19.back1"
+   ],
+   "start": "2026-02-17",
+   "end": "2026-03-07",
+   "duration_days": 18,
+   "duration_basis": "computed",
+   "grade": "C",
+   "source": "NASASpaceflight, 17 Feb 2026; NASASpaceflight, 27 Feb 2026; NASASpaceflight, 9 Mar 2026",
+   "url": "https://www.nasaspaceflight.com/2026/02/starbase-pad-2-booster-19/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2026/02/starbase-pad-2-booster-19/",
+    "https://www.nasaspaceflight.com/2026/02/ship-39-masseys-testing/",
+    "https://www.nasaspaceflight.com/2026/03/spacexs-booster-19-pad-2/"
+   ],
+   "parallel_with": [
+    "B19.fins",
+    "G.pad2ready",
+    "G.masseys",
+    "G.s391",
+    "S39.roll1",
+    "S39.ambient",
+    "S39.cryo1",
+    "S39.cryo2",
+    "S39.cryo3",
+    "S39.loads"
+   ],
+   "why": "Ten engines in all three rings are enough to wake up the new pad.",
+   "edge_kind": {
+    "B19.back1": "physical"
+   },
+   "guessed": false,
+   "other_dates": [
+    {
+     "date": "2026-02-21",
+     "source": "Fan wiki (Fandom), seen only as a search summary by an earlier team; not re-read",
+     "use": "First two engines; a lead we could not re-read."
+    }
+   ],
+   "date_note": "Reported under way on 17 February. End is the day before rollout, an upper bound.",
+   "float_days": 0
+  },
+  {
+   "id": "G.pad2ready",
+   "name": "Pad 2 water test and clearing of the launch mount",
+   "vehicle": "ground",
+   "parts": [
+    "ground.pad.mount",
+    "ground.pad.flame-diverter"
+   ],
+   "place": "Pad 2",
+   "after": [],
+   "start": "2026-02-16",
+   "end": "2026-02-27",
+   "duration_days": 11,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "NASASpaceflight, 17 Feb 2026; NASASpaceflight, 27 Feb 2026",
+   "url": "https://www.nasaspaceflight.com/2026/02/starbase-pad-2-booster-19/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2026/02/starbase-pad-2-booster-19/",
+    "https://www.nasaspaceflight.com/2026/02/ship-39-masseys-testing/"
+   ],
+   "parallel_with": [
+    "B19.fins",
+    "B19.eng10",
+    "G.masseys",
+    "G.s391",
+    "S39.roll1"
+   ],
+   "why": "No booster could stand on the mount while the scaffold floor was in its opening.",
+   "edge_kind": {},
+   "guessed": false,
+   "date_note": "Full top-deck water test on 16 February; scaffold reported gone on 27 February.",
+   "float_days": 9
+  },
+  {
+   "id": "G.s36loss",
+   "name": "Ship 36 explodes and wrecks the ship stand at Massey's",
+   "vehicle": "ground",
+   "parts": [],
+   "place": "Massey's test site",
+   "after": [],
+   "start": "2025-06-18",
+   "end": "2025-06-18",
+   "duration_days": 0,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "NASASpaceflight, 1 May 2026, relaying SpaceX's 'Test Like You Fly' video; Ringwatchers, The History of S39 & B19",
+   "url": "https://www.nasaspaceflight.com/2026/05/spacex-mid-may-starship-flight-12-revised-trajectory/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2026/05/spacex-mid-may-starship-flight-12-revised-trajectory/",
+    "https://ringwatchers.com/article/s39-b19-history"
+   ],
+   "parallel_with": [
+    "S39.nosepins",
+    "B18.build"
+   ],
+   "why": "It closed the only ship static-fire stand for months.",
+   "edge_kind": {},
+   "guessed": false,
+   "float_days": 9
+  },
+  {
+   "id": "G.masseys",
+   "name": "Ship test stand rebuilt, with a frame that pushes on the ship (Massey's)",
+   "vehicle": "ground",
+   "parts": [],
+   "place": "Massey's test site",
+   "after": [
+    "G.s36loss"
+   ],
+   "start": "2025-06-18",
+   "end": "2026-02-25",
+   "duration_days": 252,
+   "duration_basis": "computed",
+   "grade": "C",
+   "source": "NASASpaceflight, 27 Feb 2026; NASASpaceflight, 11 Feb 2026",
+   "url": "https://www.nasaspaceflight.com/2026/02/ship-39-masseys-testing/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2026/02/ship-39-masseys-testing/",
+    "https://www.nasaspaceflight.com/2026/02/booster-19-testing-upgraded-masseys/"
+   ],
+   "parallel_with": [
+    "S39.rings.PL",
+    "S39.section.PL",
+    "S39.rings.FX",
+    "S39.dome.FX",
+    "S39.section.FX",
+    "S39.rings.CX",
+    "S39.dome.CX",
+    "S39.section.CX",
+    "S39.rings.A2",
+    "S39.section.A2",
+    "S39.rings.A3",
+    "S39.section.A3",
+    "S39.rings.AX",
+    "S39.dome.AX",
+    "S39.section.AX",
+    "B19.rings.CX",
+    "B19.dome.CX",
+    "B19.section.CX",
+    "B19.rings.A2",
+    "B19.section.A2",
+    "B19.rings.A3",
+    "B19.section.A3",
+    "B19.rings.A4",
+    "B19.section.A4",
+    "B19.rings.A5",
+    "B19.section.A5",
+    "B19.rings.A6",
+    "B19.section.A6",
+    "B19.rings.AX",
+    "B19.dome.AX",
+    "B19.section.AX",
+    "B19.rings.F2",
+    "B19.section.F2",
+    "B19.rings.F3",
+    "B19.section.F3",
+    "B19.rings.FX",
+    "B19.dome.FX",
+    "B19.section.FX",
+    "S39.nosepins",
+    "S39.N3",
+    "S39.n3tiles",
+    "S39.fwdflaps",
+    "S39.pez",
+    "S39.N7",
+    "S39.N10",
+    "S39.N13",
+    "S39.N17",
+    "S39.downcomer",
+    "S39.stacked",
+    "B18.build",
+    "B18.roll",
+    "B18.loss",
+    "B19.M7",
+    "B19.M11",
+    "B19.M15",
+    "B19.M19",
+    "B19.M23",
+    "B19.ch4landing",
+    "B19.tube",
+    "B19.loxlanding",
+    "B19.A25",
+    "B19.F7",
+    "B19.F11",
+    "B19.stacked",
+    "B19.chines",
+    "B19.outfit",
+    "B19.sim",
+    "B19.roll1",
+    "B19.ambient",
+    "B19.cryo1",
+    "B19.cryo2",
+    "B19.cryo3",
+    "B19.cryo4",
+    "B19.back1",
+    "B19.fins",
+    "B19.eng10",
+    "G.pad2ready",
+    "G.s391",
+    "S39.copv",
+    "S39.aftflaps"
+   ],
+   "why": "Ship 39 was tested here because the normal ship stand was taken.",
+   "edge_kind": {
+    "G.s36loss": "physical"
+   },
+   "guessed": true,
+   "date_note": "Reported ready 'as of this past week' on 27 February; the exact day is assumed.",
+   "float_days": 9
+  },
+  {
+   "id": "G.s391",
+   "name": "Short test copy of the ship's tail occupies the ship proof stand (S39.1)",
+   "vehicle": "ground",
+   "parts": [],
+   "place": "Massey's test site",
+   "after": [],
+   "start": "2025-11-25",
+   "end": "2026-02-26",
+   "duration_days": 93,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "NASASpaceflight, 3 Feb 2026; NASASpaceflight, 28 Nov 2025; Starship Desk, build history",
+   "url": "https://www.nasaspaceflight.com/2026/02/booster-19-masseys-cryogenic-testing/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2026/02/booster-19-masseys-cryogenic-testing/",
+    "https://www.nasaspaceflight.com/2025/11/booster-19-stacking-spacex-forward/",
+    "https://starshipdesk.com/strips/"
+   ],
+   "parallel_with": [
+    "B19.section.AX",
+    "B19.section.F2",
+    "B19.section.F3",
+    "B19.section.FX",
+    "B19.M7",
+    "B19.M11",
+    "B19.M15",
+    "B19.M19",
+    "B19.M23",
+    "B19.ch4landing",
+    "B19.tube",
+    "B19.loxlanding",
+    "B19.A25",
+    "B19.F7",
+    "B19.F11",
+    "B19.stacked",
+    "B19.chines",
+    "B19.outfit",
+    "B19.sim",
+    "B19.roll1",
+    "B19.ambient",
+    "B19.cryo1",
+    "B19.cryo2",
+    "B19.cryo3",
+    "B19.cryo4",
+    "B19.back1",
+    "B19.fins",
+    "B19.eng10",
+    "G.pad2ready",
+    "G.masseys",
+    "S39.copv",
+    "S39.aftflaps"
+   ],
+   "why": "A short copy of the new ship tail was being tested on the only ship thrust simulator.",
+   "edge_kind": {},
+   "guessed": false,
+   "date_note": "Away 23 December to 12 January, then back; still there when Ship 39 went out. Not a predecessor: Ship 39 used another stand.",
+   "float_days": null
+  },
+  {
+   "id": "S39.copv",
+   "name": "High-pressure gas bottles swapped (COPVs)",
+   "vehicle": "ship",
+   "parts": [
+    "ship.plumbing.copvs"
+   ],
+   "place": "Mega Bay 2",
+   "after": [
+    "S39.stacked"
+   ],
+   "start": "2025-12-09",
+   "end": "2025-12-23",
+   "duration_days": 14,
+   "duration_basis": "assumed",
+   "grade": "C",
+   "source": "NASASpaceflight, 23 Dec 2025",
+   "url": "https://www.nasaspaceflight.com/2025/12/flight-12-vehicles-2026/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2025/12/flight-12-vehicles-2026/"
+   ],
+   "parallel_with": [
+    "B19.section.F3",
+    "B19.section.FX",
+    "B19.ch4landing",
+    "B19.tube",
+    "B19.loxlanding",
+    "B19.A25",
+    "B19.F7",
+    "B19.F11",
+    "G.masseys",
+    "G.s391"
+   ],
+   "why": "A burst bottle had destroyed Ship 36 and probably Booster 18. No source gives the reason for this swap.",
+   "edge_kind": {
+    "S39.stacked": "physical"
+   },
+   "guessed": true,
+   "date_note": "Reported as recent on 23 December. The two weeks are assumed.",
+   "float_days": 74
+  },
+  {
+   "id": "S39.aftflaps",
+   "name": "Aft flaps fitted",
+   "vehicle": "ship",
+   "parts": [
+    "ship.flaps.aft",
+    "ship.flaps.aft-aero",
+    "ship.flaps.aft-actuator"
+   ],
+   "place": "Mega Bay 2",
+   "after": [
+    "S39.stacked"
+   ],
+   "start": "2026-01-19",
+   "end": "2026-01-20",
+   "duration_days": 1,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "NASASpaceflight, V3 build and test timelines, 1 Dec 2026; NASASpaceflight, 3 Feb 2026; Fan wiki (Fandom), seen only as a search summary by an earlier team; not re-read",
+   "url": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+    "https://www.nasaspaceflight.com/2026/02/booster-19-masseys-cryogenic-testing/",
+    "https://starship-spacex.fandom.com/wiki/Booster_19_(B19)"
+   ],
+   "parallel_with": [
+    "B19.chines",
+    "B19.outfit",
+    "G.masseys",
+    "G.s391"
+   ],
+   "why": "The flaps cross from A3 to AX, so both must be joined first.",
+   "edge_kind": {
+    "S39.stacked": "physical"
+   },
+   "guessed": false,
+   "date_note": "January 2026 is published by NASASpaceflight. The exact days come from the fan-wiki lead.",
+   "float_days": 46
+  },
+  {
+   "id": "S39.roll1",
+   "name": "First trip out: Ship 39 to the proof site (rollout 1, Massey's)",
+   "vehicle": "ship",
+   "parts": [],
+   "place": "Massey's test site",
+   "after": [
+    "S39.stacked",
+    "S39.aftflaps",
+    "S39.fwdflaps",
+    "S39.copv",
+    "G.masseys"
+   ],
+   "start": "2026-02-26",
+   "end": "2026-02-26",
+   "duration_days": 0,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "Ringwatchers, The History of S39 & B19; NASASpaceflight, 27 Feb 2026; Wikipedia, Starship flight test 12 (saved copy); Starship Desk, build history",
+   "url": "https://ringwatchers.com/article/s39-b19-history",
+   "urls": [
+    "https://ringwatchers.com/article/s39-b19-history",
+    "https://www.nasaspaceflight.com/2026/02/ship-39-masseys-testing/",
+    "https://en.wikipedia.org/wiki/Starship_flight_test_12",
+    "https://starshipdesk.com/strips/"
+   ],
+   "parallel_with": [
+    "B19.fins",
+    "B19.eng10",
+    "G.pad2ready"
+   ],
+   "why": "NASASpaceflight says it sat in the bay waiting for test equipment to be ready.",
+   "edge_kind": {
+    "S39.stacked": "physical",
+    "S39.aftflaps": "physical",
+    "S39.fwdflaps": "physical",
+    "S39.copv": "physical",
+    "G.masseys": "documented"
+   },
+   "guessed": false,
+   "float_days": 9
+  },
+  {
+   "id": "S39.ambient",
+   "name": "Gas pressure test at room temperature (ambient test)",
+   "vehicle": "ship",
+   "parts": [],
+   "place": "Massey's test site",
+   "after": [
+    "S39.roll1"
+   ],
+   "start": "2026-02-27",
+   "end": "2026-02-28",
+   "duration_days": 1,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "NASASpaceflight, 3 Mar 2026; Starship Desk, build history",
+   "url": "https://www.nasaspaceflight.com/2026/03/ship-39-preflight-test-objectives/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2026/03/ship-39-preflight-test-objectives/",
+    "https://starshipdesk.com/strips/"
+   ],
+   "parallel_with": [
+    "B19.eng10"
+   ],
+   "why": "Gas first, then cold liquid.",
+   "edge_kind": {
+    "S39.roll1": "physical"
+   },
+   "guessed": false,
+   "float_days": 9
+  },
+  {
+   "id": "S39.cryo1",
+   "name": "Cold strength test 1 (cryogenic proof)",
+   "vehicle": "ship",
+   "parts": [],
+   "place": "Massey's test site",
+   "after": [
+    "S39.ambient"
+   ],
+   "start": "2026-02-28",
+   "end": "2026-03-01",
+   "duration_days": 1,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "Ringwatchers, The History of S39 & B19; NASASpaceflight, 3 Mar 2026; Wikipedia, Starship flight test 12 (saved copy); Starship Desk, build history",
+   "url": "https://ringwatchers.com/article/s39-b19-history",
+   "urls": [
+    "https://ringwatchers.com/article/s39-b19-history",
+    "https://www.nasaspaceflight.com/2026/03/ship-39-preflight-test-objectives/",
+    "https://en.wikipedia.org/wiki/Starship_flight_test_12",
+    "https://starshipdesk.com/strips/"
+   ],
+   "parallel_with": [
+    "B19.eng10"
+   ],
+   "why": "First cold load, run overnight.",
+   "edge_kind": {
+    "S39.ambient": "test sequence"
+   },
+   "guessed": false,
+   "float_days": 9
+  },
+  {
+   "id": "S39.cryo2",
+   "name": "Cold strength test 2, squeezed as in a tower catch (cryogenic proof)",
+   "vehicle": "ship",
+   "parts": [],
+   "place": "Massey's test site",
+   "after": [
+    "S39.cryo1"
+   ],
+   "start": "2026-03-02",
+   "end": "2026-03-03",
+   "duration_days": 1,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "Ringwatchers, The History of S39 & B19; Starship Desk, build history; NASASpaceflight, 3 Mar 2026",
+   "url": "https://ringwatchers.com/article/s39-b19-history",
+   "urls": [
+    "https://ringwatchers.com/article/s39-b19-history",
+    "https://starshipdesk.com/strips/",
+    "https://www.nasaspaceflight.com/2026/03/ship-39-preflight-test-objectives/"
+   ],
+   "parallel_with": [
+    "B19.eng10",
+    "S39.loads"
+   ],
+   "why": "The frame squeezes the ship as the tower arms would in a catch.",
+   "edge_kind": {
+    "S39.cryo1": "test sequence"
+   },
+   "guessed": false,
+   "other_dates": [
+    {
+     "date": "2026-03-03",
+     "source": "Starship Desk, build history",
+     "use": "Overnight tests: Ringwatchers dates the evening, Starship Desk the morning after."
+    }
+   ],
+   "float_days": 13
+  },
+  {
+   "id": "S39.cryo3",
+   "name": "Cold strength test 3, squeezed again (cryogenic proof)",
+   "vehicle": "ship",
+   "parts": [],
+   "place": "Massey's test site",
+   "after": [
+    "S39.cryo2"
+   ],
+   "start": "2026-03-03",
+   "end": "2026-03-04",
+   "duration_days": 1,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "Ringwatchers, The History of S39 & B19; Starship Desk, build history; NASASpaceflight, V3 build and test timelines, 1 Dec 2026",
+   "url": "https://ringwatchers.com/article/s39-b19-history",
+   "urls": [
+    "https://ringwatchers.com/article/s39-b19-history",
+    "https://starshipdesk.com/strips/",
+    "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/"
+   ],
+   "parallel_with": [
+    "B19.eng10",
+    "S39.loads"
+   ],
+   "why": "Repeat of the second test.",
+   "edge_kind": {
+    "S39.cryo2": "test sequence"
+   },
+   "guessed": false,
+   "other_dates": [
+    {
+     "date": "2026-03-04",
+     "source": "Starship Desk, build history",
+     "use": "Same reason as test 2."
+    }
+   ],
+   "float_days": 13
+  },
+  {
+   "id": "S39.loads",
+   "name": "Flap load tests and end of campaign",
+   "vehicle": "ship",
+   "parts": [
+    "ship.flaps.fwd",
+    "ship.flaps.aft"
+   ],
+   "place": "Massey's test site",
+   "after": [
+    "S39.cryo1"
+   ],
+   "start": "2026-03-02",
+   "end": "2026-03-07",
+   "duration_days": 5,
+   "duration_basis": "computed",
+   "grade": "C",
+   "source": "NASASpaceflight, 16 Apr 2026; NASASpaceflight, 9 Mar 2026",
+   "url": "https://www.nasaspaceflight.com/2026/04/ship-39-booster-19-static-fire/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2026/04/ship-39-booster-19-static-fire/",
+    "https://www.nasaspaceflight.com/2026/03/spacexs-booster-19-pad-2/"
+   ],
+   "parallel_with": [
+    "B19.eng10",
+    "S39.cryo2",
+    "S39.cryo3"
+   ],
+   "why": "The frame also pushes on the flaps.",
+   "edge_kind": {
+    "S39.cryo1": "test sequence"
+   },
+   "guessed": false,
+   "date_note": "Test days not itemised. SpaceX announced completion on the evening of 7 March (time computed from the post number).",
+   "spacex_says": "'Ship 39 cryoproof operations complete'",
+   "float_days": 9
+  },
+  {
+   "id": "S39.back1",
+   "name": "Ship 39 back to its bay (rollback 1, Mega Bay 2)",
+   "vehicle": "ship",
+   "parts": [],
+   "place": "Mega Bay 2",
+   "after": [
+    "S39.cryo3",
+    "S39.loads"
+   ],
+   "start": "2026-03-08",
+   "end": "2026-03-08",
+   "duration_days": 0,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "Ringwatchers, The History of S39 & B19; NASASpaceflight, 9 Mar 2026; Starship Desk, build history; Wikipedia, Starship flight test 12 (saved copy)",
+   "url": "https://ringwatchers.com/article/s39-b19-history",
+   "urls": [
+    "https://ringwatchers.com/article/s39-b19-history",
+    "https://www.nasaspaceflight.com/2026/03/spacexs-booster-19-pad-2/",
+    "https://starshipdesk.com/strips/",
+    "https://en.wikipedia.org/wiki/Starship_flight_test_12"
+   ],
+   "parallel_with": [
+    "B19.roll2",
+    "B19.mount1"
+   ],
+   "why": "Engines go in back at the bay.",
+   "edge_kind": {
+    "S39.cryo3": "test sequence",
+    "S39.loads": "test sequence"
+   },
+   "guessed": false,
+   "float_days": 9
+  },
+  {
+   "id": "S39.eng",
+   "name": "Six engines fitted (Raptor 3)",
+   "vehicle": "ship",
+   "parts": [
+    "ship.engines.raptor3-sl",
+    "ship.engines.raptor3-vac"
+   ],
+   "place": "Mega Bay 2",
+   "after": [
+    "S39.back1"
+   ],
+   "start": "2026-03-22",
+   "end": "2026-04-08",
+   "duration_days": 17,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "Ringwatchers, The History of S39 & B19; Starship Desk, build history; NASASpaceflight, 8 Apr 2026",
+   "url": "https://ringwatchers.com/article/s39-b19-history",
+   "urls": [
+    "https://ringwatchers.com/article/s39-b19-history",
+    "https://starshipdesk.com/strips/",
+    "https://www.nasaspaceflight.com/2026/04/spacex-refinements-starbase-pad-2-booster-19/"
+   ],
+   "parallel_with": [
+    "S39.tiles2",
+    "B19.eng33",
+    "G.deluge1"
+   ],
+   "why": "Fitted only after the tanks were proven.",
+   "edge_kind": {
+    "S39.back1": "physical"
+   },
+   "guessed": false,
+   "date_note": "First engine seen on 22 March; both vehicles reported to have all engines on 8 April.",
+   "float_days": 11
+  },
+  {
+   "id": "S39.tiles2",
+   "name": "Covers over the outside pipes and cables, and remaining tiles (raceways)",
+   "vehicle": "ship",
+   "parts": [
+    "ship.avionics.raceway",
+    "ship.hs.tile-hex",
+    "ship.hs.tile-aftflap",
+    "ship.hs.adhesive"
+   ],
+   "place": "Mega Bay 2",
+   "after": [
+    "S39.back1"
+   ],
+   "start": "2026-03-08",
+   "end": "2026-04-10",
+   "duration_days": 33,
+   "duration_basis": "computed",
+   "grade": "C",
+   "source": "NASASpaceflight, 16 Apr 2026",
+   "url": "https://www.nasaspaceflight.com/2026/04/ship-39-booster-19-static-fire/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2026/04/ship-39-booster-19-static-fire/"
+   ],
+   "parallel_with": [
+    "S39.eng",
+    "B19.tank",
+    "B19.spin",
+    "B19.off1",
+    "B19.mount2",
+    "B19.ign",
+    "B19.sf1",
+    "B19.off2",
+    "B19.back2",
+    "B19.eng33",
+    "G.deluge1"
+   ],
+   "why": "Raceways were bare on the first rollout and covered on the second.",
+   "edge_kind": {
+    "S39.back1": "physical"
+   },
+   "guessed": false,
+   "date_note": "Window only.",
+   "float_days": 9
+  },
+  {
+   "id": "S39.stand",
+   "name": "Ship 39 lifted onto its engine-firing stand (static-fire stand)",
+   "vehicle": "ship",
+   "parts": [],
+   "place": "Mega Bay 2",
+   "after": [
+    "S39.eng",
+    "S39.tiles2"
+   ],
+   "start": "2026-04-10",
+   "end": "2026-04-10",
+   "duration_days": 0,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "Ringwatchers, The History of S39 & B19",
+   "url": "https://ringwatchers.com/article/s39-b19-history",
+   "urls": [
+    "https://ringwatchers.com/article/s39-b19-history"
+   ],
+   "parallel_with": [],
+   "why": "The stand travels with the ship.",
+   "edge_kind": {
+    "S39.eng": "physical",
+    "S39.tiles2": "resource"
+   },
+   "guessed": false,
+   "float_days": 9
+  },
+  {
+   "id": "S39.roll2",
+   "name": "Second trip out: Ship 39 with engines to the test site (rollout 2, Massey's)",
+   "vehicle": "ship",
+   "parts": [],
+   "place": "Massey's test site",
+   "after": [
+    "S39.stand"
+   ],
+   "start": "2026-04-11",
+   "end": "2026-04-11",
+   "duration_days": 0,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "Ringwatchers, The History of S39 & B19; NASASpaceflight, 16 Apr 2026; Wikipedia, Starship flight test 12 (saved copy); Starship Desk, build history",
+   "url": "https://ringwatchers.com/article/s39-b19-history",
+   "urls": [
+    "https://ringwatchers.com/article/s39-b19-history",
+    "https://www.nasaspaceflight.com/2026/04/ship-39-booster-19-static-fire/",
+    "https://en.wikipedia.org/wiki/Starship_flight_test_12",
+    "https://starshipdesk.com/strips/"
+   ],
+   "parallel_with": [
+    "B19.roll3",
+    "B19.mount3"
+   ],
+   "why": "Ships fire their engines here, not on the launch pad.",
+   "edge_kind": {
+    "S39.stand": "physical"
+   },
+   "guessed": false,
+   "float_days": 9
+  },
+  {
+   "id": "S39.spin",
+   "name": "Fuelling and probable pump spin-up without fire (tanking, spin prime)",
+   "vehicle": "ship",
+   "parts": [],
+   "place": "Massey's test site",
+   "after": [
+    "S39.roll2"
+   ],
+   "start": "2026-04-11",
+   "end": "2026-04-11",
+   "duration_days": 0,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "Ringwatchers, The History of S39 & B19; Starship Desk, build history; NASASpaceflight, 16 Apr 2026",
+   "url": "https://ringwatchers.com/article/s39-b19-history",
+   "urls": [
+    "https://ringwatchers.com/article/s39-b19-history",
+    "https://starshipdesk.com/strips/",
+    "https://www.nasaspaceflight.com/2026/04/ship-39-booster-19-static-fire/"
+   ],
+   "parallel_with": [
+    "B19.roll3",
+    "B19.mount3"
+   ],
+   "why": "Pumps are spun without lighting the engines.",
+   "edge_kind": {
+    "S39.roll2": "physical"
+   },
+   "guessed": false,
+   "date_note": "What was achieved on 11, 12 and 13 April is read from vents, not announced.",
+   "float_days": 9
+  },
+  {
+   "id": "S39.t2",
+   "name": "Fuelling test, purpose unknown",
+   "vehicle": "ship",
+   "parts": [],
+   "place": "Massey's test site",
+   "after": [
+    "S39.spin"
+   ],
+   "start": "2026-04-12",
+   "end": "2026-04-12",
+   "duration_days": 0,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "Ringwatchers, The History of S39 & B19; Starship Desk, build history",
+   "url": "https://ringwatchers.com/article/s39-b19-history",
+   "urls": [
+    "https://ringwatchers.com/article/s39-b19-history",
+    "https://starshipdesk.com/strips/"
+   ],
+   "parallel_with": [
+    "B19.spin2"
+   ],
+   "why": "A further loading before firing.",
+   "edge_kind": {
+    "S39.spin": "test sequence"
+   },
+   "guessed": false,
+   "float_days": 9
+  },
+  {
+   "id": "S39.t3",
+   "name": "Part-full fuelling test, possibly of the igniters",
+   "vehicle": "ship",
+   "parts": [],
+   "place": "Massey's test site",
+   "after": [
+    "S39.t2"
+   ],
+   "start": "2026-04-13",
+   "end": "2026-04-13",
+   "duration_days": 0,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "Ringwatchers, The History of S39 & B19; Starship Desk, build history; NASASpaceflight, 16 Apr 2026",
+   "url": "https://ringwatchers.com/article/s39-b19-history",
+   "urls": [
+    "https://ringwatchers.com/article/s39-b19-history",
+    "https://starshipdesk.com/strips/",
+    "https://www.nasaspaceflight.com/2026/04/ship-39-booster-19-static-fire/"
+   ],
+   "parallel_with": [
+    "B19.ign2"
+   ],
+   "why": "A further loading before firing.",
+   "edge_kind": {
+    "S39.t2": "test sequence"
+   },
+   "guessed": false,
+   "float_days": 9
+  },
+  {
+   "id": "S39.sf",
+   "name": "All six engines fired while held down (static fire)",
+   "vehicle": "ship",
+   "parts": [
+    "ship.engines.raptor3-sl",
+    "ship.engines.raptor3-vac"
+   ],
+   "place": "Massey's test site",
+   "after": [
+    "S39.t3"
+   ],
+   "start": "2026-04-14",
+   "end": "2026-04-14",
+   "duration_days": 0,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "Ringwatchers, The History of S39 & B19; NASASpaceflight, 16 Apr 2026; Starship Desk, build history",
+   "url": "https://ringwatchers.com/article/s39-b19-history",
+   "urls": [
+    "https://ringwatchers.com/article/s39-b19-history",
+    "https://www.nasaspaceflight.com/2026/04/ship-39-booster-19-static-fire/",
+    "https://starshipdesk.com/strips/"
+   ],
+   "parallel_with": [
+    "B19.abort"
+   ],
+   "why": "Full rehearsal of the ship engines, held down. NASASpaceflight timed 52 seconds; Starship Desk lists 60.",
+   "edge_kind": {
+    "S39.t3": "test sequence"
+   },
+   "guessed": false,
+   "float_days": 9
+  },
+  {
+   "id": "S39.back2",
+   "name": "Ship 39 back to its bay (rollback 2, Mega Bay 2)",
+   "vehicle": "ship",
+   "parts": [],
+   "place": "Mega Bay 2",
+   "after": [
+    "S39.sf"
+   ],
+   "start": "2026-04-15",
+   "end": "2026-04-15",
+   "duration_days": 0,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "Ringwatchers, The History of S39 & B19; NASASpaceflight, 16 Apr 2026; Starship Desk, build history",
+   "url": "https://ringwatchers.com/article/s39-b19-history",
+   "urls": [
+    "https://ringwatchers.com/article/s39-b19-history",
+    "https://www.nasaspaceflight.com/2026/04/ship-39-booster-19-static-fire/",
+    "https://starshipdesk.com/strips/"
+   ],
+   "parallel_with": [
+    "B19.sf2"
+   ],
+   "why": "Final checks happen in the bay.",
+   "edge_kind": {
+    "S39.sf": "test sequence"
+   },
+   "guessed": false,
+   "float_days": 9
+  },
+  {
+   "id": "S39.close",
+   "name": "Final checks and covers closed (closeout)",
+   "vehicle": "ship",
+   "parts": [],
+   "place": "Mega Bay 2",
+   "after": [
+    "S39.back2"
+   ],
+   "start": "2026-04-15",
+   "end": "2026-04-30",
+   "duration_days": 15,
+   "duration_basis": "assumed",
+   "grade": "D",
+   "source": "NASASpaceflight, 16 Apr 2026; NASASpaceflight, V3 build and test timelines, 1 Dec 2026",
+   "url": "https://www.nasaspaceflight.com/2026/04/ship-39-booster-19-static-fire/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2026/04/ship-39-booster-19-static-fire/",
+    "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/"
+   ],
+   "parallel_with": [
+    "B19.wdr",
+    "B19.back3",
+    "B19.work",
+    "G.deluge2"
+   ],
+   "why": "Covers go on and systems are checked before the pad.",
+   "edge_kind": {
+    "S39.back2": "physical"
+   },
+   "guessed": true,
+   "date_note": "Work length not reported. 15 days assumed from Ship 42, which had 15 days between its last static fire (28 October) and leaving for flight on about 12 November 2026. The ship then stood ready.",
+   "float_days": 9
+  },
+  {
+   "id": "B19.roll2",
+   "name": "Booster 19 to the launch pad with ten engines (rollout 2, Pad 2)",
+   "vehicle": "booster",
+   "parts": [],
+   "place": "Pad 2",
+   "after": [
+    "B19.fins",
+    "B19.eng10",
+    "G.pad2ready"
+   ],
+   "start": "2026-03-08",
+   "end": "2026-03-08",
+   "duration_days": 0,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "Ringwatchers, The History of S39 & B19; NASASpaceflight, 9 Mar 2026; Wikipedia, Starship flight test 12 (saved copy); Starship Desk, build history",
+   "url": "https://ringwatchers.com/article/s39-b19-history",
+   "urls": [
+    "https://ringwatchers.com/article/s39-b19-history",
+    "https://www.nasaspaceflight.com/2026/03/spacexs-booster-19-pad-2/",
+    "https://en.wikipedia.org/wiki/Starship_flight_test_12",
+    "https://starshipdesk.com/strips/"
+   ],
+   "parallel_with": [
+    "S39.back1"
+   ],
+   "why": "First vehicle on the new pad.",
+   "edge_kind": {
+    "B19.fins": "resource",
+    "B19.eng10": "physical",
+    "G.pad2ready": "physical"
+   },
+   "guessed": false,
+   "float_days": 0
+  },
+  {
+   "id": "B19.mount1",
+   "name": "Booster set on the launch mount (mount 1)",
+   "vehicle": "booster",
+   "parts": [],
+   "place": "Pad 2",
+   "after": [
+    "B19.roll2"
+   ],
+   "start": "2026-03-08",
+   "end": "2026-03-08",
+   "duration_days": 0,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "Ringwatchers, The History of S39 & B19; NASASpaceflight, 9 Mar 2026; Starship Desk, build history",
+   "url": "https://ringwatchers.com/article/s39-b19-history",
+   "urls": [
+    "https://ringwatchers.com/article/s39-b19-history",
+    "https://www.nasaspaceflight.com/2026/03/spacexs-booster-19-pad-2/",
+    "https://starshipdesk.com/strips/"
+   ],
+   "parallel_with": [
+    "S39.back1"
+   ],
+   "why": "The booster must sit on the mount to be fuelled.",
+   "edge_kind": {
+    "B19.roll2": "physical"
+   },
+   "guessed": false,
+   "float_days": 0
+  },
+  {
+   "id": "B19.tank",
+   "name": "First fuelling and pad water trial (tanking test)",
+   "vehicle": "booster",
+   "parts": [],
+   "place": "Pad 2",
+   "after": [
+    "B19.mount1"
+   ],
+   "start": "2026-03-10",
+   "end": "2026-03-10",
+   "duration_days": 0,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "Ringwatchers, The History of S39 & B19; NASASpaceflight, 9 Mar 2026; Starship Desk, build history; Wikipedia, Starship flight test 12 (saved copy)",
+   "url": "https://ringwatchers.com/article/s39-b19-history",
+   "urls": [
+    "https://ringwatchers.com/article/s39-b19-history",
+    "https://www.nasaspaceflight.com/2026/03/spacexs-booster-19-pad-2/",
+    "https://starshipdesk.com/strips/",
+    "https://en.wikipedia.org/wiki/Starship_flight_test_12"
+   ],
+   "parallel_with": [
+    "S39.tiles2"
+   ],
+   "why": "First cold propellant from the new tank farm into a vehicle.",
+   "edge_kind": {
+    "B19.mount1": "physical"
+   },
+   "guessed": false,
+   "float_days": 0
+  },
+  {
+   "id": "B19.spin",
+   "name": "Spin prime (pumps spun up, no fire)",
+   "vehicle": "booster",
+   "parts": [],
+   "place": "Pad 2",
+   "after": [
+    "B19.tank"
+   ],
+   "start": "2026-03-11",
+   "end": "2026-03-11",
+   "duration_days": 0,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "Ringwatchers, The History of S39 & B19; Starship Desk, build history",
+   "url": "https://ringwatchers.com/article/s39-b19-history",
+   "urls": [
+    "https://ringwatchers.com/article/s39-b19-history",
+    "https://starshipdesk.com/strips/"
+   ],
+   "parallel_with": [
+    "S39.tiles2"
+   ],
+   "why": "Pumps turned without ignition.",
+   "edge_kind": {
+    "B19.tank": "test sequence"
+   },
+   "guessed": false,
+   "other_dates": [
+    {
+     "date": "2026-03-12",
+     "source": "Wikipedia, Starship flight test 12 (saved copy)",
+     "use": "Not used; two logs say the evening of 11 March."
+    }
+   ],
+   "float_days": 0
+  },
+  {
+   "id": "B19.off1",
+   "name": "Booster lifted off the mount for inspection (dismount 1)",
+   "vehicle": "booster",
+   "parts": [],
+   "place": "Pad 2",
+   "after": [
+    "B19.spin"
+   ],
+   "start": "2026-03-13",
+   "end": "2026-03-13",
+   "duration_days": 0,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "Ringwatchers, The History of S39 & B19; NASASpaceflight, 18 Mar 2026; Starship Desk, build history",
+   "url": "https://ringwatchers.com/article/s39-b19-history",
+   "urls": [
+    "https://ringwatchers.com/article/s39-b19-history",
+    "https://www.nasaspaceflight.com/2026/03/booster-19-initial-test-pad-2/",
+    "https://starshipdesk.com/strips/"
+   ],
+   "parallel_with": [
+    "S39.tiles2"
+   ],
+   "why": "Pad 2 had no work platform under the engines, so the booster was lifted off for access.",
+   "edge_kind": {
+    "B19.spin": "test sequence"
+   },
+   "guessed": false,
+   "float_days": 0
+  },
+  {
+   "id": "B19.mount2",
+   "name": "Booster set back on the mount (mount 2)",
+   "vehicle": "booster",
+   "parts": [],
+   "place": "Pad 2",
+   "after": [
+    "B19.off1"
+   ],
+   "start": "2026-03-14",
+   "end": "2026-03-14",
+   "duration_days": 0,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "Ringwatchers, The History of S39 & B19; NASASpaceflight, 18 Mar 2026; Starship Desk, build history",
+   "url": "https://ringwatchers.com/article/s39-b19-history",
+   "urls": [
+    "https://ringwatchers.com/article/s39-b19-history",
+    "https://www.nasaspaceflight.com/2026/03/booster-19-initial-test-pad-2/",
+    "https://starshipdesk.com/strips/"
+   ],
+   "parallel_with": [
+    "S39.tiles2"
+   ],
+   "why": "Back on after about 26 hours.",
+   "edge_kind": {
+    "B19.off1": "physical"
+   },
+   "guessed": false,
+   "float_days": 0
+  },
+  {
+   "id": "B19.ign",
+   "name": "Igniters fired without the engines (igniter test)",
+   "vehicle": "booster",
+   "parts": [],
+   "place": "Pad 2",
+   "after": [
+    "B19.mount2"
+   ],
+   "start": "2026-03-15",
+   "end": "2026-03-15",
+   "duration_days": 0,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "Ringwatchers, The History of S39 & B19; NASASpaceflight, 18 Mar 2026; Starship Desk, build history",
+   "url": "https://ringwatchers.com/article/s39-b19-history",
+   "urls": [
+    "https://ringwatchers.com/article/s39-b19-history",
+    "https://www.nasaspaceflight.com/2026/03/booster-19-initial-test-pad-2/",
+    "https://starshipdesk.com/strips/"
+   ],
+   "parallel_with": [
+    "S39.tiles2"
+   ],
+   "why": "Igniters are checked before firing.",
+   "edge_kind": {
+    "B19.mount2": "physical"
+   },
+   "guessed": false,
+   "float_days": 0
+  },
+  {
+   "id": "B19.sf1",
+   "name": "Ten engines fired while held down, cut short (static fire 1)",
+   "vehicle": "booster",
+   "parts": [
+    "booster.engines.raptor3-center",
+    "booster.engines.raptor3-outer"
+   ],
+   "place": "Pad 2",
+   "after": [
+    "B19.ign"
+   ],
+   "start": "2026-03-16",
+   "end": "2026-03-16",
+   "duration_days": 0,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "Ringwatchers, The History of S39 & B19; NASASpaceflight, 1 May 2026, relaying SpaceX's 'Test Like You Fly' video; NASASpaceflight, 18 Mar 2026; Starship Desk, build history; Wikipedia, Starship flight test 12 (saved copy)",
+   "url": "https://ringwatchers.com/article/s39-b19-history",
+   "urls": [
+    "https://ringwatchers.com/article/s39-b19-history",
+    "https://www.nasaspaceflight.com/2026/05/spacex-mid-may-starship-flight-12-revised-trajectory/",
+    "https://www.nasaspaceflight.com/2026/03/booster-19-initial-test-pad-2/",
+    "https://starshipdesk.com/strips/",
+    "https://en.wikipedia.org/wiki/Starship_flight_test_12"
+   ],
+   "parallel_with": [
+    "S39.tiles2"
+   ],
+   "why": "A fault in the pad water system stopped it at 2.135 seconds; about half the engines were damaged.",
+   "edge_kind": {
+    "B19.ign": "test sequence"
+   },
+   "guessed": false,
+   "date_note": "Length: 2.135 s (SpaceX video, via NASASpaceflight) used; Wikipedia says about 0.37 s, NASASpaceflight first said about 1 s.",
+   "spacex_says": "'the 10-engine static fire ended early due to a ground-side issue'",
+   "float_days": 0
+  },
+  {
+   "id": "B19.off2",
+   "name": "Booster lifted off the mount (dismount 2)",
+   "vehicle": "booster",
+   "parts": [],
+   "place": "Pad 2",
+   "after": [
+    "B19.sf1"
+   ],
+   "start": "2026-03-17",
+   "end": "2026-03-17",
+   "duration_days": 0,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "Ringwatchers, The History of S39 & B19",
+   "url": "https://ringwatchers.com/article/s39-b19-history",
+   "urls": [
+    "https://ringwatchers.com/article/s39-b19-history"
+   ],
+   "parallel_with": [
+    "S39.tiles2"
+   ],
+   "why": "It had to go home for engines.",
+   "edge_kind": {
+    "B19.sf1": "test sequence"
+   },
+   "guessed": false,
+   "float_days": 0
+  },
+  {
+   "id": "B19.back2",
+   "name": "Booster 19 back to its bay (rollback 2, Mega Bay 1)",
+   "vehicle": "booster",
+   "parts": [],
+   "place": "Mega Bay 1",
+   "after": [
+    "B19.off2"
+   ],
+   "start": "2026-03-18",
+   "end": "2026-03-18",
+   "duration_days": 0,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "Ringwatchers, The History of S39 & B19; NASASpaceflight, 18 Mar 2026; Starship Desk, build history",
+   "url": "https://ringwatchers.com/article/s39-b19-history",
+   "urls": [
+    "https://ringwatchers.com/article/s39-b19-history",
+    "https://www.nasaspaceflight.com/2026/03/booster-19-initial-test-pad-2/",
+    "https://starshipdesk.com/strips/"
+   ],
+   "parallel_with": [
+    "S39.tiles2",
+    "G.deluge1"
+   ],
+   "why": "Engine work needs the bay.",
+   "edge_kind": {
+    "B19.off2": "physical"
+   },
+   "guessed": false,
+   "other_dates": [
+    {
+     "date": "2026-03-17",
+     "source": "NASASpaceflight, V3 build and test timelines, 1 Dec 2026",
+     "use": "Removed from the mount on the 17th, home on the 18th."
+    }
+   ],
+   "float_days": 0
+  },
+  {
+   "id": "B19.eng33",
+   "name": "A fresh set of all 33 engines fitted",
+   "vehicle": "booster",
+   "parts": [
+    "booster.engines.raptor3-center",
+    "booster.engines.raptor3-outer"
+   ],
+   "place": "Mega Bay 1",
+   "after": [
+    "B19.back2"
+   ],
+   "start": "2026-03-18",
+   "end": "2026-04-08",
+   "duration_days": 21,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "NASASpaceflight, 1 May 2026, relaying SpaceX's 'Test Like You Fly' video; NASASpaceflight, 16 Apr 2026; NASASpaceflight, 8 Apr 2026",
+   "url": "https://www.nasaspaceflight.com/2026/05/spacex-mid-may-starship-flight-12-revised-trajectory/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2026/05/spacex-mid-may-starship-flight-12-revised-trajectory/",
+    "https://www.nasaspaceflight.com/2026/04/ship-39-booster-19-static-fire/",
+    "https://www.nasaspaceflight.com/2026/04/spacex-refinements-starbase-pad-2-booster-19/"
+   ],
+   "parallel_with": [
+    "S39.eng",
+    "S39.tiles2",
+    "G.deluge1"
+   ],
+   "why": "SpaceX replaced every engine, using ones meant for Booster 20.",
+   "edge_kind": {
+    "B19.back2": "physical"
+   },
+   "guessed": false,
+   "date_note": "Ringwatchers and Wikipedia say the 23 missing engines were added. We follow SpaceX, as relayed: half were damaged and all 33 were swapped.",
+   "float_days": 0
+  },
+  {
+   "id": "G.deluge1",
+   "name": "Pad 2 water system worked on and tested",
+   "vehicle": "ground",
+   "parts": [
+    "ground.pad.flame-diverter",
+    "ground.pad.mount-deck"
+   ],
+   "place": "Pad 2",
+   "after": [
+    "B19.off2"
+   ],
+   "start": "2026-03-17",
+   "end": "2026-04-04",
+   "duration_days": 18,
+   "duration_basis": "computed",
+   "grade": "C",
+   "source": "NASASpaceflight, 1 May 2026, relaying SpaceX's 'Test Like You Fly' video; NASASpaceflight, 8 Apr 2026",
+   "url": "https://www.nasaspaceflight.com/2026/05/spacex-mid-may-starship-flight-12-revised-trajectory/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2026/05/spacex-mid-may-starship-flight-12-revised-trajectory/",
+    "https://www.nasaspaceflight.com/2026/04/spacex-refinements-starbase-pad-2-booster-19/"
+   ],
+   "parallel_with": [
+    "S39.eng",
+    "S39.tiles2",
+    "B19.back2",
+    "B19.eng33"
+   ],
+   "why": "The water system had caused the cut-off.",
+   "edge_kind": {
+    "B19.off2": "resource"
+   },
+   "guessed": false,
+   "date_note": "Repair dates not published. End is the visible top-deck water test on 4 April (time computed from the post number).",
+   "float_days": 7
+  },
+  {
+   "id": "B19.roll3",
+   "name": "Booster 19 to the launch pad with all 33 engines (rollout 3, Pad 2)",
+   "vehicle": "booster",
+   "parts": [],
+   "place": "Pad 2",
+   "after": [
+    "B19.eng33",
+    "G.deluge1"
+   ],
+   "start": "2026-04-11",
+   "end": "2026-04-11",
+   "duration_days": 0,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "Ringwatchers, The History of S39 & B19; NASASpaceflight, 16 Apr 2026; Starship Desk, build history; Wikipedia, Starship flight test 12 (saved copy)",
+   "url": "https://ringwatchers.com/article/s39-b19-history",
+   "urls": [
+    "https://ringwatchers.com/article/s39-b19-history",
+    "https://www.nasaspaceflight.com/2026/04/ship-39-booster-19-static-fire/",
+    "https://starshipdesk.com/strips/",
+    "https://en.wikipedia.org/wiki/Starship_flight_test_12"
+   ],
+   "parallel_with": [
+    "S39.roll2",
+    "S39.spin"
+   ],
+   "why": "A full firing needs a full set. It left in the same road closure as Ship 39.",
+   "edge_kind": {
+    "B19.eng33": "physical",
+    "G.deluge1": "resource"
+   },
+   "guessed": false,
+   "float_days": 0
+  },
+  {
+   "id": "B19.mount3",
+   "name": "Booster set on the mount (mount 3)",
+   "vehicle": "booster",
+   "parts": [],
+   "place": "Pad 2",
+   "after": [
+    "B19.roll3"
+   ],
+   "start": "2026-04-11",
+   "end": "2026-04-11",
+   "duration_days": 0,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "Ringwatchers, The History of S39 & B19; Starship Desk, build history",
+   "url": "https://ringwatchers.com/article/s39-b19-history",
+   "urls": [
+    "https://ringwatchers.com/article/s39-b19-history",
+    "https://starshipdesk.com/strips/"
+   ],
+   "parallel_with": [
+    "S39.roll2",
+    "S39.spin"
+   ],
+   "why": "Back on the mount.",
+   "edge_kind": {
+    "B19.roll3": "physical"
+   },
+   "guessed": false,
+   "float_days": 0
+  },
+  {
+   "id": "B19.spin2",
+   "name": "All 33 engines: pumps spun up, no fire (spin prime)",
+   "vehicle": "booster",
+   "parts": [],
+   "place": "Pad 2",
+   "after": [
+    "B19.mount3"
+   ],
+   "start": "2026-04-12",
+   "end": "2026-04-12",
+   "duration_days": 0,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "NASASpaceflight, 16 Apr 2026; Starship Desk, build history; Ringwatchers, The History of S39 & B19",
+   "url": "https://www.nasaspaceflight.com/2026/04/ship-39-booster-19-static-fire/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2026/04/ship-39-booster-19-static-fire/",
+    "https://starshipdesk.com/strips/",
+    "https://ringwatchers.com/article/s39-b19-history"
+   ],
+   "parallel_with": [
+    "S39.t2"
+   ],
+   "why": "All pumps turned together for the first time.",
+   "edge_kind": {
+    "B19.mount3": "physical"
+   },
+   "guessed": false,
+   "float_days": 0
+  },
+  {
+   "id": "B19.ign2",
+   "name": "All 33 engines: igniters only (igniter test)",
+   "vehicle": "booster",
+   "parts": [],
+   "place": "Pad 2",
+   "after": [
+    "B19.spin2"
+   ],
+   "start": "2026-04-13",
+   "end": "2026-04-13",
+   "duration_days": 0,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "Ringwatchers, The History of S39 & B19; NASASpaceflight, 16 Apr 2026; Starship Desk, build history",
+   "url": "https://ringwatchers.com/article/s39-b19-history",
+   "urls": [
+    "https://ringwatchers.com/article/s39-b19-history",
+    "https://www.nasaspaceflight.com/2026/04/ship-39-booster-19-static-fire/",
+    "https://starshipdesk.com/strips/"
+   ],
+   "parallel_with": [
+    "S39.t3"
+   ],
+   "why": "Last check before firing.",
+   "edge_kind": {
+    "B19.spin2": "test sequence"
+   },
+   "guessed": false,
+   "float_days": 0
+  },
+  {
+   "id": "B19.abort",
+   "name": "Engine firing called off during fuelling (static fire attempt)",
+   "vehicle": "booster",
+   "parts": [],
+   "place": "Pad 2",
+   "after": [
+    "B19.ign2"
+   ],
+   "start": "2026-04-14",
+   "end": "2026-04-14",
+   "duration_days": 0,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "Ringwatchers, The History of S39 & B19; NASASpaceflight, 16 Apr 2026; Starship Desk, build history",
+   "url": "https://ringwatchers.com/article/s39-b19-history",
+   "urls": [
+    "https://ringwatchers.com/article/s39-b19-history",
+    "https://www.nasaspaceflight.com/2026/04/ship-39-booster-19-static-fire/",
+    "https://starshipdesk.com/strips/"
+   ],
+   "parallel_with": [
+    "S39.sf"
+   ],
+   "why": "A ground problem stopped it.",
+   "edge_kind": {
+    "B19.ign2": "test sequence"
+   },
+   "guessed": false,
+   "float_days": 0
+  },
+  {
+   "id": "B19.sf2",
+   "name": "All 33 engines fired while held down, cut short (static fire 2)",
+   "vehicle": "booster",
+   "parts": [
+    "booster.engines.raptor3-center",
+    "booster.engines.raptor3-outer"
+   ],
+   "place": "Pad 2",
+   "after": [
+    "B19.abort"
+   ],
+   "start": "2026-04-15",
+   "end": "2026-04-15",
+   "duration_days": 0,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "Ringwatchers, The History of S39 & B19; NASASpaceflight, 1 May 2026, relaying SpaceX's 'Test Like You Fly' video; NASASpaceflight, 16 Apr 2026; Starship Desk, build history",
+   "url": "https://ringwatchers.com/article/s39-b19-history",
+   "urls": [
+    "https://ringwatchers.com/article/s39-b19-history",
+    "https://www.nasaspaceflight.com/2026/05/spacex-mid-may-starship-flight-12-revised-trajectory/",
+    "https://www.nasaspaceflight.com/2026/04/ship-39-booster-19-static-fire/",
+    "https://starshipdesk.com/strips/"
+   ],
+   "parallel_with": [
+    "S39.back2"
+   ],
+   "why": "A pressure sensor in the pad water system ended it at 1.88 seconds.",
+   "edge_kind": {
+    "B19.abort": "test sequence"
+   },
+   "guessed": false,
+   "date_note": "Length: 1.88 s (Ringwatchers, citing SpaceX) used; others say about 3 s.",
+   "float_days": 0
+  },
+  {
+   "id": "B19.wdr",
+   "name": "Booster-only wet dress rehearsal (full countdown, no launch)",
+   "vehicle": "booster",
+   "parts": [],
+   "place": "Pad 2",
+   "after": [
+    "B19.sf2"
+   ],
+   "start": "2026-04-16",
+   "end": "2026-04-16",
+   "duration_days": 0,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "Ringwatchers, The History of S39 & B19; NASASpaceflight, 16 Apr 2026; Starship Desk, build history",
+   "url": "https://ringwatchers.com/article/s39-b19-history",
+   "urls": [
+    "https://ringwatchers.com/article/s39-b19-history",
+    "https://www.nasaspaceflight.com/2026/04/ship-39-booster-19-static-fire/",
+    "https://starshipdesk.com/strips/"
+   ],
+   "parallel_with": [
+    "S39.close"
+   ],
+   "why": "A full practice fuelling while the booster was still on the mount.",
+   "edge_kind": {
+    "B19.sf2": "test sequence"
+   },
+   "guessed": false,
+   "float_days": 0
+  },
+  {
+   "id": "B19.back3",
+   "name": "Booster lifted off and taken back to its bay (dismount 3, rollback 3)",
+   "vehicle": "booster",
+   "parts": [],
+   "place": "Mega Bay 1",
+   "after": [
+    "B19.wdr"
+   ],
+   "start": "2026-04-17",
+   "end": "2026-04-17",
+   "duration_days": 0,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "Ringwatchers, The History of S39 & B19; Starship Desk, build history",
+   "url": "https://ringwatchers.com/article/s39-b19-history",
+   "urls": [
+    "https://ringwatchers.com/article/s39-b19-history",
+    "https://starshipdesk.com/strips/"
+   ],
+   "parallel_with": [
+    "S39.close"
+   ],
+   "why": "Home for further work.",
+   "edge_kind": {
+    "B19.wdr": "test sequence"
+   },
+   "guessed": false,
+   "float_days": 0
+  },
+  {
+   "id": "B19.work",
+   "name": "Paint, extra stiffeners, line covers and checks",
+   "vehicle": "booster",
+   "parts": [
+    "booster.plumbing.aft-lines",
+    "booster.structure.stringers",
+    "booster.staging.truss-struts"
+   ],
+   "place": "Mega Bay 1",
+   "after": [
+    "B19.back3"
+   ],
+   "start": "2026-04-17",
+   "end": "2026-05-05",
+   "duration_days": 18,
+   "duration_basis": "computed",
+   "grade": "C",
+   "source": "NASASpaceflight, 8 May 2026; Ringwatchers, The History of S39 & B19",
+   "url": "https://www.nasaspaceflight.com/2026/05/booster-19-33-ship-39-rollout/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2026/05/booster-19-33-ship-39-rollout/",
+    "https://ringwatchers.com/article/s39-b19-history"
+   ],
+   "parallel_with": [
+    "S39.close",
+    "G.deluge2"
+   ],
+   "why": "Changes seen on the booster when it next came out.",
+   "edge_kind": {
+    "B19.back3": "physical"
+   },
+   "guessed": false,
+   "date_note": "Window only; it may contain waiting.",
+   "float_days": 0
+  },
+  {
+   "id": "G.deluge2",
+   "name": "Pad 2 water system modified and pad systems rehearsed",
+   "vehicle": "ground",
+   "parts": [
+    "ground.pad.flame-diverter",
+    "ground.pad.support-arms",
+    "ground.pad.sqd-arm"
+   ],
+   "place": "Pad 2",
+   "after": [
+    "B19.back3"
+   ],
+   "start": "2026-04-17",
+   "end": "2026-04-30",
+   "duration_days": 13,
+   "duration_basis": "computed",
+   "grade": "C",
+   "source": "NASASpaceflight, 1 May 2026, relaying SpaceX's 'Test Like You Fly' video",
+   "url": "https://www.nasaspaceflight.com/2026/05/spacex-mid-may-starship-flight-12-revised-trajectory/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2026/05/spacex-mid-may-starship-flight-12-revised-trajectory/"
+   ],
+   "parallel_with": [
+    "S39.close",
+    "B19.work"
+   ],
+   "why": "Another firing was needed to prove the water system changes.",
+   "edge_kind": {
+    "B19.back3": "resource"
+   },
+   "guessed": false,
+   "date_note": "Repair dates not published. Combined retraction tests were filmed on 30 April.",
+   "float_days": 5
+  },
+  {
+   "id": "B19.roll4",
+   "name": "Booster 19 to the launch pad again (rollout 4, Pad 2)",
+   "vehicle": "booster",
+   "parts": [],
+   "place": "Pad 2",
+   "after": [
+    "B19.work",
+    "G.deluge2"
+   ],
+   "start": "2026-05-05",
+   "end": "2026-05-06",
+   "duration_days": 1,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "Ringwatchers, The History of S39 & B19; Starship Desk, build history",
+   "url": "https://ringwatchers.com/article/s39-b19-history",
+   "urls": [
+    "https://ringwatchers.com/article/s39-b19-history",
+    "https://starshipdesk.com/strips/"
+   ],
+   "parallel_with": [],
+   "why": "Third try at a full firing.",
+   "edge_kind": {
+    "B19.work": "resource",
+    "G.deluge2": "documented"
+   },
+   "guessed": false,
+   "other_dates": [
+    {
+     "date": "2026-05-06",
+     "source": "Starship Desk, build history",
+     "use": "Overnight move across both dates."
+    }
+   ],
+   "float_days": 0
+  },
+  {
+   "id": "B19.mount4",
+   "name": "Booster set on the mount and leak checked (mount 4, pressure test)",
+   "vehicle": "booster",
+   "parts": [],
+   "place": "Pad 2",
+   "after": [
+    "B19.roll4"
+   ],
+   "start": "2026-05-06",
+   "end": "2026-05-06",
+   "duration_days": 0,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "Ringwatchers, The History of S39 & B19; Starship Desk, build history",
+   "url": "https://ringwatchers.com/article/s39-b19-history",
+   "urls": [
+    "https://ringwatchers.com/article/s39-b19-history",
+    "https://starshipdesk.com/strips/"
+   ],
+   "parallel_with": [],
+   "why": "A leak check comes before fuelling.",
+   "edge_kind": {
+    "B19.roll4": "physical"
+   },
+   "guessed": false,
+   "float_days": 0
+  },
+  {
+   "id": "B19.sf3",
+   "name": "All 33 engines fired, full length and full thrust (static fire 3)",
+   "vehicle": "booster",
+   "parts": [
+    "booster.engines.raptor3-center",
+    "booster.engines.raptor3-outer"
+   ],
+   "place": "Pad 2",
+   "after": [
+    "B19.mount4"
+   ],
+   "start": "2026-05-07",
+   "end": "2026-05-07",
+   "duration_days": 0,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "Ringwatchers, The History of S39 & B19; NASASpaceflight, 8 May 2026; Starship Desk, build history",
+   "url": "https://ringwatchers.com/article/s39-b19-history",
+   "urls": [
+    "https://ringwatchers.com/article/s39-b19-history",
+    "https://www.nasaspaceflight.com/2026/05/booster-19-33-ship-39-rollout/",
+    "https://starshipdesk.com/strips/"
+   ],
+   "parallel_with": [],
+   "why": "The last big proof of booster and pad, about 14 seconds.",
+   "edge_kind": {
+    "B19.mount4": "physical"
+   },
+   "guessed": false,
+   "spacex_says": "7 May 2026: 'Full duration and full thrust 33-engine static fire with Super Heavy V3'",
+   "float_days": 0
+  },
+  {
+   "id": "G.skate",
+   "name": "Damaged guide for the tower arms replaced (skate: part of the carriage that slides up the tower)",
+   "vehicle": "ground",
+   "parts": [
+    "ground.pad.chopstick-skate"
+   ],
+   "place": "Pad 2",
+   "after": [
+    "B19.sf3"
+   ],
+   "start": "2026-05-07",
+   "end": "2026-05-08",
+   "duration_days": 1,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "NASASpaceflight, 8 May 2026",
+   "url": "https://www.nasaspaceflight.com/2026/05/booster-19-33-ship-39-rollout/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2026/05/booster-19-33-ship-39-rollout/"
+   ],
+   "parallel_with": [],
+   "why": "The tower arms that lift the ship were damaged, possibly by the firing.",
+   "edge_kind": {
+    "B19.sf3": "physical"
+   },
+   "guessed": false,
+   "day_order": 2,
+   "date_note": "Fitted late on Friday 8 May, which cleared the way for stacking.",
+   "float_days": 0
+  },
+  {
+   "id": "S39.roll3",
+   "name": "Ship 39 to the launch pad (rollout 3, Pad 2)",
+   "vehicle": "ship",
+   "parts": [],
+   "place": "Pad 2",
+   "after": [
+    "S39.close",
+    "B19.sf3"
+   ],
+   "start": "2026-05-08",
+   "end": "2026-05-08",
+   "duration_days": 0,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "Ringwatchers, The History of S39 & B19; NASASpaceflight, 8 May 2026; Starship Desk, build history",
+   "url": "https://ringwatchers.com/article/s39-b19-history",
+   "urls": [
+    "https://ringwatchers.com/article/s39-b19-history",
+    "https://www.nasaspaceflight.com/2026/05/booster-19-33-ship-39-rollout/",
+    "https://starshipdesk.com/strips/"
+   ],
+   "parallel_with": [],
+   "why": "It came the day after the booster passed; the booster has to finish firing before a ship can sit on it.",
+   "edge_kind": {
+    "S39.close": "resource",
+    "B19.sf3": "documented"
+   },
+   "guessed": false,
+   "float_days": 1
+  },
+  {
+   "id": "F12.stack1",
+   "name": "Ship lifted onto booster for the first time (full stack)",
+   "vehicle": "stack",
+   "parts": [
+    "stack.vehicle"
+   ],
+   "place": "Pad 2",
+   "after": [
+    "S39.roll3",
+    "B19.sf3",
+    "G.skate"
+   ],
+   "start": "2026-05-09",
+   "end": "2026-05-09",
+   "duration_days": 0,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "Ringwatchers, The History of S39 & B19; NASASpaceflight, 8 May 2026; Starship Desk, build history",
+   "url": "https://ringwatchers.com/article/s39-b19-history",
+   "urls": [
+    "https://ringwatchers.com/article/s39-b19-history",
+    "https://www.nasaspaceflight.com/2026/05/booster-19-33-ship-39-rollout/",
+    "https://starshipdesk.com/strips/"
+   ],
+   "parallel_with": [],
+   "why": "Rehearsal of the whole rocket.",
+   "edge_kind": {
+    "S39.roll3": "physical",
+    "B19.sf3": "documented",
+    "G.skate": "documented"
+   },
+   "guessed": false,
+   "float_days": 0
+  },
+  {
+   "id": "F12.wdr0",
+   "name": "Practice countdown stopped before fuelling (wet dress rehearsal attempt)",
+   "vehicle": "stack",
+   "parts": [
+    "stack.vehicle"
+   ],
+   "place": "Pad 2",
+   "after": [
+    "F12.stack1"
+   ],
+   "start": "2026-05-09",
+   "end": "2026-05-09",
+   "duration_days": 0,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "Ringwatchers, The History of S39 & B19; NASASpaceflight, 8 May 2026",
+   "url": "https://ringwatchers.com/article/s39-b19-history",
+   "urls": [
+    "https://ringwatchers.com/article/s39-b19-history",
+    "https://www.nasaspaceflight.com/2026/05/booster-19-33-ship-39-rollout/"
+   ],
+   "parallel_with": [],
+   "why": "Reason not published.",
+   "edge_kind": {
+    "F12.stack1": "physical"
+   },
+   "guessed": false,
+   "float_days": 0
+  },
+  {
+   "id": "F12.wdr1",
+   "name": "Wet dress rehearsal (full countdown, no launch)",
+   "vehicle": "stack",
+   "parts": [
+    "stack.vehicle"
+   ],
+   "place": "Pad 2",
+   "after": [
+    "F12.wdr0"
+   ],
+   "start": "2026-05-11",
+   "end": "2026-05-11",
+   "duration_days": 0,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "Ringwatchers, The History of S39 & B19; NASASpaceflight, 8 May 2026; Starship Desk, build history",
+   "url": "https://ringwatchers.com/article/s39-b19-history",
+   "urls": [
+    "https://ringwatchers.com/article/s39-b19-history",
+    "https://www.nasaspaceflight.com/2026/05/booster-19-33-ship-39-rollout/",
+    "https://starshipdesk.com/strips/"
+   ],
+   "parallel_with": [],
+   "why": "A full countdown with propellant, stopped before ignition.",
+   "edge_kind": {
+    "F12.wdr0": "test sequence"
+   },
+   "guessed": false,
+   "float_days": 0
+  },
+  {
+   "id": "F12.destack",
+   "name": "Ship lifted off the booster again (destack)",
+   "vehicle": "stack",
+   "parts": [
+    "stack.vehicle"
+   ],
+   "place": "Pad 2",
+   "after": [
+    "F12.wdr1"
+   ],
+   "start": "2026-05-12",
+   "end": "2026-05-12",
+   "duration_days": 0,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "Ringwatchers, The History of S39 & B19; Starship Desk, build history",
+   "url": "https://ringwatchers.com/article/s39-b19-history",
+   "urls": [
+    "https://ringwatchers.com/article/s39-b19-history",
+    "https://starshipdesk.com/strips/"
+   ],
+   "parallel_with": [],
+   "why": "Both vehicles had bay work left.",
+   "edge_kind": {
+    "F12.wdr1": "test sequence"
+   },
+   "guessed": false,
+   "float_days": 0
+  },
+  {
+   "id": "S39.back3",
+   "name": "Ship 39 back to its bay (rollback 3, Mega Bay 2)",
+   "vehicle": "ship",
+   "parts": [],
+   "place": "Mega Bay 2",
+   "after": [
+    "F12.destack"
+   ],
+   "start": "2026-05-12",
+   "end": "2026-05-12",
+   "duration_days": 0,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "Ringwatchers, The History of S39 & B19; Starship Desk, build history",
+   "url": "https://ringwatchers.com/article/s39-b19-history",
+   "urls": [
+    "https://ringwatchers.com/article/s39-b19-history",
+    "https://starshipdesk.com/strips/"
+   ],
+   "parallel_with": [
+    "B19.back4"
+   ],
+   "why": "For engine work.",
+   "edge_kind": {
+    "F12.destack": "physical"
+   },
+   "guessed": false,
+   "float_days": 0
+  },
+  {
+   "id": "S39.engswap",
+   "name": "Engine change",
+   "vehicle": "ship",
+   "parts": [
+    "ship.engines.raptor3-sl",
+    "ship.engines.raptor3-vac"
+   ],
+   "place": "Mega Bay 2",
+   "after": [
+    "S39.back3"
+   ],
+   "start": "2026-05-12",
+   "end": "2026-05-14",
+   "duration_days": 2,
+   "duration_basis": "assumed",
+   "grade": "C",
+   "source": "NASASpaceflight, 15 May 2026",
+   "url": "https://www.nasaspaceflight.com/2026/05/fligth12-debut-spacex-ship-evolution/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2026/05/fligth12-debut-spacex-ship-evolution/"
+   ],
+   "parallel_with": [
+    "B19.final"
+   ],
+   "why": "NASASpaceflight read the extra igniter test as 'very likely confirmation' of an engine change.",
+   "edge_kind": {
+    "S39.back3": "physical"
+   },
+   "guessed": true,
+   "date_note": "Inferred, not announced. Alternative: a retest with no change. The change could also have been made between 15 April and 8 May.",
+   "float_days": 0
+  },
+  {
+   "id": "S39.roll4",
+   "name": "Ship 39 to the test site again (rollout 4, Massey's)",
+   "vehicle": "ship",
+   "parts": [],
+   "place": "Massey's test site",
+   "after": [
+    "S39.engswap"
+   ],
+   "start": "2026-05-14",
+   "end": "2026-05-15",
+   "duration_days": 1,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "Ringwatchers, The History of S39 & B19; NASASpaceflight, 15 May 2026; Starship Desk, build history",
+   "url": "https://ringwatchers.com/article/s39-b19-history",
+   "urls": [
+    "https://ringwatchers.com/article/s39-b19-history",
+    "https://www.nasaspaceflight.com/2026/05/fligth12-debut-spacex-ship-evolution/",
+    "https://starshipdesk.com/strips/"
+   ],
+   "parallel_with": [
+    "B19.final"
+   ],
+   "why": "A changed engine has to be checked.",
+   "edge_kind": {
+    "S39.engswap": "physical"
+   },
+   "guessed": false,
+   "float_days": 0
+  },
+  {
+   "id": "S39.ign",
+   "name": "Igniters fired without the engines (igniter test)",
+   "vehicle": "ship",
+   "parts": [],
+   "place": "Massey's test site",
+   "after": [
+    "S39.roll4"
+   ],
+   "start": "2026-05-15",
+   "end": "2026-05-15",
+   "duration_days": 0,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "NASASpaceflight, 15 May 2026; Ringwatchers, The History of S39 & B19; Starship Desk, build history",
+   "url": "https://www.nasaspaceflight.com/2026/05/fligth12-debut-spacex-ship-evolution/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2026/05/fligth12-debut-spacex-ship-evolution/",
+    "https://ringwatchers.com/article/s39-b19-history",
+    "https://starshipdesk.com/strips/"
+   ],
+   "parallel_with": [
+    "B19.final",
+    "G.faa"
+   ],
+   "why": "Check of the engine set.",
+   "edge_kind": {
+    "S39.roll4": "physical"
+   },
+   "guessed": false,
+   "float_days": 0
+  },
+  {
+   "id": "S39.back4",
+   "name": "Ship 39 back to its bay (rollback 4, Mega Bay 2)",
+   "vehicle": "ship",
+   "parts": [],
+   "place": "Mega Bay 2",
+   "after": [
+    "S39.ign"
+   ],
+   "start": "2026-05-16",
+   "end": "2026-05-16",
+   "duration_days": 0,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "Ringwatchers, The History of S39 & B19; Starship Desk, build history",
+   "url": "https://ringwatchers.com/article/s39-b19-history",
+   "urls": [
+    "https://ringwatchers.com/article/s39-b19-history",
+    "https://starshipdesk.com/strips/"
+   ],
+   "parallel_with": [
+    "B19.final"
+   ],
+   "why": "Payload goes in at the bay.",
+   "edge_kind": {
+    "S39.ign": "test sequence"
+   },
+   "guessed": false,
+   "float_days": 0
+  },
+  {
+   "id": "S39.payload",
+   "name": "22 satellites loaded: 20 simulators, 2 modified Starlinks",
+   "vehicle": "ship",
+   "parts": [
+    "ship.payload.simulators",
+    "ship.payload.inspector-sats"
+   ],
+   "place": "Mega Bay 2",
+   "after": [
+    "S39.back4"
+   ],
+   "start": "2026-05-16",
+   "end": "2026-05-18",
+   "duration_days": 2,
+   "duration_basis": "computed",
+   "grade": "C",
+   "source": "NASASpaceflight, 15 May 2026; Ringwatchers, The History of S39 & B19; Wikipedia, Starship flight test 12 (saved copy)",
+   "url": "https://www.nasaspaceflight.com/2026/05/fligth12-debut-spacex-ship-evolution/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2026/05/fligth12-debut-spacex-ship-evolution/",
+    "https://ringwatchers.com/article/s39-b19-history",
+    "https://en.wikipedia.org/wiki/Starship_flight_test_12"
+   ],
+   "parallel_with": [
+    "B19.final"
+   ],
+   "why": "NASASpaceflight said the ship had to go back for payload before the pad.",
+   "edge_kind": {
+    "S39.back4": "physical"
+   },
+   "guessed": false,
+   "date_note": "Window only: not aboard on 15 May, aboard at rollout on the 19th.",
+   "float_days": 0
+  },
+  {
+   "id": "B19.back4",
+   "name": "Booster lifted off and taken back to its bay (dismount 4, rollback 4)",
+   "vehicle": "booster",
+   "parts": [],
+   "place": "Mega Bay 1",
+   "after": [
+    "F12.destack"
+   ],
+   "start": "2026-05-12",
+   "end": "2026-05-12",
+   "duration_days": 0,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "Ringwatchers, The History of S39 & B19; Starship Desk, build history",
+   "url": "https://ringwatchers.com/article/s39-b19-history",
+   "urls": [
+    "https://ringwatchers.com/article/s39-b19-history",
+    "https://starshipdesk.com/strips/"
+   ],
+   "parallel_with": [
+    "S39.back3"
+   ],
+   "why": "Final preparation in the bay.",
+   "edge_kind": {
+    "F12.destack": "physical"
+   },
+   "guessed": false,
+   "float_days": 0
+  },
+  {
+   "id": "B19.final",
+   "name": "Final preparation",
+   "vehicle": "booster",
+   "parts": [
+    "stack.flight-termination"
+   ],
+   "place": "Mega Bay 1",
+   "after": [
+    "B19.back4"
+   ],
+   "start": "2026-05-12",
+   "end": "2026-05-17",
+   "duration_days": 5,
+   "duration_basis": "computed",
+   "grade": "C",
+   "source": "Ringwatchers, The History of S39 & B19; Fan wiki (Fandom), seen only as a search summary by an earlier team; not re-read",
+   "url": "https://ringwatchers.com/article/s39-b19-history",
+   "urls": [
+    "https://ringwatchers.com/article/s39-b19-history",
+    "https://starship-spacex.fandom.com/wiki/Booster_19_(B19)"
+   ],
+   "parallel_with": [
+    "S39.engswap",
+    "S39.roll4",
+    "S39.ign",
+    "S39.back4",
+    "S39.payload",
+    "G.faa"
+   ],
+   "why": "Last work before flight.",
+   "edge_kind": {
+    "B19.back4": "physical"
+   },
+   "guessed": false,
+   "date_note": "Window only. The fan-wiki lead puts flight termination fitting on 16 May; not re-read.",
+   "float_days": 0
+  },
+  {
+   "id": "G.faa",
+   "name": "FAA clears the flight",
+   "vehicle": "ground",
+   "parts": [],
+   "place": "Washington",
+   "after": [],
+   "start": "2026-05-15",
+   "end": "2026-05-15",
+   "duration_days": 0,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "Ringwatchers, The History of S39 & B19",
+   "url": "https://ringwatchers.com/article/s39-b19-history",
+   "urls": [
+    "https://ringwatchers.com/article/s39-b19-history"
+   ],
+   "parallel_with": [
+    "S39.ign",
+    "B19.final"
+   ],
+   "why": "No launch without it. It was not what the launch waited for.",
+   "edge_kind": {},
+   "guessed": false,
+   "date_note": "Reported by Ringwatchers; the FAA notice itself has not been opened.",
+   "float_days": 6
+  },
+  {
+   "id": "B19.roll5",
+   "name": "Booster 19 to the launch pad for flight (rollout 5, Pad 2)",
+   "vehicle": "booster",
+   "parts": [],
+   "place": "Pad 2",
+   "after": [
+    "B19.final"
+   ],
+   "start": "2026-05-18",
+   "end": "2026-05-18",
+   "duration_days": 0,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "Ringwatchers, The History of S39 & B19; Starship Desk, build history",
+   "url": "https://ringwatchers.com/article/s39-b19-history",
+   "urls": [
+    "https://ringwatchers.com/article/s39-b19-history",
+    "https://starshipdesk.com/strips/"
+   ],
+   "parallel_with": [],
+   "why": "The booster goes first because the ship stands on it.",
+   "edge_kind": {
+    "B19.final": "resource"
+   },
+   "guessed": false,
+   "float_days": 0
+  },
+  {
+   "id": "B19.mount5",
+   "name": "Booster set on the mount for flight (mount 5)",
+   "vehicle": "booster",
+   "parts": [],
+   "place": "Pad 2",
+   "after": [
+    "B19.roll5"
+   ],
+   "start": "2026-05-19",
+   "end": "2026-05-19",
+   "duration_days": 0,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "Ringwatchers, The History of S39 & B19; Starship Desk, build history",
+   "url": "https://ringwatchers.com/article/s39-b19-history",
+   "urls": [
+    "https://ringwatchers.com/article/s39-b19-history",
+    "https://starshipdesk.com/strips/"
+   ],
+   "parallel_with": [
+    "S39.roll5"
+   ],
+   "why": "Final mounting.",
+   "edge_kind": {
+    "B19.roll5": "physical"
+   },
+   "guessed": false,
+   "day_order": 1,
+   "float_days": 0
+  },
+  {
+   "id": "S39.roll5",
+   "name": "Ship 39 to the launch pad for flight (rollout 5, Pad 2)",
+   "vehicle": "ship",
+   "parts": [],
+   "place": "Pad 2",
+   "after": [
+    "S39.payload"
+   ],
+   "start": "2026-05-19",
+   "end": "2026-05-19",
+   "duration_days": 0,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "Ringwatchers, The History of S39 & B19; NASASpaceflight, V3 build and test timelines, 1 Dec 2026; Starship Desk, build history",
+   "url": "https://ringwatchers.com/article/s39-b19-history",
+   "urls": [
+    "https://ringwatchers.com/article/s39-b19-history",
+    "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+    "https://starshipdesk.com/strips/"
+   ],
+   "parallel_with": [
+    "B19.mount5"
+   ],
+   "why": "Final trip.",
+   "edge_kind": {
+    "S39.payload": "physical"
+   },
+   "guessed": false,
+   "day_order": 2,
+   "float_days": 0
+  },
+  {
+   "id": "F12.stack2",
+   "name": "Ship 39 stacked on Booster 19 for flight",
+   "vehicle": "stack",
+   "parts": [
+    "stack.vehicle"
+   ],
+   "place": "Pad 2",
+   "after": [
+    "B19.mount5",
+    "S39.roll5"
+   ],
+   "start": "2026-05-19",
+   "end": "2026-05-19",
+   "duration_days": 0,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "Ringwatchers, The History of S39 & B19; Starship Desk, build history",
+   "url": "https://ringwatchers.com/article/s39-b19-history",
+   "urls": [
+    "https://ringwatchers.com/article/s39-b19-history",
+    "https://starshipdesk.com/strips/"
+   ],
+   "parallel_with": [],
+   "why": "Final stack.",
+   "edge_kind": {
+    "B19.mount5": "physical",
+    "S39.roll5": "physical"
+   },
+   "guessed": false,
+   "day_order": 3,
+   "float_days": 0
+  },
+  {
+   "id": "F12.wdr2",
+   "name": "Last practice fuelling of the whole rocket, stopped part way (propellant loading test)",
+   "vehicle": "stack",
+   "parts": [
+    "stack.vehicle"
+   ],
+   "place": "Pad 2",
+   "after": [
+    "F12.stack2"
+   ],
+   "start": "2026-05-20",
+   "end": "2026-05-20",
+   "duration_days": 0,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "Ringwatchers, The History of S39 & B19; NASASpaceflight, 20-22 May 2026; Starship Desk, build history",
+   "url": "https://ringwatchers.com/article/s39-b19-history",
+   "urls": [
+    "https://ringwatchers.com/article/s39-b19-history",
+    "https://www.nasaspaceflight.com/2026/05/starship-flight-12-block-3-pad-2/",
+    "https://starshipdesk.com/strips/"
+   ],
+   "parallel_with": [],
+   "why": "Last practice before the attempt.",
+   "edge_kind": {
+    "F12.stack2": "physical"
+   },
+   "guessed": false,
+   "date_note": "Sources disagree on the result. NASASpaceflight says it 'appeared to halt operations mid-load' and Starship Desk calls it aborted; we use that.",
+   "float_days": 0
+  },
+  {
+   "id": "F12.scrub",
+   "name": "First launch attempt called off (scrub)",
+   "vehicle": "stack",
+   "parts": [
+    "stack.vehicle"
+   ],
+   "place": "Pad 2",
+   "after": [
+    "F12.wdr2",
+    "G.faa"
+   ],
+   "start": "2026-05-21",
+   "end": "2026-05-21",
+   "duration_days": 0,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "NASASpaceflight, 20-22 May 2026; Wikipedia, Starship flight test 12 (saved copy); Starship Desk, build history",
+   "url": "https://www.nasaspaceflight.com/2026/05/starship-flight-12-block-3-pad-2/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2026/05/starship-flight-12-block-3-pad-2/",
+    "https://en.wikipedia.org/wiki/Starship_flight_test_12",
+    "https://starshipdesk.com/strips/"
+   ],
+   "parallel_with": [],
+   "why": "A hydraulic pin holding the ship fuelling arm would not retract.",
+   "edge_kind": {
+    "F12.wdr2": "test sequence",
+    "G.faa": "documented"
+   },
+   "guessed": false,
+   "float_days": 0
+  },
+  {
+   "id": "G.pin",
+   "name": "Stuck hydraulic pin dealt with",
+   "vehicle": "ground",
+   "parts": [
+    "ground.pad.sqd-arm"
+   ],
+   "place": "Pad 2",
+   "after": [
+    "F12.scrub"
+   ],
+   "start": "2026-05-21",
+   "end": "2026-05-22",
+   "duration_days": 1,
+   "duration_basis": "published",
+   "grade": "C",
+   "source": "NASASpaceflight, 20-22 May 2026",
+   "url": "https://www.nasaspaceflight.com/2026/05/starship-flight-12-block-3-pad-2/",
+   "urls": [
+    "https://www.nasaspaceflight.com/2026/05/starship-flight-12-block-3-pad-2/"
+   ],
+   "parallel_with": [],
+   "why": "Elon Musk said launch the next day depended on it.",
+   "edge_kind": {
+    "F12.scrub": "physical"
+   },
+   "guessed": false,
+   "float_days": 0
+  },
+  {
+   "id": "F12.launch",
+   "name": "Flight 12 lifts off, 5:30 pm local time",
+   "vehicle": "stack",
+   "parts": [
+    "stack.vehicle"
+   ],
+   "place": "Pad 2",
+   "after": [
+    "F12.scrub",
+    "G.pin",
+    "G.faa",
+    "F12.stack2"
+   ],
+   "start": "2026-05-22",
+   "end": "2026-05-22",
+   "duration_days": 0,
+   "duration_basis": "published",
+   "grade": "A",
+   "source": "SpaceX, Flight 12 record; NASASpaceflight, 20-22 May 2026; Wikipedia, Starship flight test 12 (saved copy)",
+   "url": "https://www.spacex.com/launches/starship-flight-12",
+   "urls": [
+    "https://www.spacex.com/launches/starship-flight-12",
+    "https://www.nasaspaceflight.com/2026/05/starship-flight-12-block-3-pad-2/",
+    "https://en.wikipedia.org/wiki/Starship_flight_test_12"
+   ],
+   "parallel_with": [],
+   "why": "First flight of V3 and first from Pad 2.",
+   "edge_kind": {
+    "F12.scrub": "test sequence",
+    "G.pin": "documented",
+    "G.faa": "documented",
+    "F12.stack2": "physical"
+   },
+   "guessed": false,
+   "float_days": 0
+  }
+ ],
+ "critical_path": [
+  "B18.build",
+  "B18.roll",
+  "B18.loss",
+  "B19.M7",
+  "B19.M11",
+  "B19.M15",
+  "B19.M19",
+  "B19.M23",
+  "B19.tube",
+  "B19.loxlanding",
+  "B19.A25",
+  "B19.F7",
+  "B19.F11",
+  "B19.stacked",
+  "B19.chines",
+  "B19.sim",
+  "B19.roll1",
+  "B19.ambient",
+  "B19.cryo1",
+  "B19.cryo2",
+  "B19.cryo3",
+  "B19.cryo4",
+  "B19.back1",
+  "B19.eng10",
+  "B19.roll2",
+  "B19.mount1",
+  "B19.tank",
+  "B19.spin",
+  "B19.off1",
+  "B19.mount2",
+  "B19.ign",
+  "B19.sf1",
+  "B19.off2",
+  "B19.back2",
+  "B19.eng33",
+  "B19.roll3",
+  "B19.mount3",
+  "B19.spin2",
+  "B19.ign2",
+  "B19.abort",
+  "B19.sf2",
+  "B19.wdr",
+  "B19.back3",
+  "B19.work",
+  "B19.roll4",
+  "B19.mount4",
+  "B19.sf3",
+  "G.skate",
+  "F12.stack1",
+  "F12.wdr0",
+  "F12.wdr1",
+  "F12.destack",
+  "S39.back3",
+  "S39.engswap",
+  "S39.roll4",
+  "S39.ign",
+  "S39.back4",
+  "S39.payload",
+  "S39.roll5",
+  "F12.stack2",
+  "F12.wdr2",
+  "F12.scrub",
+  "G.pin",
+  "F12.launch"
+ ],
+ "waits": [
+  {
+   "from": "S39.stacked",
+   "to": "S39.roll1",
+   "what": "Ship 39 waited in the bay for test equipment: its normal stand was taken by test tank S39.1 and the rebuilt static-fire stand was not ready until late February",
+   "basis": "documented",
+   "caused_by_booster_18_loss": "no",
+   "note": "Flaps, a gas bottle swap and tile checks were done meanwhile. The stand rebuild traces to the loss of Ship 36. Neither cause is Booster 18. NASASpaceflight noted in November that the ship was not needed soon anyway."
+  },
+  {
+   "from": "B19.stacked",
+   "to": "B19.sim",
+   "what": "Booster 19 outfitting before proof testing",
+   "basis": "inferred",
+   "caused_by_booster_18_loss": "partly",
+   "note": "NASASpaceflight thought the longer stay was care after Booster 18. Booster 18 itself took 14 days for this step."
+  },
+  {
+   "from": "B19.back1",
+   "to": "B19.roll2",
+   "what": "Booster 19 waited for its first ten engines, grid fins and a cleared pad",
+   "basis": "documented",
+   "caused_by_booster_18_loss": "no",
+   "note": "Work normal for any booster."
+  },
+  {
+   "from": "B19.back2",
+   "to": "B19.roll3",
+   "what": "Booster 19 waited for a full set of engines",
+   "basis": "documented",
+   "caused_by_booster_18_loss": "no",
+   "note": "Caused by the cut-short firing of 16 March."
+  },
+  {
+   "from": "S39.back2",
+   "to": "S39.roll3",
+   "what": "Ship 39 waited for Booster 19 to pass a full firing",
+   "basis": "physical",
+   "caused_by_booster_18_loss": "no",
+   "note": "The booster fell behind because the pad water system cut short two firings."
+  },
+  {
+   "from": "B19.back3",
+   "to": "B19.roll4",
+   "what": "Booster 19 stayed in for changes while the pad water system was modified",
+   "basis": "documented",
+   "caused_by_booster_18_loss": "no",
+   "note": "The split between booster work and pad work is not published."
+  },
+  {
+   "from": "S39.N3",
+   "to": "S39.pez",
+   "what": "Nose piece stayed in the factory",
+   "basis": "inferred",
+   "caused_by_booster_18_loss": "no",
+   "note": "Its tiles were still being finished in late September, and a test tank stood on the bay's turntable. No source says which one held it."
+  }
+ ],
+ "happened_later": [
+  {
+   "what": "B19 A6:4 seen 11 August 2025, joined 4 December",
+   "days": 115,
+   "say": "Happened later. No source says the section waited for anything; Booster 18 was in the same bay until November."
+  },
+  {
+   "what": "Ship 39 nose piece entered the bay on 13 October, the day Flight 11 flew",
+   "say": "Same day, no reported link. Ship 38 had left that bay two days before."
+  },
+  {
+   "what": "Ship 39 engines started 14 days after its rollback on 8 March",
+   "days": 14,
+   "say": "No source gives the reason. Left as an unexplained gap."
+  },
+  {
+   "what": "Ship 39 and Booster 19 both rolled out on 11 April",
+   "say": "One road closure, two separate campaigns."
+  },
+  {
+   "what": "FAA clearance on 15 May",
+   "say": "Needed for launch, but it came a week before launch and held nothing up."
+  }
+ ],
+ "booster_18_loss_effects": [
+  {
+   "claim": "Booster 19 became the Flight 12 booster",
+   "basis": "documented",
+   "note": "That its build then set the pace holds among dated events only; factory work cannot be tested."
+  },
+  {
+   "claim": "Booster 19 reached the proof site on 1 February, 73 days after Booster 18 had",
+   "basis": "computed"
+  },
+  {
+   "claim": "Pad 2 lost its first test booster, so commissioning with a vehicle waited for Booster 19",
+   "basis": "documented",
+   "note": "The pad itself was not clear until about 27 February, so the pad stood ready for only about 9 days."
+  },
+  {
+   "claim": "Extra outfitting time and the chine inspection on 2 February",
+   "basis": "inferred by NASASpaceflight",
+   "note": "SpaceX has not said so."
+  }
+ ],
+ "notes": [
+  "FACTORY WORK CANNOT BE TESTED BY THIS GRAPH. Ring, dome and barrel dates are placed by a rule that finishes them 7 days before the section moves, so they can never be the last thing waited for. The critical path is the path among dated events only.",
+  "If each section instead finished on the day it first moved, 7 of the 10 booster sections tie with the work before them, so no public date says which was waited for, and the other 3 (CX, A2, FX) finish last. Then the path back from 20 December 2025 could run into the factory at any booster section, and Booster 18's loss need not be on it. From the last barrel's join on 20 December to launch the critical path is the same either way.",
+  "'guessed': true means at least one of the step's dates was placed by us. Bounds taken from neighbouring logged events are not marked; see date_note.",
+  "Link kinds are counted in analysis/schedule/results.json. 'test sequence' links show the order the tests ran in, which was a choice.",
+  "'after' lists dependencies and test order. Steps that merely came later are not linked.",
+  "Dates are Texas local dates. A step may start on the day its predecessor ends. Overnight events span two dates.",
+  "Section codes in 'parts' match the model: S or B for ship or booster, then the section, for example SA2 and BF3. Other entries are ids in parts.csv.",
+  "Grade C covers dates reported by camera watchers and news sites. SpaceX's own words, where quoted by those pages, are in 'spacex_says'; only the launch is graded A because its SpaceX page was opened directly.",
+  "Factory steps before the first sighting of a section are grade D for date: the order is reported, the timing is a rule."
+ ]
+}

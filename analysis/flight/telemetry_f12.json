@@ -1,0 +1,2014 @@
+{
+ "flight": "Starship Flight 12, 22 May 2026",
+ "source": "Figures SpaceX put on its own broadcast, read from public thumbnails of news channels replaying it in the Internet Archive's TV News Archive",
+ "points": [
+  {
+   "clock_s": -6,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 0,
+   "altitude_km": 0.1,
+   "engines_lit": null,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/DR1_20260604_190000/DR1_20260604_190000.thumbs/DR1_20260604_190000_000940.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": -5,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 0,
+   "altitude_km": 0.1,
+   "engines_lit": 0,
+   "propellant_bars": {
+    "booster": [
+     0.95,
+     0.02
+    ]
+   },
+   "url": "https://archive.org/download/CNBC_20260526_130000_Squawk_on_the_Street/CNBC_20260526_130000_Squawk_on_the_Street.thumbs/CNBC_20260526_130000_Squawk_on_the_Street_005665.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": -2,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 0,
+   "altitude_km": 0.1,
+   "engines_lit": 0,
+   "propellant_bars": {
+    "booster": [
+     0.95,
+     0.02
+    ]
+   },
+   "url": "https://archive.org/download/BBCNEWS_20260523_040000_BBC_News/BBCNEWS_20260523_040000_BBC_News.thumbs/BBCNEWS_20260523_040000_BBC_News_000970.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": -2,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 0,
+   "altitude_km": 0.1,
+   "engines_lit": null,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/TTV_20260523_083000/TTV_20260523_083000.thumbs/TTV_20260523_083000_001635.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": -2,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 0,
+   "altitude_km": 0.1,
+   "engines_lit": null,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/RUSSIA1_20260529_181000_Vesti._Mestnoe_vremya/RUSSIA1_20260529_181000_Vesti._Mestnoe_vremya.thumbs/RUSSIA1_20260529_181000_Vesti._Mestnoe_vremya_000265.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": -1,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 0,
+   "altitude_km": 0.1,
+   "engines_lit": null,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/DR1_20260604_190000/DR1_20260604_190000.thumbs/DR1_20260604_190000_000945.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 0,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 0,
+   "altitude_km": 0.1,
+   "engines_lit": 33,
+   "propellant_bars": {
+    "booster": [
+     0.95,
+     0.02
+    ]
+   },
+   "url": "https://archive.org/download/CNBC_20260526_130000_Squawk_on_the_Street/CNBC_20260526_130000_Squawk_on_the_Street.thumbs/CNBC_20260526_130000_Squawk_on_the_Street_005670.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 0,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 0,
+   "altitude_km": 0.1,
+   "engines_lit": null,
+   "propellant_bars": {
+    "booster": [
+     0.95,
+     0.02
+    ]
+   },
+   "url": "https://archive.org/download/BBCNEWS_20260523_080000_BBC_News/BBCNEWS_20260523_080000_BBC_News.thumbs/BBCNEWS_20260523_080000_BBC_News_003285.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice",
+   "note": "The clock shows T-0 and the dial is caught part-way: about 20 of 33 engines lit."
+  },
+  {
+   "clock_s": 1,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 1,
+   "altitude_km": 0.1,
+   "engines_lit": 33,
+   "propellant_bars": {
+    "booster": [
+     0.95,
+     0.02
+    ]
+   },
+   "url": "https://archive.org/download/BBCNEWS_20260523_040000_BBC_News/BBCNEWS_20260523_040000_BBC_News.thumbs/BBCNEWS_20260523_040000_BBC_News_000975.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 2,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 3,
+   "altitude_km": 0.1,
+   "engines_lit": null,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/TTV_20260523_083000/TTV_20260523_083000.thumbs/TTV_20260523_083000_001640.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 2,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 3,
+   "altitude_km": 0.1,
+   "engines_lit": null,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/RUSSIA1_20260529_181000_Vesti._Mestnoe_vremya/RUSSIA1_20260529_181000_Vesti._Mestnoe_vremya.thumbs/RUSSIA1_20260529_181000_Vesti._Mestnoe_vremya_000270.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 3,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 12,
+   "altitude_km": 0.1,
+   "engines_lit": null,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/DR1_20260604_190000/DR1_20260604_190000.thumbs/DR1_20260604_190000_000950.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 3,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 8,
+   "altitude_km": 0.1,
+   "engines_lit": 33,
+   "propellant_bars": {
+    "booster": [
+     0.95,
+     0.02
+    ]
+   },
+   "url": "https://archive.org/download/BBCNEWS_20260523_050000_Breakfast/BBCNEWS_20260523_050000_Breakfast.thumbs/BBCNEWS_20260523_050000_Breakfast_000855.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 3,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 15,
+   "altitude_km": 0.1,
+   "engines_lit": 33,
+   "propellant_bars": {
+    "booster": [
+     0.95,
+     0.02
+    ]
+   },
+   "url": "https://archive.org/download/BBCNEWS_20260523_080000_BBC_News/BBCNEWS_20260523_080000_BBC_News.thumbs/BBCNEWS_20260523_080000_BBC_News_003290.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 4,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 23,
+   "altitude_km": 0.1,
+   "engines_lit": 33,
+   "propellant_bars": {
+    "booster": [
+     0.95,
+     0.02
+    ]
+   },
+   "url": "https://archive.org/download/CNBC_20260526_130000_Squawk_on_the_Street/CNBC_20260526_130000_Squawk_on_the_Street.thumbs/CNBC_20260526_130000_Squawk_on_the_Street_005675.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 4,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 32,
+   "altitude_km": 0.1,
+   "engines_lit": 33,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/GLOBOVISION_20260530_190000_Vista_mundo/GLOBOVISION_20260530_190000_Vista_mundo.thumbs/GLOBOVISION_20260530_190000_Vista_mundo_000505.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 4,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 30,
+   "altitude_km": 0.1,
+   "engines_lit": null,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/BBCNEWS_20260523_043000_The_Travel_Show/BBCNEWS_20260523_043000_The_Travel_Show.thumbs/BBCNEWS_20260523_043000_The_Travel_Show_001840.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice",
+   "note": "Seen through a darkened picture, every figure in view."
+  },
+  {
+   "clock_s": 5,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 47,
+   "altitude_km": 0.1,
+   "engines_lit": null,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/RUSSIA24_20260523_020000_Vesti/RUSSIA24_20260523_020000_Vesti.thumbs/RUSSIA24_20260523_020000_Vesti_000630.jpg",
+   "legible": "partly",
+   "read_by": "Claude (evidence), twice",
+   "note": "A banner cuts off the feet of the figures. Enough shows that only one figure fits each place."
+  },
+  {
+   "clock_s": 7,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 65,
+   "altitude_km": 0.1,
+   "engines_lit": 33,
+   "propellant_bars": {
+    "booster": [
+     0.95,
+     0.02
+    ]
+   },
+   "url": "https://archive.org/download/BBCNEWS_20260523_040000_BBC_News/BBCNEWS_20260523_040000_BBC_News.thumbs/BBCNEWS_20260523_040000_BBC_News_000980.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 7,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 73,
+   "altitude_km": 0.1,
+   "engines_lit": null,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/TTV_20260523_083000/TTV_20260523_083000.thumbs/TTV_20260523_083000_001645.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 7,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 78,
+   "altitude_km": null,
+   "engines_lit": null,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/FRANCE24_20260523_210000/FRANCE24_20260523_210000.thumbs/FRANCE24_20260523_210000_001240.jpg",
+   "legible": "partly",
+   "read_by": "Claude (evidence), twice",
+   "note": "The height is behind the channel logo."
+  },
+  {
+   "clock_s": 8,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 83,
+   "altitude_km": 0.1,
+   "engines_lit": 33,
+   "propellant_bars": {
+    "booster": [
+     0.95,
+     0.02
+    ]
+   },
+   "url": "https://archive.org/download/BBCNEWS_20260523_050000_Breakfast/BBCNEWS_20260523_050000_Breakfast.thumbs/BBCNEWS_20260523_050000_Breakfast_000860.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 8,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 95,
+   "altitude_km": 0.1,
+   "engines_lit": 33,
+   "propellant_bars": {
+    "booster": [
+     0.95,
+     0.02
+    ]
+   },
+   "url": "https://archive.org/download/BBCNEWS_20260523_080000_BBC_News/BBCNEWS_20260523_080000_BBC_News.thumbs/BBCNEWS_20260523_080000_BBC_News_003295.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 9,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 106,
+   "altitude_km": 0.2,
+   "engines_lit": 33,
+   "propellant_bars": {
+    "booster": [
+     0.95,
+     0.02
+    ]
+   },
+   "url": "https://archive.org/download/CNBC_20260526_130000_Squawk_on_the_Street/CNBC_20260526_130000_Squawk_on_the_Street.thumbs/CNBC_20260526_130000_Squawk_on_the_Street_005680.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 10,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 122,
+   "altitude_km": 0.2,
+   "engines_lit": null,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/ERT1_20260523_153000/ERT1_20260523_153000.thumbs/ERT1_20260523_153000_001195.jpg",
+   "legible": "partly",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 10,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 117,
+   "altitude_km": 0.2,
+   "engines_lit": 33,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/GLOBOVISION_20260530_190000_Vista_mundo/GLOBOVISION_20260530_190000_Vista_mundo.thumbs/GLOBOVISION_20260530_190000_Vista_mundo_000510.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 11,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 133,
+   "altitude_km": 0.2,
+   "engines_lit": null,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/RUSSIA24_20260523_020000_Vesti/RUSSIA24_20260523_020000_Vesti.thumbs/RUSSIA24_20260523_020000_Vesti_000635.jpg",
+   "legible": "partly",
+   "read_by": "Claude (evidence), twice",
+   "note": "A banner cuts off the feet of the figures. Enough shows that only one figure fits each place."
+  },
+  {
+   "clock_s": 11,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 134,
+   "altitude_km": 0.2,
+   "engines_lit": 33,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/GLOBOVISION_20260530_190000_Vista_mundo/GLOBOVISION_20260530_190000_Vista_mundo.thumbs/GLOBOVISION_20260530_190000_Vista_mundo_000485.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 12,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 153,
+   "altitude_km": 0.2,
+   "engines_lit": 33,
+   "propellant_bars": {
+    "booster": [
+     0.935,
+     0.02
+    ]
+   },
+   "url": "https://archive.org/download/BBCNEWS_20260523_040000_BBC_News/BBCNEWS_20260523_040000_BBC_News.thumbs/BBCNEWS_20260523_040000_BBC_News_000985.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 12,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 146,
+   "altitude_km": 0.2,
+   "engines_lit": 33,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/GLOBOVISION_20260606_103000_Vista_mundo/GLOBOVISION_20260606_103000_Vista_mundo.thumbs/GLOBOVISION_20260606_103000_Vista_mundo_000570.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 13,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 174,
+   "altitude_km": 0.3,
+   "engines_lit": 33,
+   "propellant_bars": {
+    "booster": [
+     0.935,
+     0.02
+    ]
+   },
+   "url": "https://archive.org/download/BBCNEWS_20260523_050000_Breakfast/BBCNEWS_20260523_050000_Breakfast.thumbs/BBCNEWS_20260523_050000_Breakfast_000865.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 13,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 163,
+   "altitude_km": 0.2,
+   "engines_lit": null,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/TTV_20260523_083000/TTV_20260523_083000.thumbs/TTV_20260523_083000_001650.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 14,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 198,
+   "altitude_km": 0.3,
+   "engines_lit": 33,
+   "propellant_bars": {
+    "booster": [
+     0.93,
+     0.02
+    ]
+   },
+   "url": "https://archive.org/download/CNBC_20260526_130000_Squawk_on_the_Street/CNBC_20260526_130000_Squawk_on_the_Street.thumbs/CNBC_20260526_130000_Squawk_on_the_Street_005685.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 14,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 186,
+   "altitude_km": 0.3,
+   "engines_lit": 33,
+   "propellant_bars": {
+    "booster": [
+     0.935,
+     0.02
+    ]
+   },
+   "url": "https://archive.org/download/BBCNEWS_20260523_080000_BBC_News/BBCNEWS_20260523_080000_BBC_News.thumbs/BBCNEWS_20260523_080000_BBC_News_003300.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 16,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 225,
+   "altitude_km": 0.4,
+   "engines_lit": null,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/RUSSIA24_20260523_020000_Vesti/RUSSIA24_20260523_020000_Vesti.thumbs/RUSSIA24_20260523_020000_Vesti_000640.jpg",
+   "legible": "partly",
+   "read_by": "Claude (evidence), twice",
+   "note": "A banner cuts off the feet of the figures. Enough shows that only one figure fits each place."
+  },
+  {
+   "clock_s": 17,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 249,
+   "altitude_km": 0.4,
+   "engines_lit": 33,
+   "propellant_bars": {
+    "booster": [
+     0.91,
+     0.02
+    ]
+   },
+   "url": "https://archive.org/download/BBCNEWS_20260523_040000_BBC_News/BBCNEWS_20260523_040000_BBC_News.thumbs/BBCNEWS_20260523_040000_BBC_News_000990.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 17,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 248,
+   "altitude_km": 0.4,
+   "engines_lit": null,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/RUSSIA24_20260523_040500_Vesti._Dezhurnaya_chast/RUSSIA24_20260523_040500_Vesti._Dezhurnaya_chast.thumbs/RUSSIA24_20260523_040500_Vesti._Dezhurnaya_chast_000160.jpg",
+   "legible": "partly",
+   "read_by": "Claude (evidence), twice",
+   "note": "A banner cuts off the feet of the figures. Enough shows that only one figure fits each place."
+  },
+  {
+   "clock_s": 18,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 271,
+   "altitude_km": 0.5,
+   "engines_lit": 33,
+   "propellant_bars": {
+    "booster": [
+     0.91,
+     0.02
+    ]
+   },
+   "url": "https://archive.org/download/BBCNEWS_20260523_050000_Breakfast/BBCNEWS_20260523_050000_Breakfast.thumbs/BBCNEWS_20260523_050000_Breakfast_000870.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 18,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 261,
+   "altitude_km": 0.5,
+   "engines_lit": 33,
+   "propellant_bars": {
+    "booster": [
+     0.91,
+     0.01
+    ]
+   },
+   "url": "https://archive.org/download/TTV_20260523_083000/TTV_20260523_083000.thumbs/TTV_20260523_083000_001655.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 19,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 297,
+   "altitude_km": 0.6,
+   "engines_lit": 33,
+   "propellant_bars": {
+    "booster": [
+     0.9,
+     0.02
+    ]
+   },
+   "url": "https://archive.org/download/CNBC_20260526_130000_Squawk_on_the_Street/CNBC_20260526_130000_Squawk_on_the_Street.thumbs/CNBC_20260526_130000_Squawk_on_the_Street_005690.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 19,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 284,
+   "altitude_km": 0.6,
+   "engines_lit": 33,
+   "propellant_bars": {
+    "booster": [
+     0.905,
+     0.02
+    ]
+   },
+   "url": "https://archive.org/download/BBCNEWS_20260523_080000_BBC_News/BBCNEWS_20260523_080000_BBC_News.thumbs/BBCNEWS_20260523_080000_BBC_News_003305.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 20,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 312,
+   "altitude_km": 0.7,
+   "engines_lit": 33,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/TTV_20260523_063000/TTV_20260523_063000.thumbs/TTV_20260523_063000_001755.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 21,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 323,
+   "altitude_km": 0.7,
+   "engines_lit": null,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/RUSSIA24_20260523_020000_Vesti/RUSSIA24_20260523_020000_Vesti.thumbs/RUSSIA24_20260523_020000_Vesti_000645.jpg",
+   "legible": "partly",
+   "read_by": "Claude (evidence), twice",
+   "note": "A banner cuts off the feet of the figures. Enough shows that only one figure fits each place."
+  },
+  {
+   "clock_s": 22,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 350,
+   "altitude_km": 0.8,
+   "engines_lit": 33,
+   "propellant_bars": {
+    "booster": [
+     0.89,
+     0.02
+    ]
+   },
+   "url": "https://archive.org/download/BBCNEWS_20260523_040000_BBC_News/BBCNEWS_20260523_040000_BBC_News.thumbs/BBCNEWS_20260523_040000_BBC_News_000995.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 22,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 341,
+   "altitude_km": 0.8,
+   "engines_lit": 33,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/GLOBOVISION_20260530_190000_Vista_mundo/GLOBOVISION_20260530_190000_Vista_mundo.thumbs/GLOBOVISION_20260530_190000_Vista_mundo_000525.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 23,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 361,
+   "altitude_km": 0.9,
+   "engines_lit": 33,
+   "propellant_bars": {
+    "booster": [
+     0.88,
+     0.01
+    ]
+   },
+   "url": "https://archive.org/download/TTV_20260523_083000/TTV_20260523_083000.thumbs/TTV_20260523_083000_001660.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 23,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 361,
+   "altitude_km": null,
+   "engines_lit": null,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/FRANCE24_20260523_210000/FRANCE24_20260523_210000.thumbs/FRANCE24_20260523_210000_001245.jpg",
+   "legible": "partly",
+   "read_by": "Claude (evidence), twice",
+   "note": "The height is behind the channel logo."
+  },
+  {
+   "clock_s": 24,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 400,
+   "altitude_km": 1.0,
+   "engines_lit": 33,
+   "propellant_bars": {
+    "booster": [
+     0.87,
+     0.02
+    ]
+   },
+   "url": "https://archive.org/download/CNBC_20260526_130000_Squawk_on_the_Street/CNBC_20260526_130000_Squawk_on_the_Street.thumbs/CNBC_20260526_130000_Squawk_on_the_Street_005695.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 25,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 418,
+   "altitude_km": 1.1,
+   "engines_lit": 33,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/TTV_20260523_063000/TTV_20260523_063000.thumbs/TTV_20260523_063000_001760.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 25,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 414,
+   "altitude_km": 1.1,
+   "engines_lit": null,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/BBCNEWS_20260523_043000_The_Travel_Show/BBCNEWS_20260523_043000_The_Travel_Show.thumbs/BBCNEWS_20260523_043000_The_Travel_Show_000050.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice",
+   "note": "Seen through a darkened picture, every figure in view."
+  },
+  {
+   "clock_s": 26,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 434,
+   "altitude_km": 1.2,
+   "engines_lit": 33,
+   "propellant_bars": {
+    "booster": [
+     0.86,
+     0.01
+    ]
+   },
+   "url": "https://archive.org/download/BBCNEWS_20260523_033000_The_Media_Show/BBCNEWS_20260523_033000_The_Media_Show.thumbs/BBCNEWS_20260523_033000_The_Media_Show_001835.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 26,
+   "clock_error_s": 1,
+   "vehicle": "booster",
+   "speed_kmh": null,
+   "altitude_km": 1.2,
+   "engines_lit": null,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/KGO_20260523_223000_ABC_World_News_Tonight_With_David_Muir/KGO_20260523_223000_ABC_World_News_Tonight_With_David_Muir.thumbs/KGO_20260523_223000_ABC_World_News_Tonight_With_David_Muir_000920.jpg",
+   "legible": "partly",
+   "read_by": "Claude (evidence), twice",
+   "note": "Letters cover the speed. The clock is read from the feet of its figures."
+  },
+  {
+   "clock_s": 26,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 447,
+   "altitude_km": 1.2,
+   "engines_lit": 33,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/GLOBOVISION_20260530_190000_Vista_mundo/GLOBOVISION_20260530_190000_Vista_mundo.thumbs/GLOBOVISION_20260530_190000_Vista_mundo_000530.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 26,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 429,
+   "altitude_km": null,
+   "engines_lit": null,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/RUSSIA24_20260612_113300_Reportazh/RUSSIA24_20260612_113300_Reportazh.thumbs/RUSSIA24_20260612_113300_Reportazh_000130.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 27,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 466,
+   "altitude_km": null,
+   "engines_lit": null,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/RUSSIA24_20260612_113300_Reportazh/RUSSIA24_20260612_113300_Reportazh.thumbs/RUSSIA24_20260612_113300_Reportazh_000880.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 28,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 471,
+   "altitude_km": 1.4,
+   "engines_lit": 33,
+   "propellant_bars": {
+    "booster": [
+     0.85,
+     0.01
+    ]
+   },
+   "url": "https://archive.org/download/TTV_20260523_083000/TTV_20260523_083000.thumbs/TTV_20260523_083000_001665.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 28,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 474,
+   "altitude_km": 1.4,
+   "engines_lit": null,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/RUSSIA1_20260529_181000_Vesti._Mestnoe_vremya/RUSSIA1_20260529_181000_Vesti._Mestnoe_vremya.thumbs/RUSSIA1_20260529_181000_Vesti._Mestnoe_vremya_000275.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 29,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 502,
+   "altitude_km": null,
+   "engines_lit": null,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/FRANCE24_20260523_210000/FRANCE24_20260523_210000.thumbs/FRANCE24_20260523_210000_001225.jpg",
+   "legible": "partly",
+   "read_by": "Claude (evidence), twice",
+   "note": "The height is behind the channel logo."
+  },
+  {
+   "clock_s": 30,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 532,
+   "altitude_km": 1.7,
+   "engines_lit": null,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/TTV_20260523_063000/TTV_20260523_063000.thumbs/TTV_20260523_063000_001765.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 30,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 528,
+   "altitude_km": 1.7,
+   "engines_lit": null,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/BBCNEWS_20260523_043000_The_Travel_Show/BBCNEWS_20260523_043000_The_Travel_Show.thumbs/BBCNEWS_20260523_043000_The_Travel_Show_000055.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice",
+   "note": "Seen through a darkened picture, every figure in view."
+  },
+  {
+   "clock_s": 31,
+   "clock_error_s": 1,
+   "vehicle": "booster",
+   "speed_kmh": null,
+   "altitude_km": 1.8,
+   "engines_lit": null,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/KGO_20260523_223000_ABC_World_News_Tonight_With_David_Muir/KGO_20260523_223000_ABC_World_News_Tonight_With_David_Muir.thumbs/KGO_20260523_223000_ABC_World_News_Tonight_With_David_Muir_000925.jpg",
+   "legible": "partly",
+   "read_by": "Claude (evidence), twice",
+   "note": "Letters cover the speed. The clock is read from the feet of its figures."
+  },
+  {
+   "clock_s": 33,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 591,
+   "altitude_km": 2.0,
+   "engines_lit": 33,
+   "propellant_bars": {
+    "booster": [
+     0.81,
+     0.01
+    ]
+   },
+   "url": "https://archive.org/download/TTV_20260523_083000/TTV_20260523_083000.thumbs/TTV_20260523_083000_001670.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 35,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 658,
+   "altitude_km": 2.4,
+   "engines_lit": 33,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/TTV_20260523_063000/TTV_20260523_063000.thumbs/TTV_20260523_063000_001770.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 38,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 721,
+   "altitude_km": 2.8,
+   "engines_lit": 33,
+   "propellant_bars": {
+    "booster": [
+     0.78,
+     0.01
+    ]
+   },
+   "url": "https://archive.org/download/TTV_20260523_083000/TTV_20260523_083000.thumbs/TTV_20260523_083000_001675.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 40,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 795,
+   "altitude_km": 3.3,
+   "engines_lit": 33,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/TTV_20260523_063000/TTV_20260523_063000.thumbs/TTV_20260523_063000_001775.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 41,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 834,
+   "altitude_km": 3.6,
+   "engines_lit": 33,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/GLOBOVISION_20260530_190000_Vista_mundo/GLOBOVISION_20260530_190000_Vista_mundo.thumbs/GLOBOVISION_20260530_190000_Vista_mundo_000545.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 43,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 863,
+   "altitude_km": 3.8,
+   "engines_lit": 33,
+   "propellant_bars": {
+    "booster": [
+     0.74,
+     0.01
+    ]
+   },
+   "url": "https://archive.org/download/TTV_20260523_083000/TTV_20260523_083000.thumbs/TTV_20260523_083000_001680.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 63,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 1275,
+   "altitude_km": 9.2,
+   "engines_lit": null,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/ERT1_20260523_153000/ERT1_20260523_153000.thumbs/ERT1_20260523_153000_001200.jpg",
+   "legible": "partly",
+   "read_by": "Claude (evidence), twice",
+   "speed_error_kmh": 1,
+   "note": "The last figure of the speed could be a 6, so the speed is good to 1 km/h."
+  },
+  {
+   "clock_s": 153,
+   "clock_error_s": 0.5,
+   "vehicle": "ship",
+   "speed_kmh": 5812,
+   "altitude_km": null,
+   "engines_lit": null,
+   "propellant_bars": {
+    "booster": [
+     0.13,
+     0.01
+    ]
+   },
+   "url": "https://archive.org/download/RUSSIA24_20260523_040500_Vesti._Dezhurnaya_chast/RUSSIA24_20260523_040500_Vesti._Dezhurnaya_chast.thumbs/RUSSIA24_20260523_040500_Vesti._Dezhurnaya_chast_000165.jpg",
+   "legible": "partly",
+   "read_by": "Claude (evidence), twice",
+   "note": "A banner cuts off the feet of the figures. Enough shows that only one figure fits each place. A second channel shows the same figures. At least the top half of the ship dial is lit; most of the booster's outer engines are already off."
+  },
+  {
+   "clock_s": 153,
+   "clock_error_s": 0.5,
+   "vehicle": "ship",
+   "speed_kmh": 5812,
+   "altitude_km": null,
+   "engines_lit": null,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/ALJAZ_20260527_140000/ALJAZ_20260527_140000.thumbs/ALJAZ_20260527_140000_001650.jpg",
+   "legible": "partly",
+   "read_by": "Claude (evidence), twice",
+   "note": "Same moment on another channel."
+  },
+  {
+   "clock_s": 153,
+   "clock_error_s": 0.5,
+   "vehicle": "ship",
+   "speed_kmh": null,
+   "altitude_km": null,
+   "engines_lit": null,
+   "propellant_bars": {
+    "ship": [
+     0.97,
+     0.01
+    ]
+   },
+   "url": "https://archive.org/download/SKAITV_20260523_110000/SKAITV_20260523_110000.thumbs/SKAITV_20260523_110000_001555.jpg",
+   "legible": "partly",
+   "read_by": "Claude (evidence), twice",
+   "note": "Only the end of the ship ring is in view."
+  },
+  {
+   "clock_s": 153,
+   "clock_error_s": 0.5,
+   "vehicle": "ship",
+   "speed_kmh": null,
+   "altitude_km": null,
+   "engines_lit": 6,
+   "propellant_bars": {
+    "ship": [
+     0.97,
+     0.01
+    ],
+    "booster": [
+     0.13,
+     0.01
+    ]
+   },
+   "url": "https://archive.org/download/RUSSIA1_20260529_181000_Vesti._Mestnoe_vremya/RUSSIA1_20260529_181000_Vesti._Mestnoe_vremya.thumbs/RUSSIA1_20260529_181000_Vesti._Mestnoe_vremya_000280.jpg",
+   "legible": "partly",
+   "read_by": "Claude (evidence), twice",
+   "speed_range_kmh": [
+    5820,
+    5829
+   ],
+   "note": "The picture caught the speed changing: 582 and then a blur. The two channels that show 5,812 caught the same second a moment earlier."
+  },
+  {
+   "clock_s": 155,
+   "clock_error_s": 0.5,
+   "vehicle": "ship",
+   "speed_kmh": null,
+   "altitude_km": null,
+   "engines_lit": 6,
+   "propellant_bars": {
+    "ship": [
+     0.97,
+     0.01
+    ]
+   },
+   "url": "https://archive.org/download/KSTS_20260528_140000_Noticias_Telemundo_AHORA/KSTS_20260528_140000_Noticias_Telemundo_AHORA.thumbs/KSTS_20260528_140000_Noticias_Telemundo_AHORA_002435.jpg",
+   "legible": "partly",
+   "read_by": "Claude (evidence), twice",
+   "speed_range_kmh": [
+    5850,
+    5859
+   ],
+   "note": "The picture caught the last figure of the speed changing: 585 and then a blur."
+  },
+  {
+   "clock_s": 158,
+   "clock_error_s": 0.5,
+   "vehicle": "ship",
+   "speed_kmh": 5909,
+   "altitude_km": null,
+   "engines_lit": null,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/SKAITV_20260523_173000/SKAITV_20260523_173000.thumbs/SKAITV_20260523_173000_000760.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice",
+   "note": "The booster stands clear behind the ship in this picture."
+  },
+  {
+   "clock_s": 158,
+   "clock_error_s": 0.5,
+   "vehicle": "ship",
+   "speed_kmh": null,
+   "altitude_km": null,
+   "engines_lit": null,
+   "propellant_bars": {
+    "ship": [
+     0.96,
+     0.01
+    ]
+   },
+   "url": "https://archive.org/download/SKAITV_20260523_110000/SKAITV_20260523_110000.thumbs/SKAITV_20260523_110000_001560.jpg",
+   "legible": "partly",
+   "read_by": "Claude (evidence), twice",
+   "note": "Only the end of the ship ring is in view."
+  },
+  {
+   "clock_s": 160,
+   "clock_error_s": 0.5,
+   "vehicle": "ship",
+   "speed_kmh": 5949,
+   "altitude_km": null,
+   "engines_lit": 6,
+   "propellant_bars": {
+    "ship": [
+     0.96,
+     0.01
+    ]
+   },
+   "url": "https://archive.org/download/KSTS_20260528_140000_Noticias_Telemundo_AHORA/KSTS_20260528_140000_Noticias_Telemundo_AHORA.thumbs/KSTS_20260528_140000_Noticias_Telemundo_AHORA_002440.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice",
+   "note": "All six ship engines are lit."
+  },
+  {
+   "clock_s": 165,
+   "clock_error_s": 0.5,
+   "vehicle": "ship",
+   "speed_kmh": 6043,
+   "altitude_km": null,
+   "engines_lit": 6,
+   "propellant_bars": {
+    "ship": [
+     0.945,
+     0.01
+    ]
+   },
+   "url": "https://archive.org/download/KSTS_20260528_140000_Noticias_Telemundo_AHORA/KSTS_20260528_140000_Noticias_Telemundo_AHORA.thumbs/KSTS_20260528_140000_Noticias_Telemundo_AHORA_002445.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice",
+   "note": "All six ship engines are lit."
+  },
+  {
+   "clock_s": 167,
+   "clock_error_s": 0.5,
+   "vehicle": "ship",
+   "speed_kmh": 6083,
+   "altitude_km": null,
+   "engines_lit": null,
+   "propellant_bars": {
+    "booster": [
+     0.09,
+     0.015
+    ]
+   },
+   "url": "https://archive.org/download/FRANCE24_20260523_210000/FRANCE24_20260523_210000.thumbs/FRANCE24_20260523_210000_001250.jpg",
+   "legible": "partly",
+   "read_by": "Claude (evidence), twice",
+   "note": "The speed is clear; the clock shows through a caption. Four or more booster engines are lit. The ship's own bar is lit past three quarters, then hidden."
+  },
+  {
+   "clock_s": 170,
+   "clock_error_s": 0.5,
+   "vehicle": "ship",
+   "speed_kmh": 6140,
+   "altitude_km": null,
+   "engines_lit": 6,
+   "propellant_bars": {
+    "ship": [
+     0.935,
+     0.01
+    ]
+   },
+   "url": "https://archive.org/download/KSTS_20260528_140000_Noticias_Telemundo_AHORA/KSTS_20260528_140000_Noticias_Telemundo_AHORA.thumbs/KSTS_20260528_140000_Noticias_Telemundo_AHORA_002450.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice",
+   "note": "All six ship engines are lit."
+  },
+  {
+   "clock_s": 370,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": 1576,
+   "altitude_km": 1.5,
+   "engines_lit": null,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/RUSSIA24_20260523_040500_Vesti._Dezhurnaya_chast/RUSSIA24_20260523_040500_Vesti._Dezhurnaya_chast.thumbs/RUSSIA24_20260523_040500_Vesti._Dezhurnaya_chast_000170.jpg",
+   "legible": "partly",
+   "read_by": "Claude (evidence), twice",
+   "note": "A banner cuts off the feet of the figures. Enough shows that only one figure fits each place."
+  },
+  {
+   "clock_s": 370,
+   "clock_error_s": 0.5,
+   "vehicle": "ship",
+   "speed_kmh": 11073,
+   "altitude_km": null,
+   "engines_lit": null,
+   "propellant_bars": {
+    "ship": [
+     0.46,
+     0.01
+    ]
+   },
+   "url": "https://archive.org/download/RUSSIA24_20260523_040500_Vesti._Dezhurnaya_chast/RUSSIA24_20260523_040500_Vesti._Dezhurnaya_chast.thumbs/RUSSIA24_20260523_040500_Vesti._Dezhurnaya_chast_000170.jpg",
+   "legible": "partly",
+   "read_by": "Claude (evidence), twice",
+   "note": "A banner cuts off the feet of the figures. Enough shows that only one figure fits each place. The speed ring round the figures agrees to about 100 km/h."
+  },
+  {
+   "clock_s": 390,
+   "clock_error_s": 0.5,
+   "vehicle": "booster",
+   "speed_kmh": null,
+   "altitude_km": 0.0,
+   "engines_lit": null,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/RUSSIA24_20260523_040500_Vesti._Dezhurnaya_chast/RUSSIA24_20260523_040500_Vesti._Dezhurnaya_chast.thumbs/RUSSIA24_20260523_040500_Vesti._Dezhurnaya_chast_000175.jpg",
+   "legible": "partly",
+   "read_by": "Claude (evidence), twice",
+   "note": "A banner cuts off the feet of the figures. Enough shows that only one figure fits each place. No booster engine shows as lit on the half of the dial in view."
+  },
+  {
+   "clock_s": 390,
+   "clock_error_s": 0.5,
+   "vehicle": "ship",
+   "speed_kmh": 12044,
+   "altitude_km": null,
+   "engines_lit": null,
+   "propellant_bars": {
+    "ship": [
+     0.42,
+     0.01
+    ]
+   },
+   "url": "https://archive.org/download/RUSSIA24_20260523_040500_Vesti._Dezhurnaya_chast/RUSSIA24_20260523_040500_Vesti._Dezhurnaya_chast.thumbs/RUSSIA24_20260523_040500_Vesti._Dezhurnaya_chast_000175.jpg",
+   "legible": "partly",
+   "read_by": "Claude (evidence), twice",
+   "note": "A banner cuts off the feet of the figures. Enough shows that only one figure fits each place. The speed ring round the figures agrees to about 100 km/h."
+  },
+  {
+   "clock_s": 588,
+   "clock_error_s": 0.5,
+   "vehicle": "ship",
+   "speed_kmh": 26495,
+   "altitude_km": 149,
+   "engines_lit": null,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/FRANCE24_20260523_210000/FRANCE24_20260523_210000.thumbs/FRANCE24_20260523_210000_001255.jpg",
+   "legible": "partly",
+   "read_by": "Claude (evidence), twice",
+   "note": "Seen through a dark caption, every figure in view. The engine dial has been replaced by a globe, so the ship is coasting."
+  },
+  {
+   "clock_s": 588,
+   "clock_error_s": 0.5,
+   "vehicle": "ship",
+   "speed_kmh": null,
+   "altitude_km": null,
+   "engines_lit": null,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/RUSSIA1_20260529_181000_Vesti._Mestnoe_vremya/RUSSIA1_20260529_181000_Vesti._Mestnoe_vremya.thumbs/RUSSIA1_20260529_181000_Vesti._Mestnoe_vremya_000285.jpg",
+   "legible": "partly",
+   "read_by": "Claude (evidence), twice",
+   "note": "The clock is in the open here, 9:48. The speed begins 26 and a station mark covers the rest."
+  },
+  {
+   "clock_s": 742,
+   "clock_error_s": 15,
+   "vehicle": "ship",
+   "speed_kmh": null,
+   "altitude_km": null,
+   "engines_lit": null,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/KGO_20260523_223000_ABC_World_News_Tonight_With_David_Muir/KGO_20260523_223000_ABC_World_News_Tonight_With_David_Muir.thumbs/KGO_20260523_223000_ABC_World_News_Tonight_With_David_Muir_000930.jpg",
+   "legible": "partly",
+   "read_by": "Claude (evidence), twice",
+   "speed_range_kmh": [
+    26441,
+    26442
+   ],
+   "altitude_range_km": [
+    100,
+    199
+   ],
+   "note": "A caption covers all but the feet of most figures, so the speed is left empty. The feet still limit it to the range given. Clock: 12:07 or 12:37; both fit, so this is a range and not a moment."
+  },
+  {
+   "clock_s": 2147,
+   "clock_error_s": 0.5,
+   "vehicle": "ship",
+   "speed_kmh": null,
+   "altitude_km": null,
+   "engines_lit": null,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/KGO_20260523_223000_ABC_World_News_Tonight_With_David_Muir/KGO_20260523_223000_ABC_World_News_Tonight_With_David_Muir.thumbs/KGO_20260523_223000_ABC_World_News_Tonight_With_David_Muir_000940.jpg",
+   "legible": "partly",
+   "read_by": "Claude (evidence), twice",
+   "speed_range_kmh": [
+    26447,
+    26447
+   ],
+   "altitude_range_km": [
+    100,
+    199
+   ],
+   "note": "A caption covers all but the feet of most figures, so the speed is left empty. The feet still limit it to the range given. Clock: 35:47, the minute fixed by the map on screen. Of all figures the feet fit 26,447 alone, but a figure known only by its feet is not a clear reading."
+  },
+  {
+   "clock_s": 2152,
+   "clock_error_s": 0.5,
+   "vehicle": "ship",
+   "speed_kmh": null,
+   "altitude_km": null,
+   "engines_lit": null,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/KGO_20260523_223000_ABC_World_News_Tonight_With_David_Muir/KGO_20260523_223000_ABC_World_News_Tonight_With_David_Muir.thumbs/KGO_20260523_223000_ABC_World_News_Tonight_With_David_Muir_000945.jpg",
+   "legible": "partly",
+   "read_by": "Claude (evidence), twice",
+   "speed_range_kmh": [
+    26440,
+    26449
+   ],
+   "altitude_range_km": [
+    100,
+    199
+   ],
+   "note": "A caption covers all but the feet of most figures, so the speed is left empty. The feet still limit it to the range given. Clock: 35:52, the minute fixed by the map on screen."
+  },
+  {
+   "clock_s": 2157,
+   "clock_error_s": 0.5,
+   "vehicle": "ship",
+   "speed_kmh": null,
+   "altitude_km": null,
+   "engines_lit": null,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/KGO_20260523_223000_ABC_World_News_Tonight_With_David_Muir/KGO_20260523_223000_ABC_World_News_Tonight_With_David_Muir.thumbs/KGO_20260523_223000_ABC_World_News_Tonight_With_David_Muir_000950.jpg",
+   "legible": "partly",
+   "read_by": "Claude (evidence), twice",
+   "speed_range_kmh": [
+    26401,
+    26492
+   ],
+   "altitude_range_km": [
+    100,
+    199
+   ],
+   "note": "A caption covers all but the feet of most figures, so the speed is left empty. The feet still limit it to the range given. Clock: 35:57, the minute fixed by the map on screen."
+  },
+  {
+   "clock_s": 3800,
+   "clock_error_s": 0.5,
+   "vehicle": "ship",
+   "speed_kmh": null,
+   "altitude_km": null,
+   "engines_lit": null,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/ERT1_20260523_153000/ERT1_20260523_153000.thumbs/ERT1_20260523_153000_001205.jpg",
+   "legible": "partly",
+   "read_by": "Claude (evidence), twice",
+   "g_force": 1.9,
+   "note": "Clock and force are readable; speed is covered and only the end of the height shows: a 3 or an 8, then .6. The station's mark covers what stands before it."
+  },
+  {
+   "clock_s": 3958,
+   "clock_error_s": 0.5,
+   "vehicle": "ship",
+   "speed_kmh": 400,
+   "altitude_km": 1.9,
+   "engines_lit": 0,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/GLOBOVISION_20260530_190000_Vista_mundo/GLOBOVISION_20260530_190000_Vista_mundo.thumbs/GLOBOVISION_20260530_190000_Vista_mundo_000515.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 3966,
+   "clock_error_s": 1,
+   "vehicle": "ship",
+   "speed_kmh": 367,
+   "altitude_km": 1.1,
+   "engines_lit": null,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/ALJAZ_20260527_140000/ALJAZ_20260527_140000.thumbs/ALJAZ_20260527_140000_001655.jpg",
+   "legible": "partly",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 3968,
+   "clock_error_s": 0.5,
+   "vehicle": "ship",
+   "speed_kmh": null,
+   "altitude_km": 0.9,
+   "engines_lit": null,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/METROTV_20260523_213000_Top_News/METROTV_20260523_213000_Top_News.thumbs/METROTV_20260523_213000_Top_News_001605.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 3969,
+   "clock_error_s": 0.5,
+   "vehicle": "ship",
+   "speed_kmh": null,
+   "altitude_km": 0.8,
+   "engines_lit": null,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/METROTV_20260523_210500_Top_News/METROTV_20260523_210500_Top_News.thumbs/METROTV_20260523_210500_Top_News_000050.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 3970,
+   "clock_error_s": 0.5,
+   "vehicle": "ship",
+   "speed_kmh": 356,
+   "altitude_km": 0.7,
+   "engines_lit": 2,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/BBCNEWS_20260523_080000_BBC_News/BBCNEWS_20260523_080000_BBC_News.thumbs/BBCNEWS_20260523_080000_BBC_News_003310.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 3970,
+   "clock_error_s": 0.5,
+   "vehicle": "ship",
+   "speed_kmh": 355,
+   "altitude_km": 0.7,
+   "engines_lit": 2,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/GLOBOVISION_20260606_103000_Vista_mundo/GLOBOVISION_20260606_103000_Vista_mundo.thumbs/GLOBOVISION_20260606_103000_Vista_mundo_000550.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 3971,
+   "clock_error_s": 0.5,
+   "vehicle": "ship",
+   "speed_kmh": 355,
+   "altitude_km": 0.7,
+   "engines_lit": null,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/RUSSIA24_20260523_020000_Vesti/RUSSIA24_20260523_020000_Vesti.thumbs/RUSSIA24_20260523_020000_Vesti_000650.jpg",
+   "legible": "partly",
+   "read_by": "Claude (evidence), twice",
+   "note": "A banner cuts off the feet of the figures. Enough shows that only one figure fits each place."
+  },
+  {
+   "clock_s": 3971,
+   "clock_error_s": 0.5,
+   "vehicle": "ship",
+   "speed_kmh": 353,
+   "altitude_km": 0.6,
+   "engines_lit": 2,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/BBCNEWS_20260523_050000_Breakfast/BBCNEWS_20260523_050000_Breakfast.thumbs/BBCNEWS_20260523_050000_Breakfast_004750.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 3973,
+   "clock_error_s": 0.5,
+   "vehicle": "ship",
+   "speed_kmh": null,
+   "altitude_km": null,
+   "engines_lit": null,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/METROTV_20260523_213000_Top_News/METROTV_20260523_213000_Top_News.thumbs/METROTV_20260523_213000_Top_News_001610.jpg",
+   "legible": "partly",
+   "read_by": "Claude (evidence), twice",
+   "note": "The first figure of the height is cut off at the edge of the picture."
+  },
+  {
+   "clock_s": 3974,
+   "clock_error_s": 0.5,
+   "vehicle": "ship",
+   "speed_kmh": 260,
+   "altitude_km": 0.4,
+   "engines_lit": 2,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/BBCNEWS_20260523_040000_BBC_News/BBCNEWS_20260523_040000_BBC_News.thumbs/BBCNEWS_20260523_040000_BBC_News_001000.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 3974,
+   "clock_error_s": 0.5,
+   "vehicle": "ship",
+   "speed_kmh": 246,
+   "altitude_km": 0.4,
+   "engines_lit": 2,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/BBCNEWS_20260523_050000_Breakfast/BBCNEWS_20260523_050000_Breakfast.thumbs/BBCNEWS_20260523_050000_Breakfast_000875.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 3974,
+   "clock_error_s": 1,
+   "vehicle": "ship",
+   "speed_kmh": 275,
+   "altitude_km": 0.4,
+   "engines_lit": null,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/ALJAZ_20260527_140000/ALJAZ_20260527_140000.thumbs/ALJAZ_20260527_140000_001660.jpg",
+   "legible": "partly",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 3974,
+   "clock_error_s": 0.5,
+   "vehicle": "ship",
+   "speed_kmh": null,
+   "altitude_km": 0.4,
+   "engines_lit": null,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/METROTV_20260523_210500_Top_News/METROTV_20260523_210500_Top_News.thumbs/METROTV_20260523_210500_Top_News_000055.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 3975,
+   "clock_error_s": 0.5,
+   "vehicle": "ship",
+   "speed_kmh": 185,
+   "altitude_km": 0.3,
+   "engines_lit": 2,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/BBCNEWS_20260523_080000_BBC_News/BBCNEWS_20260523_080000_BBC_News.thumbs/BBCNEWS_20260523_080000_BBC_News_003315.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 3976,
+   "clock_error_s": 0.5,
+   "vehicle": "ship",
+   "speed_kmh": 179,
+   "altitude_km": 0.3,
+   "engines_lit": null,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/RUSSIA24_20260523_020000_Vesti/RUSSIA24_20260523_020000_Vesti.thumbs/RUSSIA24_20260523_020000_Vesti_000655.jpg",
+   "legible": "partly",
+   "read_by": "Claude (evidence), twice",
+   "note": "A banner cuts off the feet of the figures. Enough shows that only one figure fits each place."
+  },
+  {
+   "clock_s": 3976,
+   "clock_error_s": 0.5,
+   "vehicle": "ship",
+   "speed_kmh": 172,
+   "altitude_km": 0.3,
+   "engines_lit": 2,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/BBCNEWS_20260523_050000_Breakfast/BBCNEWS_20260523_050000_Breakfast.thumbs/BBCNEWS_20260523_050000_Breakfast_004755.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 3977,
+   "clock_error_s": 0.5,
+   "vehicle": "ship",
+   "speed_kmh": 112,
+   "altitude_km": 0.2,
+   "engines_lit": 2,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/GLOBOVISION_20260530_190000_Vista_mundo/GLOBOVISION_20260530_190000_Vista_mundo.thumbs/GLOBOVISION_20260530_190000_Vista_mundo_000520.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 3978,
+   "clock_error_s": 1,
+   "vehicle": "ship",
+   "speed_kmh": 74,
+   "altitude_km": 0.1,
+   "engines_lit": null,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/ALJAZ_20260527_140000/ALJAZ_20260527_140000.thumbs/ALJAZ_20260527_140000_001665.jpg",
+   "legible": "partly",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 3978,
+   "clock_error_s": 0.5,
+   "vehicle": "ship",
+   "speed_kmh": null,
+   "altitude_km": null,
+   "engines_lit": null,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/METROTV_20260523_213000_Top_News/METROTV_20260523_213000_Top_News.thumbs/METROTV_20260523_213000_Top_News_001615.jpg",
+   "legible": "partly",
+   "read_by": "Claude (evidence), twice",
+   "note": "The first figure of the height is cut off at the edge of the picture."
+  },
+  {
+   "clock_s": 3979,
+   "clock_error_s": 0.5,
+   "vehicle": "ship",
+   "speed_kmh": 67,
+   "altitude_km": 0.1,
+   "engines_lit": 1,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/BBCNEWS_20260523_040000_BBC_News/BBCNEWS_20260523_040000_BBC_News.thumbs/BBCNEWS_20260523_040000_BBC_News_001005.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 3979,
+   "clock_error_s": 0.5,
+   "vehicle": "ship",
+   "speed_kmh": 62,
+   "altitude_km": 0.1,
+   "engines_lit": 1,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/BBCNEWS_20260523_050000_Breakfast/BBCNEWS_20260523_050000_Breakfast.thumbs/BBCNEWS_20260523_050000_Breakfast_000880.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 3979,
+   "clock_error_s": 0.5,
+   "vehicle": "ship",
+   "speed_kmh": null,
+   "altitude_km": 0.1,
+   "engines_lit": null,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/METROTV_20260523_210500_Top_News/METROTV_20260523_210500_Top_News.thumbs/METROTV_20260523_210500_Top_News_000060.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 3980,
+   "clock_error_s": 0.5,
+   "vehicle": "ship",
+   "speed_kmh": 46,
+   "altitude_km": 0.1,
+   "engines_lit": 1,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/BBCNEWS_20260523_080000_BBC_News/BBCNEWS_20260523_080000_BBC_News.thumbs/BBCNEWS_20260523_080000_BBC_News_003320.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 3980,
+   "clock_error_s": 0.5,
+   "vehicle": "ship",
+   "speed_kmh": 44,
+   "altitude_km": 0.1,
+   "engines_lit": null,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/RUSSIA24_20260523_020000_Vesti/RUSSIA24_20260523_020000_Vesti.thumbs/RUSSIA24_20260523_020000_Vesti_000660.jpg",
+   "legible": "partly",
+   "read_by": "Claude (evidence), twice",
+   "note": "A banner cuts off the feet of the figures. Enough shows that only one figure fits each place."
+  },
+  {
+   "clock_s": 3980,
+   "clock_error_s": 0.5,
+   "vehicle": "ship",
+   "speed_kmh": 48,
+   "altitude_km": 0.1,
+   "engines_lit": 1,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/GLOBOVISION_20260530_190000_Vista_mundo/GLOBOVISION_20260530_190000_Vista_mundo.thumbs/GLOBOVISION_20260530_190000_Vista_mundo_000495.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 3981,
+   "clock_error_s": 0.5,
+   "vehicle": "ship",
+   "speed_kmh": 42,
+   "altitude_km": 0.1,
+   "engines_lit": 1,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/BBCNEWS_20260523_050000_Breakfast/BBCNEWS_20260523_050000_Breakfast.thumbs/BBCNEWS_20260523_050000_Breakfast_004760.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 3983,
+   "clock_error_s": 1,
+   "vehicle": "ship",
+   "speed_kmh": 20,
+   "altitude_km": 0.0,
+   "engines_lit": null,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/ALJAZ_20260527_140000/ALJAZ_20260527_140000.thumbs/ALJAZ_20260527_140000_001670.jpg",
+   "legible": "partly",
+   "read_by": "Claude (evidence), twice",
+   "note": "Last figure of the clock is 3 or 4."
+  },
+  {
+   "clock_s": 3983,
+   "clock_error_s": 0.5,
+   "vehicle": "ship",
+   "speed_kmh": null,
+   "altitude_km": null,
+   "engines_lit": null,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/METROTV_20260523_213000_Top_News/METROTV_20260523_213000_Top_News.thumbs/METROTV_20260523_213000_Top_News_001620.jpg",
+   "legible": "partly",
+   "read_by": "Claude (evidence), twice",
+   "note": "The first figure of the height is cut off at the edge of the picture."
+  },
+  {
+   "clock_s": 3984,
+   "clock_error_s": 0.5,
+   "vehicle": "ship",
+   "speed_kmh": 18,
+   "altitude_km": 0.0,
+   "engines_lit": 1,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/BBCNEWS_20260523_040000_BBC_News/BBCNEWS_20260523_040000_BBC_News.thumbs/BBCNEWS_20260523_040000_BBC_News_001010.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 3984,
+   "clock_error_s": 0.5,
+   "vehicle": "ship",
+   "speed_kmh": 17,
+   "altitude_km": 0.0,
+   "engines_lit": 1,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/BBCNEWS_20260523_050000_Breakfast/BBCNEWS_20260523_050000_Breakfast.thumbs/BBCNEWS_20260523_050000_Breakfast_000885.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 3985,
+   "clock_error_s": 0.5,
+   "vehicle": "ship",
+   "speed_kmh": 17,
+   "altitude_km": 0.0,
+   "engines_lit": 1,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/BBCNEWS_20260523_080000_BBC_News/BBCNEWS_20260523_080000_BBC_News.thumbs/BBCNEWS_20260523_080000_BBC_News_003325.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 3985,
+   "clock_error_s": 0.5,
+   "vehicle": "ship",
+   "speed_kmh": 16,
+   "altitude_km": 0.0,
+   "engines_lit": 1,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/GLOBOVISION_20260530_190000_Vista_mundo/GLOBOVISION_20260530_190000_Vista_mundo.thumbs/GLOBOVISION_20260530_190000_Vista_mundo_000500.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 3985,
+   "clock_error_s": 0.5,
+   "vehicle": "ship",
+   "speed_kmh": 21,
+   "altitude_km": 0.0,
+   "engines_lit": 1,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/GLOBOVISION_20260606_103000_Vista_mundo/GLOBOVISION_20260606_103000_Vista_mundo.thumbs/GLOBOVISION_20260606_103000_Vista_mundo_000560.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 3985,
+   "clock_error_s": 0.5,
+   "vehicle": "ship",
+   "speed_kmh": 18,
+   "altitude_km": 0.0,
+   "engines_lit": 1,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/BBCNEWS_20260523_050000_Breakfast/BBCNEWS_20260523_050000_Breakfast.thumbs/BBCNEWS_20260523_050000_Breakfast_004765.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 3988,
+   "clock_error_s": 0.5,
+   "vehicle": "ship",
+   "speed_kmh": null,
+   "altitude_km": null,
+   "engines_lit": null,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/METROTV_20260523_213000_Top_News/METROTV_20260523_213000_Top_News.thumbs/METROTV_20260523_213000_Top_News_001625.jpg",
+   "legible": "partly",
+   "read_by": "Claude (evidence), twice",
+   "note": "The first figure of the height is cut off at the edge of the picture."
+  },
+  {
+   "clock_s": 3989,
+   "clock_error_s": 0.5,
+   "vehicle": "ship",
+   "speed_kmh": 27,
+   "altitude_km": 0.0,
+   "engines_lit": 0,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/BBCNEWS_20260523_040000_BBC_News/BBCNEWS_20260523_040000_BBC_News.thumbs/BBCNEWS_20260523_040000_BBC_News_001015.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 3989,
+   "clock_error_s": 0.5,
+   "vehicle": "ship",
+   "speed_kmh": 28,
+   "altitude_km": 0.0,
+   "engines_lit": 0,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/BBCNEWS_20260523_050000_Breakfast/BBCNEWS_20260523_050000_Breakfast.thumbs/BBCNEWS_20260523_050000_Breakfast_000890.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 3990,
+   "clock_error_s": 0.5,
+   "vehicle": "ship",
+   "speed_kmh": 38,
+   "altitude_km": 0.0,
+   "engines_lit": 0,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/BBCNEWS_20260523_080000_BBC_News/BBCNEWS_20260523_080000_BBC_News.thumbs/BBCNEWS_20260523_080000_BBC_News_003330.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 3991,
+   "clock_error_s": 0.5,
+   "vehicle": "ship",
+   "speed_kmh": 41,
+   "altitude_km": 0.0,
+   "engines_lit": 0,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/BBCNEWS_20260523_050000_Breakfast/BBCNEWS_20260523_050000_Breakfast.thumbs/BBCNEWS_20260523_050000_Breakfast_004770.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 3992,
+   "clock_error_s": 0.5,
+   "vehicle": "ship",
+   "speed_kmh": 47,
+   "altitude_km": 0.0,
+   "engines_lit": null,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/RUSSIA24_20260523_040500_Vesti._Dezhurnaya_chast/RUSSIA24_20260523_040500_Vesti._Dezhurnaya_chast.thumbs/RUSSIA24_20260523_040500_Vesti._Dezhurnaya_chast_000155.jpg",
+   "legible": "partly",
+   "read_by": "Claude (evidence), twice",
+   "note": "A banner cuts off the feet of the figures. Enough shows that only one figure fits each place."
+  },
+  {
+   "clock_s": 3993,
+   "clock_error_s": 0.5,
+   "vehicle": "ship",
+   "speed_kmh": 37,
+   "altitude_km": 0.0,
+   "engines_lit": null,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/KSTS_20260523_063500_Noticias_Telemundo_en_la_noche/KSTS_20260523_063500_Noticias_Telemundo_en_la_noche.thumbs/KSTS_20260523_063500_Noticias_Telemundo_en_la_noche_001305.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 3994,
+   "clock_error_s": 0.5,
+   "vehicle": "ship",
+   "speed_kmh": 36,
+   "altitude_km": 0.0,
+   "engines_lit": 0,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/BBCNEWS_20260523_040000_BBC_News/BBCNEWS_20260523_040000_BBC_News.thumbs/BBCNEWS_20260523_040000_BBC_News_001020.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 3994,
+   "clock_error_s": 0.5,
+   "vehicle": "ship",
+   "speed_kmh": 36,
+   "altitude_km": 0.0,
+   "engines_lit": 0,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/BBCNEWS_20260523_050000_Breakfast/BBCNEWS_20260523_050000_Breakfast.thumbs/BBCNEWS_20260523_050000_Breakfast_000895.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 3994,
+   "clock_error_s": 1,
+   "vehicle": "ship",
+   "speed_kmh": 36,
+   "altitude_km": 0.0,
+   "engines_lit": null,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/ALJAZ_20260527_140000/ALJAZ_20260527_140000.thumbs/ALJAZ_20260527_140000_001675.jpg",
+   "legible": "partly",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 3995,
+   "clock_error_s": 0.5,
+   "vehicle": "ship",
+   "speed_kmh": 34,
+   "altitude_km": 0.0,
+   "engines_lit": 0,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/BBCNEWS_20260523_080000_BBC_News/BBCNEWS_20260523_080000_BBC_News.thumbs/BBCNEWS_20260523_080000_BBC_News_003335.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 4001,
+   "clock_error_s": 0.5,
+   "vehicle": "ship",
+   "speed_kmh": 34,
+   "altitude_km": 0.0,
+   "engines_lit": null,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/TV3_20260523_090000/TV3_20260523_090000.thumbs/TV3_20260523_090000_001185.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  },
+  {
+   "clock_s": 4003,
+   "clock_error_s": 0.5,
+   "vehicle": "ship",
+   "speed_kmh": 34,
+   "altitude_km": 0.0,
+   "engines_lit": 0,
+   "propellant_bars": null,
+   "url": "https://archive.org/download/GLOBOVISION_20260530_190000_Vista_mundo/GLOBOVISION_20260530_190000_Vista_mundo.thumbs/GLOBOVISION_20260530_190000_Vista_mundo_000550.jpg",
+   "legible": "clear",
+   "read_by": "Claude (evidence), twice"
+  }
+ ],
+ "events": {
+  "ship_ignition_s": {
+   "value": null,
+   "not_after": 153,
+   "why": "All ship engines in view are already lit at 2:33. No picture between 1:03 and 2:33."
+  },
+  "meco_s": {
+   "value": null,
+   "between": [
+    63,
+    153
+   ],
+   "why": "Most booster engines are off at 2:33."
+  },
+  "separation_s": [
+   154,
+   2,
+   "Flame still wraps the join at 2:33; the booster is clear of the ship at 2:35."
+  ],
+  "booster_impact_s": {
+   "value": null,
+   "between": [
+    372,
+    390
+   ],
+   "why": "1.5 km up at 1,576 km/h at 6:10, height 0.0 at 6:30. With no braking it would hit about 374 s."
+  },
+  "seco_s": {
+   "value": null,
+   "between": [
+    390,
+    588
+   ],
+   "why": "Engines lit and 42% on the ring at 6:30; coasting at 9:48. The SECO mark on the broadcast's own time line is the planned time, about 491 s, so it says nothing about the real one."
+  },
+  "flip_ignition_s": [
+   3967,
+   1.5,
+   "Dial dark at 1:06:06, lit at 1:06:08."
+  ],
+  "landing_two_to_one_engine_s": [
+   3978,
+   1,
+   "Two lit at 1:06:17, one at 1:06:19."
+  ],
+  "landing_last_engine_off_s": [
+   3987,
+   2,
+   "One lit at 1:06:25, none at 1:06:29."
+  ],
+  "splash_s": [
+   3984,
+   3,
+   "Height 0.0 from 1:06:24; speed stops falling at 17 km/h."
+  ],
+  "fireball_s": [
+   3993,
+   1,
+   "Ship still whole at 1:06:32 by one channel; fire fills the picture at 1:06:34."
+  ]
+ },
+ "notes": [
+  "clock_s is the clock as shown. It counts whole seconds, so the true time is up to 1 s later (before lift-off, up to 1 s earlier).",
+  "Before staging, speed and height belong to the whole stack and are filed under booster. After staging the broadcast shows the two apart: booster left, ship right.",
+  "legible: clear means every figure reported is in the open. partly means a caption or logo touches the overlay; a figure is given only if what shows fits one figure and no other.",
+  "Every picture was read twice, the second time out of order and without labels, except that the Telemundo and Skai pictures still had theirs. One reading changed: the speed at 2:33 was first read as 5,912 from a small copy and is 5,812 when enlarged, on two channels. The clock in one Al Jazeera frame was read 1:06:24, then 1:06:23, and carries an error of 1 s. Heights in four Metro TV frames and speeds in two ABC frames were then emptied under the half-covered rule.",
+  "propellant_bars is our measurement of the bright ring round each engine dial, as a part of the whole ring. The broadcast does not say what the ring shows. It shortens as engines burn, so we take it as propellant left. Between 18 and 43 s the booster ring falls 0.67% a second, very evenly. Before about T+10 s it stands still at 0.95, so its top is not a true reading of the tank. Fit it before turning it into tonnes.",
+  "The ship ring falls about 0.25% a second at 2:40 to 2:50, with six engines, and 0.23% a second on average from 2:50 to 6:30. At that rate it would be empty near 9:30. That is arithmetic, not a reading of the cutoff.",
+  "The height reads 0.1 km on the pad, so there is a fixed offset of up to 0.1 km.",
+  "Engine counts come from the dial, 33 dots for the booster and 6 for the ship, and are given only when the whole dial is in view. SpaceX says one booster engine shut down in the climb; all 33 are still lit at 43 s.",
+  "No reading between 63 and 153 s, 170 and 370 s, 390 and 588 s, or from entry (2,867 s) to 3,800 s."
+ ]
+}

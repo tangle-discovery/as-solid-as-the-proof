@@ -1,0 +1,948 @@
+{
+ "flight": {
+  "liftoff_mass_published_t": {
+   "value": 5533.0,
+   "tol": 55.33
+  },
+  "tw_liftoff": {
+   "value": 1.4892463401409723,
+   "tol": 0.014892463401409723
+  },
+  "dry_plus_payload_published_t": {
+   "value": 283,
+   "tol": 2.83
+  },
+  "tw_ship_ignition": {
+   "value": 0.940669667560655,
+   "tol": 0.009406696675606549
+  },
+  "tw_ship_ignition_published_1614tf": {
+   "value": 0.9327222879260295,
+   "tol": 0.009327222879260296
+  },
+  "tw_ship_engine_out": {
+   "value": 0.8767571989803031,
+   "tol": 0.008767571989803031
+  },
+  "booster_throttle_level": {
+   "value": 0.9644393391286524,
+   "tol": 0.009644393391286525
+  },
+  "booster_throttle_level_sd": {
+   "value": 0.002520823342382166,
+   "tol": 2.5208233423821664e-05
+  },
+  "throttle_dip": {
+   "value": 0.21363978672104966,
+   "tol": 0.0021363978672104965
+  },
+  "maxq_kPa": {
+   "value": 26.624928348468135,
+   "tol": 0.26624928348468135
+  },
+  "maxq_time_s": {
+   "value": 56.0,
+   "tol": 0.56
+  },
+  "meco_s": {
+   "value": 151.5,
+   "tol": 1.5150000000000001
+  },
+  "booster_prop_left_t": {
+   "value": 544.2610020067734,
+   "tol": 5.442610020067734
+  },
+  "height_lag_s": {
+   "value": 2.6374746223413594,
+   "tol": 0.026374746223413594
+  },
+  "sep_speed_mps": {
+   "value": 1619.0615874991656,
+   "tol": 16.190615874991657
+  },
+  "sep_alt_km": {
+   "value": 60.63188492695056,
+   "tol": 0.6063188492695056
+  },
+  "sep_angle_deg": {
+   "value": 23.98223609028813,
+   "tol": 0.2398223609028813
+  },
+  "sep_downrange_km": {
+   "value": 69.4519375864128,
+   "tol": 0.6945193758641279
+  },
+  "ascent_peak_g": {
+   "value": 2.1788081189292194,
+   "tol": 0.021788081189292194
+  },
+  "nominal_ship_throttle_for_811": {
+   "value": 0.9702243035977592,
+   "tol": 0.009702243035977593
+  },
+  "ship_throttle_level": {
+   "value": 0.9091039979931578,
+   "tol": 0.009091039979931577
+  },
+  "nominal_ship_prop_left_t": {
+   "value": 166.8895683719461,
+   "tol": 1.668895683719461
+  },
+  "engine_out_seco_s": {
+   "value": 575.4583643774038,
+   "tol": 5.754583643774038
+  },
+  "engine_out_seco_low_s": {
+   "value": 540.0,
+   "tol": 5.4
+  },
+  "engine_out_seco_high_s": {
+   "value": 580.0,
+   "tol": 5.8
+  },
+  "ship_prop_over_ring_at_370_t": {
+   "value": 95.92383431100029,
+   "tol": 0.9592383431100029
+  },
+  "miss_at_390_s_kmh": {
+   "value": 146.14574958041703,
+   "tol": 1.4614574958041704
+  },
+  "engine_out_ship_prop_left_t": {
+   "value": 142.9007974629891,
+   "tol": 1.429007974629891
+  },
+  "seco_speed_mps": {
+   "value": 7361.531156958836,
+   "tol": 73.61531156958836
+  },
+  "seco_alt_km": {
+   "value": 147.5764064904675,
+   "tol": 1.475764064904675
+  },
+  "alt_at_published_entry_km": {
+   "value": 72.07877467526905,
+   "tol": 0.7207877467526904
+  },
+  "transonic_s": {
+   "value": 3856.458364377404,
+   "tol": 38.56458364377404
+  },
+  "subsonic_s": {
+   "value": 3873.958364377404,
+   "tol": 38.73958364377404
+  },
+  "splash_s": {
+   "value": 3984.5,
+   "tol": 39.845
+  },
+  "entry_ld_scale_vs_flight6": {
+   "value": 1.6003753422393205,
+   "tol": 0.016003753422393206
+  },
+  "entry_weight_over_drag_vs_flight6": {
+   "value": 1.443345924896696,
+   "tol": 0.01443345924896696
+  },
+  "entry_fit6_rms_alt_km": {
+   "value": 0.6229767239401135,
+   "tol": 0.006229767239401135
+  },
+  "entry_fit6_rms_speed_mps": {
+   "value": 16.798739903458955,
+   "tol": 0.16798739903458956
+  },
+  "splash_downrange_km": {
+   "value": 21938.441603181687,
+   "tol": 219.38441603181687
+  },
+  "peak_heatflux_kWm2": {
+   "value": 211.6251289403331,
+   "tol": 2.116251289403331
+  },
+  "peak_heat_alt_km": {
+   "value": 68.62223325480934,
+   "tol": 0.6862223325480935
+  },
+  "peak_tile_surface_K": {
+   "value": 1410.3379437804886,
+   "tol": 14.103379437804886
+  },
+  "peak_tile_back_K": {
+   "value": 367.1903983617117,
+   "tol": 3.671903983617117
+  },
+  "booster_apogee_km": {
+   "value": 84.0559138033148,
+   "tol": 0.840559138033148
+  },
+  "booster_splash_s": {
+   "value": 375.0,
+   "tol": 3.75
+  },
+  "booster_impact_speed_kmh": {
+   "value": 1267.291444185563,
+   "tol": 12.67291444185563
+  },
+  "speed_at_relight_kmh": {
+   "value": 354.5533338496044,
+   "tol": 3.5455333384960444
+  },
+  "booster_fall_cda_m2": {
+   "value": 165.56365778650806,
+   "tol": 1.6556365778650806
+  },
+  "miss_fitted_climb_to_43_s_speed_kmh": {
+   "value": 5.16104288263173,
+   "tol": 0.0516104288263173
+  },
+  "miss_fitted_climb_to_43_s_height_km": {
+   "value": 0.03240370349203933,
+   "tol": 0.00032403703492039335
+  },
+  "miss_fitted_landing_speed_kmh": {
+   "value": 7.54983443527075,
+   "tol": 0.0754983443527075
+  },
+  "miss_fitted_landing_height_km": {
+   "value": 0.03146426544510456,
+   "tol": 0.0003146426544510456
+  },
+  "miss_held_back_climb_to_43_s_speed_kmh": {
+   "value": 5.988083404324196,
+   "tol": 0.05988083404324196
+  },
+  "miss_held_back_climb_to_43_s_height_km": {
+   "value": 0.03229329872987802,
+   "tol": 0.00032293298729878017
+  },
+  "miss_held_back_landing_speed_kmh": {
+   "value": 11.916375287812984,
+   "tol": 0.11916375287812984
+  },
+  "miss_held_back_landing_height_km": {
+   "value": 0.03696845502136474,
+   "tol": 0.00036968455021364744
+  },
+  "miss_arrived_later_climb_speed_kmh": {
+   "value": 11.348545002960094,
+   "tol": 0.11348545002960095
+  },
+  "miss_arrived_later_climb_height_km": {
+   "value": 0.06782329983125261,
+   "tol": 0.0006782329983125261
+  },
+  "miss_arrived_later_ship_160_to_170_s_kmh": {
+   "value": 55.0,
+   "tol": 0.55
+  },
+  "miss_arrived_later_landing_speed_kmh": {
+   "value": 12.20070255588353,
+   "tol": 0.12200702555883529
+  },
+  "ring_fall_per_s": {
+   "value": 0.006760975011581323,
+   "tol": 6.760975011581324e-05
+  },
+  "ring_implied_booster_load_t": {
+   "value": 3594.55427095966,
+   "tol": 35.9455427095966
+  }
+ },
+ "pressure": {
+  "ring_hoop_hand": {
+   "value": 680.1007556675063,
+   "tol": 6.801007556675063
+  },
+  "ring_hoop_calculix": {
+   "value": 680.145,
+   "tol": 6.80145
+  },
+  "ring_hoop_fenicsx": {
+   "value": 680.2291160834262,
+   "tol": 6.802291160834263
+  },
+  "dome_crown_hand": {
+   "value": 647.257581038936,
+   "tol": 6.47257581038936
+  },
+  "dome_crown_calculix": {
+   "value": 626.0855384615385,
+   "tol": 6.260855384615385
+  },
+  "dome_crown_fenicsx": {
+   "value": 626.0015000745874,
+   "tol": 6.260015000745874
+  },
+  "dome_rim_membrane_hoop_hand": {
+   "value": -553.5880163996493,
+   "tol": 5.535880163996493
+  },
+  "dome_rim_hoop_min_hand": {
+   "value": -528.1476272140796,
+   "tol": 5.281476272140797
+  },
+  "dome_rim_hoop_min_calculix": {
+   "value": -365.402,
+   "tol": 3.65402
+  },
+  "dome_rim_hoop_min_fenicsx": {
+   "value": -365.4703681702002,
+   "tol": 3.654703681702002
+  },
+  "joint_ring_outside_mises_hand": {
+   "value": 619.4975446508087,
+   "tol": 6.194975446508087
+  },
+  "joint_ring_outside_mises_calculix": {
+   "value": 566.3661752361442,
+   "tol": 5.663661752361442
+  },
+  "joint_ring_outside_mises_fenicsx": {
+   "value": 569.3842731116792,
+   "tol": 5.693842731116793
+  },
+  "joint_dome_inside_mises_hand": {
+   "value": 759.5286551030147,
+   "tol": 7.595286551030147
+  },
+  "joint_dome_inside_mises_calculix": {
+   "value": 644.300931294337,
+   "tol": 6.443009312943371
+  },
+  "joint_dome_inside_mises_fenicsx": {
+   "value": 644.4036449153901,
+   "tol": 6.444036449153901
+  }
+ },
+ "buckling": {
+  "radius_over_wall": {
+   "value": 1133.501259445844,
+   "tol": 11.33501259445844
+  },
+  "perfect_shell_stress_hand": {
+   "value": 106.78903576422869,
+   "tol": 1.067890357642287
+  },
+  "perfect_shell_stress_calculix": {
+   "value": 106.755,
+   "tol": 1.06755
+  },
+  "perfect_shell_stress_fenicsx": {
+   "value": 107.31011022767407,
+   "tol": 1.0731011022767407
+  },
+  "knockdown_SP8007": {
+   "value": 0.20886868224831534,
+   "tol": 0.0020886868224831534
+  },
+  "bare_allowable_stress": {
+   "value": 22.304885178642664,
+   "tol": 0.22304885178642664
+  },
+  "bare_allowable_load_tf": {
+   "value": 255.3066959530044,
+   "tol": 2.553066959530044
+  }
+ },
+ "thermal": {
+  "surface_peak_hand": {
+   "value": 1424.6428828238413,
+   "tol": 14.246428828238413
+  },
+  "surface_peak_finite_volume": {
+   "value": 1410.1964669014792,
+   "tol": 14.101964669014793
+  },
+  "surface_peak_fenicsx": {
+   "value": 1410.2319191201525,
+   "tol": 14.102319191201525
+  },
+  "skin_rise_hand": {
+   "value": 51.57398534166561,
+   "tol": 0.5157398534166562
+  },
+  "skin_peak_finite_volume": {
+   "value": 365.68239546806535,
+   "tol": 3.656823954680654
+  },
+  "skin_peak_fenicsx": {
+   "value": 365.9519849461781,
+   "tol": 3.659519849461781
+  }
+ },
+ "propellant": {
+  "booster_total_hand": {
+   "value": 3556.9712316602527,
+   "tol": 35.569712316602526
+  },
+  "booster_total_discs": {
+   "value": 3556.9712540026035,
+   "tol": 35.56971254002604
+  },
+  "booster_total_gmsh_solid": {
+   "value": 3553.4503794660004,
+   "tol": 35.534503794660004
+  },
+  "booster_official": {
+   "value": 3650.0,
+   "tol": 36.5
+  },
+  "booster_difference": {
+   "value": -93.02876833974733,
+   "tol": 3.0
+  },
+  "booster_difference_pct": {
+   "value": -2.548733379171164,
+   "tol": 0.1
+  },
+  "booster_lox": {
+   "value": 2762.8738283946045,
+   "tol": 27.628738283946046
+  },
+  "booster_ch4": {
+   "value": 794.0974032656482,
+   "tol": 7.940974032656482
+  },
+  "booster_lox_m3": {
+   "value": 2301.6383851795745,
+   "tol": 23.016383851795744
+  },
+  "booster_ch4_m3": {
+   "value": 1864.1261960650454,
+   "tol": 18.641261960650453
+  },
+  "booster_mixture": {
+   "value": 3.479263144587245,
+   "tol": 0.03479263144587245
+  },
+  "booster_tube_methane": {
+   "value": 114.66480782114806,
+   "tol": 1.1466480782114805
+  },
+  "booster_mixture_without_tube": {
+   "value": 4.542007182949802,
+   "tol": 0.04542007182949802
+  },
+  "booster_usable_at_3.6": {
+   "value": 3530.338780726439,
+   "tol": 35.30338780726439
+  },
+  "booster_total_common_dome_up": {
+   "value": 3686.5187773204448,
+   "tol": 36.86518777320445
+  },
+  "booster_mixture_common_dome_up": {
+   "value": 4.100082074395366,
+   "tol": 0.04100082074395366
+  },
+  "booster_dome_depth_for_official_m": {
+   "value": 4.939121457292304,
+   "tol": 0.04939121457292304
+  },
+  "booster_extra_tank_height_for_official_m": {
+   "value": 1.5861649218172946,
+   "tol": 0.02
+  },
+  "booster_common_dome_edge_for_3.6_m": {
+   "value": 47.50482535054175,
+   "tol": 0.4750482535054175
+  },
+  "booster_common_dome_shift_for_3.6_m": {
+   "value": 0.6188253505417336,
+   "tol": 0.02
+  },
+  "booster_total_at_3.6": {
+   "value": 3584.1287816880185,
+   "tol": 35.84128781688019
+  },
+  "booster_rings_between_aft_and_forward_domes": {
+   "value": 34.05452562704471,
+   "tol": 0.3405452562704471
+  },
+  "ship_total_hand": {
+   "value": 1571.6484407030828,
+   "tol": 15.716484407030828
+  },
+  "ship_total_discs": {
+   "value": 1571.6484471109134,
+   "tol": 15.716484471109133
+  },
+  "ship_total_gmsh_solid": {
+   "value": 1570.0928735816199,
+   "tol": 15.700928735816198
+  },
+  "ship_official": {
+   "value": 1600.0,
+   "tol": 16.0
+  },
+  "ship_difference": {
+   "value": -28.35155929691723,
+   "tol": 3.0
+  },
+  "ship_difference_pct": {
+   "value": -1.7719724560573247,
+   "tol": 0.1
+  },
+  "ship_lox": {
+   "value": 1230.959465949235,
+   "tol": 12.30959465949235
+  },
+  "ship_ch4": {
+   "value": 340.68897475384773,
+   "tol": 3.4068897475384774
+  },
+  "ship_lox_m3": {
+   "value": 1025.4625196095842,
+   "tol": 10.254625196095843
+  },
+  "ship_ch4_m3": {
+   "value": 799.7598782434699,
+   "tol": 7.997598782434699
+  },
+  "ship_mixture": {
+   "value": 3.613147348952573,
+   "tol": 0.03613147348952573
+  },
+  "ship_tube_methane": {
+   "value": 4.119238657522947,
+   "tol": 0.04119238657522947
+  },
+  "ship_mixture_without_tube": {
+   "value": 3.6918561982554126,
+   "tol": 0.036918561982554124
+  },
+  "ship_usable_at_3.6": {
+   "value": 1567.1692838676995,
+   "tol": 15.671692838676995
+  },
+  "ship_total_common_dome_up": {
+   "value": 1723.815518179306,
+   "tol": 17.23815518179306
+  },
+  "ship_mixture_common_dome_up": {
+   "value": 5.707868817437831,
+   "tol": 0.057078688174378306
+  },
+  "ship_dome_depth_for_official_m": {
+   "value": 3.146016156457402,
+   "tol": 0.03146016156457402
+  },
+  "ship_extra_tank_height_for_official_m": {
+   "value": 0.4564999890575425,
+   "tol": 0.02
+  },
+  "ship_common_dome_edge_for_3.6_m": {
+   "value": 94.57394031415735,
+   "tol": 0.9457394031415736
+  },
+  "ship_common_dome_shift_for_3.6_m": {
+   "value": -0.026059685842639624,
+   "tol": 0.02
+  },
+  "ship_total_at_3.6": {
+   "value": 1570.3796989824666,
+   "tol": 15.703796989824667
+  },
+  "ship_rings_between_aft_and_forward_domes": {
+   "value": 13.958560523446023,
+   "tol": 0.13958560523446023
+  }
+ },
+ "tolerances": {
+  "booster_rings": {
+   "value": 35.0,
+   "tol": 1.05
+  },
+  "booster_length_worst": {
+   "value": 59.5,
+   "tol": 1.785
+  },
+  "booster_length_3sigma": {
+   "value": 7.222249900284922,
+   "tol": 0.21666749700854765
+  },
+  "booster_lean_worst": {
+   "value": 99.19,
+   "tol": 2.9757
+  },
+  "booster_lean_99.7pct": {
+   "value": 15.642772344731247,
+   "tol": 0.4692831703419374
+  },
+  "booster_lean_median": {
+   "value": 5.394137538538526,
+   "tol": 0.1618241261561558
+  },
+  "ship_rings": {
+   "value": 21.0,
+   "tol": 0.63
+  },
+  "ship_length_worst": {
+   "value": 35.699999999999996,
+   "tol": 1.0709999999999997
+  },
+  "ship_length_3sigma": {
+   "value": 5.597438188431463,
+   "tol": 0.1679231456529439
+  },
+  "ship_lean_worst": {
+   "value": 44.53633333333333,
+   "tol": 1.33609
+  },
+  "ship_lean_99.7pct": {
+   "value": 8.474282727424718,
+   "tol": 0.25422848182274155
+  },
+  "ship_lean_median": {
+   "value": 2.9213208339983776,
+   "tol": 0.08763962501995133
+  },
+  "tile_pitch": {
+   "value": 253.0,
+   "tol": 7.59
+  },
+  "tile_gap_change_from_cold_hull": {
+   "value": -0.6881600000000001,
+   "tol": 0.0206448
+  },
+  "tile_gap_change_from_hull_radius": {
+   "value": 0.3373333333333333,
+   "tol": 0.010119999999999999
+  },
+  "tile_gap_worst_min_cold": {
+   "value": -0.5254933333333334,
+   "tol": 0.0157648
+  },
+  "tile_gap_worst_max_warm": {
+   "value": 5.8373333333333335,
+   "tol": 0.17512
+  },
+  "tile_gap_0.15pct_cold": {
+   "value": 0.8009834625785807,
+   "tol": 0.02402950387735742
+  },
+  "tile_gap_99.85pct_cold": {
+   "value": 3.838205779220644,
+   "tol": 0.11514617337661931
+  },
+  "tiles_touching_when_cold_per_10000": {
+   "value": 0.05,
+   "tol": 0.0015
+  },
+  "tiles_touching_when_cold_per_10000_at_shuttle_gap_1.14mm": {
+   "value": 1894.75,
+   "tol": 56.8425
+  },
+  "flat_tile_edge_lift_on_curved_hull": {
+   "value": 1.7780277777777778,
+   "tol": 0.05334083333333333
+  },
+  "hull_shrinks_in_diameter_when_cold": {
+   "value": -24.48,
+   "tol": 0.7343999999999999
+  },
+  "hull_shrinks_in_length_ship_barrel_when_cold": {
+   "value": -104.75808,
+   "tol": 3.1427424
+  }
+ },
+ "test_weld_mismatch": {
+  "hand.rms": {
+   "value": 0.04628747115016905,
+   "tol": 0.0013886241345050713
+  },
+  "hand.mean": {
+   "value": 0.02336408452675538,
+   "tol": 0.0007009225358026613
+  },
+  "hand.worst": {
+   "value": 0.14177518940605305,
+   "tol": 0.004253255682181592
+  },
+  "calculix.rms": {
+   "value": 0.04257782924141296,
+   "tol": 0.0012773348772423887
+  },
+  "calculix.mean": {
+   "value": 0.01721885402520289,
+   "tol": 0.0005165656207560867
+  },
+  "calculix.worst": {
+   "value": 0.13393313277820673,
+   "tol": 0.004017993983346201
+  },
+  "fenicsx.rms": {
+   "value": 0.04254804539666236,
+   "tol": 0.0012764413618998709
+  },
+  "fenicsx.mean": {
+   "value": 0.017224124409047713,
+   "tol": 0.0005167237322714314
+  },
+  "fenicsx.worst": {
+   "value": 0.13281804381257079,
+   "tol": 0.003984541314377124
+  },
+  "fenicsx_mesh_max_change": {
+   "value": 0.003705090586237525,
+   "tol": 0.001
+  },
+  "codes_max_gap": {
+   "value": 0.0013639485552158215,
+   "tol": 0.001
+  },
+  "points": {
+   "value": 53,
+   "tol": 1.5899999999999999
+  }
+ },
+ "test_buckling": {
+  "perfect.hand": {
+   "value": 0.6116122154711209,
+   "tol": 0.018348366464133625
+  },
+  "unpressurised_tests.rule_over_test_mean": {
+   "value": 0.6402941176470589,
+   "tol": 0.019208823529411768
+  },
+  "unpressurised_tests.max": {
+   "value": 0.8,
+   "tol": 0.024
+  },
+  "unpressurised_tests.min": {
+   "value": 0.44,
+   "tol": 0.0132
+  },
+  "unpressurised_tests.unsafe_count": {
+   "value": 0,
+   "tol": 1e-06
+  },
+  "unpressurised_tests.n": {
+   "value": 34,
+   "tol": 1.02
+  },
+  "unpressurised_tests.test_over_perfect_min": {
+   "value": 0.2330578512396694,
+   "tol": 0.006991735537190082
+  },
+  "unpressurised_tests.test_over_perfect_max": {
+   "value": 0.6247933884297521,
+   "tol": 0.01874380165289256
+  }
+ },
+ "test_tile": {
+  "finite_volume.surface_rms_C": {
+   "value": 40.41002571696148,
+   "tol": 1.2123007715088443
+  },
+  "finite_volume.surface_worst_C": {
+   "value": -70.96025242194764,
+   "tol": 2.1288075726584292
+  },
+  "finite_volume.surface_peak_C": {
+   "value": 821.318417412965,
+   "tol": 24.63955252238895
+  },
+  "finite_volume.surface_peak_flight_C": {
+   "value": 794.0,
+   "tol": 23.82
+  },
+  "finite_volume.skin_rms_to_touchdown_C": {
+   "value": 5.5354602117528655,
+   "tol": 0.16606380635258597
+  },
+  "finite_volume.skin_worst_to_touchdown_C": {
+   "value": 17.764355558070363,
+   "tol": 0.5329306667421109
+  },
+  "finite_volume.skin_peak_C": {
+   "value": 103.5923282663324,
+   "tol": 3.107769847989972
+  },
+  "finite_volume.skin_peak_flight_C": {
+   "value": 42.7,
+   "tol": 1.2810000000000001
+  },
+  "finite_volume.skin_error_at_2900s_C": {
+   "value": 68.3923282663324,
+   "tol": 2.0517698479899718
+  },
+  "fenicsx.surface_rms_C": {
+   "value": 40.34013139176532,
+   "tol": 1.2102039417529595
+  },
+  "fenicsx.surface_worst_C": {
+   "value": -70.90295588521758,
+   "tol": 2.1270886765565273
+  },
+  "fenicsx.surface_peak_C": {
+   "value": 821.3447121044668,
+   "tol": 24.640341363134002
+  },
+  "fenicsx.surface_peak_flight_C": {
+   "value": 794.0,
+   "tol": 23.82
+  },
+  "fenicsx.skin_rms_to_touchdown_C": {
+   "value": 5.5445100822261955,
+   "tol": 0.16633530246678585
+  },
+  "fenicsx.skin_worst_to_touchdown_C": {
+   "value": 17.78299642564737,
+   "tol": 0.533489892769421
+  },
+  "fenicsx.skin_peak_C": {
+   "value": 103.56366937780876,
+   "tol": 3.106910081334263
+  },
+  "fenicsx.skin_peak_flight_C": {
+   "value": 42.7,
+   "tol": 1.2810000000000001
+  },
+  "fenicsx.skin_error_at_2900s_C": {
+   "value": 68.36366937780876,
+   "tol": 2.050910081334263
+  },
+  "skin_thickness_effect.2.0 mm": {
+   "value": 138.1,
+   "tol": 4.143
+  },
+  "skin_thickness_effect.3.0 mm": {
+   "value": 103.5,
+   "tol": 3.105
+  },
+  "skin_thickness_effect.4.5 mm": {
+   "value": 72.5,
+   "tol": 2.175
+  }
+ },
+ "edge": {
+  "one_wall_0bar_seams": {
+   "value": 0.24935302734374998,
+   "tol": 0.0024935302734375
+  },
+  "one_wall_0bar_alone": {
+   "value": 0.30246953391868137,
+   "tol": 0.0030246953391868136
+  },
+  "one_wall_1bar_seams": {
+   "value": 0.7704412898874604,
+   "tol": 0.007704412898874604
+  },
+  "one_wall_6bar_seams": {
+   "value": 0.9505136897448658,
+   "tol": 0.009505136897448658
+  },
+  "hutchinson_check": {
+   "value": 0.8490596535382793,
+   "tol": 0.008490596535382793
+  }
+ },
+ "late": {
+  "speeding_up_at_43_s_m_per_s2": {
+   "value": 7.9,
+   "tol": 0.079
+  },
+  "pressure_of_air_at_43_s_kPa": {
+   "value": 22.6,
+   "tol": 0.226
+  },
+  "pressure_of_air_at_63_s_kPa": {
+   "value": 26.3,
+   "tol": 0.263
+  },
+  "chance_63_s_beats_45_s": {
+   "value": 1.0,
+   "tol": 0.01
+  },
+  "pressure_of_air_at_48_s_kPa": {
+   "value": 26.3,
+   "tol": 0.263
+  },
+  "chance_48_s_beats_45_s": {
+   "value": 1.0,
+   "tol": 0.01
+  },
+  "tailwind_growth_that_would_undo_48_s_mps": {
+   "value": 11.2,
+   "tol": 0.11199999999999999
+  }
+ },
+ "unseen": {
+  "climb_worst_speed_miss_kmh": {
+   "value": 9,
+   "tol": 0.09
+  },
+  "climb_worst_height_miss_km": {
+   "value": 0.19,
+   "tol": 0.0019
+  }
+ },
+ "icepipe": {
+  "chance_of_ice": {
+   "value": 0.901,
+   "tol": 0.00901
+  },
+  "middle_case_mm.1 min": {
+   "value": 0.24,
+   "tol": 0.0024
+  },
+  "middle_case_mm.5 min": {
+   "value": 0.37,
+   "tol": 0.0037
+  },
+  "middle_case_mm.10 min": {
+   "value": 0.56,
+   "tol": 0.005600000000000001
+  },
+  "middle_case_mm.20 min": {
+   "value": 1.0,
+   "tol": 0.01
+  },
+  "middle_case_mm.25 min": {
+   "value": 1.26,
+   "tol": 0.0126
+  },
+  "middle_case_mm.40 min": {
+   "value": 2.18,
+   "tol": 0.021800000000000003
+  },
+  "twice_the_time": {
+   "value": 2.18,
+   "tol": 0.021800000000000003
+  },
+  "middle_case_kW_per_m2": {
+   "value": 2.9,
+   "tol": 0.028999999999999998
+  },
+  "pull_of_each_input.To": {
+   "value": -0.44,
+   "tol": 0.0044
+  },
+  "pull_of_each_input.Tm": {
+   "value": -0.74,
+   "tol": 0.0074
+  },
+  "pull_of_each_input.wall": {
+   "value": -0.08,
+   "tol": 0.0008
+  },
+  "pull_of_each_input.ks": {
+   "value": 0.19,
+   "tol": 0.0019
+  },
+  "pull_of_each_input.fo": {
+   "value": 0.22,
+   "tol": 0.0022
+  },
+  "pull_of_each_input.fm": {
+   "value": -0.27,
+   "tol": 0.0027
+  },
+  "pull_of_each_input.minutes": {
+   "value": 0.23,
+   "tol": 0.0023
+  }
+ }
+}

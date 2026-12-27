@@ -1,0 +1,3859 @@
+[
+{
+"name": "terrain sheet, bare soil and mud",
+"mat": "soil",
+"grade": "C",
+"n": 1,
+"tri": 73882
+},
+{
+"name": "grass cover, turf mat",
+"mat": "soil",
+"grade": "C",
+"n": 1,
+"tri": 80856
+},
+{
+"name": "water sheet, pools and channels",
+"mat": "water",
+"grade": "C",
+"n": 1,
+"tri": 12
+},
+{
+"name": "surf line",
+"mat": "paint_white",
+"grade": "C",
+"n": 1,
+"tri": 720
+},
+{
+"name": "surf line",
+"mat": "paint_white",
+"grade": "C",
+"n": 1,
+"tri": 720
+},
+{
+"name": "surf line",
+"mat": "paint_white",
+"grade": "C",
+"n": 1,
+"tri": 720
+},
+{
+"name": "apron slab, cast concrete",
+"mat": "concrete",
+"grade": "C",
+"n": 185,
+"tri": 44
+},
+{
+"name": "apron slab, newer pour",
+"mat": "concrete_new",
+"grade": "C",
+"n": 62,
+"tri": 44
+},
+{
+"name": "apron slab, stained pour",
+"mat": "concrete_clad",
+"grade": "C",
+"n": 59,
+"tri": 44
+},
+{
+"name": "joint sealant strip",
+"mat": "rubber",
+"grade": "C",
+"n": 25,
+"tri": 12
+},
+{
+"name": "infill strip round the mount",
+"mat": "concrete_new",
+"grade": "D",
+"n": 4,
+"tri": 44
+},
+{
+"name": "patch, fresh concrete",
+"mat": "concrete_clad",
+"grade": "D",
+"n": 9,
+"tri": 100
+},
+{
+"name": "patch, fresh concrete",
+"mat": "concrete_new",
+"grade": "D",
+"n": 9,
+"tri": 100
+},
+{
+"name": "patch, fresh concrete",
+"mat": "concrete_clad",
+"grade": "D",
+"n": 9,
+"tri": 100
+},
+{
+"name": "patch, fresh concrete",
+"mat": "concrete_new",
+"grade": "D",
+"n": 9,
+"tri": 100
+},
+{
+"name": "puddle on the apron",
+"mat": "water",
+"grade": "C",
+"n": 11,
+"tri": 132
+},
+{
+"name": "puddle on the apron",
+"mat": "water",
+"grade": "C",
+"n": 11,
+"tri": 132
+},
+{
+"name": "puddle on the apron",
+"mat": "water",
+"grade": "C",
+"n": 11,
+"tri": 132
+},
+{
+"name": "puddle on the apron",
+"mat": "water",
+"grade": "C",
+"n": 11,
+"tri": 132
+},
+{
+"name": "crack sealed with tar",
+"mat": "asphalt",
+"grade": "D",
+"n": 16,
+"tri": 120
+},
+{
+"name": "crack sealed with tar",
+"mat": "asphalt",
+"grade": "D",
+"n": 16,
+"tri": 120
+},
+{
+"name": "crack sealed with tar",
+"mat": "asphalt",
+"grade": "D",
+"n": 16,
+"tri": 120
+},
+{
+"name": "tyre mark",
+"mat": "asphalt",
+"grade": "C",
+"n": 12,
+"tri": 192
+},
+{
+"name": "kerb stone",
+"mat": "concrete_new",
+"grade": "D",
+"n": 127,
+"tri": 16
+},
+{
+"name": "drain grating",
+"mat": "galv",
+"grade": "D",
+"n": 112,
+"tri": 216
+},
+{
+"name": "drain channel edge",
+"mat": "steel",
+"grade": "D",
+"n": 4,
+"tri": 42
+},
+{
+"name": "manhole cover with ribs",
+"mat": "cast",
+"grade": "D",
+"n": 14,
+"tri": 316
+},
+{
+"name": "road, asphalt with worn edges",
+"mat": "asphalt",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "road, asphalt with worn edges",
+"mat": "asphalt",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "road, asphalt with worn edges",
+"mat": "asphalt",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "road, asphalt with worn edges",
+"mat": "asphalt",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "road, asphalt with worn edges",
+"mat": "asphalt",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "road, asphalt with worn edges",
+"mat": "asphalt",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "road, asphalt with worn edges",
+"mat": "asphalt",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "road, asphalt with worn edges",
+"mat": "asphalt",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "road, asphalt with worn edges",
+"mat": "asphalt",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "road, asphalt with worn edges",
+"mat": "asphalt",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "road, asphalt with worn edges",
+"mat": "asphalt",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "road, asphalt with worn edges",
+"mat": "asphalt",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "road, asphalt with worn edges",
+"mat": "asphalt",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "road, asphalt with worn edges",
+"mat": "asphalt",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "road, asphalt with worn edges",
+"mat": "asphalt",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "road, asphalt with worn edges",
+"mat": "asphalt",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "road, asphalt with worn edges",
+"mat": "asphalt",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "road, asphalt with worn edges",
+"mat": "asphalt",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "road, asphalt with worn edges",
+"mat": "asphalt",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "road, asphalt with worn edges",
+"mat": "asphalt",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "road, far run",
+"mat": "asphalt",
+"grade": "C",
+"n": 1,
+"tri": 556
+},
+{
+"name": "road, far run",
+"mat": "asphalt",
+"grade": "C",
+"n": 1,
+"tri": 556
+},
+{
+"name": "road, asphalt with worn edges",
+"mat": "asphalt",
+"grade": "D",
+"n": 1,
+"tri": 60
+},
+{
+"name": "side road, asphalt",
+"mat": "asphalt",
+"grade": "D",
+"n": 1,
+"tri": 316
+},
+{
+"name": "gravel shoulder",
+"mat": "concrete_clad",
+"grade": "D",
+"n": 1,
+"tri": 2796
+},
+{
+"name": "road line, yellow dash",
+"mat": "yellow",
+"grade": "D",
+"n": 54,
+"tri": 12
+},
+{
+"name": "road line, white edge",
+"mat": "paint_white",
+"grade": "D",
+"n": 160,
+"tri": 12
+},
+{
+"name": "stop line",
+"mat": "paint_white",
+"grade": "D",
+"n": 1,
+"tri": 12
+},
+{
+"name": "asphalt repair patch",
+"mat": "asphalt",
+"grade": "D",
+"n": 5,
+"tri": 100
+},
+{
+"name": "yard slab, concrete",
+"mat": "concrete",
+"grade": "C",
+"n": 120,
+"tri": 44
+},
+{
+"name": "berm of loose gravel",
+"mat": "soil",
+"grade": "C",
+"n": 3,
+"tri": 4396
+},
+{
+"name": "upright tank shell with girth welds",
+"mat": "paint_white",
+"grade": "C",
+"n": 6,
+"tri": 4032
+},
+{
+"name": "tank plinth, cast concrete",
+"mat": "concrete_new",
+"grade": "D",
+"n": 12,
+"tri": 240
+},
+{
+"name": "tank skirt",
+"mat": "paint_grey",
+"grade": "D",
+"n": 12,
+"tri": 448
+},
+{
+"name": "skirt base ring",
+"mat": "galv",
+"grade": "D",
+"n": 12,
+"tri": 448
+},
+{
+"name": "anchor chair",
+"mat": "paint_grey",
+"grade": "D",
+"n": 320,
+"tri": 36
+},
+{
+"name": "anchor nut",
+"mat": "galv",
+"grade": "D",
+"n": 320,
+"tri": 20
+},
+{
+"name": "tank hoop, flat band",
+"mat": "galv",
+"grade": "D",
+"n": 102,
+"tri": 448
+},
+{
+"name": "hoop clasp with draw bolt",
+"mat": "steel",
+"grade": "D",
+"n": 142,
+"tri": 352
+},
+{
+"name": "manway neck and lid",
+"mat": "paint_grey",
+"grade": "D",
+"n": 20,
+"tri": 268
+},
+{
+"name": "manway bolt",
+"mat": "galv",
+"grade": "D",
+"n": 360,
+"tri": 20
+},
+{
+"name": "data plate, blank",
+"mat": "plate",
+"grade": "D",
+"n": 20,
+"tri": 44
+},
+{
+"name": "lifting lug",
+"mat": "paint_grey",
+"grade": "D",
+"n": 80,
+"tri": 96
+},
+{
+"name": "rust streak under a hoop",
+"mat": "rust",
+"grade": "D",
+"n": 92,
+"tri": 8
+},
+{
+"name": "ladder stile",
+"mat": "galv",
+"grade": "D",
+"n": 12,
+"tri": 12
+},
+{
+"name": "ladder rung",
+"mat": "galv",
+"grade": "D",
+"n": 1522,
+"tri": 24
+},
+{
+"name": "ladder standoff bracket",
+"mat": "galv",
+"grade": "D",
+"n": 404,
+"tri": 12
+},
+{
+"name": "ladder cage hoop",
+"mat": "galv",
+"grade": "D",
+"n": 425,
+"tri": 96
+},
+{
+"name": "ladder cage strap",
+"mat": "galv",
+"grade": "D",
+"n": 30,
+"tri": 12
+},
+{
+"name": "top platform, grating ring",
+"mat": "galv",
+"grade": "D",
+"n": 12,
+"tri": 1600
+},
+{
+"name": "platform bracket",
+"mat": "paint_grey",
+"grade": "D",
+"n": 168,
+"tri": 12
+},
+{
+"name": "platform rail post",
+"mat": "yellow",
+"grade": "D",
+"n": 252,
+"tri": 64
+},
+{
+"name": "platform rail, ring",
+"mat": "yellow",
+"grade": "D",
+"n": 12,
+"tri": 1536
+},
+{
+"name": "tank riser over the edge",
+"mat": "insul",
+"grade": "C",
+"n": 6,
+"tri": 560
+},
+{
+"name": "riser clamp",
+"mat": "galv",
+"grade": "D",
+"n": 134,
+"tri": 212
+},
+{
+"name": "riser flange pair",
+"mat": "steel",
+"grade": "D",
+"n": 40,
+"tri": 384
+},
+{
+"name": "flange bolts, set of 8",
+"mat": "galv",
+"grade": "D",
+"n": 76,
+"tri": 480
+},
+{
+"name": "valve body, red",
+"mat": "red",
+"grade": "D",
+"n": 44,
+"tri": 616
+},
+{
+"name": "valve handwheel",
+"mat": "yellow",
+"grade": "D",
+"n": 20,
+"tri": 432
+},
+{
+"name": "tank riser over the edge",
+"mat": "steel",
+"grade": "C",
+"n": 6,
+"tri": 560
+},
+{
+"name": "riser clamp",
+"mat": "galv",
+"grade": "D",
+"n": 134,
+"tri": 212
+},
+{
+"name": "riser flange pair",
+"mat": "steel",
+"grade": "D",
+"n": 40,
+"tri": 384
+},
+{
+"name": "flange bolts, set of 8",
+"mat": "galv",
+"grade": "D",
+"n": 40,
+"tri": 480
+},
+{
+"name": "valve body, red",
+"mat": "red",
+"grade": "D",
+"n": 20,
+"tri": 616
+},
+{
+"name": "valve handwheel",
+"mat": "yellow",
+"grade": "D",
+"n": 20,
+"tri": 432
+},
+{
+"name": "tank riser over the edge",
+"mat": "paint_white",
+"grade": "C",
+"n": 6,
+"tri": 560
+},
+{
+"name": "riser clamp",
+"mat": "galv",
+"grade": "D",
+"n": 134,
+"tri": 212
+},
+{
+"name": "riser flange pair",
+"mat": "steel",
+"grade": "D",
+"n": 40,
+"tri": 384
+},
+{
+"name": "flange bolts, set of 8",
+"mat": "galv",
+"grade": "D",
+"n": 55,
+"tri": 480
+},
+{
+"name": "valve body, red",
+"mat": "red",
+"grade": "D",
+"n": 20,
+"tri": 616
+},
+{
+"name": "valve handwheel",
+"mat": "yellow",
+"grade": "D",
+"n": 20,
+"tri": 432
+},
+{
+"name": "upright tank shell with girth welds",
+"mat": "paint_white",
+"grade": "C",
+"n": 6,
+"tri": 4032
+},
+{
+"name": "ladder stile",
+"mat": "galv",
+"grade": "D",
+"n": 12,
+"tri": 12
+},
+{
+"name": "ladder cage strap",
+"mat": "galv",
+"grade": "D",
+"n": 30,
+"tri": 12
+},
+{
+"name": "tank riser over the edge",
+"mat": "insul",
+"grade": "C",
+"n": 6,
+"tri": 560
+},
+{
+"name": "tank riser over the edge",
+"mat": "steel",
+"grade": "C",
+"n": 6,
+"tri": 560
+},
+{
+"name": "tank riser over the edge",
+"mat": "paint_white",
+"grade": "C",
+"n": 6,
+"tri": 560
+},
+{
+"name": "upright tank shell with girth welds",
+"mat": "paint_white",
+"grade": "C",
+"n": 6,
+"tri": 2880
+},
+{
+"name": "tank plinth, cast concrete",
+"mat": "concrete_new",
+"grade": "D",
+"n": 6,
+"tri": 240
+},
+{
+"name": "tank skirt",
+"mat": "paint_grey",
+"grade": "D",
+"n": 6,
+"tri": 448
+},
+{
+"name": "skirt base ring",
+"mat": "galv",
+"grade": "D",
+"n": 6,
+"tri": 448
+},
+{
+"name": "tank hoop, flat band",
+"mat": "galv",
+"grade": "D",
+"n": 30,
+"tri": 448
+},
+{
+"name": "ladder stile",
+"mat": "galv",
+"grade": "D",
+"n": 12,
+"tri": 12
+},
+{
+"name": "ladder cage strap",
+"mat": "galv",
+"grade": "D",
+"n": 30,
+"tri": 12
+},
+{
+"name": "tank riser over the edge",
+"mat": "insul",
+"grade": "C",
+"n": 6,
+"tri": 560
+},
+{
+"name": "tank riser over the edge",
+"mat": "steel",
+"grade": "C",
+"n": 6,
+"tri": 560
+},
+{
+"name": "tank riser over the edge",
+"mat": "paint_white",
+"grade": "C",
+"n": 6,
+"tri": 560
+},
+{
+"name": "upright tank shell with girth welds",
+"mat": "steel",
+"grade": "C",
+"n": 2,
+"tri": 2496
+},
+{
+"name": "tank plinth, cast concrete",
+"mat": "concrete_new",
+"grade": "D",
+"n": 2,
+"tri": 240
+},
+{
+"name": "tank skirt",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 448
+},
+{
+"name": "skirt base ring",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 448
+},
+{
+"name": "tank hoop, flat band",
+"mat": "steel",
+"grade": "D",
+"n": 10,
+"tri": 448
+},
+{
+"name": "ladder stile",
+"mat": "galv",
+"grade": "D",
+"n": 4,
+"tri": 12
+},
+{
+"name": "ladder cage strap",
+"mat": "galv",
+"grade": "D",
+"n": 10,
+"tri": 12
+},
+{
+"name": "top platform, grating ring",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 1600
+},
+{
+"name": "platform rail, ring",
+"mat": "yellow",
+"grade": "D",
+"n": 2,
+"tri": 1536
+},
+{
+"name": "tank riser over the edge",
+"mat": "insul",
+"grade": "C",
+"n": 2,
+"tri": 560
+},
+{
+"name": "tank riser over the edge",
+"mat": "steel",
+"grade": "C",
+"n": 2,
+"tri": 560
+},
+{
+"name": "tank riser over the edge",
+"mat": "paint_white",
+"grade": "C",
+"n": 2,
+"tri": 560
+},
+{
+"name": "lying tank shell with girth welds",
+"mat": "paint_white",
+"grade": "C",
+"n": 7,
+"tri": 4032
+},
+{
+"name": "lying tank hoop",
+"mat": "galv",
+"grade": "D",
+"n": 56,
+"tri": 384
+},
+{
+"name": "tank saddle",
+"mat": "paint_grey",
+"grade": "D",
+"n": 21,
+"tri": 160
+},
+{
+"name": "saddle web stiffener",
+"mat": "paint_grey",
+"grade": "D",
+"n": 120,
+"tri": 44
+},
+{
+"name": "saddle plinth",
+"mat": "concrete_new",
+"grade": "D",
+"n": 21,
+"tri": 44
+},
+{
+"name": "anchor bolt",
+"mat": "galv",
+"grade": "D",
+"n": 144,
+"tri": 84
+},
+{
+"name": "manway neck and lid",
+"mat": "paint_grey",
+"grade": "D",
+"n": 10,
+"tri": 224
+},
+{
+"name": "ladder stile",
+"mat": "galv",
+"grade": "D",
+"n": 14,
+"tri": 12
+},
+{
+"name": "top walkway, grating",
+"mat": "galv",
+"grade": "D",
+"n": 7,
+"tri": 240
+},
+{
+"name": "walkway foot",
+"mat": "galv",
+"grade": "D",
+"n": 60,
+"tri": 12
+},
+{
+"name": "walkway handrail",
+"mat": "yellow",
+"grade": "D",
+"n": 14,
+"tri": 588
+},
+{
+"name": "tank end pipe",
+"mat": "insul",
+"grade": "C",
+"n": 7,
+"tri": 392
+},
+{
+"name": "valve body, red",
+"mat": "red",
+"grade": "D",
+"n": 10,
+"tri": 616
+},
+{
+"name": "valve handwheel",
+"mat": "yellow",
+"grade": "D",
+"n": 10,
+"tri": 432
+},
+{
+"name": "pipe flange pair",
+"mat": "steel",
+"grade": "D",
+"n": 10,
+"tri": 384
+},
+{
+"name": "flange bolts, set of 8",
+"mat": "galv",
+"grade": "D",
+"n": 10,
+"tri": 480
+},
+{
+"name": "data plate, blank",
+"mat": "plate",
+"grade": "D",
+"n": 10,
+"tri": 44
+},
+{
+"name": "lying tank shell with girth welds",
+"mat": "paint_white",
+"grade": "C",
+"n": 3,
+"tri": 2880
+},
+{
+"name": "lying tank hoop",
+"mat": "galv",
+"grade": "D",
+"n": 15,
+"tri": 384
+},
+{
+"name": "tank saddle",
+"mat": "paint_grey",
+"grade": "D",
+"n": 9,
+"tri": 160
+},
+{
+"name": "saddle plinth",
+"mat": "concrete_new",
+"grade": "D",
+"n": 9,
+"tri": 44
+},
+{
+"name": "ladder stile",
+"mat": "galv",
+"grade": "D",
+"n": 6,
+"tri": 12
+},
+{
+"name": "top walkway, grating",
+"mat": "galv",
+"grade": "D",
+"n": 3,
+"tri": 240
+},
+{
+"name": "walkway handrail",
+"mat": "yellow",
+"grade": "D",
+"n": 6,
+"tri": 460
+},
+{
+"name": "tank end pipe",
+"mat": "insul",
+"grade": "C",
+"n": 3,
+"tri": 392
+},
+{
+"name": "round-shouldered tank",
+"mat": "steel",
+"grade": "C",
+"n": 1,
+"tri": 2688
+},
+{
+"name": "splayed leg, tube",
+"mat": "paint_grey",
+"grade": "D",
+"n": 6,
+"tri": 144
+},
+{
+"name": "leg shoe plate",
+"mat": "galv",
+"grade": "D",
+"n": 6,
+"tri": 44
+},
+{
+"name": "leg footing",
+"mat": "concrete_new",
+"grade": "D",
+"n": 6,
+"tri": 44
+},
+{
+"name": "leg pad on the shell",
+"mat": "steel",
+"grade": "D",
+"n": 6,
+"tri": 44
+},
+{
+"name": "top rail, ring",
+"mat": "yellow",
+"grade": "D",
+"n": 1,
+"tri": 960
+},
+{
+"name": "platform rail post",
+"mat": "yellow",
+"grade": "D",
+"n": 12,
+"tri": 64
+},
+{
+"name": "ladder stile",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "ladder cage strap",
+"mat": "galv",
+"grade": "D",
+"n": 5,
+"tri": 12
+},
+{
+"name": "valve cluster on the crown",
+"mat": "red",
+"grade": "D",
+"n": 1,
+"tri": 888
+},
+{
+"name": "bolted water tank wall, ribbed sheet",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 380
+},
+{
+"name": "water tank roof, cone",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 384
+},
+{
+"name": "wall ring angle",
+"mat": "galv",
+"grade": "D",
+"n": 14,
+"tri": 512
+},
+{
+"name": "wall stave",
+"mat": "galv",
+"grade": "D",
+"n": 48,
+"tri": 28
+},
+{
+"name": "stave bolt",
+"mat": "galv",
+"grade": "D",
+"n": 288,
+"tri": 20
+},
+{
+"name": "tank plinth, cast concrete",
+"mat": "concrete_new",
+"grade": "D",
+"n": 2,
+"tri": 384
+},
+{
+"name": "ladder stile",
+"mat": "galv",
+"grade": "D",
+"n": 4,
+"tri": 12
+},
+{
+"name": "ladder cage strap",
+"mat": "galv",
+"grade": "D",
+"n": 10,
+"tri": 12
+},
+{
+"name": "water tank outlet pipe",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 448
+},
+{
+"name": "valve body, red",
+"mat": "red",
+"grade": "D",
+"n": 9,
+"tri": 616
+},
+{
+"name": "valve handwheel",
+"mat": "yellow",
+"grade": "D",
+"n": 2,
+"tri": 432
+},
+{
+"name": "rack post, I-beam",
+"mat": "paint_black",
+"grade": "C",
+"n": 58,
+"tri": 44
+},
+{
+"name": "rack post foot plate",
+"mat": "galv",
+"grade": "D",
+"n": 58,
+"tri": 44
+},
+{
+"name": "rack footing",
+"mat": "concrete_new",
+"grade": "D",
+"n": 58,
+"tri": 44
+},
+{
+"name": "anchor bolt",
+"mat": "galv",
+"grade": "D",
+"n": 232,
+"tri": 84
+},
+{
+"name": "rack cross beam",
+"mat": "paint_black",
+"grade": "C",
+"n": 87,
+"tri": 44
+},
+{
+"name": "beam end plate",
+"mat": "galv",
+"grade": "D",
+"n": 174,
+"tri": 44
+},
+{
+"name": "rack side beam",
+"mat": "paint_black",
+"grade": "C",
+"n": 104,
+"tri": 44
+},
+{
+"name": "rack brace, angle",
+"mat": "paint_black",
+"grade": "D",
+"n": 18,
+"tri": 20
+},
+{
+"name": "gusset plate",
+"mat": "paint_black",
+"grade": "D",
+"n": 104,
+"tri": 8
+},
+{
+"name": "rack pipe, lagged",
+"mat": "insul",
+"grade": "C",
+"n": 24,
+"tri": 144
+},
+{
+"name": "lagging band",
+"mat": "steel",
+"grade": "D",
+"n": 96,
+"tri": 144
+},
+{
+"name": "pipe shoe",
+"mat": "galv",
+"grade": "D",
+"n": 29,
+"tri": 24
+},
+{
+"name": "U-bolt over the pipe",
+"mat": "galv",
+"grade": "D",
+"n": 29,
+"tri": 176
+},
+{
+"name": "pipe flange pair",
+"mat": "steel",
+"grade": "D",
+"n": 15,
+"tri": 384
+},
+{
+"name": "flange bolts, set of 8",
+"mat": "galv",
+"grade": "D",
+"n": 15,
+"tri": 480
+},
+{
+"name": "expansion loop",
+"mat": "insul",
+"grade": "C",
+"n": 2,
+"tri": 1216
+},
+{
+"name": "rack pipe, painted",
+"mat": "paint_white",
+"grade": "C",
+"n": 24,
+"tri": 144
+},
+{
+"name": "pipe weld ring",
+"mat": "steel",
+"grade": "D",
+"n": 24,
+"tri": 144
+},
+{
+"name": "pipe shoe",
+"mat": "galv",
+"grade": "D",
+"n": 29,
+"tri": 24
+},
+{
+"name": "U-bolt over the pipe",
+"mat": "galv",
+"grade": "D",
+"n": 29,
+"tri": 176
+},
+{
+"name": "pipe flange pair",
+"mat": "paint_white",
+"grade": "D",
+"n": 8,
+"tri": 384
+},
+{
+"name": "flange bolts, set of 8",
+"mat": "galv",
+"grade": "D",
+"n": 14,
+"tri": 480
+},
+{
+"name": "valve body, red",
+"mat": "red",
+"grade": "D",
+"n": 6,
+"tri": 616
+},
+{
+"name": "valve handwheel",
+"mat": "yellow",
+"grade": "D",
+"n": 6,
+"tri": 432
+},
+{
+"name": "expansion loop",
+"mat": "paint_white",
+"grade": "C",
+"n": 2,
+"tri": 1216
+},
+{
+"name": "rack pipe, lagged",
+"mat": "insul",
+"grade": "C",
+"n": 24,
+"tri": 144
+},
+{
+"name": "lagging band",
+"mat": "steel",
+"grade": "D",
+"n": 96,
+"tri": 144
+},
+{
+"name": "pipe shoe",
+"mat": "galv",
+"grade": "D",
+"n": 29,
+"tri": 24
+},
+{
+"name": "U-bolt over the pipe",
+"mat": "galv",
+"grade": "D",
+"n": 29,
+"tri": 176
+},
+{
+"name": "pipe flange pair",
+"mat": "steel",
+"grade": "D",
+"n": 13,
+"tri": 384
+},
+{
+"name": "flange bolts, set of 8",
+"mat": "galv",
+"grade": "D",
+"n": 13,
+"tri": 480
+},
+{
+"name": "expansion loop",
+"mat": "insul",
+"grade": "C",
+"n": 2,
+"tri": 1216
+},
+{
+"name": "rack pipe, bare",
+"mat": "steel",
+"grade": "C",
+"n": 24,
+"tri": 144
+},
+{
+"name": "pipe weld ring",
+"mat": "steel",
+"grade": "D",
+"n": 24,
+"tri": 144
+},
+{
+"name": "pipe shoe",
+"mat": "galv",
+"grade": "D",
+"n": 29,
+"tri": 24
+},
+{
+"name": "U-bolt over the pipe",
+"mat": "galv",
+"grade": "D",
+"n": 29,
+"tri": 176
+},
+{
+"name": "pipe flange pair",
+"mat": "steel",
+"grade": "D",
+"n": 15,
+"tri": 384
+},
+{
+"name": "flange bolts, set of 8",
+"mat": "galv",
+"grade": "D",
+"n": 15,
+"tri": 480
+},
+{
+"name": "valve handwheel",
+"mat": "yellow",
+"grade": "D",
+"n": 7,
+"tri": 432
+},
+{
+"name": "expansion loop",
+"mat": "steel",
+"grade": "C",
+"n": 2,
+"tri": 1216
+},
+{
+"name": "rack pipe, bare",
+"mat": "steel",
+"grade": "C",
+"n": 26,
+"tri": 144
+},
+{
+"name": "pipe weld ring",
+"mat": "steel",
+"grade": "D",
+"n": 26,
+"tri": 144
+},
+{
+"name": "pipe shoe",
+"mat": "galv",
+"grade": "D",
+"n": 29,
+"tri": 24
+},
+{
+"name": "U-bolt over the pipe",
+"mat": "galv",
+"grade": "D",
+"n": 29,
+"tri": 176
+},
+{
+"name": "pipe flange pair",
+"mat": "steel",
+"grade": "D",
+"n": 15,
+"tri": 384
+},
+{
+"name": "rack pipe, painted",
+"mat": "paint_grey",
+"grade": "C",
+"n": 26,
+"tri": 144
+},
+{
+"name": "pipe weld ring",
+"mat": "paint_grey",
+"grade": "D",
+"n": 26,
+"tri": 144
+},
+{
+"name": "pipe shoe",
+"mat": "galv",
+"grade": "D",
+"n": 29,
+"tri": 24
+},
+{
+"name": "U-bolt over the pipe",
+"mat": "galv",
+"grade": "D",
+"n": 29,
+"tri": 176
+},
+{
+"name": "pipe flange pair",
+"mat": "steel",
+"grade": "D",
+"n": 14,
+"tri": 384
+},
+{
+"name": "flange bolts, set of 8",
+"mat": "galv",
+"grade": "D",
+"n": 14,
+"tri": 480
+},
+{
+"name": "valve body, red",
+"mat": "red",
+"grade": "D",
+"n": 6,
+"tri": 616
+},
+{
+"name": "valve handwheel",
+"mat": "yellow",
+"grade": "D",
+"n": 6,
+"tri": 432
+},
+{
+"name": "rack pipe, painted",
+"mat": "paint_white",
+"grade": "C",
+"n": 26,
+"tri": 144
+},
+{
+"name": "pipe weld ring",
+"mat": "steel",
+"grade": "D",
+"n": 26,
+"tri": 144
+},
+{
+"name": "pipe shoe",
+"mat": "galv",
+"grade": "D",
+"n": 29,
+"tri": 24
+},
+{
+"name": "U-bolt over the pipe",
+"mat": "galv",
+"grade": "D",
+"n": 29,
+"tri": 176
+},
+{
+"name": "pipe flange pair",
+"mat": "paint_white",
+"grade": "D",
+"n": 9,
+"tri": 384
+},
+{
+"name": "flange bolts, set of 8",
+"mat": "galv",
+"grade": "D",
+"n": 15,
+"tri": 480
+},
+{
+"name": "valve body, red",
+"mat": "red",
+"grade": "D",
+"n": 6,
+"tri": 616
+},
+{
+"name": "valve handwheel",
+"mat": "paint_black",
+"grade": "D",
+"n": 6,
+"tri": 432
+},
+{
+"name": "rack pipe, painted",
+"mat": "paint_white",
+"grade": "C",
+"n": 26,
+"tri": 144
+},
+{
+"name": "pipe weld ring",
+"mat": "steel",
+"grade": "D",
+"n": 26,
+"tri": 144
+},
+{
+"name": "pipe shoe",
+"mat": "galv",
+"grade": "D",
+"n": 29,
+"tri": 24
+},
+{
+"name": "U-bolt over the pipe",
+"mat": "galv",
+"grade": "D",
+"n": 29,
+"tri": 176
+},
+{
+"name": "pipe flange pair",
+"mat": "paint_white",
+"grade": "D",
+"n": 9,
+"tri": 384
+},
+{
+"name": "flange bolts, set of 8",
+"mat": "galv",
+"grade": "D",
+"n": 15,
+"tri": 480
+},
+{
+"name": "valve body, red",
+"mat": "red",
+"grade": "D",
+"n": 7,
+"tri": 616
+},
+{
+"name": "valve handwheel",
+"mat": "yellow",
+"grade": "D",
+"n": 7,
+"tri": 432
+},
+{
+"name": "rack pipe, bare",
+"mat": "steel",
+"grade": "C",
+"n": 26,
+"tri": 144
+},
+{
+"name": "pipe weld ring",
+"mat": "steel",
+"grade": "D",
+"n": 26,
+"tri": 144
+},
+{
+"name": "pipe shoe",
+"mat": "galv",
+"grade": "D",
+"n": 29,
+"tri": 24
+},
+{
+"name": "U-bolt over the pipe",
+"mat": "galv",
+"grade": "D",
+"n": 29,
+"tri": 176
+},
+{
+"name": "pipe flange pair",
+"mat": "steel",
+"grade": "D",
+"n": 14,
+"tri": 384
+},
+{
+"name": "flange bolts, set of 8",
+"mat": "galv",
+"grade": "D",
+"n": 14,
+"tri": 480
+},
+{
+"name": "valve body, red",
+"mat": "red",
+"grade": "D",
+"n": 7,
+"tri": 616
+},
+{
+"name": "valve handwheel",
+"mat": "paint_black",
+"grade": "D",
+"n": 7,
+"tri": 432
+},
+{
+"name": "rack pipe, lagged",
+"mat": "insul",
+"grade": "C",
+"n": 26,
+"tri": 144
+},
+{
+"name": "lagging band",
+"mat": "steel",
+"grade": "D",
+"n": 104,
+"tri": 144
+},
+{
+"name": "pipe shoe",
+"mat": "galv",
+"grade": "D",
+"n": 29,
+"tri": 24
+},
+{
+"name": "U-bolt over the pipe",
+"mat": "galv",
+"grade": "D",
+"n": 29,
+"tri": 176
+},
+{
+"name": "pipe flange pair",
+"mat": "steel",
+"grade": "D",
+"n": 15,
+"tri": 384
+},
+{
+"name": "flange bolts, set of 8",
+"mat": "galv",
+"grade": "D",
+"n": 15,
+"tri": 480
+},
+{
+"name": "cable tray",
+"mat": "galv",
+"grade": "D",
+"n": 78,
+"tri": 36
+},
+{
+"name": "cable bundle",
+"mat": "cable",
+"grade": "D",
+"n": 78,
+"tri": 480
+},
+{
+"name": "cable tie strap",
+"mat": "plastic",
+"grade": "D",
+"n": 234,
+"tri": 12
+},
+{
+"name": "rack lamp",
+"mat": "paint_grey",
+"grade": "D",
+"n": 26,
+"tri": 56
+},
+{
+"name": "lamp lens",
+"mat": "lamp",
+"grade": "D",
+"n": 26,
+"tri": 44
+},
+{
+"name": "pipe drop at the rack end",
+"mat": "insul",
+"grade": "D",
+"n": 3,
+"tri": 256
+},
+{
+"name": "pipe drop at the rack end",
+"mat": "paint_white",
+"grade": "D",
+"n": 3,
+"tri": 256
+},
+{
+"name": "pipe flange pair",
+"mat": "steel",
+"grade": "D",
+"n": 6,
+"tri": 384
+},
+{
+"name": "pipe drop at the rack end",
+"mat": "insul",
+"grade": "D",
+"n": 3,
+"tri": 256
+},
+{
+"name": "pipe drop at the rack end",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 256
+},
+{
+"name": "pipe drop at the rack end",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 256
+},
+{
+"name": "pipe drop at the rack end",
+"mat": "paint_grey",
+"grade": "D",
+"n": 3,
+"tri": 256
+},
+{
+"name": "pipe drop at the rack end",
+"mat": "paint_white",
+"grade": "D",
+"n": 3,
+"tri": 256
+},
+{
+"name": "pipe flange pair",
+"mat": "steel",
+"grade": "D",
+"n": 6,
+"tri": 384
+},
+{
+"name": "pipe drop at the rack end",
+"mat": "paint_white",
+"grade": "D",
+"n": 3,
+"tri": 256
+},
+{
+"name": "pipe flange pair",
+"mat": "steel",
+"grade": "D",
+"n": 6,
+"tri": 384
+},
+{
+"name": "pipe drop at the rack end",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 256
+},
+{
+"name": "pipe drop at the rack end",
+"mat": "insul",
+"grade": "D",
+"n": 3,
+"tri": 256
+},
+{
+"name": "pipe entry box, concrete",
+"mat": "concrete_new",
+"grade": "D",
+"n": 3,
+"tri": 44
+},
+{
+"name": "entry box cover plate",
+"mat": "galv",
+"grade": "D",
+"n": 18,
+"tri": 44
+},
+{
+"name": "cover screw",
+"mat": "galv",
+"grade": "D",
+"n": 72,
+"tri": 84
+},
+{
+"name": "pipe drop at the rack end",
+"mat": "insul",
+"grade": "D",
+"n": 1,
+"tri": 256
+},
+{
+"name": "pipe drop at the rack end",
+"mat": "paint_white",
+"grade": "D",
+"n": 1,
+"tri": 256
+},
+{
+"name": "pipe drop at the rack end",
+"mat": "insul",
+"grade": "D",
+"n": 1,
+"tri": 256
+},
+{
+"name": "pipe drop at the rack end",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 256
+},
+{
+"name": "pipe drop at the rack end",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 256
+},
+{
+"name": "pipe drop at the rack end",
+"mat": "paint_grey",
+"grade": "D",
+"n": 1,
+"tri": 256
+},
+{
+"name": "pipe drop at the rack end",
+"mat": "paint_white",
+"grade": "D",
+"n": 1,
+"tri": 256
+},
+{
+"name": "pipe drop at the rack end",
+"mat": "paint_white",
+"grade": "D",
+"n": 1,
+"tri": 256
+},
+{
+"name": "pipe drop at the rack end",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 256
+},
+{
+"name": "pipe drop at the rack end",
+"mat": "insul",
+"grade": "D",
+"n": 1,
+"tri": 256
+},
+{
+"name": "pipe entry box, concrete",
+"mat": "concrete_new",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "pipe drop at the rack end",
+"mat": "insul",
+"grade": "D",
+"n": 1,
+"tri": 256
+},
+{
+"name": "pipe drop at the rack end",
+"mat": "paint_white",
+"grade": "D",
+"n": 1,
+"tri": 256
+},
+{
+"name": "pipe drop at the rack end",
+"mat": "insul",
+"grade": "D",
+"n": 1,
+"tri": 256
+},
+{
+"name": "pipe drop at the rack end",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 256
+},
+{
+"name": "pipe drop at the rack end",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 256
+},
+{
+"name": "pipe drop at the rack end",
+"mat": "paint_grey",
+"grade": "D",
+"n": 1,
+"tri": 256
+},
+{
+"name": "pipe drop at the rack end",
+"mat": "paint_white",
+"grade": "D",
+"n": 1,
+"tri": 256
+},
+{
+"name": "pipe drop at the rack end",
+"mat": "paint_white",
+"grade": "D",
+"n": 1,
+"tri": 256
+},
+{
+"name": "pipe drop at the rack end",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 256
+},
+{
+"name": "pipe drop at the rack end",
+"mat": "insul",
+"grade": "D",
+"n": 1,
+"tri": 256
+},
+{
+"name": "pipe entry box, concrete",
+"mat": "concrete_new",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "pipe drop at the rack end",
+"mat": "insul",
+"grade": "D",
+"n": 1,
+"tri": 256
+},
+{
+"name": "pipe drop at the rack end",
+"mat": "paint_white",
+"grade": "D",
+"n": 1,
+"tri": 256
+},
+{
+"name": "pipe drop at the rack end",
+"mat": "insul",
+"grade": "D",
+"n": 1,
+"tri": 256
+},
+{
+"name": "pipe drop at the rack end",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 256
+},
+{
+"name": "pipe drop at the rack end",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 256
+},
+{
+"name": "pipe drop at the rack end",
+"mat": "paint_grey",
+"grade": "D",
+"n": 1,
+"tri": 256
+},
+{
+"name": "pipe drop at the rack end",
+"mat": "paint_white",
+"grade": "D",
+"n": 1,
+"tri": 256
+},
+{
+"name": "pipe drop at the rack end",
+"mat": "paint_white",
+"grade": "D",
+"n": 1,
+"tri": 256
+},
+{
+"name": "pipe drop at the rack end",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 256
+},
+{
+"name": "pipe drop at the rack end",
+"mat": "insul",
+"grade": "D",
+"n": 1,
+"tri": 256
+},
+{
+"name": "pipe entry box, concrete",
+"mat": "concrete_new",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "cooler leg",
+"mat": "paint_grey",
+"grade": "D",
+"n": 36,
+"tri": 32
+},
+{
+"name": "cooler footing",
+"mat": "concrete_new",
+"grade": "D",
+"n": 36,
+"tri": 44
+},
+{
+"name": "cooler leg brace",
+"mat": "paint_grey",
+"grade": "D",
+"n": 24,
+"tri": 20
+},
+{
+"name": "cooler casing",
+"mat": "paint_grey",
+"grade": "C",
+"n": 6,
+"tri": 530
+},
+{
+"name": "cooler casing rib",
+"mat": "paint_grey",
+"grade": "D",
+"n": 108,
+"tri": 44
+},
+{
+"name": "finned tube bundle",
+"mat": "satellite",
+"grade": "D",
+"n": 6,
+"tri": 456
+},
+{
+"name": "fan ring",
+"mat": "galv",
+"grade": "D",
+"n": 18,
+"tri": 432
+},
+{
+"name": "fan blade",
+"mat": "paint_black",
+"grade": "D",
+"n": 108,
+"tri": 44
+},
+{
+"name": "fan hub",
+"mat": "cast",
+"grade": "D",
+"n": 18,
+"tri": 160
+},
+{
+"name": "fan motor, finned",
+"mat": "paint_grey",
+"grade": "D",
+"n": 18,
+"tri": 1024
+},
+{
+"name": "fan motor beam",
+"mat": "galv",
+"grade": "D",
+"n": 18,
+"tri": 44
+},
+{
+"name": "fan guard",
+"mat": "galv",
+"grade": "D",
+"n": 18,
+"tri": 1560
+},
+{
+"name": "cooler header pipe",
+"mat": "insul",
+"grade": "D",
+"n": 12,
+"tri": 144
+},
+{
+"name": "cooler down pipe",
+"mat": "insul",
+"grade": "D",
+"n": 6,
+"tri": 392
+},
+{
+"name": "pipe flange pair",
+"mat": "steel",
+"grade": "D",
+"n": 6,
+"tri": 384
+},
+{
+"name": "flange bolts, set of 8",
+"mat": "galv",
+"grade": "D",
+"n": 6,
+"tri": 480
+},
+{
+"name": "cooler side louvre",
+"mat": "satellite",
+"grade": "D",
+"n": 96,
+"tri": 44
+},
+{
+"name": "louvre stile",
+"mat": "paint_grey",
+"grade": "D",
+"n": 36,
+"tri": 44
+},
+{
+"name": "cooler gangway rail",
+"mat": "yellow",
+"grade": "D",
+"n": 12,
+"tri": 588
+},
+{
+"name": "skid frame, channel",
+"mat": "paint_grey",
+"grade": "D",
+"n": 12,
+"tri": 232
+},
+{
+"name": "skid plinth",
+"mat": "concrete_new",
+"grade": "D",
+"n": 12,
+"tri": 44
+},
+{
+"name": "skid deck plate",
+"mat": "galv",
+"grade": "D",
+"n": 12,
+"tri": 44
+},
+{
+"name": "pump motor, finned",
+"mat": "paint_white",
+"grade": "D",
+"n": 12,
+"tri": 2924
+},
+{
+"name": "motor foot",
+"mat": "paint_grey",
+"grade": "D",
+"n": 12,
+"tri": 44
+},
+{
+"name": "coupling guard",
+"mat": "yellow",
+"grade": "D",
+"n": 12,
+"tri": 432
+},
+{
+"name": "pump casing",
+"mat": "cast",
+"grade": "D",
+"n": 12,
+"tri": 564
+},
+{
+"name": "pump pipe",
+"mat": "insul",
+"grade": "D",
+"n": 12,
+"tri": 448
+},
+{
+"name": "pump pipe, inlet",
+"mat": "insul",
+"grade": "D",
+"n": 12,
+"tri": 288
+},
+{
+"name": "pipe flange pair",
+"mat": "steel",
+"grade": "D",
+"n": 36,
+"tri": 384
+},
+{
+"name": "valve handwheel",
+"mat": "yellow",
+"grade": "D",
+"n": 24,
+"tri": 432
+},
+{
+"name": "gauge on a stem",
+"mat": "steel",
+"grade": "D",
+"n": 24,
+"tri": 384
+},
+{
+"name": "hold-down bolt",
+"mat": "galv",
+"grade": "D",
+"n": 48,
+"tri": 84
+},
+{
+"name": "lamp mast, short",
+"mat": "galv",
+"grade": "B",
+"n": 12,
+"tri": 280
+},
+{
+"name": "floodlight head",
+"mat": "paint_grey",
+"grade": "C",
+"n": 64,
+"tri": 132
+},
+{
+"name": "lamp lens",
+"mat": "lamp",
+"grade": "C",
+"n": 64,
+"tri": 44
+},
+{
+"name": "floodlight mast, tapered",
+"mat": "galv",
+"grade": "C",
+"n": 5,
+"tri": 80
+},
+{
+"name": "mast foot flange",
+"mat": "galv",
+"grade": "D",
+"n": 5,
+"tri": 96
+},
+{
+"name": "anchor bolt",
+"mat": "galv",
+"grade": "D",
+"n": 40,
+"tri": 84
+},
+{
+"name": "mast plinth",
+"mat": "concrete_new",
+"grade": "D",
+"n": 5,
+"tri": 192
+},
+{
+"name": "mast head frame",
+"mat": "galv",
+"grade": "D",
+"n": 5,
+"tri": 176
+},
+{
+"name": "guy rope",
+"mat": "wire",
+"grade": "D",
+"n": 15,
+"tri": 24
+},
+{
+"name": "guy turnbuckle",
+"mat": "galv",
+"grade": "D",
+"n": 15,
+"tri": 40
+},
+{
+"name": "guy anchor block",
+"mat": "concrete",
+"grade": "D",
+"n": 15,
+"tri": 44
+},
+{
+"name": "mast cabinet",
+"mat": "paint_grey",
+"grade": "D",
+"n": 5,
+"tri": 88
+},
+{
+"name": "mast step",
+"mat": "galv",
+"grade": "D",
+"n": 245,
+"tri": 44
+},
+{
+"name": "lightning mast section, lattice",
+"mat": "galv",
+"grade": "C",
+"n": 22,
+"tri": 348
+},
+{
+"name": "lightning rod",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 72
+},
+{
+"name": "mast top plate",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 160
+},
+{
+"name": "mast plinth",
+"mat": "concrete_new",
+"grade": "D",
+"n": 1,
+"tri": 224
+},
+{
+"name": "guy rope",
+"mat": "wire",
+"grade": "D",
+"n": 3,
+"tri": 48
+},
+{
+"name": "guy anchor block",
+"mat": "concrete",
+"grade": "D",
+"n": 3,
+"tri": 44
+},
+{
+"name": "electrical cabinet",
+"mat": "paint_white",
+"grade": "D",
+"n": 14,
+"tri": 44
+},
+{
+"name": "cabinet door",
+"mat": "paint_grey",
+"grade": "D",
+"n": 14,
+"tri": 44
+},
+{
+"name": "cabinet door handle",
+"mat": "steel",
+"grade": "D",
+"n": 14,
+"tri": 108
+},
+{
+"name": "cabinet vent slat",
+"mat": "satellite",
+"grade": "D",
+"n": 84,
+"tri": 44
+},
+{
+"name": "cabinet hinge",
+"mat": "steel",
+"grade": "D",
+"n": 42,
+"tri": 64
+},
+{
+"name": "cabinet plinth",
+"mat": "concrete_new",
+"grade": "D",
+"n": 2,
+"tri": 44
+},
+{
+"name": "cabinet roof",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 44
+},
+{
+"name": "warning plate, blank",
+"mat": "yellow",
+"grade": "D",
+"n": 14,
+"tri": 8
+},
+{
+"name": "conduit up the cabinet",
+"mat": "galv",
+"grade": "D",
+"n": 42,
+"tri": 128
+},
+{
+"name": "conduit bridge, tray on posts",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 168
+},
+{
+"name": "transformer tank",
+"mat": "paint_grey",
+"grade": "D",
+"n": 3,
+"tri": 44
+},
+{
+"name": "transformer cooling fin",
+"mat": "paint_grey",
+"grade": "D",
+"n": 126,
+"tri": 44
+},
+{
+"name": "transformer lid with bolts",
+"mat": "paint_grey",
+"grade": "D",
+"n": 3,
+"tri": 404
+},
+{
+"name": "bushing, ribbed",
+"mat": "rust",
+"grade": "D",
+"n": 18,
+"tri": 680
+},
+{
+"name": "conservator drum",
+"mat": "paint_grey",
+"grade": "D",
+"n": 3,
+"tri": 528
+},
+{
+"name": "drum support",
+"mat": "paint_grey",
+"grade": "D",
+"n": 6,
+"tri": 44
+},
+{
+"name": "transformer plinth",
+"mat": "concrete_new",
+"grade": "D",
+"n": 3,
+"tri": 44
+},
+{
+"name": "cable from the bushing",
+"mat": "cable",
+"grade": "D",
+"n": 9,
+"tri": 128
+},
+{
+"name": "container side, corrugated",
+"mat": "paint_grey",
+"grade": "D",
+"n": 4,
+"tri": 328
+},
+{
+"name": "container end, corrugated",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 120
+},
+{
+"name": "container roof",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 44
+},
+{
+"name": "container floor",
+"mat": "rust",
+"grade": "D",
+"n": 10,
+"tri": 44
+},
+{
+"name": "container corner post",
+"mat": "paint_grey",
+"grade": "D",
+"n": 8,
+"tri": 44
+},
+{
+"name": "container corner casting",
+"mat": "cast",
+"grade": "D",
+"n": 80,
+"tri": 44
+},
+{
+"name": "container edge rail",
+"mat": "paint_grey",
+"grade": "D",
+"n": 8,
+"tri": 44
+},
+{
+"name": "container door leaf",
+"mat": "paint_grey",
+"grade": "D",
+"n": 4,
+"tri": 264
+},
+{
+"name": "door locking bar",
+"mat": "galv",
+"grade": "D",
+"n": 40,
+"tri": 300
+},
+{
+"name": "container side, corrugated",
+"mat": "paint_white",
+"grade": "D",
+"n": 6,
+"tri": 328
+},
+{
+"name": "container end, corrugated",
+"mat": "paint_white",
+"grade": "D",
+"n": 3,
+"tri": 120
+},
+{
+"name": "container roof",
+"mat": "paint_white",
+"grade": "D",
+"n": 3,
+"tri": 44
+},
+{
+"name": "container corner post",
+"mat": "paint_white",
+"grade": "D",
+"n": 12,
+"tri": 44
+},
+{
+"name": "container edge rail",
+"mat": "paint_white",
+"grade": "D",
+"n": 12,
+"tri": 44
+},
+{
+"name": "container door leaf",
+"mat": "paint_white",
+"grade": "D",
+"n": 6,
+"tri": 264
+},
+{
+"name": "container side, corrugated",
+"mat": "red",
+"grade": "D",
+"n": 4,
+"tri": 328
+},
+{
+"name": "container end, corrugated",
+"mat": "red",
+"grade": "D",
+"n": 2,
+"tri": 120
+},
+{
+"name": "container roof",
+"mat": "red",
+"grade": "D",
+"n": 2,
+"tri": 44
+},
+{
+"name": "container corner post",
+"mat": "red",
+"grade": "D",
+"n": 8,
+"tri": 44
+},
+{
+"name": "container edge rail",
+"mat": "red",
+"grade": "D",
+"n": 8,
+"tri": 44
+},
+{
+"name": "container door leaf",
+"mat": "red",
+"grade": "D",
+"n": 4,
+"tri": 264
+},
+{
+"name": "container side, corrugated",
+"mat": "rust",
+"grade": "D",
+"n": 6,
+"tri": 328
+},
+{
+"name": "container end, corrugated",
+"mat": "rust",
+"grade": "D",
+"n": 3,
+"tri": 120
+},
+{
+"name": "container roof",
+"mat": "rust",
+"grade": "D",
+"n": 3,
+"tri": 44
+},
+{
+"name": "container corner post",
+"mat": "rust",
+"grade": "D",
+"n": 12,
+"tri": 44
+},
+{
+"name": "container edge rail",
+"mat": "rust",
+"grade": "D",
+"n": 12,
+"tri": 44
+},
+{
+"name": "container door leaf",
+"mat": "rust",
+"grade": "D",
+"n": 6,
+"tri": 264
+},
+{
+"name": "shed floor slab",
+"mat": "concrete_new",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "shed wall, ribbed sheet",
+"mat": "paint_white",
+"grade": "C",
+"n": 2,
+"tri": 1064
+},
+{
+"name": "shed end wall, ribbed sheet",
+"mat": "paint_white",
+"grade": "D",
+"n": 2,
+"tri": 424
+},
+{
+"name": "shed gable",
+"mat": "paint_white",
+"grade": "D",
+"n": 2,
+"tri": 8
+},
+{
+"name": "shed roof sheet",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 1096
+},
+{
+"name": "ridge cap",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 20
+},
+{
+"name": "eaves gutter",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 36
+},
+{
+"name": "shed door, steel",
+"mat": "paint_grey",
+"grade": "D",
+"n": 14,
+"tri": 220
+},
+{
+"name": "louvre slat",
+"mat": "galv",
+"grade": "D",
+"n": 132,
+"tri": 44
+},
+{
+"name": "louvre frame",
+"mat": "galv",
+"grade": "D",
+"n": 12,
+"tri": 64
+},
+{
+"name": "wall lamp",
+"mat": "paint_grey",
+"grade": "D",
+"n": 14,
+"tri": 56
+},
+{
+"name": "lamp lens",
+"mat": "lamp",
+"grade": "D",
+"n": 14,
+"tri": 44
+},
+{
+"name": "downpipe",
+"mat": "galv",
+"grade": "D",
+"n": 12,
+"tri": 80
+},
+{
+"name": "shed floor slab",
+"mat": "concrete_new",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "shed wall, ribbed sheet",
+"mat": "galv",
+"grade": "C",
+"n": 2,
+"tri": 744
+},
+{
+"name": "shed end wall, ribbed sheet",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 376
+},
+{
+"name": "shed gable",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 8
+},
+{
+"name": "shed roof sheet",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 776
+},
+{
+"name": "ridge cap",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 20
+},
+{
+"name": "eaves gutter",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 36
+},
+{
+"name": "downpipe",
+"mat": "galv",
+"grade": "D",
+"n": 4,
+"tri": 80
+},
+{
+"name": "shed floor slab",
+"mat": "concrete_new",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "shed wall, ribbed sheet",
+"mat": "paint_white",
+"grade": "C",
+"n": 2,
+"tri": 648
+},
+{
+"name": "shed end wall, ribbed sheet",
+"mat": "paint_white",
+"grade": "D",
+"n": 2,
+"tri": 328
+},
+{
+"name": "shed gable",
+"mat": "paint_white",
+"grade": "D",
+"n": 2,
+"tri": 8
+},
+{
+"name": "shed roof sheet",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 664
+},
+{
+"name": "ridge cap",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 20
+},
+{
+"name": "eaves gutter",
+"mat": "galv",
+"grade": "D",
+"n": 4,
+"tri": 36
+},
+{
+"name": "shed floor slab",
+"mat": "concrete_new",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "shed wall, ribbed sheet",
+"mat": "paint_grey",
+"grade": "C",
+"n": 2,
+"tri": 968
+},
+{
+"name": "shed end wall, ribbed sheet",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 424
+},
+{
+"name": "shed gable",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 8
+},
+{
+"name": "shed roof sheet",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 984
+},
+{
+"name": "ridge cap",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 20
+},
+{
+"name": "eaves gutter",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 36
+},
+{
+"name": "shed floor slab",
+"mat": "concrete_new",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "shed wall, ribbed sheet",
+"mat": "paint_white",
+"grade": "C",
+"n": 2,
+"tri": 648
+},
+{
+"name": "shed end wall, ribbed sheet",
+"mat": "paint_white",
+"grade": "D",
+"n": 2,
+"tri": 376
+},
+{
+"name": "shed gable",
+"mat": "paint_white",
+"grade": "D",
+"n": 2,
+"tri": 8
+},
+{
+"name": "shed roof sheet",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 664
+},
+{
+"name": "ridge cap",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 20
+},
+{
+"name": "downpipe",
+"mat": "galv",
+"grade": "D",
+"n": 4,
+"tri": 80
+},
+{
+"name": "long wall panel, precast",
+"mat": "concrete",
+"grade": "C",
+"n": 75,
+"tri": 176
+},
+{
+"name": "long wall post",
+"mat": "concrete_new",
+"grade": "C",
+"n": 75,
+"tri": 44
+},
+{
+"name": "wall coping stone",
+"mat": "concrete_new",
+"grade": "D",
+"n": 75,
+"tri": 44
+},
+{
+"name": "concrete barrier, sloped sides",
+"mat": "concrete_new",
+"grade": "D",
+"n": 46,
+"tri": 60
+},
+{
+"name": "barrier lifting loop",
+"mat": "rust",
+"grade": "D",
+"n": 92,
+"tri": 92
+},
+{
+"name": "fence post with cap and arm",
+"mat": "galv",
+"grade": "C",
+"n": 324,
+"tri": 68
+},
+{
+"name": "fence rail",
+"mat": "galv",
+"grade": "C",
+"n": 324,
+"tri": 48
+},
+{
+"name": "fence mesh panel, chain link",
+"mat": "galv",
+"grade": "C",
+"n": 324,
+"tri": 448
+},
+{
+"name": "fence top wires",
+"mat": "wire",
+"grade": "D",
+"n": 324,
+"tri": 36
+},
+{
+"name": "bollard, steel post",
+"mat": "rust",
+"grade": "B",
+"n": 40,
+"tri": 564
+},
+{
+"name": "bollard tape band",
+"mat": "paint_white",
+"grade": "B",
+"n": 20,
+"tri": 160
+},
+{
+"name": "bollard foot nut",
+"mat": "galv",
+"grade": "D",
+"n": 160,
+"tri": 20
+},
+{
+"name": "sagging chain",
+"mat": "steel",
+"grade": "B",
+"n": 36,
+"tri": 2176
+},
+{
+"name": "tyre",
+"mat": "rubber",
+"grade": "D",
+"n": 36,
+"tri": 336
+},
+{
+"name": "wheel rim with nuts",
+"mat": "galv",
+"grade": "D",
+"n": 36,
+"tri": 360
+},
+{
+"name": "truck cab",
+"mat": "paint_white",
+"grade": "D",
+"n": 2,
+"tri": 72
+},
+{
+"name": "cab window",
+"mat": "glass",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cab side window",
+"mat": "glass",
+"grade": "D",
+"n": 4,
+"tri": 44
+},
+{
+"name": "truck axle",
+"mat": "cast",
+"grade": "D",
+"n": 10,
+"tri": 96
+},
+{
+"name": "axle hanger",
+"mat": "paint_black",
+"grade": "D",
+"n": 20,
+"tri": 44
+},
+{
+"name": "truck chassis rail",
+"mat": "paint_black",
+"grade": "D",
+"n": 4,
+"tri": 44
+},
+{
+"name": "trailer cross bearer",
+"mat": "paint_black",
+"grade": "D",
+"n": 24,
+"tri": 44
+},
+{
+"name": "trailer deck, planked",
+"mat": "rust",
+"grade": "D",
+"n": 2,
+"tri": 164
+},
+{
+"name": "trailer edge rail",
+"mat": "red",
+"grade": "D",
+"n": 4,
+"tri": 44
+},
+{
+"name": "bumper and grille",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 396
+},
+{
+"name": "headlamp",
+"mat": "glass",
+"grade": "D",
+"n": 4,
+"tri": 44
+},
+{
+"name": "exhaust stack",
+"mat": "steel",
+"grade": "D",
+"n": 4,
+"tri": 224
+},
+{
+"name": "wing mirror",
+"mat": "paint_black",
+"grade": "D",
+"n": 4,
+"tri": 56
+},
+{
+"name": "side drum",
+"mat": "steel",
+"grade": "D",
+"n": 4,
+"tri": 176
+},
+{
+"name": "mudguard",
+"mat": "paint_black",
+"grade": "D",
+"n": 4,
+"tri": 116
+},
+{
+"name": "steel pipe load on the trailer",
+"mat": "steel",
+"grade": "D",
+"n": 10,
+"tri": 160
+},
+{
+"name": "load strap",
+"mat": "yellow",
+"grade": "D",
+"n": 8,
+"tri": 12
+},
+{
+"name": "pickup body",
+"mat": "paint_white",
+"grade": "D",
+"n": 4,
+"tri": 408
+},
+{
+"name": "pickup axle",
+"mat": "cast",
+"grade": "D",
+"n": 8,
+"tri": 96
+},
+{
+"name": "pickup glass",
+"mat": "glass",
+"grade": "D",
+"n": 4,
+"tri": 12
+},
+{
+"name": "pickup bumper",
+"mat": "galv",
+"grade": "D",
+"n": 8,
+"tri": 44
+},
+{
+"name": "headlamp",
+"mat": "glass",
+"grade": "D",
+"n": 8,
+"tri": 44
+},
+{
+"name": "crawler track frame",
+"mat": "paint_black",
+"grade": "D",
+"n": 6,
+"tri": 36
+},
+{
+"name": "track shoe",
+"mat": "cast",
+"grade": "D",
+"n": 288,
+"tri": 44
+},
+{
+"name": "track roller",
+"mat": "cast",
+"grade": "D",
+"n": 54,
+"tri": 128
+},
+{
+"name": "crane car body",
+"mat": "paint_black",
+"grade": "D",
+"n": 3,
+"tri": 268
+},
+{
+"name": "crane house",
+"mat": "red",
+"grade": "C",
+"n": 2,
+"tri": 108
+},
+{
+"name": "crane cab window",
+"mat": "glass",
+"grade": "D",
+"n": 3,
+"tri": 44
+},
+{
+"name": "counterweight slab",
+"mat": "paint_grey",
+"grade": "D",
+"n": 15,
+"tri": 44
+},
+{
+"name": "house louvre",
+"mat": "paint_black",
+"grade": "D",
+"n": 108,
+"tri": 44
+},
+{
+"name": "crane boom section, lattice",
+"mat": "red",
+"grade": "C",
+"n": 26,
+"tri": 416
+},
+{
+"name": "crane boom end",
+"mat": "red",
+"grade": "D",
+"n": 4,
+"tri": 332
+},
+{
+"name": "crane hoist rope",
+"mat": "wire",
+"grade": "D",
+"n": 2,
+"tri": 24
+},
+{
+"name": "crane hook block",
+"mat": "yellow",
+"grade": "D",
+"n": 1,
+"tri": 264
+},
+{
+"name": "crane back mast",
+"mat": "paint_black",
+"grade": "D",
+"n": 3,
+"tri": 172
+},
+{
+"name": "crane boom stay rope",
+"mat": "wire",
+"grade": "D",
+"n": 2,
+"tri": 24
+},
+{
+"name": "crane house",
+"mat": "yellow",
+"grade": "C",
+"n": 1,
+"tri": 108
+},
+{
+"name": "crane boom section, lattice",
+"mat": "yellow",
+"grade": "C",
+"n": 18,
+"tri": 416
+},
+{
+"name": "crane boom end",
+"mat": "yellow",
+"grade": "D",
+"n": 2,
+"tri": 332
+},
+{
+"name": "crane hoist rope",
+"mat": "wire",
+"grade": "D",
+"n": 2,
+"tri": 24
+},
+{
+"name": "crane hook block",
+"mat": "yellow",
+"grade": "D",
+"n": 1,
+"tri": 264
+},
+{
+"name": "crane boom stay rope",
+"mat": "wire",
+"grade": "D",
+"n": 2,
+"tri": 24
+},
+{
+"name": "crane hoist rope",
+"mat": "wire",
+"grade": "D",
+"n": 2,
+"tri": 24
+},
+{
+"name": "crane hook block",
+"mat": "yellow",
+"grade": "D",
+"n": 1,
+"tri": 264
+},
+{
+"name": "crane boom stay rope",
+"mat": "wire",
+"grade": "D",
+"n": 2,
+"tri": 24
+},
+{
+"name": "sign post",
+"mat": "galv",
+"grade": "D",
+"n": 6,
+"tri": 32
+},
+{
+"name": "sign board, blank",
+"mat": "paint_white",
+"grade": "D",
+"n": 6,
+"tri": 44
+},
+{
+"name": "sign colour band",
+"mat": "red",
+"grade": "D",
+"n": 6,
+"tri": 12
+},
+{
+"name": "sign screw",
+"mat": "steel",
+"grade": "D",
+"n": 12,
+"tri": 228
+},
+{
+"name": "second tower, box column length",
+"mat": "paint_white",
+"grade": "C",
+"n": 32,
+"tri": 44
+},
+{
+"name": "second tower, column splice plate",
+"mat": "galv",
+"grade": "D",
+"n": 28,
+"tri": 44
+},
+{
+"name": "second tower, girder",
+"mat": "galv",
+"grade": "C",
+"n": 96,
+"tri": 44
+},
+{
+"name": "second tower, V brace",
+"mat": "galv",
+"grade": "C",
+"n": 96,
+"tri": 64
+},
+{
+"name": "second tower, gusset plate",
+"mat": "paint_white",
+"grade": "D",
+"n": 92,
+"tri": 44
+},
+{
+"name": "second tower, grating deck",
+"mat": "galv",
+"grade": "D",
+"n": 24,
+"tri": 64
+},
+{
+"name": "second tower, deck rail",
+"mat": "galv",
+"grade": "D",
+"n": 96,
+"tri": 460
+},
+{
+"name": "second tower, stair flight",
+"mat": "galv",
+"grade": "D",
+"n": 24,
+"tri": 12
+},
+{
+"name": "second tower, middle mast",
+"mat": "rust",
+"grade": "D",
+"n": 1,
+"tri": 32
+},
+{
+"name": "second tower, pipe run",
+"mat": "paint_white",
+"grade": "D",
+"n": 4,
+"tri": 48
+},
+{
+"name": "second tower, pipe bracket",
+"mat": "galv",
+"grade": "D",
+"n": 92,
+"tri": 12
+},
+{
+"name": "second tower, rail",
+"mat": "rust",
+"grade": "D",
+"n": 2,
+"tri": 44
+},
+{
+"name": "second tower, top house",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 88
+},
+{
+"name": "second tower, house rib",
+"mat": "paint_grey",
+"grade": "D",
+"n": 42,
+"tri": 44
+},
+{
+"name": "second tower, roof rail",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 716
+},
+{
+"name": "second tower, roof mast",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 80
+},
+{
+"name": "second tower, arm bay of round tube",
+"mat": "paint_black",
+"grade": "C",
+"n": 16,
+"tri": 384
+},
+{
+"name": "second tower, arm carriage",
+"mat": "paint_black",
+"grade": "D",
+"n": 1,
+"tri": 328
+},
+{
+"name": "second tower, hoist rope",
+"mat": "cable",
+"grade": "D",
+"n": 4,
+"tri": 32
+},
+{
+"name": "second tower, column foot",
+"mat": "concrete_new",
+"grade": "D",
+"n": 4,
+"tri": 44
+},
+{
+"name": "second tower, pad slab",
+"mat": "concrete",
+"grade": "D",
+"n": 9,
+"tri": 44
+},
+{
+"name": "second tower, floor lamp",
+"mat": "lamp",
+"grade": "D",
+"n": 24,
+"tri": 44
+},
+{
+"name": "grass tuft",
+"mat": "soil",
+"grade": "D",
+"n": 851,
+"tri": 48
+},
+{
+"name": "dune grass tuft",
+"mat": "soil",
+"grade": "C",
+"n": 787,
+"tri": 76
+},
+{
+"name": "grass tuft",
+"mat": "soil",
+"grade": "D",
+"n": 884,
+"tri": 48
+},
+{
+"name": "dune grass tuft",
+"mat": "soil",
+"grade": "C",
+"n": 828,
+"tri": 76
+},
+{
+"name": "grass tuft",
+"mat": "soil",
+"grade": "D",
+"n": 836,
+"tri": 48
+},
+{
+"name": "dune grass tuft",
+"mat": "soil",
+"grade": "C",
+"n": 795,
+"tri": 76
+},
+{
+"name": "grass tuft",
+"mat": "soil",
+"grade": "D",
+"n": 829,
+"tri": 48
+},
+{
+"name": "dune grass tuft",
+"mat": "soil",
+"grade": "C",
+"n": 857,
+"tri": 76
+},
+{
+"name": "scrub bush",
+"mat": "soil",
+"grade": "D",
+"n": 247,
+"tri": 178
+},
+{
+"name": "scrub bush",
+"mat": "soil",
+"grade": "D",
+"n": 233,
+"tri": 174
+},
+{
+"name": "scrub bush",
+"mat": "soil",
+"grade": "D",
+"n": 248,
+"tri": 176
+},
+{
+"name": "stone",
+"mat": "concrete_clad",
+"grade": "D",
+"n": 283,
+"tri": 24
+},
+{
+"name": "stone",
+"mat": "concrete",
+"grade": "D",
+"n": 302,
+"tri": 20
+},
+{
+"name": "stone",
+"mat": "concrete_clad",
+"grade": "D",
+"n": 305,
+"tri": 20
+},
+{
+"name": "stone",
+"mat": "concrete",
+"grade": "D",
+"n": 313,
+"tri": 24
+},
+{
+"name": "stone",
+"mat": "concrete_clad",
+"grade": "D",
+"n": 297,
+"tri": 20
+},
+{
+"name": "far building block",
+"mat": "paint_grey",
+"grade": "C",
+"n": 3,
+"tri": 12
+},
+{
+"name": "far building frame",
+"mat": "paint_tower",
+"grade": "C",
+"n": 21,
+"tri": 12
+}
+]

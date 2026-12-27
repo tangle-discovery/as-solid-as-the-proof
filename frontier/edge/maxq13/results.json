@@ -1,0 +1,13 @@
+{
+ "readings_used": 32,
+ "between_036_and_052": 9,
+ "between_104_and_125": 4,
+ "peak_push_at_s": 64.8,
+ "range_95": [
+  64.1,
+  65.5
+ ],
+ "push_kPa": 34.0,
+ "rise_and_fall_seen": true,
+ "verdict": "lost"
+}

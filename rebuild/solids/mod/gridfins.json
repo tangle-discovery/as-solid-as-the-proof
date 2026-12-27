@@ -1,0 +1,1892 @@
+[
+{
+"name": "fin frame, tip edge",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 656
+},
+{
+"name": "fin frame, clipped corner",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 496
+},
+{
+"name": "fin frame, clipped corner",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 496
+},
+{
+"name": "fin frame, long side",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 656
+},
+{
+"name": "fin frame, long side",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 656
+},
+{
+"name": "fin frame, root side",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 656
+},
+{
+"name": "fin frame, root side",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 656
+},
+{
+"name": "soot-darkened edge strip",
+"mat": "forged",
+"grade": "C",
+"n": 3,
+"tri": 328
+},
+{
+"name": "soot-darkened edge strip",
+"mat": "forged",
+"grade": "C",
+"n": 3,
+"tri": 248
+},
+{
+"name": "soot-darkened edge strip",
+"mat": "forged",
+"grade": "C",
+"n": 3,
+"tri": 248
+},
+{
+"name": "soot-darkened edge strip",
+"mat": "forged",
+"grade": "C",
+"n": 3,
+"tri": 328
+},
+{
+"name": "soot-darkened edge strip",
+"mat": "forged",
+"grade": "C",
+"n": 3,
+"tri": 328
+},
+{
+"name": "soot-darkened edge strip",
+"mat": "forged",
+"grade": "C",
+"n": 3,
+"tri": 328
+},
+{
+"name": "soot-darkened edge strip",
+"mat": "forged",
+"grade": "C",
+"n": 3,
+"tri": 328
+},
+{
+"name": "frame corner post",
+"mat": "paint_black",
+"grade": "B",
+"n": 18,
+"tri": 96
+},
+{
+"name": "lattice web",
+"mat": "paint_black",
+"grade": "B",
+"n": 426,
+"tri": 176
+},
+{
+"name": "node weld at a crossing",
+"mat": "paint_black",
+"grade": "B",
+"n": 183,
+"tri": 160
+},
+{
+"name": "worn top edge strip",
+"mat": "cast",
+"grade": "B",
+"n": 426,
+"tri": 44
+},
+{
+"name": "rim joint fillet",
+"mat": "paint_black",
+"grade": "B",
+"n": 102,
+"tri": 32
+},
+{
+"name": "heavy cross rib",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 1136
+},
+{
+"name": "heavy rib top edge strip",
+"mat": "cast",
+"grade": "B",
+"n": 3,
+"tri": 44
+},
+{
+"name": "node weld on the heavy rib",
+"mat": "paint_black",
+"grade": "B",
+"n": 18,
+"tri": 160
+},
+{
+"name": "hub rib",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 192
+},
+{
+"name": "fan web, first row",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 176
+},
+{
+"name": "worn top edge strip",
+"mat": "cast",
+"grade": "B",
+"n": 3,
+"tri": 44
+},
+{
+"name": "fan web, first row",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 176
+},
+{
+"name": "worn top edge strip",
+"mat": "cast",
+"grade": "B",
+"n": 3,
+"tri": 44
+},
+{
+"name": "fan web, first row",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 176
+},
+{
+"name": "worn top edge strip",
+"mat": "cast",
+"grade": "B",
+"n": 3,
+"tri": 44
+},
+{
+"name": "fan web, first row",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 176
+},
+{
+"name": "worn top edge strip",
+"mat": "cast",
+"grade": "B",
+"n": 3,
+"tri": 44
+},
+{
+"name": "fan web, first row",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 176
+},
+{
+"name": "worn top edge strip",
+"mat": "cast",
+"grade": "B",
+"n": 3,
+"tri": 44
+},
+{
+"name": "fan web, first row",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 176
+},
+{
+"name": "worn top edge strip",
+"mat": "cast",
+"grade": "B",
+"n": 3,
+"tri": 44
+},
+{
+"name": "fan web, second row",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 176
+},
+{
+"name": "worn top edge strip",
+"mat": "cast",
+"grade": "B",
+"n": 3,
+"tri": 44
+},
+{
+"name": "fan web, second row",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 176
+},
+{
+"name": "worn top edge strip",
+"mat": "cast",
+"grade": "B",
+"n": 3,
+"tri": 44
+},
+{
+"name": "fan web, second row",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 176
+},
+{
+"name": "worn top edge strip",
+"mat": "cast",
+"grade": "B",
+"n": 3,
+"tri": 44
+},
+{
+"name": "fan web, second row",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 176
+},
+{
+"name": "worn top edge strip",
+"mat": "cast",
+"grade": "B",
+"n": 3,
+"tri": 44
+},
+{
+"name": "fan web, second row",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 176
+},
+{
+"name": "worn top edge strip",
+"mat": "cast",
+"grade": "B",
+"n": 3,
+"tri": 44
+},
+{
+"name": "fan web, second row",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 176
+},
+{
+"name": "worn top edge strip",
+"mat": "cast",
+"grade": "B",
+"n": 3,
+"tri": 44
+},
+{
+"name": "node weld in the fan",
+"mat": "paint_black",
+"grade": "B",
+"n": 9,
+"tri": 160
+},
+{
+"name": "hub rib",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 192
+},
+{
+"name": "fan web, first row",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 176
+},
+{
+"name": "worn top edge strip",
+"mat": "cast",
+"grade": "B",
+"n": 3,
+"tri": 44
+},
+{
+"name": "fan web, first row",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 176
+},
+{
+"name": "worn top edge strip",
+"mat": "cast",
+"grade": "B",
+"n": 3,
+"tri": 44
+},
+{
+"name": "fan web, first row",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 176
+},
+{
+"name": "worn top edge strip",
+"mat": "cast",
+"grade": "B",
+"n": 3,
+"tri": 44
+},
+{
+"name": "fan web, first row",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 176
+},
+{
+"name": "worn top edge strip",
+"mat": "cast",
+"grade": "B",
+"n": 3,
+"tri": 44
+},
+{
+"name": "fan web, first row",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 176
+},
+{
+"name": "worn top edge strip",
+"mat": "cast",
+"grade": "B",
+"n": 3,
+"tri": 44
+},
+{
+"name": "fan web, first row",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 176
+},
+{
+"name": "worn top edge strip",
+"mat": "cast",
+"grade": "B",
+"n": 3,
+"tri": 44
+},
+{
+"name": "fan web, second row",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 176
+},
+{
+"name": "worn top edge strip",
+"mat": "cast",
+"grade": "B",
+"n": 3,
+"tri": 44
+},
+{
+"name": "fan web, second row",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 176
+},
+{
+"name": "worn top edge strip",
+"mat": "cast",
+"grade": "B",
+"n": 3,
+"tri": 44
+},
+{
+"name": "fan web, second row",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 176
+},
+{
+"name": "worn top edge strip",
+"mat": "cast",
+"grade": "B",
+"n": 3,
+"tri": 44
+},
+{
+"name": "fan web, second row",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 176
+},
+{
+"name": "worn top edge strip",
+"mat": "cast",
+"grade": "B",
+"n": 3,
+"tri": 44
+},
+{
+"name": "fan web, second row",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 176
+},
+{
+"name": "worn top edge strip",
+"mat": "cast",
+"grade": "B",
+"n": 3,
+"tri": 44
+},
+{
+"name": "fan web, second row",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 176
+},
+{
+"name": "worn top edge strip",
+"mat": "cast",
+"grade": "B",
+"n": 3,
+"tri": 44
+},
+{
+"name": "node weld in the fan",
+"mat": "paint_black",
+"grade": "B",
+"n": 9,
+"tri": 160
+},
+{
+"name": "torque box cross web",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 96
+},
+{
+"name": "torque box cross web",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 96
+},
+{
+"name": "torque box cross web",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 12
+},
+{
+"name": "root block",
+"mat": "forged",
+"grade": "B",
+"n": 3,
+"tri": 640
+},
+{
+"name": "torque box lower cover",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 112
+},
+{
+"name": "inspection cap",
+"mat": "machined",
+"grade": "B",
+"n": 3,
+"tri": 272
+},
+{
+"name": "cover screw",
+"mat": "machined",
+"grade": "B",
+"n": 72,
+"tri": 116
+},
+{
+"name": "lifting boss on the heavy rib",
+"mat": "forged",
+"grade": "D",
+"n": 12,
+"tri": 180
+},
+{
+"name": "raised part number on the rim",
+"mat": "paint_black",
+"grade": "D",
+"n": 6,
+"tri": 92
+},
+{
+"name": "lifting notch lug",
+"mat": "cast",
+"grade": "B",
+"n": 3,
+"tri": 24
+},
+{
+"name": "shaft tube",
+"mat": "machined",
+"grade": "D",
+"n": 3,
+"tri": 768
+},
+{
+"name": "shaft collar",
+"mat": "forged",
+"grade": "C",
+"n": 3,
+"tri": 560
+},
+{
+"name": "shaft collar bolt",
+"mat": "machined",
+"grade": "D",
+"n": 96,
+"tri": 308
+},
+{
+"name": "hull hole collar",
+"mat": "machined",
+"grade": "B",
+"n": 3,
+"tri": 2016
+},
+{
+"name": "ribbed disc in the hole",
+"mat": "cast",
+"grade": "C",
+"n": 3,
+"tri": 840
+},
+{
+"name": "upright rib in the hole",
+"mat": "steel",
+"grade": "B",
+"n": 114,
+"tri": 44
+},
+{
+"name": "hole gasket",
+"mat": "rubber",
+"grade": "C",
+"n": 3,
+"tri": 1152
+},
+{
+"name": "hull reinforcement plate",
+"mat": "steel",
+"grade": "B",
+"n": 3,
+"tri": 960
+},
+{
+"name": "collar bolt",
+"mat": "machined",
+"grade": "C",
+"n": 144,
+"tri": 308
+},
+{
+"name": "zigzag weld tooth",
+"mat": "weld",
+"grade": "B",
+"n": 180,
+"tri": 50
+},
+{
+"name": "collar weld bead",
+"mat": "weld",
+"grade": "C",
+"n": 3,
+"tri": 1260
+},
+{
+"name": "plate edge weld bead",
+"mat": "weld",
+"grade": "C",
+"n": 3,
+"tri": 1260
+},
+{
+"name": "heavy weld dash",
+"mat": "weld",
+"grade": "B",
+"n": 408,
+"tri": 44
+},
+{
+"name": "M-shaped weld mark",
+"mat": "weld",
+"grade": "B",
+"n": 36,
+"tri": 40
+},
+{
+"name": "bearing seat ring",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 1152
+},
+{
+"name": "shaft wiper seal",
+"mat": "rubber",
+"grade": "D",
+"n": 3,
+"tri": 768
+},
+{
+"name": "outer bearing housing",
+"mat": "forged",
+"grade": "D",
+"n": 3,
+"tri": 1728
+},
+{
+"name": "bearing housing bolt",
+"mat": "machined",
+"grade": "D",
+"n": 108,
+"tri": 308
+},
+{
+"name": "bearing housing gusset",
+"mat": "forged",
+"grade": "D",
+"n": 48,
+"tri": 20
+},
+{
+"name": "bearing retainer ring",
+"mat": "machined",
+"grade": "D",
+"n": 3,
+"tri": 600
+},
+{
+"name": "bearing retainer bolt",
+"mat": "machined",
+"grade": "D",
+"n": 54,
+"tri": 308
+},
+{
+"name": "shaft seal ring",
+"mat": "rubber",
+"grade": "D",
+"n": 3,
+"tri": 768
+},
+{
+"name": "outer bearing seal ring",
+"mat": "rubber",
+"grade": "D",
+"n": 3,
+"tri": 768
+},
+{
+"name": "grease fitting",
+"mat": "brass",
+"grade": "D",
+"n": 12,
+"tri": 136
+},
+{
+"name": "frame side plate",
+"mat": "steel",
+"grade": "D",
+"n": 6,
+"tri": 856
+},
+{
+"name": "rim of a lightening hole",
+"mat": "steel",
+"grade": "D",
+"n": 12,
+"tri": 384
+},
+{
+"name": "rim of a lightening hole",
+"mat": "steel",
+"grade": "D",
+"n": 12,
+"tri": 384
+},
+{
+"name": "rim of a lightening hole",
+"mat": "steel",
+"grade": "D",
+"n": 6,
+"tri": 384
+},
+{
+"name": "rim of a lightening hole",
+"mat": "steel",
+"grade": "D",
+"n": 6,
+"tri": 384
+},
+{
+"name": "rim of a lightening hole",
+"mat": "steel",
+"grade": "D",
+"n": 6,
+"tri": 384
+},
+{
+"name": "frame edge flange",
+"mat": "steel",
+"grade": "D",
+"n": 12,
+"tri": 44
+},
+{
+"name": "frame edge flange bolt",
+"mat": "machined",
+"grade": "D",
+"n": 336,
+"tri": 308
+},
+{
+"name": "weld bead, frame to hull",
+"mat": "weld",
+"grade": "D",
+"n": 12,
+"tri": 96
+},
+{
+"name": "weld bead on the frame edge",
+"mat": "weld",
+"grade": "D",
+"n": 12,
+"tri": 32
+},
+{
+"name": "frame cross rib",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 512
+},
+{
+"name": "rib corner angle",
+"mat": "steel",
+"grade": "D",
+"n": 6,
+"tri": 20
+},
+{
+"name": "rib corner angle bolt",
+"mat": "machined",
+"grade": "D",
+"n": 72,
+"tri": 308
+},
+{
+"name": "frame cross rib",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 512
+},
+{
+"name": "rib hole rim",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 576
+},
+{
+"name": "rib corner angle",
+"mat": "steel",
+"grade": "D",
+"n": 6,
+"tri": 20
+},
+{
+"name": "rib corner angle bolt",
+"mat": "machined",
+"grade": "D",
+"n": 72,
+"tri": 308
+},
+{
+"name": "frame cross rib",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 664
+},
+{
+"name": "rib hole rim",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 576
+},
+{
+"name": "rib corner angle",
+"mat": "steel",
+"grade": "D",
+"n": 6,
+"tri": 20
+},
+{
+"name": "rib corner angle bolt",
+"mat": "machined",
+"grade": "D",
+"n": 72,
+"tri": 308
+},
+{
+"name": "inner bearing housing",
+"mat": "forged",
+"grade": "D",
+"n": 3,
+"tri": 960
+},
+{
+"name": "inner bearing housing",
+"mat": "forged",
+"grade": "D",
+"n": 3,
+"tri": 840
+},
+{
+"name": "inner bearing bolt",
+"mat": "machined",
+"grade": "D",
+"n": 60,
+"tri": 308
+},
+{
+"name": "shaft seal ring",
+"mat": "rubber",
+"grade": "D",
+"n": 3,
+"tri": 768
+},
+{
+"name": "gearbox case, front half",
+"mat": "cast",
+"grade": "D",
+"n": 3,
+"tri": 888
+},
+{
+"name": "gearbox case, back half",
+"mat": "cast",
+"grade": "D",
+"n": 3,
+"tri": 1032
+},
+{
+"name": "gearbox split flange",
+"mat": "cast",
+"grade": "D",
+"n": 3,
+"tri": 876
+},
+{
+"name": "gearbox split flange",
+"mat": "cast",
+"grade": "D",
+"n": 3,
+"tri": 876
+},
+{
+"name": "raised rim of the gearbox",
+"mat": "cast",
+"grade": "D",
+"n": 3,
+"tri": 1040
+},
+{
+"name": "gearbox flange bolt",
+"mat": "machined",
+"grade": "D",
+"n": 156,
+"tri": 308
+},
+{
+"name": "gearbox flange nut",
+"mat": "machined",
+"grade": "D",
+"n": 156,
+"tri": 84
+},
+{
+"name": "gear bearing cap",
+"mat": "machined",
+"grade": "D",
+"n": 18,
+"tri": 384
+},
+{
+"name": "gear bearing cap bolt",
+"mat": "machined",
+"grade": "D",
+"n": 144,
+"tri": 308
+},
+{
+"name": "cast web on the gearbox",
+"mat": "cast",
+"grade": "D",
+"n": 3,
+"tri": 48
+},
+{
+"name": "cast web on the gearbox",
+"mat": "cast",
+"grade": "D",
+"n": 3,
+"tri": 48
+},
+{
+"name": "cast web on the gearbox",
+"mat": "cast",
+"grade": "D",
+"n": 3,
+"tri": 48
+},
+{
+"name": "cast web on the gearbox",
+"mat": "cast",
+"grade": "D",
+"n": 3,
+"tri": 48
+},
+{
+"name": "cast web on the gearbox",
+"mat": "cast",
+"grade": "D",
+"n": 3,
+"tri": 48
+},
+{
+"name": "cast web on the gearbox",
+"mat": "cast",
+"grade": "D",
+"n": 3,
+"tri": 48
+},
+{
+"name": "cast web on the gearbox",
+"mat": "cast",
+"grade": "D",
+"n": 3,
+"tri": 48
+},
+{
+"name": "cast web on the gearbox",
+"mat": "cast",
+"grade": "D",
+"n": 3,
+"tri": 48
+},
+{
+"name": "cast web on the gearbox",
+"mat": "cast",
+"grade": "D",
+"n": 3,
+"tri": 48
+},
+{
+"name": "cast web on the gearbox",
+"mat": "cast",
+"grade": "D",
+"n": 3,
+"tri": 48
+},
+{
+"name": "cast web on the gearbox",
+"mat": "cast",
+"grade": "D",
+"n": 3,
+"tri": 48
+},
+{
+"name": "cast web on the gearbox",
+"mat": "cast",
+"grade": "D",
+"n": 3,
+"tri": 48
+},
+{
+"name": "gearbox inspection cover",
+"mat": "machined",
+"grade": "D",
+"n": 6,
+"tri": 44
+},
+{
+"name": "inspection cover screw",
+"mat": "machined",
+"grade": "D",
+"n": 36,
+"tri": 116
+},
+{
+"name": "lubrication pipe",
+"mat": "copper",
+"grade": "D",
+"n": 3,
+"tri": 640
+},
+{
+"name": "pipe union nut",
+"mat": "brass",
+"grade": "D",
+"n": 6,
+"tri": 116
+},
+{
+"name": "lubrication pipe clip",
+"mat": "galv",
+"grade": "D",
+"n": 6,
+"tri": 156
+},
+{
+"name": "gearbox stiffening rib",
+"mat": "cast",
+"grade": "D",
+"n": 36,
+"tri": 16
+},
+{
+"name": "gearbox end cover",
+"mat": "cast",
+"grade": "D",
+"n": 3,
+"tri": 576
+},
+{
+"name": "gearbox end cover bolt",
+"mat": "machined",
+"grade": "D",
+"n": 48,
+"tri": 308
+},
+{
+"name": "shaft position sensor",
+"mat": "paint_black",
+"grade": "D",
+"n": 3,
+"tri": 324
+},
+{
+"name": "sensor bolt",
+"mat": "machined",
+"grade": "D",
+"n": 18,
+"tri": 308
+},
+{
+"name": "motor",
+"mat": "paint_grey",
+"grade": "D",
+"n": 12,
+"tri": 2880
+},
+{
+"name": "motor flange bolt",
+"mat": "machined",
+"grade": "D",
+"n": 72,
+"tri": 308
+},
+{
+"name": "motor terminal box",
+"mat": "paint_black",
+"grade": "D",
+"n": 12,
+"tri": 88
+},
+{
+"name": "terminal box screw",
+"mat": "machined",
+"grade": "D",
+"n": 48,
+"tri": 116
+},
+{
+"name": "cable socket",
+"mat": "machined",
+"grade": "D",
+"n": 12,
+"tri": 288
+},
+{
+"name": "lifting eye",
+"mat": "galv",
+"grade": "D",
+"n": 6,
+"tri": 352
+},
+{
+"name": "oil level glass",
+"mat": "brass",
+"grade": "D",
+"n": 3,
+"tri": 256
+},
+{
+"name": "drain plug",
+"mat": "brass",
+"grade": "D",
+"n": 6,
+"tri": 148
+},
+{
+"name": "strut",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 320
+},
+{
+"name": "strut lock nut",
+"mat": "machined",
+"grade": "D",
+"n": 6,
+"tri": 148
+},
+{
+"name": "strut rod end",
+"mat": "forged",
+"grade": "D",
+"n": 6,
+"tri": 244
+},
+{
+"name": "strut",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 320
+},
+{
+"name": "strut lock nut",
+"mat": "machined",
+"grade": "D",
+"n": 6,
+"tri": 148
+},
+{
+"name": "strut rod end",
+"mat": "forged",
+"grade": "D",
+"n": 6,
+"tri": 244
+},
+{
+"name": "strut",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 320
+},
+{
+"name": "strut lock nut",
+"mat": "machined",
+"grade": "D",
+"n": 6,
+"tri": 148
+},
+{
+"name": "strut rod end",
+"mat": "forged",
+"grade": "D",
+"n": 6,
+"tri": 244
+},
+{
+"name": "strut",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 320
+},
+{
+"name": "strut lock nut",
+"mat": "machined",
+"grade": "D",
+"n": 6,
+"tri": 148
+},
+{
+"name": "strut rod end",
+"mat": "forged",
+"grade": "D",
+"n": 6,
+"tri": 244
+},
+{
+"name": "strut fork",
+"mat": "forged",
+"grade": "D",
+"n": 24,
+"tri": 132
+},
+{
+"name": "strut pin",
+"mat": "machined",
+"grade": "D",
+"n": 24,
+"tri": 384
+},
+{
+"name": "strut pad on the hull",
+"mat": "steel",
+"grade": "D",
+"n": 12,
+"tri": 44
+},
+{
+"name": "strut pad bolt",
+"mat": "machined",
+"grade": "D",
+"n": 72,
+"tri": 308
+},
+{
+"name": "strut ear on the gearbox",
+"mat": "cast",
+"grade": "D",
+"n": 12,
+"tri": 12
+},
+{
+"name": "hull ring frame segment",
+"mat": "steel",
+"grade": "D",
+"n": 6,
+"tri": 316
+},
+{
+"name": "frame clip",
+"mat": "steel",
+"grade": "D",
+"n": 42,
+"tri": 88
+},
+{
+"name": "frame clip bolt",
+"mat": "machined",
+"grade": "D",
+"n": 84,
+"tri": 308
+},
+{
+"name": "tie rod",
+"mat": "machined",
+"grade": "D",
+"n": 3,
+"tri": 500
+},
+{
+"name": "tie rod foot",
+"mat": "forged",
+"grade": "D",
+"n": 3,
+"tri": 44
+},
+{
+"name": "tie rod foot",
+"mat": "forged",
+"grade": "D",
+"n": 3,
+"tri": 44
+},
+{
+"name": "tie rod bracket on the hull",
+"mat": "steel",
+"grade": "D",
+"n": 6,
+"tri": 44
+},
+{
+"name": "tie rod",
+"mat": "machined",
+"grade": "D",
+"n": 3,
+"tri": 500
+},
+{
+"name": "tie rod foot",
+"mat": "forged",
+"grade": "D",
+"n": 3,
+"tri": 44
+},
+{
+"name": "tie rod foot",
+"mat": "forged",
+"grade": "D",
+"n": 3,
+"tri": 44
+},
+{
+"name": "tie rod bracket on the hull",
+"mat": "steel",
+"grade": "D",
+"n": 6,
+"tri": 44
+},
+{
+"name": "tie rod",
+"mat": "machined",
+"grade": "D",
+"n": 3,
+"tri": 500
+},
+{
+"name": "tie rod foot",
+"mat": "forged",
+"grade": "D",
+"n": 3,
+"tri": 44
+},
+{
+"name": "tie rod foot",
+"mat": "forged",
+"grade": "D",
+"n": 3,
+"tri": 44
+},
+{
+"name": "tie rod bracket on the hull",
+"mat": "steel",
+"grade": "D",
+"n": 6,
+"tri": 44
+},
+{
+"name": "tie rod",
+"mat": "machined",
+"grade": "D",
+"n": 3,
+"tri": 500
+},
+{
+"name": "tie rod foot",
+"mat": "forged",
+"grade": "D",
+"n": 3,
+"tri": 44
+},
+{
+"name": "tie rod foot",
+"mat": "forged",
+"grade": "D",
+"n": 3,
+"tri": 44
+},
+{
+"name": "tie rod bracket on the hull",
+"mat": "steel",
+"grade": "D",
+"n": 6,
+"tri": 44
+},
+{
+"name": "stop arm on the shaft",
+"mat": "forged",
+"grade": "D",
+"n": 3,
+"tri": 624
+},
+{
+"name": "stop arm bolt",
+"mat": "machined",
+"grade": "D",
+"n": 15,
+"tri": 308
+},
+{
+"name": "stop block",
+"mat": "forged",
+"grade": "D",
+"n": 6,
+"tri": 88
+},
+{
+"name": "stop pad",
+"mat": "rubber",
+"grade": "D",
+"n": 6,
+"tri": 44
+},
+{
+"name": "stop block bolt",
+"mat": "machined",
+"grade": "D",
+"n": 24,
+"tri": 308
+},
+{
+"name": "motor controller box",
+"mat": "paint_grey",
+"grade": "D",
+"n": 6,
+"tri": 88
+},
+{
+"name": "controller cooling fin",
+"mat": "paint_grey",
+"grade": "D",
+"n": 54,
+"tri": 44
+},
+{
+"name": "controller lid screw",
+"mat": "machined",
+"grade": "D",
+"n": 72,
+"tri": 116
+},
+{
+"name": "controller foot",
+"mat": "steel",
+"grade": "D",
+"n": 24,
+"tri": 44
+},
+{
+"name": "data plate",
+"mat": "plate",
+"grade": "D",
+"n": 6,
+"tri": 92
+},
+{
+"name": "cable socket",
+"mat": "machined",
+"grade": "D",
+"n": 30,
+"tri": 288
+},
+{
+"name": "data plate",
+"mat": "plate",
+"grade": "D",
+"n": 6,
+"tri": 92
+},
+{
+"name": "motor cable",
+"mat": "cable",
+"grade": "D",
+"n": 3,
+"tri": 520
+},
+{
+"name": "motor cable",
+"mat": "cable",
+"grade": "D",
+"n": 3,
+"tri": 520
+},
+{
+"name": "motor cable",
+"mat": "cable",
+"grade": "D",
+"n": 3,
+"tri": 280
+},
+{
+"name": "motor cable",
+"mat": "cable",
+"grade": "D",
+"n": 3,
+"tri": 280
+},
+{
+"name": "cable to the hull top",
+"mat": "cable",
+"grade": "D",
+"n": 3,
+"tri": 520
+},
+{
+"name": "cable to the hull top",
+"mat": "cable",
+"grade": "D",
+"n": 3,
+"tri": 520
+},
+{
+"name": "cable to the hull top",
+"mat": "cable",
+"grade": "D",
+"n": 3,
+"tri": 520
+},
+{
+"name": "motor cable",
+"mat": "cable",
+"grade": "D",
+"n": 3,
+"tri": 520
+},
+{
+"name": "motor cable",
+"mat": "cable",
+"grade": "D",
+"n": 3,
+"tri": 520
+},
+{
+"name": "motor cable",
+"mat": "cable",
+"grade": "D",
+"n": 3,
+"tri": 280
+},
+{
+"name": "motor cable",
+"mat": "cable",
+"grade": "D",
+"n": 3,
+"tri": 280
+},
+{
+"name": "cable to the hull top",
+"mat": "cable",
+"grade": "D",
+"n": 3,
+"tri": 520
+},
+{
+"name": "cable to the hull top",
+"mat": "cable",
+"grade": "D",
+"n": 3,
+"tri": 520
+},
+{
+"name": "cable to the hull top",
+"mat": "cable",
+"grade": "D",
+"n": 3,
+"tri": 520
+},
+{
+"name": "cable tie",
+"mat": "plastic",
+"grade": "D",
+"n": 105,
+"tri": 140
+},
+{
+"name": "cable tie",
+"mat": "plastic",
+"grade": "D",
+"n": 330,
+"tri": 140
+},
+{
+"name": "vent pipe",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 504
+},
+{
+"name": "pipe clamp",
+"mat": "galv",
+"grade": "D",
+"n": 12,
+"tri": 736
+},
+{
+"name": "pipe union nut",
+"mat": "brass",
+"grade": "D",
+"n": 3,
+"tri": 148
+},
+{
+"name": "pipe saddle on the frame",
+"mat": "galv",
+"grade": "D",
+"n": 15,
+"tri": 248
+},
+{
+"name": "grease pipe",
+"mat": "copper",
+"grade": "D",
+"n": 3,
+"tri": 624
+},
+{
+"name": "pipe clamp",
+"mat": "galv",
+"grade": "D",
+"n": 12,
+"tri": 736
+},
+{
+"name": "pipe union nut",
+"mat": "brass",
+"grade": "D",
+"n": 3,
+"tri": 148
+},
+{
+"name": "pipe saddle on the frame",
+"mat": "galv",
+"grade": "D",
+"n": 15,
+"tri": 248
+},
+{
+"name": "vent pipe",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 504
+},
+{
+"name": "pipe clamp",
+"mat": "galv",
+"grade": "D",
+"n": 12,
+"tri": 736
+},
+{
+"name": "pipe union nut",
+"mat": "brass",
+"grade": "D",
+"n": 3,
+"tri": 148
+},
+{
+"name": "pipe saddle on the frame",
+"mat": "galv",
+"grade": "D",
+"n": 15,
+"tri": 248
+},
+{
+"name": "grease pipe",
+"mat": "copper",
+"grade": "D",
+"n": 3,
+"tri": 624
+},
+{
+"name": "pipe clamp",
+"mat": "galv",
+"grade": "D",
+"n": 12,
+"tri": 736
+},
+{
+"name": "pipe union nut",
+"mat": "brass",
+"grade": "D",
+"n": 3,
+"tri": 148
+},
+{
+"name": "pipe saddle on the frame",
+"mat": "galv",
+"grade": "D",
+"n": 15,
+"tri": 248
+},
+{
+"name": "cable bracket on the hull",
+"mat": "galv",
+"grade": "D",
+"n": 30,
+"tri": 176
+},
+{
+"name": "cable bracket screw",
+"mat": "machined",
+"grade": "D",
+"n": 60,
+"tri": 308
+},
+{
+"name": "cable pass-through grommet",
+"mat": "rubber",
+"grade": "D",
+"n": 6,
+"tri": 132
+},
+{
+"name": "side plate stiffener",
+"mat": "steel",
+"grade": "D",
+"n": 6,
+"tri": 32
+},
+{
+"name": "side plate stiffener rivet",
+"mat": "machined",
+"grade": "D",
+"n": 54,
+"tri": 128
+},
+{
+"name": "side plate stiffener",
+"mat": "steel",
+"grade": "D",
+"n": 6,
+"tri": 32
+},
+{
+"name": "side plate stiffener rivet",
+"mat": "machined",
+"grade": "D",
+"n": 54,
+"tri": 128
+},
+{
+"name": "shaft angle scale",
+"mat": "yellow",
+"grade": "D",
+"n": 3,
+"tri": 384
+},
+{
+"name": "shaft angle mark",
+"mat": "paint_black",
+"grade": "D",
+"n": 108,
+"tri": 12
+},
+{
+"name": "angle sensor on the frame",
+"mat": "paint_black",
+"grade": "D",
+"n": 6,
+"tri": 228
+},
+{
+"name": "catch pin",
+"mat": "machined",
+"grade": "C",
+"n": 2,
+"tri": 320
+},
+{
+"name": "catch pin bracket",
+"mat": "forged",
+"grade": "C",
+"n": 4,
+"tri": 208
+},
+{
+"name": "catch pin saddle",
+"mat": "forged",
+"grade": "C",
+"n": 2,
+"tri": 12
+},
+{
+"name": "catch pin wear sleeve",
+"mat": "brass",
+"grade": "C",
+"n": 2,
+"tri": 320
+},
+{
+"name": "catch bracket web",
+"mat": "forged",
+"grade": "C",
+"n": 4,
+"tri": 96
+},
+{
+"name": "catch bracket gusset",
+"mat": "forged",
+"grade": "C",
+"n": 8,
+"tri": 8
+},
+{
+"name": "catch bracket bolt",
+"mat": "machined",
+"grade": "C",
+"n": 24,
+"tri": 308
+},
+{
+"name": "catch pin keeper",
+"mat": "machined",
+"grade": "C",
+"n": 4,
+"tri": 660
+}
+]

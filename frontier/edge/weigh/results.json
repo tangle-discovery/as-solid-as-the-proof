@@ -1,0 +1,124 @@
+{
+ "by_the_rule": {
+  "pair 370 to 390 s": {
+   "ship_total_t": 869.0,
+   "propellant_t": 704.0,
+   "ship_and_cargo_t": 165.0,
+   "spread_t": 52.0,
+   "from_t": 68.0,
+   "to_t": 269.0,
+   "chance_over_163": 0.52
+  },
+  "four readings 158 to 170 s": {
+   "ship_total_t": 1513.0,
+   "propellant_t": 1520.0,
+   "ship_and_cargo_t": -7.0,
+   "spread_t": 172.0,
+   "from_t": -285.0,
+   "to_t": 360.0,
+   "chance_over_163": 0.19
+  },
+  "whole burn, 154 to 588 s, if the nose comes down smoothly": {
+   "ship_total_t": 1848.0,
+   "propellant_t": 1562.0,
+   "ship_and_cargo_t": 286.0,
+   "spread_t": 69.0,
+   "from_t": 157.0,
+   "to_t": 416.0,
+   "chance_over_163": 0.97
+  }
+ },
+ "thrust_from_the_ring": {
+  "pair 370 to 390 s": {
+   "ship_total_t": 866.0,
+   "propellant_t": 704.0,
+   "ship_and_cargo_t": 162.0,
+   "spread_t": 50.0,
+   "from_t": 68.0,
+   "to_t": 263.0,
+   "chance_over_163": 0.49
+  },
+  "four readings 158 to 170 s": {
+   "ship_total_t": 1506.0,
+   "propellant_t": 1520.0,
+   "ship_and_cargo_t": -13.0,
+   "spread_t": 166.0,
+   "from_t": -275.0,
+   "to_t": 344.0,
+   "chance_over_163": 0.17
+  },
+  "whole burn, 154 to 588 s, if the nose comes down smoothly": {
+   "ship_total_t": 1840.0,
+   "propellant_t": 1562.0,
+   "ship_and_cargo_t": 279.0,
+   "spread_t": 41.0,
+   "from_t": 199.0,
+   "to_t": 362.0,
+   "chance_over_163": 1.0
+  }
+ },
+ "thrust_level_from_the_ring": [
+  0.966,
+  0.034
+ ],
+ "first_try_angles_from_nine_smooth_flights": {
+  "pair 370 to 390 s": {
+   "ship_total_t": 847.0,
+   "propellant_t": 704.0,
+   "ship_and_cargo_t": 143.0,
+   "spread_t": 39.0,
+   "from_t": 71.0,
+   "to_t": 220.0,
+   "chance_over_163": 0.31
+  },
+  "four readings 158 to 170 s": {
+   "ship_total_t": 1566.0,
+   "propellant_t": 1520.0,
+   "ship_and_cargo_t": 47.0,
+   "spread_t": 69.0,
+   "from_t": -87.0,
+   "to_t": 179.0,
+   "chance_over_163": 0.05
+  },
+  "whole burn, 154 to 588 s, if the nose comes down smoothly": {
+   "ship_total_t": 1848.0,
+   "propellant_t": 1562.0,
+   "ship_and_cargo_t": 286.0,
+   "spread_t": 69.0,
+   "from_t": 157.0,
+   "to_t": 416.0,
+   "chance_over_163": 0.97
+  }
+ },
+ "if six engines were lit": {
+  "ship_total_t": 1046.0,
+  "propellant_t": 704.0,
+  "ship_and_cargo_t": 342.0,
+  "spread_t": 61.0,
+  "from_t": 228.0,
+  "to_t": 464.0,
+  "chance_over_163": 1.0
+ },
+ "if 11,073 were 11,173": {
+  "ship_total_t": 955.0,
+  "propellant_t": 704.0,
+  "ship_and_cargo_t": 251.0,
+  "spread_t": 62.0,
+  "from_t": 136.0,
+  "to_t": 373.0,
+  "chance_over_163": 0.93
+ },
+ "error_budget_pair_t": {
+  "clock": 16.0,
+  "thrust": 26.0,
+  "angles": 37.0,
+  "ring": 11.0,
+  "ring scale": 16.0
+ },
+ "booster": {
+  "ring_burnt": 0.872,
+  "ours_burnt_published": 0.851,
+  "ours_burnt_own_masses": 0.88,
+  "empty_stages_and_cargo_t": 422
+ }
+}

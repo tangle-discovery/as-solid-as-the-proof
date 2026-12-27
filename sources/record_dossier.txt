@@ -1,0 +1,196 @@
+# id|settle: what public evidence would raise the weakest of exists, shape, position|alt: what else it could be (C and D only)
+stack.vehicle|Nothing for the outline. A SpaceX parts list that names the alloy would raise the material.|
+ship.structure.airframe|Nothing for the outline. A SpaceX statement naming the V3 steel would raise the material.|
+booster.structure.airframe|Nothing for the outline. A SpaceX statement naming the V3 steel would raise the material.|
+ship.structure.barrel|A SpaceX figure for the height of the straight part of the ship, without the nose.|
+booster.structure.barrel|A sharp public photo of Booster 19's lowest metres with the hull edge and the engines both in frame.|
+ship.structure.ring|A public photo of Ship 39 before tiling, or without frost, with every weld seam from skirt to nose in frame.|A few rings cut shorter where the domes sit.
+booster.structure.ring|One public side-on photo of a dry Booster 19 with every weld seam from truss to engines in frame.|
+booster.skin.ring|A sharp side view of a V3 booster on its transport stand with the lowest 5 m in frame, at 20 pixels a metre or better. It would show whether a short ring, or the 36th in the build log, hides behind the engine shielding.|
+ship.skin.ring|A public photo of Ship 39's bare steel side without frost, with the weld seams from skirt to nose in frame and the 9 m width for scale.|The same number of rings with a few cut shorter near the domes, which would shift the seams between them.
+ship.structure.section-pl|A public photo of this section of Ship 39 on its stand, with its label and both end seams in frame.|The same three rings with a boundary one ring higher, if the nosecone brought its own.
+ship.structure.section-fx|A public photo of Ship 39's section FX being lifted, with all of its ring seams countable.|Four rings, but with one cut shorter around the dome.
+ship.structure.section-cx|A public photo of Ship 39's section CX being lifted, with all of its ring seams countable.|Three rings, but with one cut shorter around the dome.
+ship.structure.section-a2|A public photo of Ship 39's section A2 being lifted, with all of its ring seams countable.|A four-ring section, with a neighbour one ring shorter.
+ship.structure.section-a3|A public photo of Ship 39's section A3 being lifted, with all of its ring seams countable.|A three-ring section, with a neighbour one ring taller.
+ship.structure.section-ax|A public photo of Ship 39's aft section on its stand, seams countable, before the flaps went on.|Four rings of which the lowest is a different height, to suit the skirt.
+ship.structure.section-joints|A public photo of the bare ship in the hall with the section joints visible as wider or fresher welds.|Five joints, if the nosecone and payload bay count as one piece.
+ship.structure.nosecone|A SpaceX drawing or figure for where the nose begins to curve.|
+ship.structure.nosecone-stringers|A public photo or SpaceX video looking up inside a V3 nosecone.|Rings instead of lengthways strips, or both.
+ship.structure.payload-bay-stringers|A public photo or SpaceX video inside a V3 payload bay with the wall ribs countable.|Fewer, deeper ribs than the last ship had.
+ship.structure.payload-bay-hoops|A public photo or SpaceX video inside a V3 payload bay showing the wall from floor to nose.|Two or more hoops, or none if the ribs are deeper.
+ship.structure.ext-stringers-fwd|A sharp close public photo of the rib band, with the 9 m hull for scale, so the ribs can be counted.|
+ship.structure.ext-stringers-common|A sharp close public photo of the rib band, with the 9 m hull for scale, so the ribs can be counted.|
+ship.structure.ext-stringers-aft|A sharp close public photo of the rib band, with the 9 m hull for scale, so the ribs can be counted.|
+ship.structure.skirt-stringers|A public photo up into a V3 ship's skirt with the inner wall in focus.|Ribs fixed outside in the hull band only, with a smooth inner wall.
+ship.structure.lift-sockets|A sharp public photo of the fitting under Ship 39's forward flap, taken from the side while the arms hold the ship.|The same piece as the catch pin, doing both jobs.
+ship.structure.stabiliser-sockets|A public photo of the tower arms holding Ship 39, showing where the steadying pins touch the hull.|A pad pressed against the hull, with no socket at all.
+ship.structure.tank-hatches|A public photo of Ship 39 in the hall with a round tank hatch open or outlined.|A hatch in the dome, reached from the payload bay, and none in the hull.
+ship.structure.livery|A sharp public photo of Ship 39's nose from the side that carries the X and S39.|Larger, smaller or lower than we draw them.
+ship.tanks.main-set|A SpaceX cutaway of V3 with the domes in place, or the volume of each tank.|The same two tanks with the dividing dome a little higher or lower.
+ship.tanks.ch4-main|A SpaceX cutaway of V3, or a methane tank volume.|A smaller tank, with its bottom dome set higher than we draw.
+ship.tanks.lox-main|A SpaceX cutaway of V3, or an oxygen tank volume.|A larger tank, with its top dome set higher than we draw.
+ship.tanks.forward-dome|A public photo of a V3 ship's forward dome beside its ring section before welding.|A deeper dome, or one set a ring higher to gain fuel.
+ship.tanks.common-dome|A public photo of a V3 ship's common dome beside its ring section before welding.|A deeper dome, or one set higher or lower in its section.
+ship.tanks.aft-dome|A public photo of a V3 ship's aft section from below before the engines went in.|A rounder dome set lower, since V3 has a new engine bay and more tank volume.
+ship.tanks.lox-header|A public photo of Ship 39's oxygen header tank on its stand, with a person or a truck for scale.|A separate tank below the tip instead of using the nose skin as its wall.
+ship.tanks.ch4-header|A public photo of a V3 methane header tank before it went into the nose, with something for scale.|A larger or longer tank than the old sphere.
+ship.tanks.ch4-header-cone|A public photo up into a V3 nosecone before the payload bay was joined.|Rods or a ring holding the tank, as on older ships.
+ship.tanks.header-struts|A public photo up into a V3 nosecone showing rods, or showing that there are none.|Not there at all, which is what we expect: a cone replaced them on the previous ship.
+ship.tanks.header-sump|A public photo of the underside of a V3 header tank before it was fitted.|A plain outlet pipe with a screen over it.
+ship.tanks.ch4-baffles|A SpaceX video from inside a V3 methane tank, like the tank camera views on earlier flights.|Two or four rings of baffle, or upright fins instead.
+ship.tanks.lox-baffles|A SpaceX video from inside a V3 oxygen tank, like the tank camera views on earlier flights.|Two or four rings of baffle, or upright fins instead.
+ship.tanks.fuel-diffuser|A SpaceX statement that V3 keeps the diffuser it described after Flight 9, or a public photo of it on a V3 forward dome.|A ring of small inlets instead of one canister.
+booster.structure.section-cx|A public photo of Booster 19's section CX being lifted, with all of its ring seams countable.|Three rings, but with one cut shorter around the dome.
+booster.structure.section-lox|Public photos of Booster 19's sections A2 to A6 being lifted, with ring seams countable on each.|The same twenty rings split into other groups.
+booster.structure.section-ax|A public photo of Booster 19's section AX on its stand, with both rings and the bottom edge in frame.|Two rings shorter than the standard 1.83 m, which would explain the mismatch at the foot of the hull.
+booster.structure.section-ch4|Public photos of Booster 19's sections F2 and F3 being lifted, with ring seams countable on each.|The same eight rings split another way.
+booster.structure.section-fx|A public photo of Booster 19's section FX with its lower seam in frame. The top three rings can already be seen.|Three rings plus a short collar under the dome.
+booster.structure.section-joints|A public photo of bare Booster 19 with the section joints visible as wider or fresher welds.|One fewer, if two of the sections were built as one.
+booster.structure.stringers|A public photo or SpaceX video of the inner wall of a V3 booster tank section.|More and shallower strips than the old 74 per tank, which the close weld rows suggest.
+booster.structure.external-stringers|A sharp public photo of the lowest rib band on Booster 19, with the ribs countable.|
+booster.structure.seam-doublers|A close public photo of one upright seam with a hand or a tool for scale.|
+booster.structure.chines|A square-on public photo of one long chine on Booster 19 from tip to foot. A photo of Booster 20 reads 28.5 m where the render reads 31.4 m.|
+booster.structure.aft-paint|A public photo of Booster 19's lowest rings, dry, with the top edge of the black band in frame.|
+booster.tanks.main-set|A SpaceX cutaway of the V3 booster, or a statement naming both tanks and their volumes.|The same two tanks with the dividing dome a ring higher or lower.
+booster.tanks.ch4-main|A SpaceX cutaway of the V3 booster, or a methane tank volume.|The same tank with its bottom dome a ring higher or lower.
+booster.tanks.lox-main|A SpaceX cutaway of the V3 booster, or an oxygen tank volume.|The same tank with its top dome a ring higher or lower.
+booster.tanks.forward-dome|A SpaceX figure for the height of the dome.|
+booster.structure.closeout|A sharp side view of a V3 booster on its transport stand with the lowest 5 m in frame, at 20 pixels a metre or better.|Engine tops and shielding with no ring at all, or a short last ring painted black.
+booster.tanks.common-dome|A public photo of Booster 19's section CX from an open end, showing the dome and where it meets the wall.|
+booster.tanks.aft-dome|A public photo of a V3 booster's section AX from above or below before the engines went in.|A flat thrust structure across the hull instead of a dome with a plate in it.
+booster.tanks.lox-header|A public photo of Booster 19's oxygen landing tank being moved, with a person or truck for scale.|A separate tank beside the transfer tube, since the new tube is too wide for the old sleeve.
+booster.tanks.ch4-landing|A public photo of Booster 19's methane landing tank being moved, with a person or truck for scale.|The lower end of the transfer tube itself, closed off to hold landing fuel.
+ship.hs.tile-hex|A SpaceX figure for the tile's size, or a tile photographed beside a ruler.|
+ship.hs.tile-pin|A close public photo of bare pins on a V3 hull before the tiles went on.|A clip or a socket in place of the three pins used on older ships.
+ship.hs.tile-tiny|A close public photo of Ship 39's tiled side at the level of a rib band.|Ordinary tiles over ribs that were smoothed or left out on that side.
+ship.hs.tile-nosetip|A close public photo of Ship 39's nose tip, sharp enough to see the tile edges.|One moulded cap, or ordinary hexagons to the very top.
+ship.hs.tile-aftflap|A close public photo of both faces of Ship 39's aft flap.|
+ship.hs.tile-metal|A SpaceX statement or a sharp public photo that shows a metal tile on Ship 39 itself.|Not there at all: we only know of them on Ship 37.
+ship.hs.tile-white|A SpaceX or public photo of Ship 39's tiled side that shows which tiles were painted white.|Bare gaps with white insulation showing, which would look the same from far away.
+ship.hs.leeward-patches|A SpaceX statement of what the patches are for, or a photo of the side we have not seen.|
+ship.hs.edge-band|A close public photo of the edge of Ship 39's tiled area.|
+ship.hs.gap-filler|A close public photo of the tiles on Ship 39 with the gaps in focus.|Filler only in some areas, with open gaps elsewhere.
+ship.hs.ablative|A public photo of Ship 39 or a sister V3 ship before tiling, showing the black layer.|A layer on the hottest areas only, and not under every tile.
+ship.hs.felt|A public photo of a V3 ship during tiling, showing the white layer under the tiles.|A pad fixed to the back of each tile, and not a sheet on the hull.
+ship.hs.adhesive|A SpaceX statement or a public photo of V3 tiling that shows which tiles are glued and not pinned.|Used only for sealing strips, with every tile pinned.
+ship.flaps.fwd|A square-on public photo of Ship 39's forward flap with the hull in frame, to fix its height.|
+ship.flaps.aft|A square-on public photo of Ship 39's aft flap, dry, with the skirt edge in frame.|
+ship.flaps.aft-actuator|A SpaceX picture of the new single actuator, or a public photo into the skirt beside a flap hinge.|One long shaft along the hinge line, turned from one end.
+ship.flaps.aft-motor|A SpaceX picture of the new actuator showing its three motors.|Three motors in a row along the hinge line, or grouped round one gear.
+ship.flaps.fwd-actuator|A SpaceX statement on how V3's forward flaps are driven, or a public photo inside the nose near a hinge.|The same three-motor unit as the aft flaps, scaled down.
+ship.flaps.hinge-fwd|A close public photo of one forward flap hinge on Ship 39.|
+ship.flaps.hinge-aft|A public photo of Ship 39's aft flap from the bare steel side, dry, with all the hinges in frame.|
+ship.flaps.fwd-aero|A close public photo of the covers over Ship 39's forward flap hinges, seen from the tiled side.|A tiled bulge built into the hull instead of a separate cover.
+ship.flaps.aft-aero|A close public photo of the covers over Ship 39's aft flap hinges, seen from the tiled side.|A tiled bulge built into the hull instead of a separate cover.
+ship.flaps.aft-holes|A SpaceX statement of what the holes are for.|
+ship.flaps.body-gap-fill|A close public photo of the gap between a V3 flap and the hull with the flap folded.|No seal, only a gap too narrow and winding for much hot gas to pass.
+booster.gridfins.fin|A SpaceX figure for the fin's size.|
+booster.gridfins.shaft|A public photo of a V3 fin and its shaft before they were fitted.|
+booster.gridfins.actuator|A SpaceX picture of the V3 fin drive, or a public photo inside a forward section before the dome closed it.|A unit in its own sealed pocket in the tank wall, dry inside.
+booster.gridfins.fixed-structure|A public photo inside a V3 forward section before the dome closed it, showing what holds the fin shaft.|A beam running across the tank from fin to fin.
+booster.catch.fin-catch-point|A close public photo of the underside of a V3 grid fin near the hull, or of a fin resting on the tower arm.|A strengthened stretch of the fin's own frame, with no separate fitting.
+booster.staging.integrated-hot-stage|A SpaceX figure for the height of the hot stage.|
+booster.staging.truss-struts|A public photo of the far side of Booster 19's truss, to finish the count all round.|
+booster.staging.truss-ring|A SpaceX statement of what the ring is made of.|
+booster.staging.truss-feet|A public photo of the far side of Booster 19's truss, to finish the count all round.|
+booster.staging.dome-steel-layer|A SpaceX figure for the thickness of the layer.|
+booster.staging.interstage-actuators|A SpaceX slow-motion shot of stage separation, or a close public photo of the top ring from inside.|Latches lower down on the truss, or small pushers and not clamps.
+ship.catch.catch-point|A sharp public photo of the fitting under Ship 39's forward flap, or of a V3 ship hanging from it.|A dummy fitting on Ship 39, with the real one first on a later ship.
+ship.staging.clamp-points|A public photo of Ship 39's skirt edge from below before stacking.|A continuous lip that the booster's actuators grip anywhere.
+booster.engines.raptor3-center|A SpaceX or public photo straight up at Booster 19's engines, with the hull edge in frame for scale.|The same 3 and 10, but with the rings wider or closer together than on older boosters.
+booster.engines.raptor3-outer|A SpaceX or public photo straight up at Booster 19's engines, with the hull edge in frame for scale.|
+ship.engines.raptor3-sl|A SpaceX or public photo up into Ship 39's skirt with all six bells in frame.|The same three, spaced wider or turned relative to the flaps.
+ship.engines.raptor3-vac|A SpaceX or public photo up into Ship 39's skirt with all six bells in frame.|The same three, set closer in or turned relative to the flaps.
+stack.raptor3.ox-turbopump|A SpaceX picture of Raptor 3, already public, that labels this part.|On the other side of the engine, or stacked in line above the chamber.
+stack.raptor3.fuel-turbopump|A SpaceX picture of Raptor 3, already public, that labels this part.|On the other side of the engine from where one would guess.
+stack.raptor3.preburners|A SpaceX picture of Raptor 3, already public, that labels these parts.|Built into the pump housings, so that no separate part can be seen.
+stack.raptor3.main-chamber|A SpaceX picture of Raptor 3, already public, that labels this part.|Longer or shorter than the outside of the engine suggests.
+stack.raptor3.nozzle|A SpaceX figure for the exit width of the bell alone.|
+stack.raptor3.controllers|A SpaceX statement or labelled public picture that says where on Raptor 3 they sit.|Several small units spread over the engine, and not one box.
+booster.engines.thrust-plate|A public photo of a V3 booster's bottom section from below before the engines went in.|One piece with the dome, with no separate plate.
+booster.engines.aft-shielding|A SpaceX or public photo straight up at Booster 19's engine bay, close enough to see between the bells.|Separate collars round each engine instead of one floor.
+booster.engines.tvc-hardware|A SpaceX statement or public photo that shows how the V3 centre engines are moved.|Two arms on each engine, as on earlier boosters, or a new compact unit.
+booster.engines.tvc-shielding|A SpaceX or public photo straight up at Booster 19's 13 centre engines.|Flexible covers instead of rigid plates.
+booster.engines.valve-inlet-covers|A SpaceX statement or public photo that shows local covers on Raptor 3 as fitted to Booster 19.|Not there at all, since SpaceX says the engine's own protection replaced the shrouds.
+ship.engines.attic|A SpaceX statement of what remains of this space on V3, or a public photo into the bay from below.|Gone altogether, with the engines open to the skirt.
+ship.engines.thrust-puck|A public photo of a V3 ship's aft section from below before the engines went in.|One piece with the dome, with no separate plate.
+ship.engines.tvc-hardware|A SpaceX statement or public photo that shows how the V3 ship's centre engines are moved.|The same units as on the booster's centre engines.
+ship.engines.skirt-vents|A public photo of the whole of Ship 39's skirt, from each side.|Fewer or none, since V3 has less closed space to vent.
+booster.plumbing.transfer-tube|A SpaceX cutaway of the V3 booster showing where the tube starts and ends.|A top end that stands up inside the fuel tank, or a foot that widens into the manifold.
+booster.plumbing.methane-manifold|A SpaceX cutaway of the V3 booster, or a public photo of the bottom of the transfer tube.|Two or more manifolds, one for the centre and one for the outer ring.
+booster.plumbing.aft-lines|A public photo of the outside of Booster 19's lowest two rings, dry and in focus.|Not there at all, or hidden inside the chines.
+booster.plumbing.pressurisation-manifolds|A SpaceX statement on how V3's tanks are kept at pressure, or a cutaway.|The outside pipe beside the raceway may be the whole of it.
+booster.plumbing.press-line|A SpaceX statement of what the pipe carries, or a photo of its lower end.|
+booster.plumbing.forward-ports|A SpaceX statement of what the ports are, or a photo of gas leaving them.|Bunched on one side instead of evenly round the hull.
+booster.plumbing.qd-lox|A public photo of Booster 19's base on the side that faces the pad connectors, before it went onto the mount.|A recessed socket behind a door, or set further round the hull.
+booster.plumbing.qd-methane|A public photo of Booster 19's base on the side that faces the pad connectors, before it went onto the mount.|A recessed socket behind a door, or set further round the hull.
+booster.plumbing.copvs|A public photo of Booster 19 with a chine cover off, or a SpaceX statement of where the bottles went after Booster 18.|Moved out of the chines after Booster 18 burst.
+booster.plumbing.methane-vents|A public photo of gas leaving Booster 19 high up during loading, with the opening visible.|The four round ports near the top are the vents, and there are no others.
+ship.plumbing.qd-plates|A sharp public photo of Ship 39's lower steel side with the tower arm swung away.|
+ship.plumbing.transfer-connections|A SpaceX picture of a V3 tanker or docking test that shows where the feed connects.|The same two plates the tower uses. SpaceX says that connection was updated for transfer in orbit.
+ship.plumbing.header-feed|A SpaceX cutaway of V3, or a public photo of the jacketed pipe before it was fitted.|One pipe down the belly for each liquid, or both joined in the middle of the ship.
+ship.plumbing.lox-header-line|A SpaceX cutaway of V3, or a view of the pipe from a tank camera.|A pipe down the centre, or outside in a raceway.
+ship.plumbing.ch4-header-line|A SpaceX cutaway of V3, or a view of the pipe from a tank camera.|A pipe of its own all the way to the engines.
+ship.plumbing.recirculation|A SpaceX statement or picture that shows where V3's recirculation pumps sit.|A small pump on each engine, or one shared pump near the tank bottom.
+ship.plumbing.gas-isolation-valves|A SpaceX statement or picture that shows where the valves sit.|Built into the neck of each gas bottle.
+ship.plumbing.coast-propellant-system|A SpaceX statement of what the system consists of.|Not one part at all: valves, heaters and software working together.
+ship.plumbing.copvs|A public photo inside a V3 payload bay or nosecone, with the bottles countable.|Moved to the skirt or a raceway after Ship 36 was lost.
+ship.plumbing.methane-downcomer|A public photo of the pipe before it went into Ship 39, or a SpaceX cutaway.|A wider pipe feeding all six engines.
+ship.plumbing.rvac-downcomers|A SpaceX cutaway of V3, or a public photo into the oxygen tank section before it was closed.|None: one central pipe feeding all six engines, as before Block 2.
+ship.plumbing.lox-manifold|A SpaceX cutaway of V3, or a public photo into the aft section before it was closed.|Gone, with each engine drawing straight from the tank.
+ship.plumbing.ch4-vents|A SpaceX or public photo of gas leaving the two pairs of small ports near the top of the tank.|Those ports are steering thrusters, and the vents are elsewhere.
+ship.plumbing.lox-vents|A public photo of gas leaving Ship 39's oxygen tank during loading, with the opening visible.|Those ports are steering thrusters, and the vents are elsewhere.
+ship.plumbing.nose-vents|A sharp public photo of Ship 39's bare nose side during loading, with gas leaving an opening.|A camera window or an antenna cover.
+ship.plumbing.chill-vents|A public photo of Ship 39's skirt during engine chill, with vapour leaving an opening.|A single outlet shared by all six engines.
+stack.avionics-units|A SpaceX picture of one unit, and a statement of where they are fitted.|Spread through the skirt, nose and chines, or grouped in one bay on each stage.
+stack.batteries|A SpaceX picture of one integrated unit with the battery named.|Extra battery packs beside the units as well.
+stack.power-electronics|A SpaceX picture of one integrated unit with the inverter named.|Some inverters mounted beside the motors they drive.
+stack.nav-sensors|A SpaceX statement of which sensors V3 uses and on which stage.|One set on each stage, or shared once the stages are joined.
+stack.cameras|SpaceX footage from Flight 12 for each view, matched to a place on the vehicle.|Fewer cameras than views, with some lenses giving more than one picture.
+ship.avionics.prop-level-sensors|A SpaceX picture of the sensor, or a statement of which tanks have it.|In the header tanks only, or on the outside of the tank wall.
+ship.avionics.starlink-antennas|A sharp public photo of Ship 39's bare steel side, with the flat panels in focus.|Six or more panels, some of them lower on the hull.
+booster.avionics.starlink-antennas|A sharp public photo of the tops of Booster 19's chines.|On the raceway or near the top of the hull.
+stack.sband-uplink|A public radio licence filing that names Flight 12 and gives this link.|Not carried, with every command sent over Starlink.
+ship.avionics.sband-downlink|A public radio licence filing that names Flight 12 and gives this link.|Not carried on Ship 39: the filing we know of is for a later flight.
+ship.avionics.rcs|Flight 12 footage of a thruster firing on the ship, with the place on the hull visible.|The tank vents may do this job, with no separate thrusters.
+ship.avionics.raceway|A public photo of Ship 39's steel side with the tower arm swung away, to see the lower ends.|
+ship.avionics.fts-box|A public SpaceX or FAA statement that V3 carries this equipment. No picture or design detail is wanted.|Built in elsewhere on V3, with nothing to see outside.
+booster.avionics.raceway|A public photo of Booster 19's raceway side, dry, from top to bottom.|
+booster.avionics.chine-units|A public photo of Booster 19 with a chine cover off.|Moved into the engine bay or the raceway.
+stack.flight-termination|A public SpaceX or FAA statement that names it for Flight 12. No picture or design detail is wanted.|It is required for flight. What it looks like on V3 is not ours to guess.
+ship.payload.bay|A SpaceX view inside Ship 39's payload bay with the floor and the nose in frame.|The same room, with less usable height under the header tanks.
+ship.payload.door|A SpaceX figure for the opening, or a photo with the door open.|
+ship.payload.dispenser|Flight 12 footage inside the payload bay that shows the whole dispenser.|A shorter rack on Ship 39, sized for 22 satellites.
+ship.payload.dispenser.lifts|Flight 12 footage inside the payload bay that shows how the stack is lowered.|One lift for each stack, driven by a screw.
+ship.payload.dispenser.drives|Flight 12 footage inside the payload bay at the moment a satellite leaves.|A pusher or rollers instead of chains.
+ship.payload.dispenser.retainer|Flight 12 footage inside the payload bay that shows the top of the stack.|Clips on the corner columns instead of a frame on top.
+ship.payload.dispenser.columns|Flight 12 footage inside the payload bay with the corners of the stack in frame.|Rails on two sides only.
+ship.payload.dispenser-camera|The Flight 12 view of a satellite leaving, matched to a place in the bay.|Fixed to the bay wall and not to the dispenser.
+ship.payload.simulators|A SpaceX picture of one simulator, with a person or the door for scale.|A bare frame with weights, thinner than the real satellite.
+ship.payload.inspector-sats|A SpaceX picture of one modified satellite before loading.|A smaller satellite than the simulators, on an adapter.
+ship.payload.drogues|A SpaceX close-up or labelled picture of a docking drogue on a V3 ship.|The cups in the photo are gas outlets, and the drogues lie flush with the hull.
+ship.payload.access-hatch|A sharp public photo of Ship 39's payload section with the hatch open or outlined.|People go in through the payload slot, and there is no separate hatch.
+ground.pad.mount|A SpaceX figure for the height or width of the mount.|
+ground.pad.mount-deck|A public photo from above of the empty Pad 2 deck.|
+ground.pad.mount-columns|A public photo of Pad 2 under construction, before the walls closed round the mount.|Solid walls that carry the load, with no columns.
+ground.pad.support-arms|A public photo from above of the empty Pad 2 mount, with the arms countable.|A number other than 20, since SpaceX says the hold-downs are all new.
+ground.pad.arm-doors|A SpaceX statement of what the plates do, or launch footage of them closing.|
+ground.pad.bqd-methane|A public photo of the empty Pad 2 deck that shows both connector housings and their pipes.|On the other side of the mount from where we draw it: SpaceX says it moved but not to which side.
+ground.pad.bqd-oxygen|A public photo of the empty Pad 2 deck that shows both connector housings and their pipes.|On the other side of the mount from where we draw it: SpaceX says it moved but not to which side.
+ground.pad.service-bunker|A SpaceX picture or labelled aerial photo that points out the bunker at Pad 2.|The block with two doors is only the mount wall, and the bunker is on another side.
+ground.pad.sqd-arm|A SpaceX figure for the length of the arm.|
+ground.pad.sqd-extension|A close public photo of the joint between the arm and its outer part.|
+ground.pad.sqd-plate|A sharp public photo of the end of the arm while it is swung away from the ship.|Two plates side by side, to match the two on the ship.
+ground.pad.tower|A SpaceX or FAA figure for the height of the Pad 2 tower.|A few metres nearer the booster, or farther from it.
+ground.pad.chopsticks|A SpaceX figure for the new arm length. Our two readings, 24 and 27 m, are loose.|Arms a few metres longer or shorter.
+ground.pad.catch-rails|A close public photo along the top of one Pad 2 arm.|
+ground.pad.chopstick-actuators|A public photo of the root of a Pad 2 arm, with the drive in frame.|A geared motor at the hinge instead of a long pushing rod.
+ground.pad.chopstick-carriage|A public photo of the Pad 2 carriage before it went onto the tower, or from the side the arms hide.|The same frame, but reaching round fewer sides of the tower.
+ground.pad.tower-cables|A public photo that follows the cables from the carriage to the top of the tower.|
+ground.pad.chopstick-skate|A public photo or SpaceX statement that shows and names this part at Pad 2.|A maintenance tool and not a part of the tower.
+ground.pad.flame-diverter|A public photo of Pad 2 under construction that shows the diverter before the mount covered it.|A steeper or lower ridge, or two separate ramps.
+ground.pad.deck-deflector|A public photo from above of the empty Pad 2 deck.|The water-cooled deck itself, with no separate part.
+ground.pad.flame-trench|A public aerial photo of Pad 2 under construction, with both ends of the channel open.|Two short ramps that let the flame out at ground level.
+ground.pad.service-structure|A public photo of a work platform under or on the Pad 2 mount.|Wheeled platforms brought in when needed, with nothing fixed.
+ground.pad.booster-transport-stand|A public photo of Booster 19 on the road, with the stand under it in frame.|The same stand that holds the booster in the hall.

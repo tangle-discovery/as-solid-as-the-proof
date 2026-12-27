@@ -1,0 +1,4755 @@
+[
+{
+"name": "small bell",
+"mat": "bell",
+"grade": "B",
+"n": 3,
+"tri": 15552
+},
+{
+"name": "small bell, rim",
+"mat": "bell_hot",
+"grade": "B",
+"n": 3,
+"tri": 1536
+},
+{
+"name": "small bell, joint band",
+"mat": "machined",
+"grade": "B",
+"n": 3,
+"tri": 576
+},
+{
+"name": "joint band screw",
+"mat": "machined",
+"grade": "C",
+"n": 90,
+"tri": 80
+},
+{
+"name": "small bell, tint band",
+"mat": "bell_hot",
+"grade": "B",
+"n": 3,
+"tri": 1152
+},
+{
+"name": "large bell",
+"mat": "bell",
+"grade": "C",
+"n": 3,
+"tri": 32256
+},
+{
+"name": "large bell, rim",
+"mat": "steel",
+"grade": "C",
+"n": 3,
+"tri": 2304
+},
+{
+"name": "large bell, exit stiffening band",
+"mat": "bell_hot",
+"grade": "C",
+"n": 3,
+"tri": 1152
+},
+{
+"name": "large bell, hoop",
+"mat": "steel",
+"grade": "C",
+"n": 3,
+"tri": 1680
+},
+{
+"name": "large bell, hoop",
+"mat": "steel",
+"grade": "C",
+"n": 3,
+"tri": 1680
+},
+{
+"name": "large bell, hoop",
+"mat": "steel",
+"grade": "C",
+"n": 3,
+"tri": 1680
+},
+{
+"name": "large bell, hoop",
+"mat": "steel",
+"grade": "C",
+"n": 3,
+"tri": 1680
+},
+{
+"name": "large bell, hoop",
+"mat": "steel",
+"grade": "C",
+"n": 3,
+"tri": 1680
+},
+{
+"name": "large bell, hoop",
+"mat": "steel",
+"grade": "C",
+"n": 3,
+"tri": 1680
+},
+{
+"name": "large bell, hoop",
+"mat": "steel",
+"grade": "C",
+"n": 3,
+"tri": 1680
+},
+{
+"name": "large bell, hoop",
+"mat": "steel",
+"grade": "C",
+"n": 3,
+"tri": 1680
+},
+{
+"name": "large bell, hoop",
+"mat": "steel",
+"grade": "C",
+"n": 3,
+"tri": 1680
+},
+{
+"name": "exit band rivet",
+"mat": "steel",
+"grade": "D",
+"n": 360,
+"tri": 80
+},
+{
+"name": "large bell, joint band",
+"mat": "machined",
+"grade": "C",
+"n": 3,
+"tri": 576
+},
+{
+"name": "joint band bolt",
+"mat": "machined",
+"grade": "C",
+"n": 120,
+"tri": 80
+},
+{
+"name": "large bell, upright seam",
+"mat": "weld",
+"grade": "D",
+"n": 9,
+"tri": 284
+},
+{
+"name": "middle engine, neck cone",
+"mat": "bell",
+"grade": "B",
+"n": 3,
+"tri": 2048
+},
+{
+"name": "middle engine, dark mouth cover",
+"mat": "paint_black",
+"grade": "D",
+"n": 3,
+"tri": 128
+},
+{
+"name": "middle engine, lower rolled ring",
+"mat": "bell",
+"grade": "B",
+"n": 3,
+"tri": 2016
+},
+{
+"name": "middle engine, neck rolled ring",
+"mat": "bell",
+"grade": "B",
+"n": 3,
+"tri": 1680
+},
+{
+"name": "middle engine, ribbed neck housing",
+"mat": "cast",
+"grade": "B",
+"n": 3,
+"tri": 1344
+},
+{
+"name": "middle engine, neck band",
+"mat": "machined",
+"grade": "B",
+"n": 3,
+"tri": 384
+},
+{
+"name": "middle engine, neck band screw",
+"mat": "machined",
+"grade": "B",
+"n": 54,
+"tri": 80
+},
+{
+"name": "middle engine, broad deck, lower lip",
+"mat": "cast",
+"grade": "B",
+"n": 3,
+"tri": 476
+},
+{
+"name": "middle engine, broad deck",
+"mat": "cast",
+"grade": "B",
+"n": 3,
+"tri": 524
+},
+{
+"name": "middle engine, broad deck, upper lip",
+"mat": "cast",
+"grade": "B",
+"n": 3,
+"tri": 908
+},
+{
+"name": "middle engine, deck bolt",
+"mat": "forged",
+"grade": "B",
+"n": 114,
+"tri": 228
+},
+{
+"name": "middle engine, deck edge lug",
+"mat": "cast",
+"grade": "B",
+"n": 18,
+"tri": 44
+},
+{
+"name": "middle engine, head housing",
+"mat": "forged",
+"grade": "B",
+"n": 3,
+"tri": 640
+},
+{
+"name": "middle engine, head housing, bright plate",
+"mat": "machined",
+"grade": "B",
+"n": 3,
+"tri": 236
+},
+{
+"name": "middle engine, head housing, dark flange",
+"mat": "forged",
+"grade": "B",
+"n": 3,
+"tri": 236
+},
+{
+"name": "middle engine, tall stud",
+"mat": "forged",
+"grade": "B",
+"n": 60,
+"tri": 104
+},
+{
+"name": "middle engine, head housing, stepped top",
+"mat": "cast",
+"grade": "B",
+"n": 3,
+"tri": 360
+},
+{
+"name": "middle engine, bright sleeve",
+"mat": "machined",
+"grade": "B",
+"n": 3,
+"tri": 288
+},
+{
+"name": "middle engine, top collar",
+"mat": "forged",
+"grade": "B",
+"n": 3,
+"tri": 288
+},
+{
+"name": "middle engine, round bolted cover",
+"mat": "forged",
+"grade": "B",
+"n": 18,
+"tri": 1088
+},
+{
+"name": "middle engine, cover rim ring",
+"mat": "machined",
+"grade": "B",
+"n": 18,
+"tri": 192
+},
+{
+"name": "middle engine, side housing",
+"mat": "forged",
+"grade": "B",
+"n": 3,
+"tri": 880
+},
+{
+"name": "middle engine, side housing, bright lid rim",
+"mat": "machined",
+"grade": "B",
+"n": 3,
+"tri": 320
+},
+{
+"name": "middle engine, side housing, dark lid",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 320
+},
+{
+"name": "middle engine, lid screw",
+"mat": "machined",
+"grade": "B",
+"n": 48,
+"tri": 80
+},
+{
+"name": "middle engine, side housing foot bolt",
+"mat": "machined",
+"grade": "B",
+"n": 54,
+"tri": 228
+},
+{
+"name": "middle engine, side stub with bright ring",
+"mat": "forged",
+"grade": "B",
+"n": 9,
+"tri": 256
+},
+{
+"name": "middle engine, lower side housing",
+"mat": "cast",
+"grade": "B",
+"n": 3,
+"tri": 864
+},
+{
+"name": "middle engine, lower side housing, curved tip",
+"mat": "cast",
+"grade": "B",
+"n": 3,
+"tri": 864
+},
+{
+"name": "middle engine, blank round boss",
+"mat": "cast",
+"grade": "B",
+"n": 6,
+"tri": 128
+},
+{
+"name": "middle engine, tip seam ring",
+"mat": "weld",
+"grade": "B",
+"n": 3,
+"tri": 432
+},
+{
+"name": "middle engine, snail outlet",
+"mat": "forged",
+"grade": "B",
+"n": 3,
+"tri": 720
+},
+{
+"name": "middle engine, large side pipe",
+"mat": "bell",
+"grade": "B",
+"n": 3,
+"tri": 1224
+},
+{
+"name": "middle engine, large side pipe, bright joint",
+"mat": "machined",
+"grade": "B",
+"n": 3,
+"tri": 768
+},
+{
+"name": "middle engine, joint bolt",
+"mat": "machined",
+"grade": "B",
+"n": 108,
+"tri": 80
+},
+{
+"name": "middle engine, large side pipe, seam",
+"mat": "weld",
+"grade": "B",
+"n": 12,
+"tri": 336
+},
+{
+"name": "middle engine, front block",
+"mat": "machined",
+"grade": "B",
+"n": 3,
+"tri": 176
+},
+{
+"name": "middle engine, front block screw",
+"mat": "machined",
+"grade": "B",
+"n": 30,
+"tri": 80
+},
+{
+"name": "middle engine, small flange pair",
+"mat": "machined",
+"grade": "B",
+"n": 9,
+"tri": 672
+},
+{
+"name": "middle engine, small flange bolts",
+"mat": "wire",
+"grade": "B",
+"n": 9,
+"tri": 1280
+},
+{
+"name": "middle engine, small curved pipe",
+"mat": "steel",
+"grade": "B",
+"n": 3,
+"tri": 160
+},
+{
+"name": "middle engine, small pipe clamp",
+"mat": "machined",
+"grade": "B",
+"n": 3,
+"tri": 296
+},
+{
+"name": "middle engine, small curved pipe",
+"mat": "bell",
+"grade": "B",
+"n": 3,
+"tri": 280
+},
+{
+"name": "middle engine, small pipe clamp",
+"mat": "machined",
+"grade": "B",
+"n": 12,
+"tri": 296
+},
+{
+"name": "middle engine, small curved pipe",
+"mat": "bell",
+"grade": "B",
+"n": 3,
+"tri": 280
+},
+{
+"name": "middle engine, small pipe clamp",
+"mat": "machined",
+"grade": "B",
+"n": 6,
+"tri": 296
+},
+{
+"name": "middle engine, small curved pipe",
+"mat": "bell",
+"grade": "B",
+"n": 3,
+"tri": 280
+},
+{
+"name": "middle engine, small pipe clamp",
+"mat": "machined",
+"grade": "B",
+"n": 9,
+"tri": 296
+},
+{
+"name": "middle engine, small curved pipe",
+"mat": "bell",
+"grade": "B",
+"n": 3,
+"tri": 280
+},
+{
+"name": "middle engine, small pipe clamp",
+"mat": "machined",
+"grade": "B",
+"n": 9,
+"tri": 296
+},
+{
+"name": "middle engine, small curved pipe",
+"mat": "steel",
+"grade": "B",
+"n": 3,
+"tri": 280
+},
+{
+"name": "middle engine, small pipe clamp",
+"mat": "machined",
+"grade": "B",
+"n": 15,
+"tri": 296
+},
+{
+"name": "middle engine, small curved pipe",
+"mat": "steel",
+"grade": "B",
+"n": 3,
+"tri": 280
+},
+{
+"name": "middle engine, small pipe clamp",
+"mat": "machined",
+"grade": "B",
+"n": 12,
+"tri": 296
+},
+{
+"name": "middle engine, braided hose",
+"mat": "braid",
+"grade": "B",
+"n": 3,
+"tri": 160
+},
+{
+"name": "middle engine, small pipe clamp",
+"mat": "machined",
+"grade": "B",
+"n": 18,
+"tri": 296
+},
+{
+"name": "middle engine, small curved pipe",
+"mat": "steel",
+"grade": "B",
+"n": 3,
+"tri": 160
+},
+{
+"name": "middle engine, small pipe clamp",
+"mat": "machined",
+"grade": "B",
+"n": 18,
+"tri": 296
+},
+{
+"name": "middle engine, fine line",
+"mat": "steel",
+"grade": "B",
+"n": 3,
+"tri": 480
+},
+{
+"name": "middle engine, loom on the head",
+"mat": "cable",
+"grade": "B",
+"n": 3,
+"tri": 816
+},
+{
+"name": "middle engine, loom tie",
+"mat": "plastic",
+"grade": "B",
+"n": 9,
+"tri": 80
+},
+{
+"name": "middle engine, plug",
+"mat": "machined",
+"grade": "B",
+"n": 6,
+"tri": 192
+},
+{
+"name": "middle engine, probe with hex",
+"mat": "brass",
+"grade": "B",
+"n": 18,
+"tri": 104
+},
+{
+"name": "middle engine, blind boss on the ring",
+"mat": "cast",
+"grade": "B",
+"n": 18,
+"tri": 112
+},
+{
+"name": "middle engine, data plate",
+"mat": "plate",
+"grade": "B",
+"n": 6,
+"tri": 44
+},
+{
+"name": "middle engine, data plate rivet",
+"mat": "machined",
+"grade": "B",
+"n": 24,
+"tri": 80
+},
+{
+"name": "large-bell engine, neck cone",
+"mat": "bell",
+"grade": "B",
+"n": 3,
+"tri": 2048
+},
+{
+"name": "large-bell engine, dark mouth cover",
+"mat": "paint_black",
+"grade": "D",
+"n": 3,
+"tri": 128
+},
+{
+"name": "large-bell engine, lower rolled ring",
+"mat": "bell",
+"grade": "B",
+"n": 3,
+"tri": 2016
+},
+{
+"name": "large-bell engine, neck rolled ring",
+"mat": "bell",
+"grade": "B",
+"n": 3,
+"tri": 1680
+},
+{
+"name": "large-bell engine, ribbed neck housing",
+"mat": "cast",
+"grade": "B",
+"n": 3,
+"tri": 1344
+},
+{
+"name": "large-bell engine, neck band",
+"mat": "machined",
+"grade": "B",
+"n": 3,
+"tri": 384
+},
+{
+"name": "large-bell engine, neck band screw",
+"mat": "machined",
+"grade": "B",
+"n": 54,
+"tri": 80
+},
+{
+"name": "large-bell engine, broad deck, lower lip",
+"mat": "cast",
+"grade": "B",
+"n": 3,
+"tri": 476
+},
+{
+"name": "large-bell engine, broad deck",
+"mat": "cast",
+"grade": "B",
+"n": 3,
+"tri": 524
+},
+{
+"name": "large-bell engine, broad deck, upper lip",
+"mat": "cast",
+"grade": "B",
+"n": 3,
+"tri": 908
+},
+{
+"name": "large-bell engine, deck bolt",
+"mat": "forged",
+"grade": "B",
+"n": 114,
+"tri": 228
+},
+{
+"name": "large-bell engine, deck edge lug",
+"mat": "cast",
+"grade": "B",
+"n": 18,
+"tri": 44
+},
+{
+"name": "large-bell engine, head housing",
+"mat": "forged",
+"grade": "B",
+"n": 3,
+"tri": 640
+},
+{
+"name": "large-bell engine, head housing, bright plate",
+"mat": "machined",
+"grade": "B",
+"n": 3,
+"tri": 236
+},
+{
+"name": "large-bell engine, head housing, dark flange",
+"mat": "forged",
+"grade": "B",
+"n": 3,
+"tri": 236
+},
+{
+"name": "large-bell engine, tall stud",
+"mat": "forged",
+"grade": "B",
+"n": 60,
+"tri": 104
+},
+{
+"name": "large-bell engine, head housing, stepped top",
+"mat": "cast",
+"grade": "B",
+"n": 3,
+"tri": 360
+},
+{
+"name": "large-bell engine, bright sleeve",
+"mat": "machined",
+"grade": "B",
+"n": 3,
+"tri": 288
+},
+{
+"name": "large-bell engine, top collar",
+"mat": "forged",
+"grade": "B",
+"n": 3,
+"tri": 288
+},
+{
+"name": "large-bell engine, round bolted cover",
+"mat": "forged",
+"grade": "B",
+"n": 18,
+"tri": 1088
+},
+{
+"name": "large-bell engine, cover rim ring",
+"mat": "machined",
+"grade": "B",
+"n": 18,
+"tri": 192
+},
+{
+"name": "large-bell engine, side housing",
+"mat": "forged",
+"grade": "B",
+"n": 3,
+"tri": 880
+},
+{
+"name": "large-bell engine, side housing, bright lid rim",
+"mat": "machined",
+"grade": "B",
+"n": 3,
+"tri": 320
+},
+{
+"name": "large-bell engine, side housing, dark lid",
+"mat": "paint_black",
+"grade": "B",
+"n": 3,
+"tri": 320
+},
+{
+"name": "large-bell engine, lid screw",
+"mat": "machined",
+"grade": "B",
+"n": 48,
+"tri": 80
+},
+{
+"name": "large-bell engine, side housing foot bolt",
+"mat": "machined",
+"grade": "B",
+"n": 54,
+"tri": 228
+},
+{
+"name": "large-bell engine, side stub with bright ring",
+"mat": "forged",
+"grade": "B",
+"n": 9,
+"tri": 256
+},
+{
+"name": "large-bell engine, lower side housing",
+"mat": "cast",
+"grade": "B",
+"n": 3,
+"tri": 864
+},
+{
+"name": "large-bell engine, lower side housing, curved tip",
+"mat": "cast",
+"grade": "B",
+"n": 3,
+"tri": 864
+},
+{
+"name": "large-bell engine, blank round boss",
+"mat": "cast",
+"grade": "B",
+"n": 6,
+"tri": 128
+},
+{
+"name": "large-bell engine, tip seam ring",
+"mat": "weld",
+"grade": "B",
+"n": 3,
+"tri": 432
+},
+{
+"name": "large-bell engine, snail outlet",
+"mat": "forged",
+"grade": "B",
+"n": 3,
+"tri": 720
+},
+{
+"name": "large-bell engine, large side pipe",
+"mat": "bell",
+"grade": "B",
+"n": 3,
+"tri": 1224
+},
+{
+"name": "large-bell engine, large side pipe, bright joint",
+"mat": "machined",
+"grade": "B",
+"n": 3,
+"tri": 768
+},
+{
+"name": "large-bell engine, joint bolt",
+"mat": "machined",
+"grade": "B",
+"n": 108,
+"tri": 80
+},
+{
+"name": "large-bell engine, large side pipe, seam",
+"mat": "weld",
+"grade": "B",
+"n": 12,
+"tri": 336
+},
+{
+"name": "large-bell engine, front block",
+"mat": "machined",
+"grade": "B",
+"n": 3,
+"tri": 176
+},
+{
+"name": "large-bell engine, front block screw",
+"mat": "machined",
+"grade": "B",
+"n": 30,
+"tri": 80
+},
+{
+"name": "large-bell engine, small flange pair",
+"mat": "machined",
+"grade": "B",
+"n": 9,
+"tri": 672
+},
+{
+"name": "large-bell engine, small flange bolts",
+"mat": "wire",
+"grade": "B",
+"n": 9,
+"tri": 1280
+},
+{
+"name": "large-bell engine, small curved pipe",
+"mat": "steel",
+"grade": "B",
+"n": 3,
+"tri": 160
+},
+{
+"name": "large-bell engine, small pipe clamp",
+"mat": "machined",
+"grade": "B",
+"n": 3,
+"tri": 296
+},
+{
+"name": "large-bell engine, small curved pipe",
+"mat": "bell",
+"grade": "B",
+"n": 3,
+"tri": 280
+},
+{
+"name": "large-bell engine, small pipe clamp",
+"mat": "machined",
+"grade": "B",
+"n": 12,
+"tri": 296
+},
+{
+"name": "large-bell engine, small curved pipe",
+"mat": "bell",
+"grade": "B",
+"n": 3,
+"tri": 280
+},
+{
+"name": "large-bell engine, small pipe clamp",
+"mat": "machined",
+"grade": "B",
+"n": 6,
+"tri": 296
+},
+{
+"name": "large-bell engine, small curved pipe",
+"mat": "bell",
+"grade": "B",
+"n": 3,
+"tri": 280
+},
+{
+"name": "large-bell engine, small pipe clamp",
+"mat": "machined",
+"grade": "B",
+"n": 9,
+"tri": 296
+},
+{
+"name": "large-bell engine, small curved pipe",
+"mat": "bell",
+"grade": "B",
+"n": 3,
+"tri": 280
+},
+{
+"name": "large-bell engine, small pipe clamp",
+"mat": "machined",
+"grade": "B",
+"n": 9,
+"tri": 296
+},
+{
+"name": "large-bell engine, small curved pipe",
+"mat": "steel",
+"grade": "B",
+"n": 3,
+"tri": 280
+},
+{
+"name": "large-bell engine, small pipe clamp",
+"mat": "machined",
+"grade": "B",
+"n": 15,
+"tri": 296
+},
+{
+"name": "large-bell engine, small curved pipe",
+"mat": "steel",
+"grade": "B",
+"n": 3,
+"tri": 280
+},
+{
+"name": "large-bell engine, small pipe clamp",
+"mat": "machined",
+"grade": "B",
+"n": 12,
+"tri": 296
+},
+{
+"name": "large-bell engine, braided hose",
+"mat": "braid",
+"grade": "B",
+"n": 3,
+"tri": 160
+},
+{
+"name": "large-bell engine, small pipe clamp",
+"mat": "machined",
+"grade": "B",
+"n": 18,
+"tri": 296
+},
+{
+"name": "large-bell engine, small curved pipe",
+"mat": "steel",
+"grade": "B",
+"n": 3,
+"tri": 160
+},
+{
+"name": "large-bell engine, small pipe clamp",
+"mat": "machined",
+"grade": "B",
+"n": 18,
+"tri": 296
+},
+{
+"name": "large-bell engine, fine line",
+"mat": "steel",
+"grade": "B",
+"n": 3,
+"tri": 480
+},
+{
+"name": "large-bell engine, loom on the head",
+"mat": "cable",
+"grade": "B",
+"n": 3,
+"tri": 816
+},
+{
+"name": "large-bell engine, loom tie",
+"mat": "plastic",
+"grade": "B",
+"n": 9,
+"tri": 80
+},
+{
+"name": "large-bell engine, plug",
+"mat": "machined",
+"grade": "B",
+"n": 6,
+"tri": 192
+},
+{
+"name": "large-bell engine, probe with hex",
+"mat": "brass",
+"grade": "B",
+"n": 18,
+"tri": 104
+},
+{
+"name": "large-bell engine, blind boss on the ring",
+"mat": "cast",
+"grade": "B",
+"n": 18,
+"tri": 112
+},
+{
+"name": "large-bell engine, data plate",
+"mat": "plate",
+"grade": "B",
+"n": 6,
+"tri": 44
+},
+{
+"name": "large-bell engine, data plate rivet",
+"mat": "machined",
+"grade": "B",
+"n": 24,
+"tri": 80
+},
+{
+"name": "round puck under the dome",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 2592
+},
+{
+"name": "puck rib",
+"mat": "steel",
+"grade": "D",
+"n": 18,
+"tri": 84
+},
+{
+"name": "puck ring rib",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 480
+},
+{
+"name": "puck ring rib, wide",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 672
+},
+{
+"name": "puck rim bolt",
+"mat": "machined",
+"grade": "D",
+"n": 72,
+"tri": 228
+},
+{
+"name": "puck hub",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 256
+},
+{
+"name": "puck hub bolt",
+"mat": "forged",
+"grade": "D",
+"n": 12,
+"tri": 80
+},
+{
+"name": "engine seat ring",
+"mat": "machined",
+"grade": "D",
+"n": 3,
+"tri": 400
+},
+{
+"name": "engine seat bolt",
+"mat": "forged",
+"grade": "D",
+"n": 48,
+"tri": 80
+},
+{
+"name": "large-bell engine seat",
+"mat": "machined",
+"grade": "D",
+"n": 3,
+"tri": 480
+},
+{
+"name": "large-bell seat bolt",
+"mat": "forged",
+"grade": "D",
+"n": 45,
+"tri": 80
+},
+{
+"name": "dome rib",
+"mat": "steel",
+"grade": "D",
+"n": 36,
+"tri": 368
+},
+{
+"name": "dome rib, edge strip",
+"mat": "steel",
+"grade": "D",
+"n": 36,
+"tri": 124
+},
+{
+"name": "dome hoop",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 1536
+},
+{
+"name": "padded blanket under the dome",
+"mat": "insul",
+"grade": "D",
+"n": 36,
+"tri": 1040
+},
+{
+"name": "blanket stitches",
+"mat": "cable",
+"grade": "D",
+"n": 36,
+"tri": 624
+},
+{
+"name": "blanket button",
+"mat": "machined",
+"grade": "D",
+"n": 108,
+"tri": 48
+},
+{
+"name": "flat shield plate",
+"mat": "plate",
+"grade": "D",
+"n": 1,
+"tri": 164
+},
+{
+"name": "shield plate, rolled rim",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 1056
+},
+{
+"name": "flat shield plate",
+"mat": "plate",
+"grade": "D",
+"n": 1,
+"tri": 164
+},
+{
+"name": "shield plate, rolled rim",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 1056
+},
+{
+"name": "flat shield plate",
+"mat": "plate",
+"grade": "D",
+"n": 1,
+"tri": 164
+},
+{
+"name": "shield plate, rolled rim",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 1056
+},
+{
+"name": "flat shield plate",
+"mat": "plate",
+"grade": "D",
+"n": 1,
+"tri": 164
+},
+{
+"name": "shield plate, rolled rim",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 1056
+},
+{
+"name": "flat shield plate",
+"mat": "plate",
+"grade": "D",
+"n": 1,
+"tri": 164
+},
+{
+"name": "shield plate, rolled rim",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 1056
+},
+{
+"name": "flat shield plate",
+"mat": "plate",
+"grade": "D",
+"n": 1,
+"tri": 164
+},
+{
+"name": "shield plate, rolled rim",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 1056
+},
+{
+"name": "flat shield, middle plate",
+"mat": "plate",
+"grade": "D",
+"n": 1,
+"tri": 20
+},
+{
+"name": "shield plate, rolled rim",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 540
+},
+{
+"name": "shield screw",
+"mat": "machined",
+"grade": "D",
+"n": 628,
+"tri": 80
+},
+{
+"name": "shield edge ring",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 768
+},
+{
+"name": "soft boot round the neck",
+"mat": "rubber",
+"grade": "D",
+"n": 3,
+"tri": 2640
+},
+{
+"name": "boot clamp ring",
+"mat": "machined",
+"grade": "D",
+"n": 3,
+"tri": 480
+},
+{
+"name": "boot ring screw",
+"mat": "machined",
+"grade": "D",
+"n": 72,
+"tri": 80
+},
+{
+"name": "head shield plate",
+"mat": "plate",
+"grade": "D",
+"n": 3,
+"tri": 260
+},
+{
+"name": "head shield, rolled rim",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 1008
+},
+{
+"name": "head shield screw",
+"mat": "machined",
+"grade": "D",
+"n": 276,
+"tri": 80
+},
+{
+"name": "head shield plate",
+"mat": "plate",
+"grade": "D",
+"n": 3,
+"tri": 260
+},
+{
+"name": "head shield, rolled rim",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 1008
+},
+{
+"name": "head shield screw",
+"mat": "machined",
+"grade": "D",
+"n": 276,
+"tri": 80
+},
+{
+"name": "soft boot round the large neck",
+"mat": "rubber",
+"grade": "D",
+"n": 3,
+"tri": 2640
+},
+{
+"name": "boot clamp ring",
+"mat": "machined",
+"grade": "D",
+"n": 3,
+"tri": 480
+},
+{
+"name": "boot ring screw",
+"mat": "machined",
+"grade": "D",
+"n": 72,
+"tri": 80
+},
+{
+"name": "head shield, stiffening rail",
+"mat": "steel",
+"grade": "D",
+"n": 6,
+"tri": 28
+},
+{
+"name": "hanger rod with turnbuckle",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 184
+},
+{
+"name": "hanger rod with turnbuckle",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 184
+},
+{
+"name": "hanger rod with turnbuckle",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 184
+},
+{
+"name": "hanger rod with turnbuckle",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 184
+},
+{
+"name": "hanger rod with turnbuckle",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 184
+},
+{
+"name": "hanger rod with turnbuckle",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 184
+},
+{
+"name": "hanger rod with turnbuckle",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 184
+},
+{
+"name": "hanger rod with turnbuckle",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 184
+},
+{
+"name": "hanger rod with turnbuckle",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 184
+},
+{
+"name": "hanger rod with turnbuckle",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 184
+},
+{
+"name": "hanger rod with turnbuckle",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 184
+},
+{
+"name": "hanger rod with turnbuckle",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 184
+},
+{
+"name": "skirt rib, hat section",
+"mat": "steel",
+"grade": "B",
+"n": 108,
+"tri": 28
+},
+{
+"name": "skirt rib, short",
+"mat": "steel",
+"grade": "B",
+"n": 8,
+"tri": 28
+},
+{
+"name": "skirt ring frame, web",
+"mat": "steel",
+"grade": "D",
+"n": 20,
+"tri": 424
+},
+{
+"name": "skirt ring frame, inner strip",
+"mat": "steel",
+"grade": "D",
+"n": 20,
+"tri": 100
+},
+{
+"name": "skirt frame splice plate",
+"mat": "machined",
+"grade": "D",
+"n": 20,
+"tri": 44
+},
+{
+"name": "skirt splice screw",
+"mat": "forged",
+"grade": "D",
+"n": 160,
+"tri": 80
+},
+{
+"name": "skirt ring frame, web",
+"mat": "steel",
+"grade": "D",
+"n": 20,
+"tri": 424
+},
+{
+"name": "skirt ring frame, inner strip",
+"mat": "steel",
+"grade": "D",
+"n": 20,
+"tri": 100
+},
+{
+"name": "skirt frame splice plate",
+"mat": "machined",
+"grade": "D",
+"n": 20,
+"tri": 44
+},
+{
+"name": "skirt splice screw",
+"mat": "forged",
+"grade": "D",
+"n": 160,
+"tri": 80
+},
+{
+"name": "skirt ring frame, web",
+"mat": "steel",
+"grade": "D",
+"n": 20,
+"tri": 424
+},
+{
+"name": "skirt ring frame, inner strip",
+"mat": "steel",
+"grade": "D",
+"n": 20,
+"tri": 100
+},
+{
+"name": "skirt frame splice plate",
+"mat": "machined",
+"grade": "D",
+"n": 20,
+"tri": 44
+},
+{
+"name": "skirt splice screw",
+"mat": "forged",
+"grade": "D",
+"n": 160,
+"tri": 80
+},
+{
+"name": "skirt ring frame, web",
+"mat": "steel",
+"grade": "D",
+"n": 16,
+"tri": 424
+},
+{
+"name": "skirt ring frame, inner strip",
+"mat": "steel",
+"grade": "D",
+"n": 16,
+"tri": 100
+},
+{
+"name": "skirt frame splice plate",
+"mat": "machined",
+"grade": "D",
+"n": 18,
+"tri": 44
+},
+{
+"name": "skirt splice screw",
+"mat": "forged",
+"grade": "D",
+"n": 144,
+"tri": 80
+},
+{
+"name": "skirt ring frame, web",
+"mat": "steel",
+"grade": "D",
+"n": 16,
+"tri": 424
+},
+{
+"name": "skirt ring frame, inner strip",
+"mat": "steel",
+"grade": "D",
+"n": 16,
+"tri": 100
+},
+{
+"name": "skirt frame splice plate",
+"mat": "machined",
+"grade": "D",
+"n": 18,
+"tri": 44
+},
+{
+"name": "skirt splice screw",
+"mat": "forged",
+"grade": "D",
+"n": 144,
+"tri": 80
+},
+{
+"name": "skirt ring frame, web",
+"mat": "steel",
+"grade": "D",
+"n": 20,
+"tri": 424
+},
+{
+"name": "skirt ring frame, inner strip",
+"mat": "steel",
+"grade": "D",
+"n": 20,
+"tri": 100
+},
+{
+"name": "skirt frame splice plate",
+"mat": "machined",
+"grade": "D",
+"n": 20,
+"tri": 44
+},
+{
+"name": "skirt splice screw",
+"mat": "forged",
+"grade": "D",
+"n": 160,
+"tri": 80
+},
+{
+"name": "skirt bottom ring",
+"mat": "steel",
+"grade": "D",
+"n": 20,
+"tri": 224
+},
+{
+"name": "skirt bottom ring bolt",
+"mat": "machined",
+"grade": "D",
+"n": 120,
+"tri": 228
+},
+{
+"name": "skirt pipe, long bend",
+"mat": "steel",
+"grade": "D",
+"n": 10,
+"tri": 280
+},
+{
+"name": "skirt pipe coupling",
+"mat": "machined",
+"grade": "D",
+"n": 10,
+"tri": 136
+},
+{
+"name": "skirt pipe clamp",
+"mat": "galv",
+"grade": "D",
+"n": 40,
+"tri": 296
+},
+{
+"name": "skirt pipe, long bend",
+"mat": "steel",
+"grade": "D",
+"n": 10,
+"tri": 280
+},
+{
+"name": "skirt pipe coupling",
+"mat": "machined",
+"grade": "D",
+"n": 10,
+"tri": 136
+},
+{
+"name": "skirt pipe clamp",
+"mat": "galv",
+"grade": "D",
+"n": 40,
+"tri": 296
+},
+{
+"name": "skirt pipe, long bend",
+"mat": "copper",
+"grade": "D",
+"n": 10,
+"tri": 280
+},
+{
+"name": "skirt pipe coupling",
+"mat": "machined",
+"grade": "D",
+"n": 10,
+"tri": 136
+},
+{
+"name": "skirt pipe clamp",
+"mat": "galv",
+"grade": "D",
+"n": 40,
+"tri": 296
+},
+{
+"name": "skirt pipe, long bend",
+"mat": "steel",
+"grade": "D",
+"n": 10,
+"tri": 280
+},
+{
+"name": "skirt pipe coupling",
+"mat": "machined",
+"grade": "D",
+"n": 10,
+"tri": 136
+},
+{
+"name": "skirt pipe clamp",
+"mat": "galv",
+"grade": "D",
+"n": 40,
+"tri": 296
+},
+{
+"name": "skirt pipe, long bend",
+"mat": "steel",
+"grade": "D",
+"n": 10,
+"tri": 280
+},
+{
+"name": "skirt pipe coupling",
+"mat": "machined",
+"grade": "D",
+"n": 10,
+"tri": 136
+},
+{
+"name": "skirt pipe clamp",
+"mat": "galv",
+"grade": "D",
+"n": 40,
+"tri": 296
+},
+{
+"name": "skirt pipe, long bend",
+"mat": "steel",
+"grade": "D",
+"n": 10,
+"tri": 280
+},
+{
+"name": "skirt pipe coupling",
+"mat": "machined",
+"grade": "D",
+"n": 10,
+"tri": 136
+},
+{
+"name": "skirt pipe clamp",
+"mat": "galv",
+"grade": "D",
+"n": 40,
+"tri": 296
+},
+{
+"name": "skirt pipe, long bend",
+"mat": "steel",
+"grade": "D",
+"n": 10,
+"tri": 280
+},
+{
+"name": "skirt pipe coupling",
+"mat": "machined",
+"grade": "D",
+"n": 10,
+"tri": 136
+},
+{
+"name": "skirt pipe clamp",
+"mat": "galv",
+"grade": "D",
+"n": 40,
+"tri": 296
+},
+{
+"name": "skirt pipe, long bend",
+"mat": "copper",
+"grade": "D",
+"n": 10,
+"tri": 280
+},
+{
+"name": "skirt pipe coupling",
+"mat": "machined",
+"grade": "D",
+"n": 10,
+"tri": 136
+},
+{
+"name": "skirt pipe clamp",
+"mat": "galv",
+"grade": "D",
+"n": 40,
+"tri": 296
+},
+{
+"name": "skirt pipe, long bend",
+"mat": "insul",
+"grade": "D",
+"n": 10,
+"tri": 280
+},
+{
+"name": "skirt pipe coupling",
+"mat": "machined",
+"grade": "D",
+"n": 10,
+"tri": 136
+},
+{
+"name": "skirt pipe clamp",
+"mat": "galv",
+"grade": "D",
+"n": 40,
+"tri": 296
+},
+{
+"name": "skirt pipe, long bend",
+"mat": "steel",
+"grade": "D",
+"n": 10,
+"tri": 280
+},
+{
+"name": "skirt pipe coupling",
+"mat": "machined",
+"grade": "D",
+"n": 10,
+"tri": 136
+},
+{
+"name": "skirt pipe clamp",
+"mat": "galv",
+"grade": "D",
+"n": 40,
+"tri": 296
+},
+{
+"name": "skirt pipe, long bend",
+"mat": "copper",
+"grade": "D",
+"n": 10,
+"tri": 280
+},
+{
+"name": "skirt pipe coupling",
+"mat": "machined",
+"grade": "D",
+"n": 10,
+"tri": 136
+},
+{
+"name": "skirt pipe clamp",
+"mat": "galv",
+"grade": "D",
+"n": 40,
+"tri": 296
+},
+{
+"name": "skirt cable tray",
+"mat": "galv",
+"grade": "D",
+"n": 20,
+"tri": 204
+},
+{
+"name": "skirt cable tray bracket",
+"mat": "galv",
+"grade": "D",
+"n": 60,
+"tri": 44
+},
+{
+"name": "skirt cable loom",
+"mat": "cable",
+"grade": "D",
+"n": 10,
+"tri": 1064
+},
+{
+"name": "skirt cable loom, braided",
+"mat": "braid",
+"grade": "D",
+"n": 10,
+"tri": 532
+},
+{
+"name": "skirt loom tie",
+"mat": "plastic",
+"grade": "D",
+"n": 90,
+"tri": 44
+},
+{
+"name": "skirt cable tray",
+"mat": "galv",
+"grade": "D",
+"n": 20,
+"tri": 204
+},
+{
+"name": "skirt cable tray bracket",
+"mat": "galv",
+"grade": "D",
+"n": 60,
+"tri": 44
+},
+{
+"name": "skirt cable loom",
+"mat": "cable",
+"grade": "D",
+"n": 10,
+"tri": 1064
+},
+{
+"name": "skirt cable loom, braided",
+"mat": "braid",
+"grade": "D",
+"n": 10,
+"tri": 532
+},
+{
+"name": "skirt loom tie",
+"mat": "plastic",
+"grade": "D",
+"n": 90,
+"tri": 44
+},
+{
+"name": "skirt pipe, upright",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 280
+},
+{
+"name": "skirt upright pipe clamp",
+"mat": "galv",
+"grade": "D",
+"n": 12,
+"tri": 296
+},
+{
+"name": "skirt upright pipe coupling",
+"mat": "machined",
+"grade": "D",
+"n": 6,
+"tri": 136
+},
+{
+"name": "skirt pipe, upright",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 280
+},
+{
+"name": "skirt upright pipe clamp",
+"mat": "galv",
+"grade": "D",
+"n": 12,
+"tri": 296
+},
+{
+"name": "skirt upright pipe coupling",
+"mat": "machined",
+"grade": "D",
+"n": 6,
+"tri": 136
+},
+{
+"name": "skirt pipe, upright",
+"mat": "insul",
+"grade": "D",
+"n": 3,
+"tri": 280
+},
+{
+"name": "skirt upright pipe clamp",
+"mat": "galv",
+"grade": "D",
+"n": 15,
+"tri": 296
+},
+{
+"name": "skirt upright pipe coupling",
+"mat": "machined",
+"grade": "D",
+"n": 6,
+"tri": 136
+},
+{
+"name": "skirt pipe, upright",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 280
+},
+{
+"name": "skirt upright pipe clamp",
+"mat": "galv",
+"grade": "D",
+"n": 12,
+"tri": 296
+},
+{
+"name": "skirt upright pipe coupling",
+"mat": "machined",
+"grade": "D",
+"n": 6,
+"tri": 136
+},
+{
+"name": "skirt pipe, upright",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 280
+},
+{
+"name": "skirt upright pipe clamp",
+"mat": "galv",
+"grade": "D",
+"n": 15,
+"tri": 296
+},
+{
+"name": "skirt upright pipe coupling",
+"mat": "machined",
+"grade": "D",
+"n": 6,
+"tri": 136
+},
+{
+"name": "skirt pipe, upright",
+"mat": "copper",
+"grade": "D",
+"n": 3,
+"tri": 280
+},
+{
+"name": "skirt upright pipe clamp",
+"mat": "galv",
+"grade": "D",
+"n": 12,
+"tri": 296
+},
+{
+"name": "skirt upright pipe coupling",
+"mat": "machined",
+"grade": "D",
+"n": 6,
+"tri": 136
+},
+{
+"name": "skirt pipe, upright",
+"mat": "copper",
+"grade": "D",
+"n": 3,
+"tri": 280
+},
+{
+"name": "skirt upright pipe clamp",
+"mat": "galv",
+"grade": "D",
+"n": 12,
+"tri": 296
+},
+{
+"name": "skirt upright pipe coupling",
+"mat": "machined",
+"grade": "D",
+"n": 6,
+"tri": 136
+},
+{
+"name": "skirt pipe, upright",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 280
+},
+{
+"name": "skirt upright pipe clamp",
+"mat": "galv",
+"grade": "D",
+"n": 15,
+"tri": 296
+},
+{
+"name": "skirt upright pipe coupling",
+"mat": "machined",
+"grade": "D",
+"n": 6,
+"tri": 136
+},
+{
+"name": "skirt pipe, upright",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 280
+},
+{
+"name": "skirt upright pipe clamp",
+"mat": "galv",
+"grade": "D",
+"n": 12,
+"tri": 296
+},
+{
+"name": "skirt upright pipe coupling",
+"mat": "machined",
+"grade": "D",
+"n": 6,
+"tri": 136
+},
+{
+"name": "skirt pipe, upright",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 280
+},
+{
+"name": "skirt upright pipe clamp",
+"mat": "galv",
+"grade": "D",
+"n": 9,
+"tri": 296
+},
+{
+"name": "skirt upright pipe coupling",
+"mat": "machined",
+"grade": "D",
+"n": 6,
+"tri": 136
+},
+{
+"name": "skirt pipe, upright",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 280
+},
+{
+"name": "skirt upright pipe clamp",
+"mat": "galv",
+"grade": "D",
+"n": 9,
+"tri": 296
+},
+{
+"name": "skirt upright pipe coupling",
+"mat": "machined",
+"grade": "D",
+"n": 6,
+"tri": 136
+},
+{
+"name": "skirt tall bottle",
+"mat": "paint_black",
+"grade": "D",
+"n": 12,
+"tri": 784
+},
+{
+"name": "skirt bottle strap",
+"mat": "machined",
+"grade": "D",
+"n": 24,
+"tri": 300
+},
+{
+"name": "skirt bottle cradle",
+"mat": "galv",
+"grade": "D",
+"n": 24,
+"tri": 204
+},
+{
+"name": "skirt cradle bolt",
+"mat": "forged",
+"grade": "D",
+"n": 96,
+"tri": 80
+},
+{
+"name": "skirt bottle neck fitting",
+"mat": "brass",
+"grade": "D",
+"n": 12,
+"tri": 188
+},
+{
+"name": "skirt bottle pipe",
+"mat": "steel",
+"grade": "D",
+"n": 12,
+"tri": 224
+},
+{
+"name": "skirt bottle label",
+"mat": "plate",
+"grade": "D",
+"n": 12,
+"tri": 84
+},
+{
+"name": "skirt slim bottle",
+"mat": "steel",
+"grade": "D",
+"n": 15,
+"tri": 784
+},
+{
+"name": "skirt bottle strap",
+"mat": "machined",
+"grade": "D",
+"n": 30,
+"tri": 300
+},
+{
+"name": "skirt bottle cradle",
+"mat": "galv",
+"grade": "D",
+"n": 30,
+"tri": 204
+},
+{
+"name": "skirt cradle bolt",
+"mat": "forged",
+"grade": "D",
+"n": 120,
+"tri": 80
+},
+{
+"name": "skirt bottle neck fitting",
+"mat": "machined",
+"grade": "D",
+"n": 15,
+"tri": 188
+},
+{
+"name": "skirt bottle pipe",
+"mat": "steel",
+"grade": "D",
+"n": 15,
+"tri": 224
+},
+{
+"name": "skirt bottle label",
+"mat": "plate",
+"grade": "D",
+"n": 15,
+"tri": 84
+},
+{
+"name": "skirt upper bottle",
+"mat": "paint_white",
+"grade": "D",
+"n": 16,
+"tri": 784
+},
+{
+"name": "skirt bottle strap",
+"mat": "machined",
+"grade": "D",
+"n": 32,
+"tri": 300
+},
+{
+"name": "skirt bottle cradle",
+"mat": "galv",
+"grade": "D",
+"n": 32,
+"tri": 204
+},
+{
+"name": "skirt cradle bolt",
+"mat": "forged",
+"grade": "D",
+"n": 128,
+"tri": 80
+},
+{
+"name": "skirt bottle neck fitting",
+"mat": "brass",
+"grade": "D",
+"n": 16,
+"tri": 188
+},
+{
+"name": "skirt bottle pipe",
+"mat": "steel",
+"grade": "D",
+"n": 16,
+"tri": 224
+},
+{
+"name": "skirt bottle label",
+"mat": "plate",
+"grade": "D",
+"n": 16,
+"tri": 84
+},
+{
+"name": "skirt junction box",
+"mat": "paint_grey",
+"grade": "D",
+"n": 3,
+"tri": 44
+},
+{
+"name": "skirt junction box lid",
+"mat": "machined",
+"grade": "D",
+"n": 3,
+"tri": 44
+},
+{
+"name": "skirt box lid screw",
+"mat": "forged",
+"grade": "D",
+"n": 72,
+"tri": 80
+},
+{
+"name": "skirt box foot",
+"mat": "galv",
+"grade": "D",
+"n": 12,
+"tri": 44
+},
+{
+"name": "skirt box data plate",
+"mat": "plate",
+"grade": "D",
+"n": 3,
+"tri": 44
+},
+{
+"name": "skirt box plug",
+"mat": "machined",
+"grade": "D",
+"n": 21,
+"tri": 304
+},
+{
+"name": "skirt box cable",
+"mat": "cable",
+"grade": "D",
+"n": 3,
+"tri": 980
+},
+{
+"name": "skirt junction box",
+"mat": "paint_grey",
+"grade": "D",
+"n": 3,
+"tri": 44
+},
+{
+"name": "skirt junction box lid",
+"mat": "machined",
+"grade": "D",
+"n": 3,
+"tri": 44
+},
+{
+"name": "skirt box lid screw",
+"mat": "forged",
+"grade": "D",
+"n": 48,
+"tri": 80
+},
+{
+"name": "skirt box foot",
+"mat": "galv",
+"grade": "D",
+"n": 12,
+"tri": 44
+},
+{
+"name": "skirt box data plate",
+"mat": "plate",
+"grade": "D",
+"n": 3,
+"tri": 44
+},
+{
+"name": "skirt box plug",
+"mat": "machined",
+"grade": "D",
+"n": 12,
+"tri": 304
+},
+{
+"name": "skirt box cable",
+"mat": "cable",
+"grade": "D",
+"n": 3,
+"tri": 560
+},
+{
+"name": "skirt junction box",
+"mat": "paint_grey",
+"grade": "D",
+"n": 3,
+"tri": 44
+},
+{
+"name": "skirt junction box lid",
+"mat": "machined",
+"grade": "D",
+"n": 3,
+"tri": 44
+},
+{
+"name": "skirt box lid screw",
+"mat": "forged",
+"grade": "D",
+"n": 60,
+"tri": 80
+},
+{
+"name": "skirt box foot",
+"mat": "galv",
+"grade": "D",
+"n": 12,
+"tri": 44
+},
+{
+"name": "skirt box data plate",
+"mat": "plate",
+"grade": "D",
+"n": 3,
+"tri": 44
+},
+{
+"name": "skirt box plug",
+"mat": "machined",
+"grade": "D",
+"n": 15,
+"tri": 304
+},
+{
+"name": "skirt box cable",
+"mat": "cable",
+"grade": "D",
+"n": 3,
+"tri": 700
+},
+{
+"name": "skirt junction box",
+"mat": "paint_grey",
+"grade": "D",
+"n": 4,
+"tri": 44
+},
+{
+"name": "skirt junction box lid",
+"mat": "machined",
+"grade": "D",
+"n": 4,
+"tri": 44
+},
+{
+"name": "skirt box lid screw",
+"mat": "forged",
+"grade": "D",
+"n": 88,
+"tri": 80
+},
+{
+"name": "skirt box foot",
+"mat": "galv",
+"grade": "D",
+"n": 16,
+"tri": 44
+},
+{
+"name": "skirt box data plate",
+"mat": "plate",
+"grade": "D",
+"n": 4,
+"tri": 44
+},
+{
+"name": "skirt box plug",
+"mat": "machined",
+"grade": "D",
+"n": 24,
+"tri": 304
+},
+{
+"name": "skirt box cable",
+"mat": "cable",
+"grade": "D",
+"n": 4,
+"tri": 840
+},
+{
+"name": "skirt junction box",
+"mat": "paint_grey",
+"grade": "D",
+"n": 9,
+"tri": 44
+},
+{
+"name": "skirt junction box lid",
+"mat": "machined",
+"grade": "D",
+"n": 9,
+"tri": 44
+},
+{
+"name": "skirt box lid screw",
+"mat": "forged",
+"grade": "D",
+"n": 173,
+"tri": 80
+},
+{
+"name": "skirt box foot",
+"mat": "galv",
+"grade": "D",
+"n": 34,
+"tri": 44
+},
+{
+"name": "skirt box data plate",
+"mat": "plate",
+"grade": "D",
+"n": 9,
+"tri": 44
+},
+{
+"name": "skirt box plug",
+"mat": "machined",
+"grade": "D",
+"n": 36,
+"tri": 304
+},
+{
+"name": "skirt box cable",
+"mat": "cable",
+"grade": "D",
+"n": 9,
+"tri": 560
+},
+{
+"name": "skirt junction box",
+"mat": "paint_grey",
+"grade": "D",
+"n": 6,
+"tri": 44
+},
+{
+"name": "skirt junction box lid",
+"mat": "machined",
+"grade": "D",
+"n": 6,
+"tri": 44
+},
+{
+"name": "skirt box lid screw",
+"mat": "forged",
+"grade": "D",
+"n": 72,
+"tri": 80
+},
+{
+"name": "skirt box foot",
+"mat": "galv",
+"grade": "D",
+"n": 24,
+"tri": 44
+},
+{
+"name": "skirt box data plate",
+"mat": "plate",
+"grade": "D",
+"n": 6,
+"tri": 44
+},
+{
+"name": "skirt box plug",
+"mat": "machined",
+"grade": "D",
+"n": 18,
+"tri": 304
+},
+{
+"name": "skirt box cable",
+"mat": "cable",
+"grade": "D",
+"n": 6,
+"tri": 420
+},
+{
+"name": "shield beam, web",
+"mat": "steel",
+"grade": "D",
+"n": 9,
+"tri": 792
+},
+{
+"name": "shield beam, strips",
+"mat": "steel",
+"grade": "D",
+"n": 9,
+"tri": 88
+},
+{
+"name": "skirt beam shoe",
+"mat": "machined",
+"grade": "D",
+"n": 9,
+"tri": 84
+},
+{
+"name": "skirt beam shoe bolt",
+"mat": "forged",
+"grade": "D",
+"n": 54,
+"tri": 80
+},
+{
+"name": "pipe along the beam",
+"mat": "steel",
+"grade": "D",
+"n": 9,
+"tri": 352
+},
+{
+"name": "beam pipe clamp",
+"mat": "galv",
+"grade": "D",
+"n": 36,
+"tri": 296
+},
+{
+"name": "pipe along the beam",
+"mat": "steel",
+"grade": "D",
+"n": 9,
+"tri": 352
+},
+{
+"name": "beam pipe clamp",
+"mat": "galv",
+"grade": "D",
+"n": 36,
+"tri": 296
+},
+{
+"name": "pipe along the beam",
+"mat": "braid",
+"grade": "D",
+"n": 9,
+"tri": 352
+},
+{
+"name": "beam pipe clamp",
+"mat": "galv",
+"grade": "D",
+"n": 36,
+"tri": 296
+},
+{
+"name": "pipe along the beam",
+"mat": "copper",
+"grade": "D",
+"n": 9,
+"tri": 352
+},
+{
+"name": "beam pipe clamp",
+"mat": "galv",
+"grade": "D",
+"n": 36,
+"tri": 296
+},
+{
+"name": "bay shield plate",
+"mat": "plate",
+"grade": "D",
+"n": 3,
+"tri": 180
+},
+{
+"name": "bay shield, rolled rim",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 684
+},
+{
+"name": "bay shield screw",
+"mat": "machined",
+"grade": "D",
+"n": 102,
+"tri": 80
+},
+{
+"name": "access cover",
+"mat": "machined",
+"grade": "D",
+"n": 3,
+"tri": 44
+},
+{
+"name": "access cover screw",
+"mat": "forged",
+"grade": "D",
+"n": 48,
+"tri": 80
+},
+{
+"name": "access cover handle",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 160
+},
+{
+"name": "data plate on a cover",
+"mat": "plate",
+"grade": "D",
+"n": 3,
+"tri": 44
+},
+{
+"name": "louvred vent",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 192
+},
+{
+"name": "bay shield plate",
+"mat": "plate",
+"grade": "D",
+"n": 3,
+"tri": 180
+},
+{
+"name": "bay shield, rolled rim",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 744
+},
+{
+"name": "bay shield screw",
+"mat": "machined",
+"grade": "D",
+"n": 108,
+"tri": 80
+},
+{
+"name": "access cover",
+"mat": "machined",
+"grade": "D",
+"n": 3,
+"tri": 44
+},
+{
+"name": "access cover screw",
+"mat": "forged",
+"grade": "D",
+"n": 48,
+"tri": 80
+},
+{
+"name": "access cover handle",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 160
+},
+{
+"name": "data plate on a cover",
+"mat": "plate",
+"grade": "D",
+"n": 3,
+"tri": 44
+},
+{
+"name": "louvred vent",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 192
+},
+{
+"name": "bay shield plate",
+"mat": "plate",
+"grade": "D",
+"n": 3,
+"tri": 180
+},
+{
+"name": "bay shield, rolled rim",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 480
+},
+{
+"name": "bay shield screw",
+"mat": "machined",
+"grade": "D",
+"n": 69,
+"tri": 80
+},
+{
+"name": "beam hanger rod",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 184
+},
+{
+"name": "beam hanger rod",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 184
+},
+{
+"name": "beam hanger rod",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 184
+},
+{
+"name": "beam hanger rod",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 184
+},
+{
+"name": "beam hanger rod",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 184
+},
+{
+"name": "beam hanger rod",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 184
+},
+{
+"name": "beam hanger rod",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 184
+},
+{
+"name": "beam hanger rod",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 184
+},
+{
+"name": "beam hanger rod",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 184
+},
+{
+"name": "beam hanger rod",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 184
+},
+{
+"name": "beam hanger rod",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 184
+},
+{
+"name": "beam hanger rod",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 184
+},
+{
+"name": "beam hanger rod",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 184
+},
+{
+"name": "beam hanger rod",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 184
+},
+{
+"name": "beam hanger rod",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 184
+},
+{
+"name": "beam hanger rod",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 184
+},
+{
+"name": "beam hanger rod",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 184
+},
+{
+"name": "beam hanger rod",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 184
+},
+{
+"name": "large curved pipe",
+"mat": "insul",
+"grade": "D",
+"n": 3,
+"tri": 734
+},
+{
+"name": "collar on a large curved pipe",
+"mat": "machined",
+"grade": "D",
+"n": 9,
+"tri": 448
+},
+{
+"name": "flange pair on a large curved pipe",
+"mat": "machined",
+"grade": "D",
+"n": 6,
+"tri": 672
+},
+{
+"name": "bolts of a large flange pair",
+"mat": "forged",
+"grade": "D",
+"n": 6,
+"tri": 2240
+},
+{
+"name": "large curved pipe",
+"mat": "insul",
+"grade": "D",
+"n": 3,
+"tri": 730
+},
+{
+"name": "boss where a pipe meets the dome",
+"mat": "machined",
+"grade": "D",
+"n": 3,
+"tri": 358
+},
+{
+"name": "collar on a large curved pipe",
+"mat": "machined",
+"grade": "D",
+"n": 15,
+"tri": 448
+},
+{
+"name": "flange pair on a large curved pipe",
+"mat": "machined",
+"grade": "D",
+"n": 9,
+"tri": 672
+},
+{
+"name": "bolts of a large flange pair",
+"mat": "forged",
+"grade": "D",
+"n": 9,
+"tri": 2240
+},
+{
+"name": "large curved pipe",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 732
+},
+{
+"name": "boss where a pipe meets the dome",
+"mat": "machined",
+"grade": "D",
+"n": 3,
+"tri": 380
+},
+{
+"name": "collar on a large curved pipe",
+"mat": "machined",
+"grade": "D",
+"n": 9,
+"tri": 448
+},
+{
+"name": "flange pair on a large curved pipe",
+"mat": "machined",
+"grade": "D",
+"n": 6,
+"tri": 672
+},
+{
+"name": "bolts of a large flange pair",
+"mat": "forged",
+"grade": "D",
+"n": 6,
+"tri": 2240
+},
+{
+"name": "large curved pipe",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 1382
+},
+{
+"name": "boss where a pipe meets the dome",
+"mat": "machined",
+"grade": "D",
+"n": 3,
+"tri": 336
+},
+{
+"name": "boss where a pipe meets the dome",
+"mat": "machined",
+"grade": "D",
+"n": 3,
+"tri": 340
+},
+{
+"name": "collar on a large curved pipe",
+"mat": "machined",
+"grade": "D",
+"n": 24,
+"tri": 448
+},
+{
+"name": "flange pair on a large curved pipe",
+"mat": "machined",
+"grade": "D",
+"n": 15,
+"tri": 672
+},
+{
+"name": "bolts of a large flange pair",
+"mat": "forged",
+"grade": "D",
+"n": 15,
+"tri": 2240
+},
+{
+"name": "large curved pipe",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 738
+},
+{
+"name": "boss where a pipe meets the dome",
+"mat": "machined",
+"grade": "D",
+"n": 3,
+"tri": 340
+},
+{
+"name": "boss where a pipe meets the dome",
+"mat": "machined",
+"grade": "D",
+"n": 3,
+"tri": 352
+},
+{
+"name": "collar on a large curved pipe",
+"mat": "machined",
+"grade": "D",
+"n": 21,
+"tri": 448
+},
+{
+"name": "flange pair on a large curved pipe",
+"mat": "machined",
+"grade": "D",
+"n": 15,
+"tri": 672
+},
+{
+"name": "bolts of a large flange pair",
+"mat": "forged",
+"grade": "D",
+"n": 15,
+"tri": 2240
+},
+{
+"name": "large curved pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 1036
+},
+{
+"name": "boss where a pipe meets the dome",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 372
+},
+{
+"name": "collar on a large curved pipe",
+"mat": "machined",
+"grade": "D",
+"n": 3,
+"tri": 448
+},
+{
+"name": "flange pair on a large curved pipe",
+"mat": "machined",
+"grade": "D",
+"n": 2,
+"tri": 672
+},
+{
+"name": "bolts of a large flange pair",
+"mat": "forged",
+"grade": "D",
+"n": 2,
+"tri": 2240
+},
+{
+"name": "large curved pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 1036
+},
+{
+"name": "boss where a pipe meets the dome",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 372
+},
+{
+"name": "collar on a large curved pipe",
+"mat": "machined",
+"grade": "D",
+"n": 3,
+"tri": 448
+},
+{
+"name": "flange pair on a large curved pipe",
+"mat": "machined",
+"grade": "D",
+"n": 2,
+"tri": 672
+},
+{
+"name": "bolts of a large flange pair",
+"mat": "forged",
+"grade": "D",
+"n": 2,
+"tri": 2240
+},
+{
+"name": "large curved pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 1036
+},
+{
+"name": "boss where a pipe meets the dome",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 372
+},
+{
+"name": "collar on a large curved pipe",
+"mat": "machined",
+"grade": "D",
+"n": 3,
+"tri": 448
+},
+{
+"name": "flange pair on a large curved pipe",
+"mat": "machined",
+"grade": "D",
+"n": 2,
+"tri": 672
+},
+{
+"name": "bolts of a large flange pair",
+"mat": "forged",
+"grade": "D",
+"n": 2,
+"tri": 2240
+},
+{
+"name": "insulated ring pipe",
+"mat": "insul",
+"grade": "D",
+"n": 10,
+"tri": 384
+},
+{
+"name": "ring pipe band",
+"mat": "machined",
+"grade": "D",
+"n": 40,
+"tri": 160
+},
+{
+"name": "ring pipe hanger",
+"mat": "galv",
+"grade": "D",
+"n": 40,
+"tri": 44
+},
+{
+"name": "cross tube between beams",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 32
+},
+{
+"name": "cross tube corner plate",
+"mat": "machined",
+"grade": "D",
+"n": 6,
+"tri": 44
+},
+{
+"name": "corner plate bolt",
+"mat": "forged",
+"grade": "D",
+"n": 24,
+"tri": 80
+},
+{
+"name": "cross tube between beams",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 32
+},
+{
+"name": "cross tube corner plate",
+"mat": "machined",
+"grade": "D",
+"n": 6,
+"tri": 44
+},
+{
+"name": "corner plate bolt",
+"mat": "forged",
+"grade": "D",
+"n": 24,
+"tri": 80
+},
+{
+"name": "cross tube between beams",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 32
+},
+{
+"name": "cross tube corner plate",
+"mat": "machined",
+"grade": "D",
+"n": 6,
+"tri": 44
+},
+{
+"name": "corner plate bolt",
+"mat": "forged",
+"grade": "D",
+"n": 24,
+"tri": 80
+},
+{
+"name": "cross tube between beams",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 32
+},
+{
+"name": "cross tube corner plate",
+"mat": "machined",
+"grade": "D",
+"n": 6,
+"tri": 44
+},
+{
+"name": "corner plate bolt",
+"mat": "forged",
+"grade": "D",
+"n": 24,
+"tri": 80
+},
+{
+"name": "cross tube between beams",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 32
+},
+{
+"name": "cross tube corner plate",
+"mat": "machined",
+"grade": "D",
+"n": 6,
+"tri": 44
+},
+{
+"name": "corner plate bolt",
+"mat": "forged",
+"grade": "D",
+"n": 24,
+"tri": 80
+},
+{
+"name": "cross tube between beams",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 32
+},
+{
+"name": "cross tube corner plate",
+"mat": "machined",
+"grade": "D",
+"n": 6,
+"tri": 44
+},
+{
+"name": "corner plate bolt",
+"mat": "forged",
+"grade": "D",
+"n": 24,
+"tri": 80
+},
+{
+"name": "cross brace, flat bar",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 44
+},
+{
+"name": "cross brace, flat bar",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 44
+},
+{
+"name": "cross brace, flat bar",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 44
+},
+{
+"name": "cross brace, flat bar",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 44
+},
+{
+"name": "round bottle",
+"mat": "steel",
+"grade": "D",
+"n": 6,
+"tri": 1840
+},
+{
+"name": "round bottle weld",
+"mat": "weld",
+"grade": "D",
+"n": 6,
+"tri": 720
+},
+{
+"name": "round bottle strap",
+"mat": "machined",
+"grade": "D",
+"n": 12,
+"tri": 428
+},
+{
+"name": "round bottle foot plate",
+"mat": "galv",
+"grade": "D",
+"n": 6,
+"tri": 44
+},
+{
+"name": "foot plate bolt",
+"mat": "forged",
+"grade": "D",
+"n": 24,
+"tri": 80
+},
+{
+"name": "round bottle neck",
+"mat": "brass",
+"grade": "D",
+"n": 6,
+"tri": 252
+},
+{
+"name": "round bottle pipe",
+"mat": "steel",
+"grade": "D",
+"n": 6,
+"tri": 272
+},
+{
+"name": "round bottle label",
+"mat": "plate",
+"grade": "D",
+"n": 6,
+"tri": 44
+},
+{
+"name": "lying bottle",
+"mat": "paint_black",
+"grade": "D",
+"n": 12,
+"tri": 784
+},
+{
+"name": "lying bottle strap",
+"mat": "machined",
+"grade": "D",
+"n": 24,
+"tri": 300
+},
+{
+"name": "lying bottle hanger plate",
+"mat": "galv",
+"grade": "D",
+"n": 12,
+"tri": 44
+},
+{
+"name": "lying bottle bolt",
+"mat": "forged",
+"grade": "D",
+"n": 36,
+"tri": 80
+},
+{
+"name": "lying bottle neck",
+"mat": "brass",
+"grade": "D",
+"n": 12,
+"tri": 172
+},
+{
+"name": "lying bottle pipe",
+"mat": "steel",
+"grade": "D",
+"n": 6,
+"tri": 272
+},
+{
+"name": "hung box",
+"mat": "paint_grey",
+"grade": "D",
+"n": 6,
+"tri": 44
+},
+{
+"name": "hung box lid",
+"mat": "machined",
+"grade": "D",
+"n": 6,
+"tri": 44
+},
+{
+"name": "hung box lid screw",
+"mat": "forged",
+"grade": "D",
+"n": 108,
+"tri": 80
+},
+{
+"name": "hung box data plate",
+"mat": "plate",
+"grade": "D",
+"n": 6,
+"tri": 44
+},
+{
+"name": "hung box ribs",
+"mat": "machined",
+"grade": "D",
+"n": 6,
+"tri": 132
+},
+{
+"name": "hung box plug",
+"mat": "machined",
+"grade": "D",
+"n": 30,
+"tri": 304
+},
+{
+"name": "hung box cable",
+"mat": "cable",
+"grade": "D",
+"n": 6,
+"tri": 1190
+},
+{
+"name": "pipe round the shield edge",
+"mat": "insul",
+"grade": "D",
+"n": 3,
+"tri": 440
+},
+{
+"name": "shield edge pipe clamp",
+"mat": "galv",
+"grade": "D",
+"n": 21,
+"tri": 296
+},
+{
+"name": "pipe round the shield edge",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 440
+},
+{
+"name": "shield edge pipe clamp",
+"mat": "galv",
+"grade": "D",
+"n": 21,
+"tri": 296
+},
+{
+"name": "pipe round the shield edge",
+"mat": "copper",
+"grade": "D",
+"n": 3,
+"tri": 440
+},
+{
+"name": "shield edge pipe clamp",
+"mat": "galv",
+"grade": "D",
+"n": 21,
+"tri": 296
+},
+{
+"name": "flanged block",
+"mat": "machined",
+"grade": "D",
+"n": 24,
+"tri": 436
+},
+{
+"name": "flanged block, round cap",
+"mat": "paint_grey",
+"grade": "D",
+"n": 24,
+"tri": 432
+},
+{
+"name": "flanged block, flange pair",
+"mat": "machined",
+"grade": "D",
+"n": 48,
+"tri": 672
+},
+{
+"name": "flanged block, flange bolts",
+"mat": "forged",
+"grade": "D",
+"n": 48,
+"tri": 1280
+},
+{
+"name": "flanged block, cap screw",
+"mat": "forged",
+"grade": "D",
+"n": 144,
+"tri": 80
+},
+{
+"name": "small pipe from a block to the dome",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 476
+},
+{
+"name": "small pipe from a block to the dome",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 478
+},
+{
+"name": "small pipe from a block to the dome",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 486
+},
+{
+"name": "small pipe from a block to the dome",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 486
+},
+{
+"name": "small pipe from a block to the dome",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 480
+},
+{
+"name": "small pipe from a block to the dome",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 486
+},
+{
+"name": "small pipe from a block to the dome",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 480
+},
+{
+"name": "small pipe from a block to the dome",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 478
+},
+{
+"name": "small pipe between blocks",
+"mat": "steel",
+"grade": "D",
+"n": 24,
+"tri": 280
+},
+{
+"name": "flanged block cable",
+"mat": "cable",
+"grade": "D",
+"n": 24,
+"tri": 204
+},
+{
+"name": "skirt wall blanket",
+"mat": "insul",
+"grade": "D",
+"n": 56,
+"tri": 1424
+},
+{
+"name": "skirt wall blanket stitches",
+"mat": "cable",
+"grade": "D",
+"n": 56,
+"tri": 1104
+},
+{
+"name": "skirt wall blanket button",
+"mat": "machined",
+"grade": "D",
+"n": 224,
+"tri": 40
+},
+{
+"name": "shield seam strip",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "seam strip screw",
+"mat": "forged",
+"grade": "D",
+"n": 32,
+"tri": 80
+},
+{
+"name": "shield seam strip",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "seam strip screw",
+"mat": "forged",
+"grade": "D",
+"n": 32,
+"tri": 80
+},
+{
+"name": "shield seam strip",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "seam strip screw",
+"mat": "forged",
+"grade": "D",
+"n": 32,
+"tri": 80
+},
+{
+"name": "shield seam strip, short",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "seam strip screw",
+"mat": "forged",
+"grade": "D",
+"n": 12,
+"tri": 80
+},
+{
+"name": "shield seam strip, short",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "seam strip screw",
+"mat": "forged",
+"grade": "D",
+"n": 12,
+"tri": 80
+},
+{
+"name": "shield seam strip, short",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "seam strip screw",
+"mat": "forged",
+"grade": "D",
+"n": 12,
+"tri": 80
+},
+{
+"name": "pressed rib in the shield",
+"mat": "plate",
+"grade": "D",
+"n": 18,
+"tri": 96
+},
+{
+"name": "access cover",
+"mat": "machined",
+"grade": "D",
+"n": 3,
+"tri": 44
+},
+{
+"name": "access cover screw",
+"mat": "forged",
+"grade": "D",
+"n": 24,
+"tri": 80
+},
+{
+"name": "data plate on a cover",
+"mat": "plate",
+"grade": "D",
+"n": 3,
+"tri": 44
+},
+{
+"name": "shield centre cap",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 368
+},
+{
+"name": "centre cap bolt",
+"mat": "forged",
+"grade": "D",
+"n": 12,
+"tri": 80
+},
+{
+"name": "bell wire",
+"mat": "braid",
+"grade": "D",
+"n": 3,
+"tri": 312
+},
+{
+"name": "bell wire clip",
+"mat": "machined",
+"grade": "D",
+"n": 66,
+"tri": 44
+},
+{
+"name": "bell wire end pad",
+"mat": "machined",
+"grade": "D",
+"n": 3,
+"tri": 44
+},
+{
+"name": "bell wire",
+"mat": "braid",
+"grade": "D",
+"n": 3,
+"tri": 312
+},
+{
+"name": "bell wire clip",
+"mat": "machined",
+"grade": "D",
+"n": 66,
+"tri": 44
+},
+{
+"name": "bell wire end pad",
+"mat": "machined",
+"grade": "D",
+"n": 3,
+"tri": 44
+},
+{
+"name": "bell wire",
+"mat": "braid",
+"grade": "D",
+"n": 3,
+"tri": 312
+},
+{
+"name": "bell wire clip",
+"mat": "machined",
+"grade": "D",
+"n": 66,
+"tri": 44
+},
+{
+"name": "bell wire end pad",
+"mat": "machined",
+"grade": "D",
+"n": 3,
+"tri": 44
+},
+{
+"name": "bell wire",
+"mat": "braid",
+"grade": "D",
+"n": 3,
+"tri": 312
+},
+{
+"name": "bell wire clip",
+"mat": "machined",
+"grade": "D",
+"n": 33,
+"tri": 44
+},
+{
+"name": "bell wire end pad",
+"mat": "machined",
+"grade": "D",
+"n": 3,
+"tri": 44
+},
+{
+"name": "bell wire",
+"mat": "braid",
+"grade": "D",
+"n": 3,
+"tri": 312
+},
+{
+"name": "bell wire clip",
+"mat": "machined",
+"grade": "D",
+"n": 33,
+"tri": 44
+},
+{
+"name": "bell wire end pad",
+"mat": "machined",
+"grade": "D",
+"n": 3,
+"tri": 44
+},
+{
+"name": "side strut",
+"mat": "steel",
+"grade": "C",
+"n": 1,
+"tri": 1120
+},
+{
+"name": "clevis",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 228
+},
+{
+"name": "clevis",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 228
+},
+{
+"name": "side strut",
+"mat": "steel",
+"grade": "C",
+"n": 1,
+"tri": 1120
+},
+{
+"name": "clevis",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 228
+},
+{
+"name": "clevis",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 228
+},
+{
+"name": "side strut",
+"mat": "steel",
+"grade": "C",
+"n": 1,
+"tri": 1120
+},
+{
+"name": "clevis",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 228
+},
+{
+"name": "clevis",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 228
+},
+{
+"name": "side strut",
+"mat": "steel",
+"grade": "C",
+"n": 1,
+"tri": 1120
+},
+{
+"name": "clevis",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 228
+},
+{
+"name": "clevis",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 228
+},
+{
+"name": "side strut",
+"mat": "steel",
+"grade": "C",
+"n": 1,
+"tri": 1120
+},
+{
+"name": "clevis",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 228
+},
+{
+"name": "clevis",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 228
+},
+{
+"name": "side strut",
+"mat": "steel",
+"grade": "C",
+"n": 1,
+"tri": 1120
+},
+{
+"name": "clevis",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 228
+},
+{
+"name": "clevis",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 228
+},
+{
+"name": "bell lug",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 132
+},
+{
+"name": "bell brace",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 1120
+},
+{
+"name": "skirt clevis for a bell brace",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 228
+},
+{
+"name": "bell brace",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 1120
+},
+{
+"name": "skirt clevis for a bell brace",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 228
+},
+{
+"name": "bell lug",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 132
+},
+{
+"name": "bell brace",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 1120
+},
+{
+"name": "skirt clevis for a bell brace",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 228
+},
+{
+"name": "bell brace",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 1120
+},
+{
+"name": "skirt clevis for a bell brace",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 228
+},
+{
+"name": "bell lug",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 132
+},
+{
+"name": "bell brace",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 1120
+},
+{
+"name": "skirt clevis for a bell brace",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 228
+},
+{
+"name": "bell brace",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 1120
+},
+{
+"name": "skirt clevis for a bell brace",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 228
+},
+{
+"name": "bell lug",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 132
+},
+{
+"name": "bell brace",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 1120
+},
+{
+"name": "skirt clevis for a bell brace",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 228
+},
+{
+"name": "bell brace",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 1120
+},
+{
+"name": "skirt clevis for a bell brace",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 228
+},
+{
+"name": "bell lug",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 132
+},
+{
+"name": "bell brace",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 1120
+},
+{
+"name": "skirt clevis for a bell brace",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 228
+},
+{
+"name": "bell brace",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 1120
+},
+{
+"name": "skirt clevis for a bell brace",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 228
+},
+{
+"name": "bell lug",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 132
+},
+{
+"name": "bell brace",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 1120
+},
+{
+"name": "skirt clevis for a bell brace",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 228
+},
+{
+"name": "bell brace",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 1120
+},
+{
+"name": "skirt clevis for a bell brace",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 228
+},
+{
+"name": "bell lug",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 132
+},
+{
+"name": "bell brace",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 1120
+},
+{
+"name": "skirt clevis for a bell brace",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 228
+},
+{
+"name": "bell brace",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 1120
+},
+{
+"name": "skirt clevis for a bell brace",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 228
+},
+{
+"name": "bell lug",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 132
+},
+{
+"name": "bell brace",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 1120
+},
+{
+"name": "skirt clevis for a bell brace",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 228
+},
+{
+"name": "bell brace",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 1120
+},
+{
+"name": "skirt clevis for a bell brace",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 228
+},
+{
+"name": "bell lug",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 132
+},
+{
+"name": "bell brace",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 1120
+},
+{
+"name": "skirt clevis for a bell brace",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 228
+},
+{
+"name": "bell brace",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 1120
+},
+{
+"name": "skirt clevis for a bell brace",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 228
+},
+{
+"name": "bell lug",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 132
+},
+{
+"name": "bell brace",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 1120
+},
+{
+"name": "skirt clevis for a bell brace",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 228
+},
+{
+"name": "bell brace",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 1120
+},
+{
+"name": "skirt clevis for a bell brace",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 228
+},
+{
+"name": "bell lug",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 132
+},
+{
+"name": "bell brace",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 1120
+},
+{
+"name": "skirt clevis for a bell brace",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 228
+},
+{
+"name": "bell brace",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 1120
+},
+{
+"name": "skirt clevis for a bell brace",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 228
+},
+{
+"name": "bell lug",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 132
+},
+{
+"name": "bell brace",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 1120
+},
+{
+"name": "skirt clevis for a bell brace",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 228
+},
+{
+"name": "bell brace",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 1120
+},
+{
+"name": "skirt clevis for a bell brace",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 228
+},
+{
+"name": "bell lug",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 132
+},
+{
+"name": "bell brace",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 1120
+},
+{
+"name": "skirt clevis for a bell brace",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 228
+},
+{
+"name": "bell brace",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 1120
+},
+{
+"name": "skirt clevis for a bell brace",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 228
+},
+{
+"name": "bell lug",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 132
+},
+{
+"name": "bell brace",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 1120
+},
+{
+"name": "skirt clevis for a bell brace",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 228
+},
+{
+"name": "bell brace",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 1120
+},
+{
+"name": "skirt clevis for a bell brace",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 228
+},
+{
+"name": "bell lug",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 132
+},
+{
+"name": "bell brace",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 1120
+},
+{
+"name": "skirt clevis for a bell brace",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 228
+},
+{
+"name": "bell brace",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 1120
+},
+{
+"name": "skirt clevis for a bell brace",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 228
+},
+{
+"name": "bell lug",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 132
+},
+{
+"name": "bell brace",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 1120
+},
+{
+"name": "skirt clevis for a bell brace",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 228
+},
+{
+"name": "bell brace",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 1120
+},
+{
+"name": "skirt clevis for a bell brace",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 228
+},
+{
+"name": "bell lug",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 132
+},
+{
+"name": "bell brace",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 1120
+},
+{
+"name": "skirt clevis for a bell brace",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 228
+},
+{
+"name": "bell brace",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 1120
+},
+{
+"name": "skirt clevis for a bell brace",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 228
+},
+{
+"name": "bell lug",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 132
+},
+{
+"name": "bell brace",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 1120
+},
+{
+"name": "skirt clevis for a bell brace",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 228
+},
+{
+"name": "bell brace",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 1120
+},
+{
+"name": "skirt clevis for a bell brace",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 228
+}
+]

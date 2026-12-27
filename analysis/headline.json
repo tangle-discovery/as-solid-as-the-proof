@@ -1,0 +1,594 @@
+{
+ "sections": [
+  {
+   "title": "Our numbers against the official ones",
+   "text": "Every place we could hold our model against a published figure. Where 'fitted' says yes, we tuned to that number, so a match proves nothing. Flight 12 readings come from SpaceX's broadcast, read off public pictures.",
+   "columns": [
+    "what",
+    "ours",
+    "official or telemetry",
+    "gap",
+    "fitted?",
+    "why it differs",
+    "label"
+   ],
+   "rows": [
+    [
+     "Mass at lift-off",
+     "5,720 t, our build-up",
+     "5,533 t",
+     "+187 t (+3.4%)",
+     "no",
+     "We assumed 270 t for the empty booster, 160 t for the empty ship and 40 t of payload. No empty mass is public. We fly the official figure.",
+     "assumed"
+    ],
+    [
+     "Empty stages plus payload",
+     "470 t assumed; at least 175 t counted (56 rings, 6 domes, nose, 39 engines)",
+     "283 t, by subtraction",
+     "+187 t",
+     "no",
+     "5,533 less 3,650 less 1,600 leaves 283 t. The bare steel and engines we can count already take 175 t, so 108 t is left for tiles, stringers, fins, flaps, feed pipes, truss, avionics and payload. Tight. Either the stages are very light, or the tanks are not full at 5,533 t, or the prospectus row is not this version (the table does not name V3).",
+     "computed"
+    ],
+    [
+     "Propellant if our 470 t is right",
+     "5,063 t loaded",
+     "5,250 t capacity",
+     "-187 t",
+     "no",
+     "The same puzzle read the other way: both official figures hold together with a heavier vehicle only if the tanks are filled to about 96%.",
+     "computed"
+    ],
+    [
+     "Booster propellant from tank volume",
+     "3,557 t",
+     "3,650 t",
+     "-93 t (-2.5%)",
+     "part",
+     "We used to publish 3,649 t, almost exact. Then photographs showed one ring fewer than we had drawn and the common dome 0.8 m lower, and the match went. That the dome hangs down is now seen, not chosen. How low the bottom dome sits is still inferred. Density and gas space alone move the total between 3,408 and 3,654 t.",
+     "computed"
+    ],
+    [
+     "Booster oxygen to methane ratio",
+     "3.48",
+     "about 3.6",
+     "-0.12",
+     "part",
+     "It only comes near if the big feed pipe is counted as methane (115 t of it). Leave the pipe out and the ratio is 4.5.",
+     "computed"
+    ],
+    [
+     "Ship propellant from tank volume",
+     "1,572 t",
+     "1,600 t",
+     "-28 t (-1.8%)",
+     "yes",
+     "The model's dome positions were chosen to give about this, so agreement proves nothing. To close the rest: tanks 46 cm taller.",
+     "fitted"
+    ],
+    [
+     "Booster thrust",
+     "8,250 tf, 33 x 250",
+     "8,240 tf",
+     "+10 tf (+0.1%)",
+     "no",
+     "Rounding of the per-engine figure.",
+     "computed"
+    ],
+    [
+     "Ship thrust",
+     "1,628 tf in vacuum; 1,575 tf by adding the listed engine figures",
+     "1,614 tf",
+     "+14 tf; -39 tf",
+     "no",
+     "The 250 tf is a sea-level figure. In vacuum those three engines push harder. The official total implies 263 tf each; we get 268 from Raptor 2's published efficiency.",
+     "computed"
+    ],
+    [
+     "Thrust to weight at lift-off",
+     "1.44 on our mass",
+     "1.49 from official thrust and mass",
+     "-0.05",
+     "no",
+     "Same mass question. SpaceX states thrust and mass, not the ratio.",
+     "computed"
+    ],
+    [
+     "Highest air pressure (max Q)",
+     "T+0:56, 27 kPa",
+     "T+0:45, planned",
+     "+11 s",
+     "no",
+     "The readings show it speeding up steadily to 0:43 and more slowly to 1:03. At 0:48 the push already beats the most it could have been at 0:45, and at 1:03 it still does (analysis/flight/late.py). No picture we found shows the seconds between, so our 0:56 is a sum. SpaceX's plans for the next two flights say 0:58.",
+     "computed"
+    ],
+    [
+     "Most booster engines off",
+     "T+2:31, assumed",
+     "T+2:22, planned; seen between 1:03 and 2:33",
+     "+10 s on the plan",
+     "input",
+     "The two stages were seen to part ten seconds later than planned. We moved this with it, keeping the plan's spacing.",
+     "assumed"
+    ],
+    [
+     "Speed and height at 0:48",
+     "984 km/h, 4.86 km",
+     "993 km/h, 5.0 km",
+     "-9 km/h",
+     "no",
+     "This picture turned up after our flight was fixed, in a stretch where we had none. The clock shows whole seconds, and the rocket gains about 20 km/h in each, so 9 km/h is within the reading. Three more from 0:29 to 0:39 agree as well.",
+     "computed"
+    ],
+    [
+     "Speed in the climb, 0:01 to 0:43",
+     "off by 6 km/h on readings kept back from the fit",
+     "0 to 863 km/h",
+     "",
+     "no",
+     "We kept back every fourth clear reading before fitting. But each sits within two seconds of one we fitted, so this tests our reading more than the flight. Those that came in after the split are off by 11. The real tests are at 2:40 to 2:50 and 6:30, and our flight fails both: see the ship's engines, below. The clock shows whole seconds, and the ship gains 20 to 27 km/h in each.",
+     "computed"
+    ],
+    [
+     "Height in the climb",
+     "off by 32 m on readings kept back",
+     "0 to 3.8 km",
+     "",
+     "part",
+     "Only after we let the height on screen trail the speed on screen by 2.6 s. Without that the two do not fit each other, whatever the engines do.",
+     "computed"
+    ],
+    [
+     "Booster propellant left after the climb",
+     "544 t, 15% of a full load",
+     "13% of the ring, a full load being about 102%",
+     "+80 t",
+     "no",
+     "The ring on screen says it burnt more than the official masses need. A vehicle about 190 t heavier would fit the ring. So this leans, weakly, towards our heavier masses.",
+     "computed"
+    ],
+    [
+     "Speed at separation",
+     "5,829 km/h",
+     "5,812 km/h one second before",
+     "0",
+     "yes",
+     "How hard the booster pushed late in the climb was set by this reading. Flight 6 was doing 5,125 km/h at T+2:40.",
+     "fitted"
+    ],
+    [
+     "Height at separation",
+     "61 km, climbing at 24 degrees",
+     "not shown",
+     "none",
+     "part",
+     "The climb angle comes from the readings to 0:43, from where the booster was at 6:10, and from a guess at how hard it pushed itself back; twice that push would mean about one degree steeper. It is shallower than Flight 6, which was at 66 km and 33 degrees.",
+     "computed"
+    ],
+    [
+     "Ship engines off",
+     "T+9:35 by our fit, but anything from about 9:00 to 9:40",
+     "between 6:30 and 9:48; 8:11 was planned",
+     "+84 s on the plan",
+     "yes",
+     "Nobody's picture shows the moment. SpaceX says one vacuum engine quit about 40 s after parting, so the burn ran long. Our time comes from the speeds at 6:10 and 9:48 and from a nose that comes down smoothly. Let the nose move freely and the earlier times fit too.",
+     "fitted"
+    ],
+    [
+     "How hard the ship's engines ran",
+     "91% of published thrust, if the ship weighs what the official total leaves it",
+     "about 97% from the ring's fall, give or take 3",
+     "-6 points",
+     "no",
+     "Our flight is 55 km/h slow at 2:40 to 2:50 and 146 km/h slow at 6:30, and it holds 96 t more propellant at 6:10 than the ring shows. So the engines were not steady, or the nose did not come down as smoothly as we assumed. The second is enough by itself: with engines steady at 97% and the nose left free, a ship of the official weight meets all these readings (frontier/edge/weigh/steer.py). That has as many free numbers as readings, so it is possible, not shown. On our heavier masses the figure is 95%.",
+     "computed"
+    ],
+    [
+     "Speed at ship cutoff",
+     "26,502 km/h",
+     "26,495 km/h while coasting at 9:48",
+     "0",
+     "yes",
+     "Fitted to that reading.",
+     "fitted"
+    ],
+    [
+     "Height at ship cutoff",
+     "148 km",
+     "149 km at 9:48",
+     "0",
+     "yes",
+     "Fitted. The highest point of the coast, 190 km, is still Flight 6's.",
+     "fitted"
+    ],
+    [
+     "Height at 'entry', T+47:47",
+     "72 km",
+     "not stated",
+     "none",
+     "no",
+     "SpaceX does not say what height counts as entry. Flight 6 was at 79 km at this time.",
+     "computed"
+    ],
+    [
+     "Slows through the speed of sound",
+     "T+1:04:16",
+     "T+1:02:29, planned",
+     "+107 s",
+     "no",
+     "Lift taken from Flight 6 and scaled to come down when the real one did. The real ship came down 58 s later than planned, so a late time here is expected. Not seen.",
+     "computed"
+    ],
+    [
+     "Below the speed of sound",
+     "T+1:04:33",
+     "T+1:03:08, planned",
+     "+86 s",
+     "no",
+     "We call it Mach 0.8; SpaceX does not say.",
+     "computed"
+    ],
+    [
+     "Splashdown",
+     "T+1:06:24",
+     "T+1:06:24, seen, 3 s either way; 1:05:26 was planned",
+     "0",
+     "yes",
+     "Two numbers were turned to match the landing: lift (times 1.60) and weight over drag (times 1.44), both against Flight 6.",
+     "fitted"
+    ],
+    [
+     "Booster hits the water",
+     "T+6:15 at 1,267 km/h",
+     "after 6:12 and by 6:30; Wikipedia gives 1,450 km/h",
+     "-12.6%",
+     "part",
+     "Fitted to its height and speed at 6:10. SpaceX says five of the 33 engines had trouble re-lighting and the boostback ended early. That allows up to 28 lit, for a shorter time. We assumed eight for 15 s, which is just one way to give that push: 28 for 4.3 s gives the same, and by our sum a path within 14 km/h and 70 m at 6:10. The reading does not fix the push by itself, because the climb angle at parting trades against it: one degree steeper goes with about twice the push.",
+     "computed"
+    ],
+    [
+     "Hoop stress at the foot of the booster oxygen tank",
+     "1,483 MPa in a 3.97 mm wall",
+     "956 MPa when a test tank burst in 2020",
+     "+55.1%",
+     "no",
+     "Impossible as drawn, so an assumption is wrong. Which one? 40.6 m of oxygen pushed at 1.44 g adds 7.08 bar to the 6 bar of gas we assumed: 13.1 bar where 8.4 bar bursts the sheet. Dropping the gas pressure cannot rescue it: only 1.4 bar would be left. So, if the steel is no stronger than the 2020 tank's, the wall cannot be 4 mm all the way down: the lowest rings need at least 6.2 mm, or doublers, before any safety margin.",
+     "computed"
+    ]
+   ]
+  },
+  {
+   "title": "Steel under pressure",
+   "text": "A tank ring at 6 bar (assumed; no V3 pressure is public) in 3.97 mm steel, worked three ways, in MPa. For scale, a 2020 test tank burst at a ring stress of about 956 MPa. Finest mesh against next finest: under 1% change. This is gas pressure only: at the foot of the booster's oxygen tank the liquid's weight more than doubles it (see the first table).",
+   "columns": [
+    "where",
+    "by hand",
+    "CalculiX",
+    "FEniCSx",
+    "label",
+    "note"
+   ],
+   "rows": [
+    [
+     "Ring, round the hoop",
+     "680",
+     "680",
+     "680",
+     "computed",
+     "three ways agree"
+    ],
+    [
+     "Dome, centre",
+     "647",
+     "626",
+     "626",
+     "computed",
+     "ellipsoid 2.36 m deep"
+    ],
+    [
+     "Ring at the dome joint",
+     "619",
+     "568",
+     "570",
+     "computed",
+     "by hand the 12 mm welded lap is treated as a line"
+    ],
+    [
+     "Dome just above the joint",
+     "760",
+     "644",
+     "644",
+     "computed",
+     "hand is high: it treats the dome's tight edge curve as a straight wall"
+    ],
+    [
+     "Dome edge, squeezed round the hoop",
+     "-528",
+     "-365",
+     "-365",
+     "computed",
+     "negative = compression; a shallow dome wants to fold here"
+    ]
+   ]
+  },
+  {
+   "title": "How much fits in the tanks",
+   "text": "Volume from the dome positions, times density at 70 K and 100 K, less 3% gas space (assumed).",
+   "columns": [
+    "tank",
+    "ours, t",
+    "official, t",
+    "oxygen : methane",
+    "label"
+   ],
+   "rows": [
+    [
+     "Booster",
+     "3,557",
+     "3,650",
+     "3.48",
+     "computed"
+    ],
+    [
+     "Ship",
+     "1,572",
+     "1,600",
+     "3.61",
+     "fitted"
+    ],
+    [
+     "Methane inside the booster's feed pipe",
+     "115",
+     "not stated",
+     "",
+     "computed"
+    ]
+   ]
+  },
+  {
+   "title": "Would the bare skin crumple?",
+   "text": "A 9 m can of 4 mm steel is thinner for its size than a drinks can. NASA's design rule lets it carry 255 tf. Without help it fails in 10 of the 14 cases below, so something else must carry the load. In the tanks, gas pressure could just do it: the worst case needs 5.4 bar and we assume 6. We used to say it could not, because we had guessed a peak of 3.5 g. The broadcast's speeds bring that down to 2.2 g, if the engines cut off when we think. The ship's skirt holds no gas and carries 15 times the limit, so there the ribs must do the work. More gas is no way out: at the strength of the 2020 test tank this wall would burst near 8.4 bar, with the oxygen's own weight counted in. Wind bending is not included, and the ship's 3.5 g limit is assumed.",
+   "columns": [
+    "where",
+    "when",
+    "load, tf",
+    "times over the bare skin's limit",
+    "gas pressure that would hold it, bar",
+    "label"
+   ],
+   "rows": [
+    [
+     "payload bay foot, above the ship's tanks",
+     "lift-off",
+     "82",
+     "0.3",
+     "not a tank",
+     "computed"
+    ],
+    [
+     "payload bay foot, above the ship's tanks",
+     "max Q",
+     "228",
+     "0.9",
+     "not a tank",
+     "computed"
+    ],
+    [
+     "payload bay foot, above the ship's tanks",
+     "booster peak g",
+     "158",
+     "0.6",
+     "not a tank",
+     "computed"
+    ],
+    [
+     "payload bay foot, above the ship's tanks",
+     "ship peak g",
+     "251",
+     "1.0",
+     "not a tank",
+     "computed"
+    ],
+    [
+     "ship skirt, below the oxygen tank",
+     "lift-off",
+     "1,981",
+     "7.8",
+     "not a tank",
+     "computed"
+    ],
+    [
+     "ship skirt, below the oxygen tank",
+     "max Q",
+     "2,678",
+     "10.5",
+     "not a tank",
+     "computed"
+    ],
+    [
+     "ship skirt, below the oxygen tank",
+     "booster peak g",
+     "3,773",
+     "14.8",
+     "not a tank",
+     "computed"
+    ],
+    [
+     "ship skirt, below the oxygen tank",
+     "ship peak g",
+     "1,220",
+     "4.8",
+     "not a tank",
+     "computed"
+    ],
+    [
+     "booster methane tank, top",
+     "lift-off",
+     "1,981",
+     "7.8",
+     "1.9",
+     "computed"
+    ],
+    [
+     "booster methane tank, top",
+     "max Q",
+     "2,678",
+     "10.5",
+     "3.0",
+     "computed"
+    ],
+    [
+     "booster methane tank, top",
+     "booster peak g",
+     "3,773",
+     "14.8",
+     "4.7",
+     "computed"
+    ],
+    [
+     "booster oxygen tank, bottom",
+     "lift-off",
+     "2,958",
+     "11.6",
+     "3.4",
+     "computed"
+    ],
+    [
+     "booster oxygen tank, bottom",
+     "max Q",
+     "3,551",
+     "13.9",
+     "4.3",
+     "computed"
+    ],
+    [
+     "booster oxygen tank, bottom",
+     "booster peak g",
+     "4,247",
+     "16.6",
+     "5.4",
+     "computed"
+    ]
+   ]
+  },
+  {
+   "title": "Heat on one tile",
+   "text": "Entry heating on the belly centreline into a 50 mm tile (thickness assumed) with Shuttle tile properties, because the real tile's are not public.",
+   "columns": [
+    "what",
+    "by hand",
+    "code one",
+    "code two",
+    "label"
+   ],
+   "rows": [
+    [
+     "Tile face, hottest, C",
+     "1,152",
+     "1,137",
+     "1,137",
+     "computed"
+    ],
+    [
+     "Steel behind it, hottest, C",
+     "69",
+     "93",
+     "93",
+     "computed"
+    ],
+    [
+     "Peak heating, kW per m2",
+     "212",
+     "",
+     "",
+     "computed"
+    ]
+   ]
+  },
+  {
+   "title": "Did our tools match real experiments?",
+   "text": "Before trusting the codes we ran them on tests other people measured. Misses are listed with the hits.",
+   "columns": [
+    "test",
+    "result",
+    "verdict",
+    "label"
+   ],
+   "rows": [
+    [
+     "NASA 1966: strain gauges beside a mismatched weld in a pressurised tube, 53 points",
+     "typical error 4% of the main stress, worst 13% right at the step",
+     "hit, with a miss at the step",
+     "measured"
+    ],
+    [
+     "NACA 1933 and 1951: 41 crushed cylinders",
+     "NASA's rule was safe for all of these. Eight shop-welded steel cylinders crushed in Illinois in 1933 failed at or below it. The perfect-shell theory our codes solve overstates strength 1.6 to 4.3 times",
+     "rule: hit. Theory alone: miss",
+     "measured"
+    ],
+    [
+     "Shuttle STS-5 tile face",
+     "peak 821 C against 794 C in flight; typical error 40 C",
+     "hit",
+     "measured"
+    ],
+    [
+     "Shuttle STS-5 metal skin",
+     "within 6 C on average until landing, then 104 C against 43 C",
+     "miss after landing: NASA's own model missed the same way and blamed cool air entering the wing",
+     "measured"
+    ],
+    [
+     "Flight 6 entry path",
+     "within 0.6 km and 60 km/h",
+     "fitted, so not a test",
+     "fitted"
+    ]
+   ]
+  },
+  {
+   "title": "A few millimetres",
+   "text": "How far off could it be built? No SpaceX tolerance is public, so every input is our assumption; the sums are real.",
+   "columns": [
+    "what",
+    "worst case, mm",
+    "nearly always within, mm",
+    "label"
+   ],
+   "rows": [
+    [
+     "Booster barrel length, 35 rings",
+     "+-60",
+     "+-7",
+     "computed from assumed"
+    ],
+    [
+     "Booster top out of line",
+     "99",
+     "16",
+     "computed from assumed"
+    ],
+    [
+     "Ship barrel out of line",
+     "45",
+     "8",
+     "computed from assumed"
+    ],
+    [
+     "Smallest gap between tiles, hull cold",
+     "-0.5",
+     "0.8",
+     "computed from assumed"
+    ],
+    [
+     "Cold hull shrinks across",
+     "24",
+     "",
+     "computed from assumed"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2956 @@
+[
+{
+"name": "bell",
+"mat": "bell",
+"grade": "B",
+"n": 12,
+"tri": 6400
+},
+{
+"name": "bell, heat tinted",
+"mat": "bell_hot",
+"grade": "C",
+"n": 1,
+"tri": 6400
+},
+{
+"name": "bell lip",
+"mat": "forged",
+"grade": "B",
+"n": 13,
+"tri": 1280
+},
+{
+"name": "painted numeral 1",
+"mat": "paint_white",
+"grade": "C",
+"n": 6,
+"tri": 244
+},
+{
+"name": "painted numeral 2",
+"mat": "paint_white",
+"grade": "C",
+"n": 2,
+"tri": 438
+},
+{
+"name": "painted numeral 3",
+"mat": "paint_white",
+"grade": "C",
+"n": 2,
+"tri": 512
+},
+{
+"name": "painted numeral 4",
+"mat": "paint_white",
+"grade": "C",
+"n": 1,
+"tri": 366
+},
+{
+"name": "painted numeral 5",
+"mat": "paint_white",
+"grade": "C",
+"n": 1,
+"tri": 494
+},
+{
+"name": "painted numeral 6",
+"mat": "paint_white",
+"grade": "C",
+"n": 1,
+"tri": 446
+},
+{
+"name": "painted numeral 7",
+"mat": "paint_white",
+"grade": "C",
+"n": 1,
+"tri": 268
+},
+{
+"name": "painted numeral 8",
+"mat": "paint_white",
+"grade": "C",
+"n": 1,
+"tri": 588
+},
+{
+"name": "painted numeral 9",
+"mat": "paint_white",
+"grade": "C",
+"n": 1,
+"tri": 450
+},
+{
+"name": "painted numeral 0",
+"mat": "paint_white",
+"grade": "C",
+"n": 1,
+"tri": 456
+},
+{
+"name": "bell, outer ring",
+"mat": "bell",
+"grade": "B",
+"n": 17,
+"tri": 6400
+},
+{
+"name": "bell, heat tinted, outer ring",
+"mat": "bell_hot",
+"grade": "C",
+"n": 3,
+"tri": 6400
+},
+{
+"name": "bell lip, outer ring",
+"mat": "forged",
+"grade": "B",
+"n": 20,
+"tri": 1280
+},
+{
+"name": "painted numeral 1, outer ring",
+"mat": "paint_white",
+"grade": "C",
+"n": 8,
+"tri": 244
+},
+{
+"name": "painted numeral 4, outer ring",
+"mat": "paint_white",
+"grade": "C",
+"n": 2,
+"tri": 366
+},
+{
+"name": "painted numeral 5, outer ring",
+"mat": "paint_white",
+"grade": "C",
+"n": 2,
+"tri": 494
+},
+{
+"name": "painted numeral 6, outer ring",
+"mat": "paint_white",
+"grade": "C",
+"n": 2,
+"tri": 446
+},
+{
+"name": "painted numeral 7, outer ring",
+"mat": "paint_white",
+"grade": "C",
+"n": 2,
+"tri": 268
+},
+{
+"name": "painted numeral 8, outer ring",
+"mat": "paint_white",
+"grade": "C",
+"n": 2,
+"tri": 588
+},
+{
+"name": "painted numeral 9, outer ring",
+"mat": "paint_white",
+"grade": "C",
+"n": 2,
+"tri": 450
+},
+{
+"name": "painted numeral 2, outer ring",
+"mat": "paint_white",
+"grade": "C",
+"n": 12,
+"tri": 438
+},
+{
+"name": "painted numeral 0, outer ring",
+"mat": "paint_white",
+"grade": "C",
+"n": 2,
+"tri": 456
+},
+{
+"name": "painted numeral 3, outer ring",
+"mat": "paint_white",
+"grade": "C",
+"n": 6,
+"tri": 512
+},
+{
+"name": "dark disc where the bell's inside goes out of sight",
+"mat": "paint_black",
+"grade": "D",
+"n": 33,
+"tri": 128
+},
+{
+"name": "lower ring pipe",
+"mat": "forged",
+"grade": "B",
+"n": 33,
+"tri": 1152
+},
+{
+"name": "ring pipe plug",
+"mat": "forged",
+"grade": "B",
+"n": 198,
+"tri": 144
+},
+{
+"name": "upper ring pipe",
+"mat": "forged",
+"grade": "B",
+"n": 33,
+"tri": 1056
+},
+{
+"name": "ring pipe plug, small",
+"mat": "machined",
+"grade": "B",
+"n": 165,
+"tri": 128
+},
+{
+"name": "throat collar",
+"mat": "forged",
+"grade": "B",
+"n": 33,
+"tri": 560
+},
+{
+"name": "throat collar ring",
+"mat": "forged",
+"grade": "B",
+"n": 33,
+"tri": 800
+},
+{
+"name": "bowl-shaped body",
+"mat": "forged",
+"grade": "B",
+"n": 33,
+"tri": 968
+},
+{
+"name": "body weld ring",
+"mat": "weld",
+"grade": "C",
+"n": 66,
+"tri": 480
+},
+{
+"name": "thick flat plate, lower half",
+"mat": "paint_black",
+"grade": "B",
+"n": 33,
+"tri": 632
+},
+{
+"name": "thick flat plate, joint line",
+"mat": "machined",
+"grade": "B",
+"n": 33,
+"tri": 332
+},
+{
+"name": "thick flat plate, upper half",
+"mat": "paint_black",
+"grade": "B",
+"n": 33,
+"tri": 632
+},
+{
+"name": "plate bolt",
+"mat": "steel",
+"grade": "B",
+"n": 990,
+"tri": 84
+},
+{
+"name": "plate bolt nut below",
+"mat": "forged",
+"grade": "B",
+"n": 495,
+"tri": 20
+},
+{
+"name": "plate lug",
+"mat": "paint_black",
+"grade": "B",
+"n": 99,
+"tri": 44
+},
+{
+"name": "side housing, lower body with two bulges",
+"mat": "forged",
+"grade": "B",
+"n": 33,
+"tri": 864
+},
+{
+"name": "side housing, bent lower end",
+"mat": "forged",
+"grade": "B",
+"n": 33,
+"tri": 448
+},
+{
+"name": "side housing weld ring",
+"mat": "weld",
+"grade": "B",
+"n": 33,
+"tri": 384
+},
+{
+"name": "round blank cover on the bent end",
+"mat": "forged",
+"grade": "B",
+"n": 66,
+"tri": 176
+},
+{
+"name": "side housing, snail-shaped part",
+"mat": "cast",
+"grade": "B",
+"n": 33,
+"tri": 896
+},
+{
+"name": "side housing, upper body",
+"mat": "cast",
+"grade": "B",
+"n": 33,
+"tri": 720
+},
+{
+"name": "side housing, polished top flange",
+"mat": "machined",
+"grade": "B",
+"n": 33,
+"tri": 320
+},
+{
+"name": "top flange bolt",
+"mat": "steel",
+"grade": "B",
+"n": 396,
+"tri": 84
+},
+{
+"name": "side housing stub",
+"mat": "cast",
+"grade": "B",
+"n": 99,
+"tri": 168
+},
+{
+"name": "base bolt under the snail-shaped part",
+"mat": "steel",
+"grade": "B",
+"n": 396,
+"tri": 84
+},
+{
+"name": "rounded head housing",
+"mat": "cast",
+"grade": "B",
+"n": 33,
+"tri": 720
+},
+{
+"name": "base bolt round the head housing",
+"mat": "steel",
+"grade": "B",
+"n": 429,
+"tri": 84
+},
+{
+"name": "round boss on the head",
+"mat": "cast",
+"grade": "B",
+"n": 231,
+"tri": 160
+},
+{
+"name": "round bolted cover",
+"mat": "paint_black",
+"grade": "B",
+"n": 231,
+"tri": 400
+},
+{
+"name": "polished band under the studs",
+"mat": "machined",
+"grade": "B",
+"n": 33,
+"tri": 352
+},
+{
+"name": "brown top flange",
+"mat": "rust",
+"grade": "B",
+"n": 33,
+"tri": 352
+},
+{
+"name": "tall stud with nut",
+"mat": "steel",
+"grade": "B",
+"n": 594,
+"tri": 124
+},
+{
+"name": "neck, dark lower part",
+"mat": "cast",
+"grade": "B",
+"n": 33,
+"tri": 288
+},
+{
+"name": "neck, polished sleeve",
+"mat": "machined",
+"grade": "B",
+"n": 33,
+"tri": 288
+},
+{
+"name": "neck, brown band",
+"mat": "rust",
+"grade": "B",
+"n": 33,
+"tri": 144
+},
+{
+"name": "lifting eye",
+"mat": "steel",
+"grade": "C",
+"n": 66,
+"tri": 368
+},
+{
+"name": "smaller side housing",
+"mat": "cast",
+"grade": "C",
+"n": 33,
+"tri": 616
+},
+{
+"name": "smaller side housing bolt",
+"mat": "steel",
+"grade": "C",
+"n": 264,
+"tri": 84
+},
+{
+"name": "polished block",
+"mat": "machined",
+"grade": "B",
+"n": 66,
+"tri": 212
+},
+{
+"name": "block screw",
+"mat": "steel",
+"grade": "B",
+"n": 264,
+"tri": 84
+},
+{
+"name": "cable connector",
+"mat": "steel",
+"grade": "C",
+"n": 264,
+"tri": 276
+},
+{
+"name": "data plate",
+"mat": "plate",
+"grade": "C",
+"n": 66,
+"tri": 48
+},
+{
+"name": "red tag",
+"mat": "red",
+"grade": "B",
+"n": 11,
+"tri": 12
+},
+{
+"name": "red tag",
+"mat": "red",
+"grade": "B",
+"n": 11,
+"tri": 12
+},
+{
+"name": "red tag, upright",
+"mat": "red",
+"grade": "C",
+"n": 11,
+"tri": 12
+},
+{
+"name": "fat black side pipe",
+"mat": "forged",
+"grade": "B",
+"n": 33,
+"tri": 720
+},
+{
+"name": "fat black side pipe, collar",
+"mat": "forged",
+"grade": "B",
+"n": 99,
+"tri": 216
+},
+{
+"name": "polished clamp collar",
+"mat": "machined",
+"grade": "B",
+"n": 33,
+"tri": 768
+},
+{
+"name": "clamp collar bolt",
+"mat": "steel",
+"grade": "B",
+"n": 528,
+"tri": 84
+},
+{
+"name": "side pipe behind",
+"mat": "forged",
+"grade": "C",
+"n": 33,
+"tri": 576
+},
+{
+"name": "side pipe behind, collar",
+"mat": "forged",
+"grade": "C",
+"n": 99,
+"tri": 216
+},
+{
+"name": "back pipe",
+"mat": "forged",
+"grade": "C",
+"n": 33,
+"tri": 576
+},
+{
+"name": "back pipe, collar",
+"mat": "forged",
+"grade": "C",
+"n": 99,
+"tri": 216
+},
+{
+"name": "cross pipe to the second body",
+"mat": "forged",
+"grade": "C",
+"n": 33,
+"tri": 320
+},
+{
+"name": "cross pipe to the second body, collar",
+"mat": "forged",
+"grade": "C",
+"n": 66,
+"tri": 216
+},
+{
+"name": "upright pipe from the lower ring",
+"mat": "forged",
+"grade": "B",
+"n": 33,
+"tri": 432
+},
+{
+"name": "upright pipe from the lower ring, collar",
+"mat": "forged",
+"grade": "B",
+"n": 66,
+"tri": 216
+},
+{
+"name": "slanted pipe",
+"mat": "forged",
+"grade": "B",
+"n": 33,
+"tri": 432
+},
+{
+"name": "slanted pipe, collar",
+"mat": "forged",
+"grade": "B",
+"n": 99,
+"tri": 216
+},
+{
+"name": "bow-shaped pipe",
+"mat": "forged",
+"grade": "B",
+"n": 33,
+"tri": 520
+},
+{
+"name": "bow-shaped pipe, collar",
+"mat": "forged",
+"grade": "B",
+"n": 99,
+"tri": 216
+},
+{
+"name": "polished upright pipe",
+"mat": "steel",
+"grade": "B",
+"n": 33,
+"tri": 432
+},
+{
+"name": "polished upright pipe, collar",
+"mat": "forged",
+"grade": "B",
+"n": 33,
+"tri": 216
+},
+{
+"name": "small pipe common 1",
+"mat": "steel",
+"grade": "C",
+"n": 33,
+"tri": 352
+},
+{
+"name": "small pipe common 2",
+"mat": "forged",
+"grade": "C",
+"n": 33,
+"tri": 352
+},
+{
+"name": "small pipe common 3",
+"mat": "steel",
+"grade": "C",
+"n": 33,
+"tri": 192
+},
+{
+"name": "small pipe common 4",
+"mat": "forged",
+"grade": "C",
+"n": 33,
+"tri": 352
+},
+{
+"name": "small pipe common 5",
+"mat": "steel",
+"grade": "C",
+"n": 33,
+"tri": 272
+},
+{
+"name": "pipe end nut",
+"mat": "steel",
+"grade": "C",
+"n": 66,
+"tri": 20
+},
+{
+"name": "pipe end nut",
+"mat": "steel",
+"grade": "C",
+"n": 66,
+"tri": 20
+},
+{
+"name": "pipe end nut",
+"mat": "steel",
+"grade": "C",
+"n": 66,
+"tri": 20
+},
+{
+"name": "pipe end nut",
+"mat": "steel",
+"grade": "C",
+"n": 66,
+"tri": 20
+},
+{
+"name": "pipe end nut",
+"mat": "steel",
+"grade": "C",
+"n": 66,
+"tri": 20
+},
+{
+"name": "small pipe clamp",
+"mat": "steel",
+"grade": "C",
+"n": 66,
+"tri": 112
+},
+{
+"name": "small pipe clamp",
+"mat": "steel",
+"grade": "C",
+"n": 66,
+"tri": 112
+},
+{
+"name": "small pipe clamp",
+"mat": "steel",
+"grade": "C",
+"n": 66,
+"tri": 112
+},
+{
+"name": "small pipe clamp",
+"mat": "steel",
+"grade": "C",
+"n": 66,
+"tri": 112
+},
+{
+"name": "small pipe clamp",
+"mat": "steel",
+"grade": "C",
+"n": 66,
+"tri": 112
+},
+{
+"name": "clamp strap to the body",
+"mat": "steel",
+"grade": "C",
+"n": 330,
+"tri": 12
+},
+{
+"name": "small pipe A1",
+"mat": "copper",
+"grade": "C",
+"n": 11,
+"tri": 272
+},
+{
+"name": "small pipe A2",
+"mat": "steel",
+"grade": "C",
+"n": 11,
+"tri": 352
+},
+{
+"name": "small pipe A3",
+"mat": "forged",
+"grade": "C",
+"n": 11,
+"tri": 432
+},
+{
+"name": "small pipe A4",
+"mat": "steel",
+"grade": "C",
+"n": 11,
+"tri": 272
+},
+{
+"name": "small pipe A5",
+"mat": "braid",
+"grade": "C",
+"n": 11,
+"tri": 272
+},
+{
+"name": "small pipe A6",
+"mat": "copper",
+"grade": "C",
+"n": 11,
+"tri": 192
+},
+{
+"name": "pipe end nut",
+"mat": "steel",
+"grade": "C",
+"n": 44,
+"tri": 20
+},
+{
+"name": "pipe end nut",
+"mat": "steel",
+"grade": "C",
+"n": 22,
+"tri": 20
+},
+{
+"name": "pipe end nut",
+"mat": "steel",
+"grade": "C",
+"n": 22,
+"tri": 20
+},
+{
+"name": "pipe end nut",
+"mat": "steel",
+"grade": "C",
+"n": 22,
+"tri": 20
+},
+{
+"name": "pipe end nut",
+"mat": "steel",
+"grade": "C",
+"n": 22,
+"tri": 20
+},
+{
+"name": "small pipe clamp",
+"mat": "steel",
+"grade": "C",
+"n": 44,
+"tri": 112
+},
+{
+"name": "small pipe clamp",
+"mat": "steel",
+"grade": "C",
+"n": 22,
+"tri": 112
+},
+{
+"name": "small pipe clamp",
+"mat": "steel",
+"grade": "C",
+"n": 22,
+"tri": 112
+},
+{
+"name": "small pipe clamp",
+"mat": "steel",
+"grade": "C",
+"n": 22,
+"tri": 112
+},
+{
+"name": "small pipe clamp",
+"mat": "steel",
+"grade": "C",
+"n": 22,
+"tri": 112
+},
+{
+"name": "clamp strap to the body",
+"mat": "steel",
+"grade": "C",
+"n": 121,
+"tri": 12
+},
+{
+"name": "small pipe B1",
+"mat": "forged",
+"grade": "C",
+"n": 11,
+"tri": 352
+},
+{
+"name": "small pipe B2",
+"mat": "steel",
+"grade": "C",
+"n": 11,
+"tri": 352
+},
+{
+"name": "small pipe B3",
+"mat": "copper",
+"grade": "C",
+"n": 11,
+"tri": 432
+},
+{
+"name": "small pipe B4",
+"mat": "steel",
+"grade": "C",
+"n": 11,
+"tri": 272
+},
+{
+"name": "small pipe B5",
+"mat": "braid",
+"grade": "C",
+"n": 11,
+"tri": 272
+},
+{
+"name": "pipe end nut",
+"mat": "steel",
+"grade": "C",
+"n": 22,
+"tri": 20
+},
+{
+"name": "pipe end nut",
+"mat": "steel",
+"grade": "C",
+"n": 22,
+"tri": 20
+},
+{
+"name": "pipe end nut",
+"mat": "steel",
+"grade": "C",
+"n": 44,
+"tri": 20
+},
+{
+"name": "pipe end nut",
+"mat": "steel",
+"grade": "C",
+"n": 22,
+"tri": 20
+},
+{
+"name": "small pipe clamp",
+"mat": "steel",
+"grade": "C",
+"n": 22,
+"tri": 112
+},
+{
+"name": "small pipe clamp",
+"mat": "steel",
+"grade": "C",
+"n": 22,
+"tri": 112
+},
+{
+"name": "small pipe clamp",
+"mat": "steel",
+"grade": "C",
+"n": 44,
+"tri": 112
+},
+{
+"name": "small pipe clamp",
+"mat": "steel",
+"grade": "C",
+"n": 22,
+"tri": 112
+},
+{
+"name": "clamp strap to the body",
+"mat": "steel",
+"grade": "C",
+"n": 99,
+"tri": 12
+},
+{
+"name": "small pipe C1",
+"mat": "steel",
+"grade": "C",
+"n": 11,
+"tri": 432
+},
+{
+"name": "small pipe C2",
+"mat": "forged",
+"grade": "C",
+"n": 11,
+"tri": 352
+},
+{
+"name": "small pipe C3",
+"mat": "copper",
+"grade": "C",
+"n": 11,
+"tri": 352
+},
+{
+"name": "small pipe C4",
+"mat": "steel",
+"grade": "C",
+"n": 11,
+"tri": 352
+},
+{
+"name": "small pipe C5",
+"mat": "braid",
+"grade": "C",
+"n": 11,
+"tri": 272
+},
+{
+"name": "pipe end nut",
+"mat": "steel",
+"grade": "C",
+"n": 22,
+"tri": 20
+},
+{
+"name": "pipe end nut",
+"mat": "steel",
+"grade": "C",
+"n": 22,
+"tri": 20
+},
+{
+"name": "pipe end nut",
+"mat": "steel",
+"grade": "C",
+"n": 22,
+"tri": 20
+},
+{
+"name": "pipe end nut",
+"mat": "steel",
+"grade": "C",
+"n": 44,
+"tri": 20
+},
+{
+"name": "small pipe clamp",
+"mat": "steel",
+"grade": "C",
+"n": 22,
+"tri": 112
+},
+{
+"name": "small pipe clamp",
+"mat": "steel",
+"grade": "C",
+"n": 22,
+"tri": 112
+},
+{
+"name": "small pipe clamp",
+"mat": "steel",
+"grade": "C",
+"n": 22,
+"tri": 112
+},
+{
+"name": "small pipe clamp",
+"mat": "steel",
+"grade": "C",
+"n": 44,
+"tri": 112
+},
+{
+"name": "clamp strap to the body",
+"mat": "steel",
+"grade": "C",
+"n": 99,
+"tri": 12
+},
+{
+"name": "mounting ring, lower half",
+"mat": "steel",
+"grade": "C",
+"n": 13,
+"tri": 360
+},
+{
+"name": "mounting ring, upper half",
+"mat": "forged",
+"grade": "D",
+"n": 13,
+"tri": 512
+},
+{
+"name": "mounting ring bolt",
+"mat": "steel",
+"grade": "C",
+"n": 156,
+"tri": 84
+},
+{
+"name": "mounting ring nut",
+"mat": "steel",
+"grade": "C",
+"n": 156,
+"tri": 20
+},
+{
+"name": "mount rib",
+"mat": "forged",
+"grade": "D",
+"n": 156,
+"tri": 16
+},
+{
+"name": "flexible boot",
+"mat": "rubber",
+"grade": "C",
+"n": 13,
+"tri": 1728
+},
+{
+"name": "boot band",
+"mat": "steel",
+"grade": "C",
+"n": 13,
+"tri": 216
+},
+{
+"name": "boot band, upper",
+"mat": "steel",
+"grade": "C",
+"n": 13,
+"tri": 216
+},
+{
+"name": "boot band buckle",
+"mat": "steel",
+"grade": "C",
+"n": 26,
+"tri": 76
+},
+{
+"name": "closing ring under the boot",
+"mat": "steel",
+"grade": "D",
+"n": 13,
+"tri": 256
+},
+{
+"name": "mounting ring, lower half",
+"mat": "steel",
+"grade": "C",
+"n": 20,
+"tri": 360
+},
+{
+"name": "mounting ring, upper half, long",
+"mat": "forged",
+"grade": "D",
+"n": 20,
+"tri": 512
+},
+{
+"name": "mounting ring bolt",
+"mat": "steel",
+"grade": "C",
+"n": 240,
+"tri": 84
+},
+{
+"name": "mounting ring nut",
+"mat": "steel",
+"grade": "C",
+"n": 240,
+"tri": 20
+},
+{
+"name": "mount rib",
+"mat": "forged",
+"grade": "D",
+"n": 240,
+"tri": 16
+},
+{
+"name": "flexible boot, long",
+"mat": "rubber",
+"grade": "C",
+"n": 20,
+"tri": 2496
+},
+{
+"name": "boot band",
+"mat": "steel",
+"grade": "C",
+"n": 20,
+"tri": 216
+},
+{
+"name": "boot band, upper",
+"mat": "steel",
+"grade": "C",
+"n": 20,
+"tri": 216
+},
+{
+"name": "boot band buckle",
+"mat": "steel",
+"grade": "C",
+"n": 40,
+"tri": 76
+},
+{
+"name": "closing ring under the boot",
+"mat": "steel",
+"grade": "D",
+"n": 20,
+"tri": 256
+},
+{
+"name": "side strut, barrel",
+"mat": "paint_black",
+"grade": "C",
+"n": 66,
+"tri": 256
+},
+{
+"name": "side strut, polished rod",
+"mat": "machined",
+"grade": "C",
+"n": 66,
+"tri": 48
+},
+{
+"name": "side strut, end fitting",
+"mat": "forged",
+"grade": "C",
+"n": 132,
+"tri": 208
+},
+{
+"name": "side strut, gland nut",
+"mat": "steel",
+"grade": "C",
+"n": 66,
+"tri": 20
+},
+{
+"name": "strut lug on the head",
+"mat": "forged",
+"grade": "C",
+"n": 66,
+"tri": 88
+},
+{
+"name": "strut bracket under the shield",
+"mat": "steel",
+"grade": "D",
+"n": 66,
+"tri": 132
+},
+{
+"name": "strut bracket bolt",
+"mat": "steel",
+"grade": "D",
+"n": 264,
+"tri": 84
+},
+{
+"name": "strut pin",
+"mat": "steel",
+"grade": "D",
+"n": 132,
+"tri": 80
+},
+{
+"name": "thick wrapped line",
+"mat": "insul",
+"grade": "C",
+"n": 1,
+"tri": 448
+},
+{
+"name": "thick wrapped line",
+"mat": "insul",
+"grade": "C",
+"n": 1,
+"tri": 448
+},
+{
+"name": "thick wrapped line",
+"mat": "insul",
+"grade": "C",
+"n": 1,
+"tri": 448
+},
+{
+"name": "thick wrapped line",
+"mat": "insul",
+"grade": "C",
+"n": 1,
+"tri": 448
+},
+{
+"name": "thick wrapped line",
+"mat": "insul",
+"grade": "C",
+"n": 1,
+"tri": 448
+},
+{
+"name": "thick wrapped line",
+"mat": "insul",
+"grade": "C",
+"n": 1,
+"tri": 448
+},
+{
+"name": "thick wrapped line",
+"mat": "insul",
+"grade": "C",
+"n": 1,
+"tri": 448
+},
+{
+"name": "thick wrapped line",
+"mat": "insul",
+"grade": "C",
+"n": 1,
+"tri": 448
+},
+{
+"name": "thick wrapped line",
+"mat": "insul",
+"grade": "C",
+"n": 1,
+"tri": 448
+},
+{
+"name": "thick wrapped line",
+"mat": "insul",
+"grade": "C",
+"n": 1,
+"tri": 448
+},
+{
+"name": "thick wrapped line",
+"mat": "insul",
+"grade": "C",
+"n": 1,
+"tri": 448
+},
+{
+"name": "thick wrapped line",
+"mat": "insul",
+"grade": "C",
+"n": 1,
+"tri": 448
+},
+{
+"name": "thick wrapped line",
+"mat": "insul",
+"grade": "C",
+"n": 1,
+"tri": 448
+},
+{
+"name": "thick wrapped line",
+"mat": "insul",
+"grade": "C",
+"n": 1,
+"tri": 448
+},
+{
+"name": "thick wrapped line",
+"mat": "insul",
+"grade": "C",
+"n": 1,
+"tri": 448
+},
+{
+"name": "thick wrapped line",
+"mat": "insul",
+"grade": "C",
+"n": 1,
+"tri": 448
+},
+{
+"name": "thick wrapped line",
+"mat": "insul",
+"grade": "C",
+"n": 1,
+"tri": 448
+},
+{
+"name": "thick wrapped line",
+"mat": "insul",
+"grade": "C",
+"n": 1,
+"tri": 448
+},
+{
+"name": "thick wrapped line",
+"mat": "insul",
+"grade": "C",
+"n": 1,
+"tri": 448
+},
+{
+"name": "thick wrapped line",
+"mat": "insul",
+"grade": "C",
+"n": 1,
+"tri": 448
+},
+{
+"name": "thick wrapped line",
+"mat": "insul",
+"grade": "C",
+"n": 1,
+"tri": 448
+},
+{
+"name": "thick wrapped line",
+"mat": "insul",
+"grade": "C",
+"n": 1,
+"tri": 448
+},
+{
+"name": "thick wrapped line",
+"mat": "insul",
+"grade": "C",
+"n": 1,
+"tri": 448
+},
+{
+"name": "thick wrapped line",
+"mat": "insul",
+"grade": "C",
+"n": 1,
+"tri": 448
+},
+{
+"name": "thick wrapped line",
+"mat": "insul",
+"grade": "C",
+"n": 1,
+"tri": 448
+},
+{
+"name": "thick wrapped line",
+"mat": "insul",
+"grade": "C",
+"n": 1,
+"tri": 448
+},
+{
+"name": "thick wrapped line",
+"mat": "insul",
+"grade": "C",
+"n": 1,
+"tri": 448
+},
+{
+"name": "thick wrapped line",
+"mat": "insul",
+"grade": "C",
+"n": 1,
+"tri": 448
+},
+{
+"name": "thick wrapped line",
+"mat": "insul",
+"grade": "C",
+"n": 1,
+"tri": 448
+},
+{
+"name": "thick wrapped line",
+"mat": "insul",
+"grade": "C",
+"n": 1,
+"tri": 448
+},
+{
+"name": "thick wrapped line",
+"mat": "insul",
+"grade": "C",
+"n": 1,
+"tri": 448
+},
+{
+"name": "thick wrapped line",
+"mat": "insul",
+"grade": "C",
+"n": 1,
+"tri": 448
+},
+{
+"name": "thick wrapped line",
+"mat": "insul",
+"grade": "C",
+"n": 1,
+"tri": 448
+},
+{
+"name": "wrap seam band",
+"mat": "plate",
+"grade": "C",
+"n": 344,
+"tri": 216
+},
+{
+"name": "wrapped line, end flange",
+"mat": "machined",
+"grade": "C",
+"n": 33,
+"tri": 288
+},
+{
+"name": "wrapped line flange bolt",
+"mat": "steel",
+"grade": "C",
+"n": 264,
+"tri": 84
+},
+{
+"name": "wrapped line boot",
+"mat": "rubber",
+"grade": "D",
+"n": 33,
+"tri": 400
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 210
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 210
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 210
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 210
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable loom",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable tie",
+"mat": "plastic",
+"grade": "C",
+"n": 377,
+"tri": 92
+},
+{
+"name": "cable tie",
+"mat": "plastic",
+"grade": "C",
+"n": 377,
+"tri": 92
+},
+{
+"name": "cable gland in the shield",
+"mat": "steel",
+"grade": "D",
+"n": 33,
+"tri": 148
+},
+{
+"name": "cable gland in the shield",
+"mat": "steel",
+"grade": "D",
+"n": 33,
+"tri": 148
+},
+{
+"name": "flat shield plate, outer",
+"mat": "steel",
+"grade": "C",
+"n": 20,
+"tri": 372
+},
+{
+"name": "rolled edge, outer plate",
+"mat": "steel",
+"grade": "C",
+"n": 20,
+"tri": 360
+},
+{
+"name": "rolled rim round the boot hole",
+"mat": "steel",
+"grade": "C",
+"n": 20,
+"tri": 640
+},
+{
+"name": "rolled rim round the line hole",
+"mat": "steel",
+"grade": "C",
+"n": 20,
+"tri": 448
+},
+{
+"name": "rim screw",
+"mat": "machined",
+"grade": "C",
+"n": 520,
+"tri": 32
+},
+{
+"name": "seam strip, outer",
+"mat": "plate",
+"grade": "C",
+"n": 20,
+"tri": 44
+},
+{
+"name": "seam screw",
+"mat": "machined",
+"grade": "C",
+"n": 520,
+"tri": 32
+},
+{
+"name": "hanging bay rib, outer",
+"mat": "steel",
+"grade": "D",
+"n": 20,
+"tri": 224
+},
+{
+"name": "bay rib foot, outer",
+"mat": "steel",
+"grade": "D",
+"n": 20,
+"tri": 44
+},
+{
+"name": "bay rib opening ring",
+"mat": "steel",
+"grade": "D",
+"n": 60,
+"tri": 192
+},
+{
+"name": "bay rib angle clip",
+"mat": "galv",
+"grade": "D",
+"n": 120,
+"tri": 20
+},
+{
+"name": "soot stain",
+"mat": "paint_black",
+"grade": "D",
+"n": 80,
+"tri": 60
+},
+{
+"name": "pressed stiffener on the plate",
+"mat": "steel",
+"grade": "D",
+"n": 120,
+"tri": 12
+},
+{
+"name": "flat shield plate, middle",
+"mat": "steel",
+"grade": "C",
+"n": 10,
+"tri": 372
+},
+{
+"name": "rolled edge, middle plate",
+"mat": "steel",
+"grade": "C",
+"n": 10,
+"tri": 360
+},
+{
+"name": "rolled rim round the boot hole",
+"mat": "steel",
+"grade": "C",
+"n": 10,
+"tri": 640
+},
+{
+"name": "rolled rim round the line hole",
+"mat": "steel",
+"grade": "C",
+"n": 10,
+"tri": 448
+},
+{
+"name": "rim screw",
+"mat": "machined",
+"grade": "C",
+"n": 260,
+"tri": 32
+},
+{
+"name": "seam strip, middle",
+"mat": "plate",
+"grade": "C",
+"n": 10,
+"tri": 44
+},
+{
+"name": "seam screw",
+"mat": "machined",
+"grade": "C",
+"n": 320,
+"tri": 32
+},
+{
+"name": "hanging bay rib, middle",
+"mat": "steel",
+"grade": "D",
+"n": 10,
+"tri": 292
+},
+{
+"name": "bay rib foot, middle",
+"mat": "steel",
+"grade": "D",
+"n": 10,
+"tri": 44
+},
+{
+"name": "bay rib opening ring",
+"mat": "steel",
+"grade": "D",
+"n": 40,
+"tri": 192
+},
+{
+"name": "bay rib angle clip",
+"mat": "galv",
+"grade": "D",
+"n": 60,
+"tri": 20
+},
+{
+"name": "soot stain",
+"mat": "paint_black",
+"grade": "D",
+"n": 40,
+"tri": 60
+},
+{
+"name": "pressed stiffener on the plate",
+"mat": "steel",
+"grade": "D",
+"n": 50,
+"tri": 12
+},
+{
+"name": "flat shield plate, centre",
+"mat": "steel",
+"grade": "C",
+"n": 3,
+"tri": 372
+},
+{
+"name": "rolled edge, centre plate",
+"mat": "steel",
+"grade": "C",
+"n": 3,
+"tri": 360
+},
+{
+"name": "rolled rim round the boot hole",
+"mat": "steel",
+"grade": "C",
+"n": 3,
+"tri": 640
+},
+{
+"name": "rolled rim round the line hole",
+"mat": "steel",
+"grade": "C",
+"n": 3,
+"tri": 448
+},
+{
+"name": "rim screw",
+"mat": "machined",
+"grade": "C",
+"n": 78,
+"tri": 32
+},
+{
+"name": "seam strip, centre",
+"mat": "plate",
+"grade": "C",
+"n": 3,
+"tri": 44
+},
+{
+"name": "seam screw",
+"mat": "machined",
+"grade": "C",
+"n": 102,
+"tri": 32
+},
+{
+"name": "hanging bay rib, centre",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 360
+},
+{
+"name": "bay rib foot, centre",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 44
+},
+{
+"name": "bay rib opening ring",
+"mat": "steel",
+"grade": "D",
+"n": 15,
+"tri": 192
+},
+{
+"name": "bay rib angle clip",
+"mat": "galv",
+"grade": "D",
+"n": 18,
+"tri": 20
+},
+{
+"name": "soot stain",
+"mat": "paint_black",
+"grade": "D",
+"n": 12,
+"tri": 60
+},
+{
+"name": "pressed stiffener on the plate",
+"mat": "steel",
+"grade": "D",
+"n": 18,
+"tri": 12
+},
+{
+"name": "round cover at the middle of the shield",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 216
+},
+{
+"name": "rim screw",
+"mat": "machined",
+"grade": "D",
+"n": 12,
+"tri": 32
+},
+{
+"name": "step panel between the shield levels",
+"mat": "steel",
+"grade": "D",
+"n": 20,
+"tri": 156
+},
+{
+"name": "step panel strip",
+"mat": "plate",
+"grade": "D",
+"n": 20,
+"tri": 44
+},
+{
+"name": "step panel screw",
+"mat": "machined",
+"grade": "D",
+"n": 320,
+"tri": 32
+},
+{
+"name": "step corner roll",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 2560
+},
+{
+"name": "step corner roll, upper",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 2560
+},
+{
+"name": "edge cover panel",
+"mat": "steel",
+"grade": "D",
+"n": 40,
+"tri": 260
+},
+{
+"name": "edge cover joint strip",
+"mat": "plate",
+"grade": "D",
+"n": 40,
+"tri": 44
+},
+{
+"name": "edge cover screw",
+"mat": "machined",
+"grade": "D",
+"n": 600,
+"tri": 32
+},
+{
+"name": "edge seal roll",
+"mat": "rubber",
+"grade": "D",
+"n": 1,
+"tri": 3200
+},
+{
+"name": "small access cover on the edge",
+"mat": "plate",
+"grade": "D",
+"n": 20,
+"tri": 88
+},
+{
+"name": "access cover screw",
+"mat": "machined",
+"grade": "D",
+"n": 120,
+"tri": 32
+},
+{
+"name": "ring line between the engines",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 3000
+},
+{
+"name": "ring line joint",
+"mat": "machined",
+"grade": "D",
+"n": 20,
+"tri": 216
+},
+{
+"name": "ring line clamp",
+"mat": "galv",
+"grade": "D",
+"n": 40,
+"tri": 124
+},
+{
+"name": "thin ring line",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 3000
+},
+{
+"name": "ring line joint",
+"mat": "machined",
+"grade": "D",
+"n": 20,
+"tri": 216
+},
+{
+"name": "ring line clamp",
+"mat": "galv",
+"grade": "D",
+"n": 40,
+"tri": 124
+},
+{
+"name": "inner ring line",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 3000
+},
+{
+"name": "ring line joint",
+"mat": "machined",
+"grade": "D",
+"n": 10,
+"tri": 216
+},
+{
+"name": "ring line clamp",
+"mat": "galv",
+"grade": "D",
+"n": 20,
+"tri": 124
+},
+{
+"name": "inner thin ring line",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 3000
+},
+{
+"name": "ring line joint",
+"mat": "machined",
+"grade": "D",
+"n": 10,
+"tri": 216
+},
+{
+"name": "ring line clamp",
+"mat": "galv",
+"grade": "D",
+"n": 20,
+"tri": 124
+},
+{
+"name": "ring line bracket",
+"mat": "galv",
+"grade": "D",
+"n": 40,
+"tri": 132
+},
+{
+"name": "cable tray, inner ring",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 2560
+},
+{
+"name": "cable in the tray",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 1440
+},
+{
+"name": "cable in the tray",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 1440
+},
+{
+"name": "cable in the tray",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 1440
+},
+{
+"name": "cable in the tray",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 1440
+},
+{
+"name": "cable in the tray",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 1440
+},
+{
+"name": "cable in the tray",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 1440
+},
+{
+"name": "tray slot plate, inner",
+"mat": "plate",
+"grade": "D",
+"n": 40,
+"tri": 12
+},
+{
+"name": "tray hanger, inner",
+"mat": "galv",
+"grade": "D",
+"n": 20,
+"tri": 132
+},
+{
+"name": "tray cover clip",
+"mat": "galv",
+"grade": "D",
+"n": 20,
+"tri": 12
+},
+{
+"name": "cable tray, outer ring",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 2560
+},
+{
+"name": "cable in the tray",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 1440
+},
+{
+"name": "cable in the tray",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 1440
+},
+{
+"name": "cable in the tray",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 1440
+},
+{
+"name": "cable in the tray",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 1440
+},
+{
+"name": "tray slot plate, outer",
+"mat": "plate",
+"grade": "D",
+"n": 80,
+"tri": 12
+},
+{
+"name": "tray hanger, outer",
+"mat": "galv",
+"grade": "D",
+"n": 40,
+"tri": 132
+},
+{
+"name": "tray cover clip",
+"mat": "galv",
+"grade": "D",
+"n": 40,
+"tri": 12
+},
+{
+"name": "branch line to the engine",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 272
+},
+{
+"name": "branch line to the engine",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 272
+},
+{
+"name": "branch line to the engine",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 272
+},
+{
+"name": "branch line to the engine",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 272
+},
+{
+"name": "branch line to the engine",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 272
+},
+{
+"name": "branch line to the engine",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 272
+},
+{
+"name": "branch line to the engine",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 272
+},
+{
+"name": "branch line to the engine",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 272
+},
+{
+"name": "branch line to the engine",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 272
+},
+{
+"name": "branch line to the engine",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 272
+},
+{
+"name": "branch line to the engine",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 272
+},
+{
+"name": "branch line to the engine",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 272
+},
+{
+"name": "branch line to the engine",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 272
+},
+{
+"name": "branch line to the engine",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 272
+},
+{
+"name": "branch line to the engine",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 272
+},
+{
+"name": "branch line to the engine",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 272
+},
+{
+"name": "branch line to the engine",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 272
+},
+{
+"name": "branch line to the engine",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 272
+},
+{
+"name": "branch line to the engine",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 272
+},
+{
+"name": "branch line to the engine",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 272
+},
+{
+"name": "branch line to the engine",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 272
+},
+{
+"name": "branch line to the engine",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 272
+},
+{
+"name": "branch line to the engine",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 272
+},
+{
+"name": "branch line to the engine",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 272
+},
+{
+"name": "branch line to the engine",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 272
+},
+{
+"name": "branch line to the engine",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 272
+},
+{
+"name": "branch line to the engine",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 272
+},
+{
+"name": "branch line to the engine",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 272
+},
+{
+"name": "branch line to the engine",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 272
+},
+{
+"name": "branch line to the engine",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 272
+},
+{
+"name": "branch line to the engine",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 272
+},
+{
+"name": "branch line to the engine",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 272
+},
+{
+"name": "branch line to the engine",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 272
+},
+{
+"name": "branch line clamp",
+"mat": "steel",
+"grade": "D",
+"n": 99,
+"tri": 92
+},
+{
+"name": "branch line nut",
+"mat": "steel",
+"grade": "D",
+"n": 66,
+"tri": 20
+},
+{
+"name": "thrust-structure underside plate",
+"mat": "steel",
+"grade": "D",
+"n": 20,
+"tri": 192
+},
+{
+"name": "underside plate stiffener, outer",
+"mat": "steel",
+"grade": "D",
+"n": 160,
+"tri": 16
+},
+{
+"name": "underside plate bolt",
+"mat": "steel",
+"grade": "D",
+"n": 160,
+"tri": 84
+},
+{
+"name": "thrust-structure underside plate",
+"mat": "steel",
+"grade": "D",
+"n": 10,
+"tri": 192
+},
+{
+"name": "underside plate stiffener, inner",
+"mat": "steel",
+"grade": "D",
+"n": 80,
+"tri": 16
+},
+{
+"name": "underside plate bolt",
+"mat": "steel",
+"grade": "D",
+"n": 80,
+"tri": 84
+},
+{
+"name": "thrust-structure underside plate",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 192
+},
+{
+"name": "underside plate stiffener, centre",
+"mat": "steel",
+"grade": "D",
+"n": 24,
+"tri": 16
+},
+{
+"name": "underside plate bolt",
+"mat": "steel",
+"grade": "D",
+"n": 24,
+"tri": 84
+},
+{
+"name": "thrust ring web",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 960
+},
+{
+"name": "thrust ring foot",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 960
+},
+{
+"name": "thrust ring web",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 960
+},
+{
+"name": "thrust ring foot",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 960
+},
+{
+"name": "thrust ring web",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 960
+},
+{
+"name": "thrust ring foot",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 960
+},
+{
+"name": "thrust ring web",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 960
+},
+{
+"name": "thrust ring foot",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 960
+},
+{
+"name": "bay rib, outer",
+"mat": "steel",
+"grade": "D",
+"n": 60,
+"tri": 180
+},
+{
+"name": "bay rib, inner",
+"mat": "steel",
+"grade": "D",
+"n": 30,
+"tri": 172
+}
+]

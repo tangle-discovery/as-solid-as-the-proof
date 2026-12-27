@@ -1,0 +1,38 @@
+{
+ "what": "broadcast readings against SpaceX's published timeline",
+ "label": "computed",
+ "script": "analysis/flight/late.py",
+ "speeding_up_at_43_s_m_per_s2": 7.9,
+ "pressure_of_air_at_43_s_kPa": 22.6,
+ "pressure_of_air_at_63_s_kPa": 26.3,
+ "times_the_most_it_could_be_at_45_s": [
+  1.07,
+  1.11,
+  1.15
+ ],
+ "chance_63_s_beats_45_s": 1.0,
+ "pressure_of_air_at_48_s_kPa": 26.3,
+ "at_48_s_times_the_most_it_could_be_at_45_s": [
+  1.06,
+  1.08,
+  1.11
+ ],
+ "chance_48_s_beats_45_s": 1.0,
+ "tailwind_growth_that_would_undo_48_s_mps": 11.2,
+ "weakest_point": "The speed and height at T+1:03 are partly covered by a caption. They come from one picture. The reading at T+0:48 is clear.",
+ "late_by_s": {
+  "staging": [
+   10.5,
+   2
+  ],
+  "splashdown": [
+   58.5,
+   3
+  ],
+  "landing_engines": [
+   61.5,
+   1.5
+  ]
+ },
+ "planned": "SpaceX planned timeline, Flight 12: max Q 45, staging 144, landing flip 3906, splashdown 3926"
+}

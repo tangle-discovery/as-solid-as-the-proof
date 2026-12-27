@@ -1,0 +1,85 @@
+{
+"rows": [
+{
+"depth": 0.5,
+"bar": 0,
+"spacing_m": null,
+"strength": 0.43136,
+"waves_round": 23.6,
+"phase": 0.0
+},
+{
+"depth": 0.5,
+"bar": 6,
+"spacing_m": null,
+"strength": 0.98239,
+"waves_round": 10.3,
+"phase": 0.0
+},
+{
+"depth": 0.5,
+"bar": 1,
+"spacing_m": null,
+"strength": 0.86729,
+"waves_round": 19.0,
+"phase": 0.0
+},
+{
+"depth": 0.5,
+"bar": 2,
+"spacing_m": null,
+"strength": 0.9326,
+"waves_round": 15.6,
+"phase": 0.0
+},
+{
+"depth": 0.5,
+"bar": 4,
+"spacing_m": null,
+"strength": 0.96985,
+"waves_round": 12.1,
+"phase": 0.0
+},
+{
+"depth": 0.25,
+"bar": 0,
+"spacing_m": null,
+"strength": 0.57908,
+"waves_round": 25.9,
+"phase": 0.0
+},
+{
+"depth": 0.25,
+"bar": 6,
+"spacing_m": null,
+"strength": 0.9936,
+"waves_round": 10.8,
+"phase": 0.0
+},
+{
+"depth": 0.25,
+"bar": 1,
+"spacing_m": null,
+"strength": 0.92598,
+"waves_round": 20.2,
+"phase": 0.0
+},
+{
+"depth": 0.25,
+"bar": 2,
+"spacing_m": null,
+"strength": 0.96833,
+"waves_round": 16.3,
+"phase": 0.0
+},
+{
+"depth": 0.25,
+"bar": 4,
+"spacing_m": null,
+"strength": 0.98805,
+"waves_round": 12.7,
+"phase": 0.0
+}
+],
+"solves": 5729
+}

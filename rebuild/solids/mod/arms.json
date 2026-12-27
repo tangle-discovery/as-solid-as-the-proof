@@ -1,0 +1,7058 @@
+[
+{
+"name": "outer top chord",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 448
+},
+{
+"name": "outer top chord",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 448
+},
+{
+"name": "bottom chord",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 768
+},
+{
+"name": "bottom chord",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 768
+},
+{
+"name": "chord end plate",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 720
+},
+{
+"name": "chord end plate",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 720
+},
+{
+"name": "chord end plate",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 720
+},
+{
+"name": "chord end plate",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 720
+},
+{
+"name": "rail beam web",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "rail beam web",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "rail beam web",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "rail beam web",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "rail beam flange",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "rail beam flange",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "rail beam flange",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "rail beam flange",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "bright strap across the beam's end",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "bright strap across the beam's end",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "bright strap across the beam's end",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "bright strap across the beam's end",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "bright strap across the beam's end",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "bright strap across the beam's end",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "rail drive screw",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 6380
+},
+{
+"name": "rail drive screw",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 6380
+},
+{
+"name": "rail drive motor",
+"mat": "paint_grey",
+"grade": "D",
+"n": 1,
+"tri": 2284
+},
+{
+"name": "rail drive motor",
+"mat": "paint_grey",
+"grade": "D",
+"n": 1,
+"tri": 2284
+},
+{
+"name": "belt cover",
+"mat": "yellow",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "belt cover",
+"mat": "yellow",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tip drum drive",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 760
+},
+{
+"name": "tip drum drive",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 760
+},
+{
+"name": "inner brace",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 224
+},
+{
+"name": "inner brace",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 224
+},
+{
+"name": "brace end weld",
+"mat": "weld",
+"grade": "C",
+"n": 1,
+"tri": 600
+},
+{
+"name": "brace end weld",
+"mat": "weld",
+"grade": "C",
+"n": 1,
+"tri": 600
+},
+{
+"name": "inner brace",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 224
+},
+{
+"name": "inner brace",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 224
+},
+{
+"name": "brace end weld",
+"mat": "weld",
+"grade": "C",
+"n": 1,
+"tri": 600
+},
+{
+"name": "brace end weld",
+"mat": "weld",
+"grade": "C",
+"n": 1,
+"tri": 600
+},
+{
+"name": "inner brace",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 224
+},
+{
+"name": "inner brace",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 224
+},
+{
+"name": "brace end weld",
+"mat": "weld",
+"grade": "C",
+"n": 1,
+"tri": 600
+},
+{
+"name": "brace end weld",
+"mat": "weld",
+"grade": "C",
+"n": 1,
+"tri": 600
+},
+{
+"name": "inner brace",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 224
+},
+{
+"name": "inner brace",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 224
+},
+{
+"name": "brace end weld",
+"mat": "weld",
+"grade": "C",
+"n": 1,
+"tri": 600
+},
+{
+"name": "brace end weld",
+"mat": "weld",
+"grade": "C",
+"n": 1,
+"tri": 600
+},
+{
+"name": "inner brace",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 224
+},
+{
+"name": "inner brace",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 224
+},
+{
+"name": "brace end weld",
+"mat": "weld",
+"grade": "C",
+"n": 1,
+"tri": 600
+},
+{
+"name": "brace end weld",
+"mat": "weld",
+"grade": "C",
+"n": 1,
+"tri": 600
+},
+{
+"name": "inner brace",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 224
+},
+{
+"name": "inner brace",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 224
+},
+{
+"name": "brace end weld",
+"mat": "weld",
+"grade": "C",
+"n": 1,
+"tri": 600
+},
+{
+"name": "brace end weld",
+"mat": "weld",
+"grade": "C",
+"n": 1,
+"tri": 600
+},
+{
+"name": "inner brace",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 224
+},
+{
+"name": "inner brace",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 224
+},
+{
+"name": "brace end weld",
+"mat": "weld",
+"grade": "C",
+"n": 1,
+"tri": 600
+},
+{
+"name": "brace end weld",
+"mat": "weld",
+"grade": "C",
+"n": 1,
+"tri": 600
+},
+{
+"name": "inner brace",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 224
+},
+{
+"name": "inner brace",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 224
+},
+{
+"name": "brace end weld",
+"mat": "weld",
+"grade": "C",
+"n": 1,
+"tri": 600
+},
+{
+"name": "brace end weld",
+"mat": "weld",
+"grade": "C",
+"n": 1,
+"tri": 600
+},
+{
+"name": "outer brace",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 224
+},
+{
+"name": "outer brace",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 224
+},
+{
+"name": "brace end weld",
+"mat": "weld",
+"grade": "C",
+"n": 1,
+"tri": 600
+},
+{
+"name": "brace end weld",
+"mat": "weld",
+"grade": "C",
+"n": 1,
+"tri": 600
+},
+{
+"name": "outer brace",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 224
+},
+{
+"name": "outer brace",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 224
+},
+{
+"name": "brace end weld",
+"mat": "weld",
+"grade": "C",
+"n": 1,
+"tri": 600
+},
+{
+"name": "brace end weld",
+"mat": "weld",
+"grade": "C",
+"n": 1,
+"tri": 600
+},
+{
+"name": "outer brace",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 224
+},
+{
+"name": "outer brace",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 224
+},
+{
+"name": "brace end weld",
+"mat": "weld",
+"grade": "C",
+"n": 1,
+"tri": 600
+},
+{
+"name": "brace end weld",
+"mat": "weld",
+"grade": "C",
+"n": 1,
+"tri": 600
+},
+{
+"name": "outer brace",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 224
+},
+{
+"name": "outer brace",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 224
+},
+{
+"name": "brace end weld",
+"mat": "weld",
+"grade": "C",
+"n": 1,
+"tri": 600
+},
+{
+"name": "brace end weld",
+"mat": "weld",
+"grade": "C",
+"n": 1,
+"tri": 600
+},
+{
+"name": "outer brace",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 224
+},
+{
+"name": "outer brace",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 224
+},
+{
+"name": "brace end weld",
+"mat": "weld",
+"grade": "C",
+"n": 1,
+"tri": 600
+},
+{
+"name": "brace end weld",
+"mat": "weld",
+"grade": "C",
+"n": 1,
+"tri": 600
+},
+{
+"name": "outer brace",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 224
+},
+{
+"name": "outer brace",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 224
+},
+{
+"name": "brace end weld",
+"mat": "weld",
+"grade": "C",
+"n": 1,
+"tri": 600
+},
+{
+"name": "brace end weld",
+"mat": "weld",
+"grade": "C",
+"n": 1,
+"tri": 600
+},
+{
+"name": "outer brace",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 224
+},
+{
+"name": "outer brace",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 224
+},
+{
+"name": "brace end weld",
+"mat": "weld",
+"grade": "C",
+"n": 1,
+"tri": 600
+},
+{
+"name": "brace end weld",
+"mat": "weld",
+"grade": "C",
+"n": 1,
+"tri": 600
+},
+{
+"name": "outer brace",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 224
+},
+{
+"name": "outer brace",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 224
+},
+{
+"name": "brace end weld",
+"mat": "weld",
+"grade": "C",
+"n": 1,
+"tri": 600
+},
+{
+"name": "brace end weld",
+"mat": "weld",
+"grade": "C",
+"n": 1,
+"tri": 600
+},
+{
+"name": "top cross tube",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 224
+},
+{
+"name": "top cross tube",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 224
+},
+{
+"name": "brace end weld",
+"mat": "weld",
+"grade": "C",
+"n": 1,
+"tri": 600
+},
+{
+"name": "brace end weld",
+"mat": "weld",
+"grade": "C",
+"n": 1,
+"tri": 600
+},
+{
+"name": "top cross tube",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 224
+},
+{
+"name": "top cross tube",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 224
+},
+{
+"name": "brace end weld",
+"mat": "weld",
+"grade": "C",
+"n": 1,
+"tri": 600
+},
+{
+"name": "brace end weld",
+"mat": "weld",
+"grade": "C",
+"n": 1,
+"tri": 600
+},
+{
+"name": "top cross tube",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 224
+},
+{
+"name": "top cross tube",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 224
+},
+{
+"name": "brace end weld",
+"mat": "weld",
+"grade": "C",
+"n": 1,
+"tri": 600
+},
+{
+"name": "brace end weld",
+"mat": "weld",
+"grade": "C",
+"n": 1,
+"tri": 600
+},
+{
+"name": "top cross tube",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 224
+},
+{
+"name": "top cross tube",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 224
+},
+{
+"name": "brace end weld",
+"mat": "weld",
+"grade": "C",
+"n": 1,
+"tri": 600
+},
+{
+"name": "brace end weld",
+"mat": "weld",
+"grade": "C",
+"n": 1,
+"tri": 600
+},
+{
+"name": "top cross tube",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 224
+},
+{
+"name": "top cross tube",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 224
+},
+{
+"name": "brace end weld",
+"mat": "weld",
+"grade": "C",
+"n": 1,
+"tri": 600
+},
+{
+"name": "brace end weld",
+"mat": "weld",
+"grade": "C",
+"n": 1,
+"tri": 600
+},
+{
+"name": "top plane diagonal",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 224
+},
+{
+"name": "top plane diagonal",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 224
+},
+{
+"name": "brace end weld",
+"mat": "weld",
+"grade": "C",
+"n": 1,
+"tri": 600
+},
+{
+"name": "brace end weld",
+"mat": "weld",
+"grade": "C",
+"n": 1,
+"tri": 600
+},
+{
+"name": "top plane diagonal",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 224
+},
+{
+"name": "top plane diagonal",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 224
+},
+{
+"name": "brace end weld",
+"mat": "weld",
+"grade": "C",
+"n": 1,
+"tri": 600
+},
+{
+"name": "brace end weld",
+"mat": "weld",
+"grade": "C",
+"n": 1,
+"tri": 600
+},
+{
+"name": "top plane diagonal",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 224
+},
+{
+"name": "top plane diagonal",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 224
+},
+{
+"name": "brace end weld",
+"mat": "weld",
+"grade": "C",
+"n": 1,
+"tri": 600
+},
+{
+"name": "brace end weld",
+"mat": "weld",
+"grade": "C",
+"n": 1,
+"tri": 600
+},
+{
+"name": "tip raker",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 224
+},
+{
+"name": "tip raker",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 224
+},
+{
+"name": "brace end weld",
+"mat": "weld",
+"grade": "C",
+"n": 1,
+"tri": 600
+},
+{
+"name": "brace end weld",
+"mat": "weld",
+"grade": "C",
+"n": 1,
+"tri": 600
+},
+{
+"name": "tip raker",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 224
+},
+{
+"name": "tip raker",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 224
+},
+{
+"name": "brace end weld",
+"mat": "weld",
+"grade": "C",
+"n": 1,
+"tri": 600
+},
+{
+"name": "brace end weld",
+"mat": "weld",
+"grade": "C",
+"n": 1,
+"tri": 600
+},
+{
+"name": "long strut",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 224
+},
+{
+"name": "long strut",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 224
+},
+{
+"name": "brace end weld",
+"mat": "weld",
+"grade": "C",
+"n": 1,
+"tri": 600
+},
+{
+"name": "brace end weld",
+"mat": "weld",
+"grade": "C",
+"n": 1,
+"tri": 600
+},
+{
+"name": "long strut",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 224
+},
+{
+"name": "long strut",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 224
+},
+{
+"name": "brace end weld",
+"mat": "weld",
+"grade": "C",
+"n": 1,
+"tri": 600
+},
+{
+"name": "brace end weld",
+"mat": "weld",
+"grade": "C",
+"n": 1,
+"tri": 600
+},
+{
+"name": "hinge knuckle",
+"mat": "cast",
+"grade": "C",
+"n": 1,
+"tri": 480
+},
+{
+"name": "hinge knuckle",
+"mat": "cast",
+"grade": "C",
+"n": 1,
+"tri": 480
+},
+{
+"name": "hinge pin",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 256
+},
+{
+"name": "hinge pin",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 256
+},
+{
+"name": "hinge bearing plate",
+"mat": "brass",
+"grade": "D",
+"n": 1,
+"tri": 576
+},
+{
+"name": "hinge bearing plate",
+"mat": "brass",
+"grade": "D",
+"n": 1,
+"tri": 576
+},
+{
+"name": "hinge pin cap",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 512
+},
+{
+"name": "hinge pin cap",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 512
+},
+{
+"name": "grease nipple",
+"mat": "brass",
+"grade": "D",
+"n": 1,
+"tri": 112
+},
+{
+"name": "grease nipple",
+"mat": "brass",
+"grade": "D",
+"n": 1,
+"tri": 112
+},
+{
+"name": "hinge knuckle",
+"mat": "cast",
+"grade": "C",
+"n": 1,
+"tri": 480
+},
+{
+"name": "hinge knuckle",
+"mat": "cast",
+"grade": "C",
+"n": 1,
+"tri": 480
+},
+{
+"name": "hinge pin",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 256
+},
+{
+"name": "hinge pin",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 256
+},
+{
+"name": "hinge bearing plate",
+"mat": "brass",
+"grade": "D",
+"n": 1,
+"tri": 576
+},
+{
+"name": "hinge bearing plate",
+"mat": "brass",
+"grade": "D",
+"n": 1,
+"tri": 576
+},
+{
+"name": "hinge pin cap",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 512
+},
+{
+"name": "hinge pin cap",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 512
+},
+{
+"name": "grease nipple",
+"mat": "brass",
+"grade": "D",
+"n": 1,
+"tri": 112
+},
+{
+"name": "grease nipple",
+"mat": "brass",
+"grade": "D",
+"n": 1,
+"tri": 112
+},
+{
+"name": "hinge casting plate",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 328
+},
+{
+"name": "hinge casting plate",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 328
+},
+{
+"name": "hinge casting web",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 132
+},
+{
+"name": "hinge casting web",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 132
+},
+{
+"name": "strut foot casting",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 384
+},
+{
+"name": "strut foot casting",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 384
+},
+{
+"name": "foot link plate",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 88
+},
+{
+"name": "foot link plate",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 88
+},
+{
+"name": "lifeline",
+"mat": "wire",
+"grade": "C",
+"n": 1,
+"tri": 492
+},
+{
+"name": "lifeline",
+"mat": "wire",
+"grade": "C",
+"n": 1,
+"tri": 492
+},
+{
+"name": "lifeline",
+"mat": "wire",
+"grade": "C",
+"n": 1,
+"tri": 492
+},
+{
+"name": "lifeline",
+"mat": "wire",
+"grade": "C",
+"n": 1,
+"tri": 492
+},
+{
+"name": "small pipe up the brace",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 352
+},
+{
+"name": "small pipe up the brace",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 352
+},
+{
+"name": "small pipe up the brace",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 352
+},
+{
+"name": "small pipe up the brace",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 352
+},
+{
+"name": "small pipe up the brace",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 352
+},
+{
+"name": "small pipe up the brace",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 352
+},
+{
+"name": "small pipe up the brace",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 352
+},
+{
+"name": "small pipe up the brace",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 352
+},
+{
+"name": "small pipe up the brace",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 352
+},
+{
+"name": "small pipe up the brace",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 352
+},
+{
+"name": "tan pipe up the brace",
+"mat": "brass",
+"grade": "B",
+"n": 1,
+"tri": 336
+},
+{
+"name": "tan pipe up the brace",
+"mat": "brass",
+"grade": "B",
+"n": 1,
+"tri": 336
+},
+{
+"name": "small pipe up the brace",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 352
+},
+{
+"name": "small pipe up the brace",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 352
+},
+{
+"name": "small pipe up the brace",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 352
+},
+{
+"name": "small pipe up the brace",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 352
+},
+{
+"name": "small pipe up the brace",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 352
+},
+{
+"name": "small pipe up the brace",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 352
+},
+{
+"name": "small pipe up the brace",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 352
+},
+{
+"name": "small pipe up the brace",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 352
+},
+{
+"name": "small pipe up the brace",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 352
+},
+{
+"name": "small pipe up the brace",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 352
+},
+{
+"name": "tan pipe up the brace",
+"mat": "brass",
+"grade": "B",
+"n": 1,
+"tri": 336
+},
+{
+"name": "tan pipe up the brace",
+"mat": "brass",
+"grade": "B",
+"n": 1,
+"tri": 336
+},
+{
+"name": "small pipe up the brace",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 352
+},
+{
+"name": "small pipe up the brace",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 352
+},
+{
+"name": "small pipe up the brace",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 352
+},
+{
+"name": "small pipe up the brace",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 352
+},
+{
+"name": "small pipe up the brace",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 352
+},
+{
+"name": "small pipe up the brace",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 352
+},
+{
+"name": "small pipe up the brace",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 352
+},
+{
+"name": "small pipe up the brace",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 352
+},
+{
+"name": "small pipe up the brace",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 352
+},
+{
+"name": "small pipe up the brace",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 352
+},
+{
+"name": "tan pipe up the brace",
+"mat": "brass",
+"grade": "B",
+"n": 1,
+"tri": 336
+},
+{
+"name": "tan pipe up the brace",
+"mat": "brass",
+"grade": "B",
+"n": 1,
+"tri": 336
+},
+{
+"name": "hydraulic pipe on the beam",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 192
+},
+{
+"name": "hydraulic pipe on the beam",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 192
+},
+{
+"name": "hydraulic pipe on the beam",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 192
+},
+{
+"name": "hydraulic pipe on the beam",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 192
+},
+{
+"name": "hydraulic pipe on the beam",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 192
+},
+{
+"name": "hydraulic pipe on the beam",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 192
+},
+{
+"name": "hydraulic pipe on the beam",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 192
+},
+{
+"name": "hydraulic pipe on the beam",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 192
+},
+{
+"name": "cable tray under the beam",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 36
+},
+{
+"name": "cable tray under the beam",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 36
+},
+{
+"name": "cable in the tray",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 476
+},
+{
+"name": "cable in the tray",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 476
+},
+{
+"name": "cable in the tray",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 476
+},
+{
+"name": "cable in the tray",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 476
+},
+{
+"name": "cable in the tray",
+"mat": "red",
+"grade": "D",
+"n": 1,
+"tri": 476
+},
+{
+"name": "cable in the tray",
+"mat": "red",
+"grade": "D",
+"n": 1,
+"tri": 476
+},
+{
+"name": "cable in the tray",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 476
+},
+{
+"name": "cable in the tray",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 476
+},
+{
+"name": "cable in the tray",
+"mat": "rubber",
+"grade": "D",
+"n": 1,
+"tri": 476
+},
+{
+"name": "cable in the tray",
+"mat": "rubber",
+"grade": "D",
+"n": 1,
+"tri": 476
+},
+{
+"name": "cable in the tray",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 476
+},
+{
+"name": "cable in the tray",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 476
+},
+{
+"name": "cable in the tray",
+"mat": "paint_grey",
+"grade": "D",
+"n": 1,
+"tri": 476
+},
+{
+"name": "cable in the tray",
+"mat": "paint_grey",
+"grade": "D",
+"n": 1,
+"tri": 476
+},
+{
+"name": "control pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 140
+},
+{
+"name": "control pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 140
+},
+{
+"name": "control pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 140
+},
+{
+"name": "control pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 140
+},
+{
+"name": "control pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 140
+},
+{
+"name": "control pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 140
+},
+{
+"name": "control pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 140
+},
+{
+"name": "control pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 140
+},
+{
+"name": "control pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 140
+},
+{
+"name": "control pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 140
+},
+{
+"name": "control pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 140
+},
+{
+"name": "control pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 140
+},
+{
+"name": "control pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 140
+},
+{
+"name": "control pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 140
+},
+{
+"name": "control pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 140
+},
+{
+"name": "control pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 140
+},
+{
+"name": "control pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 140
+},
+{
+"name": "control pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 140
+},
+{
+"name": "control pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 140
+},
+{
+"name": "control pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 140
+},
+{
+"name": "control pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 140
+},
+{
+"name": "control pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 140
+},
+{
+"name": "control pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 140
+},
+{
+"name": "control pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 140
+},
+{
+"name": "control pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 140
+},
+{
+"name": "control pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 140
+},
+{
+"name": "control pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 140
+},
+{
+"name": "control pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 140
+},
+{
+"name": "control pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 140
+},
+{
+"name": "control pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 140
+},
+{
+"name": "control pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 140
+},
+{
+"name": "control pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 140
+},
+{
+"name": "control pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 140
+},
+{
+"name": "control pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 140
+},
+{
+"name": "control pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 140
+},
+{
+"name": "control pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 140
+},
+{
+"name": "control pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 140
+},
+{
+"name": "control pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 140
+},
+{
+"name": "control pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 140
+},
+{
+"name": "control pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 140
+},
+{
+"name": "control pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 140
+},
+{
+"name": "control pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 140
+},
+{
+"name": "control pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 140
+},
+{
+"name": "control pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 140
+},
+{
+"name": "control pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 140
+},
+{
+"name": "control pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 140
+},
+{
+"name": "control pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 140
+},
+{
+"name": "control pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 140
+},
+{
+"name": "warning stripe",
+"mat": "yellow",
+"grade": "C",
+"n": 1,
+"tri": 24
+},
+{
+"name": "warning stripe",
+"mat": "yellow",
+"grade": "C",
+"n": 1,
+"tri": 24
+},
+{
+"name": "warning stripe",
+"mat": "yellow",
+"grade": "C",
+"n": 1,
+"tri": 24
+},
+{
+"name": "warning stripe",
+"mat": "yellow",
+"grade": "C",
+"n": 1,
+"tri": 24
+},
+{
+"name": "warning stripe",
+"mat": "yellow",
+"grade": "C",
+"n": 1,
+"tri": 24
+},
+{
+"name": "warning stripe",
+"mat": "yellow",
+"grade": "C",
+"n": 1,
+"tri": 24
+},
+{
+"name": "camera mast",
+"mat": "paint_white",
+"grade": "B",
+"n": 1,
+"tri": 400
+},
+{
+"name": "camera mast",
+"mat": "paint_white",
+"grade": "B",
+"n": 1,
+"tri": 400
+},
+{
+"name": "mast cable",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 112
+},
+{
+"name": "mast cable",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 112
+},
+{
+"name": "camera mast",
+"mat": "paint_white",
+"grade": "B",
+"n": 1,
+"tri": 400
+},
+{
+"name": "camera mast",
+"mat": "paint_white",
+"grade": "B",
+"n": 1,
+"tri": 400
+},
+{
+"name": "mast cable",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 112
+},
+{
+"name": "mast cable",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 112
+},
+{
+"name": "platform frame",
+"mat": "paint_white",
+"grade": "B",
+"n": 1,
+"tri": 396
+},
+{
+"name": "platform frame",
+"mat": "paint_white",
+"grade": "B",
+"n": 1,
+"tri": 396
+},
+{
+"name": "pale cylinder under the platform",
+"mat": "paint_white",
+"grade": "B",
+"n": 1,
+"tri": 1088
+},
+{
+"name": "pale cylinder under the platform",
+"mat": "paint_white",
+"grade": "B",
+"n": 1,
+"tri": 1088
+},
+{
+"name": "platform hose",
+"mat": "rubber",
+"grade": "D",
+"n": 1,
+"tri": 280
+},
+{
+"name": "platform hose",
+"mat": "rubber",
+"grade": "D",
+"n": 1,
+"tri": 280
+},
+{
+"name": "stabiliser link",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 616
+},
+{
+"name": "stabiliser link",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 616
+},
+{
+"name": "link hinge",
+"mat": "cast",
+"grade": "C",
+"n": 1,
+"tri": 292
+},
+{
+"name": "link hinge",
+"mat": "cast",
+"grade": "C",
+"n": 1,
+"tri": 292
+},
+{
+"name": "link foot",
+"mat": "cast",
+"grade": "C",
+"n": 1,
+"tri": 328
+},
+{
+"name": "link foot",
+"mat": "cast",
+"grade": "C",
+"n": 1,
+"tri": 328
+},
+{
+"name": "link strut",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 1368
+},
+{
+"name": "link strut",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 1368
+},
+{
+"name": "link strut, polished rod",
+"mat": "machined",
+"grade": "C",
+"n": 1,
+"tri": 224
+},
+{
+"name": "link strut, polished rod",
+"mat": "machined",
+"grade": "C",
+"n": 1,
+"tri": 224
+},
+{
+"name": "link strut, end eye",
+"mat": "cast",
+"grade": "D",
+"n": 1,
+"tri": 536
+},
+{
+"name": "link strut, end eye",
+"mat": "cast",
+"grade": "D",
+"n": 1,
+"tri": 536
+},
+{
+"name": "link strut, clevis pin",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 320
+},
+{
+"name": "link strut, clevis pin",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 320
+},
+{
+"name": "link strut, clevis",
+"mat": "cast",
+"grade": "D",
+"n": 1,
+"tri": 40
+},
+{
+"name": "link strut, clevis",
+"mat": "cast",
+"grade": "D",
+"n": 1,
+"tri": 40
+},
+{
+"name": "link strut, clevis",
+"mat": "cast",
+"grade": "D",
+"n": 1,
+"tri": 40
+},
+{
+"name": "link strut, clevis",
+"mat": "cast",
+"grade": "D",
+"n": 1,
+"tri": 40
+},
+{
+"name": "link strut, oil pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 224
+},
+{
+"name": "link strut, oil pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 224
+},
+{
+"name": "strut saddle",
+"mat": "cast",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "strut saddle",
+"mat": "cast",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "black cable at the link",
+"mat": "cable",
+"grade": "B",
+"n": 1,
+"tri": 224
+},
+{
+"name": "black cable at the link",
+"mat": "cable",
+"grade": "B",
+"n": 1,
+"tri": 224
+},
+{
+"name": "red cable at the link",
+"mat": "red",
+"grade": "B",
+"n": 1,
+"tri": 224
+},
+{
+"name": "red cable at the link",
+"mat": "red",
+"grade": "B",
+"n": 1,
+"tri": 224
+},
+{
+"name": "black cable at the link",
+"mat": "cable",
+"grade": "B",
+"n": 1,
+"tri": 224
+},
+{
+"name": "black cable at the link",
+"mat": "cable",
+"grade": "B",
+"n": 1,
+"tri": 224
+},
+{
+"name": "red cable at the link",
+"mat": "red",
+"grade": "B",
+"n": 1,
+"tri": 224
+},
+{
+"name": "red cable at the link",
+"mat": "red",
+"grade": "B",
+"n": 1,
+"tri": 224
+},
+{
+"name": "pipe loop under the chord",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 320
+},
+{
+"name": "pipe loop under the chord",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 320
+},
+{
+"name": "pipe loop under the chord",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 320
+},
+{
+"name": "pipe loop under the chord",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 320
+},
+{
+"name": "pipe loop under the chord",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 320
+},
+{
+"name": "pipe loop under the chord",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 320
+},
+{
+"name": "pipe loop under the chord",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 320
+},
+{
+"name": "pipe loop under the chord",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 320
+},
+{
+"name": "pipe loop under the chord",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 320
+},
+{
+"name": "pipe loop under the chord",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 320
+},
+{
+"name": "cross tie tube",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 160
+},
+{
+"name": "cross tie tube",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 160
+},
+{
+"name": "cross tie tube",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 160
+},
+{
+"name": "cross tie tube",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 160
+},
+{
+"name": "cross tie tube",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 160
+},
+{
+"name": "cross tie tube",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 160
+},
+{
+"name": "cross tie tube",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 160
+},
+{
+"name": "cross tie tube",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 160
+},
+{
+"name": "cross tie tube",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 160
+},
+{
+"name": "cross tie tube",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 160
+},
+{
+"name": "cross tie tube",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 160
+},
+{
+"name": "cross tie tube",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 160
+},
+{
+"name": "cross tie diagonal",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 128
+},
+{
+"name": "cross tie diagonal",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 128
+},
+{
+"name": "cross tie diagonal",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 128
+},
+{
+"name": "cross tie diagonal",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 128
+},
+{
+"name": "cross tie diagonal",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 128
+},
+{
+"name": "cross tie diagonal",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 128
+},
+{
+"name": "cross tie diagonal",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 128
+},
+{
+"name": "cross tie diagonal",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 128
+},
+{
+"name": "cable along the bottom chord",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 588
+},
+{
+"name": "cable along the bottom chord",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 588
+},
+{
+"name": "cable along the bottom chord",
+"mat": "rubber",
+"grade": "D",
+"n": 1,
+"tri": 588
+},
+{
+"name": "cable along the bottom chord",
+"mat": "rubber",
+"grade": "D",
+"n": 1,
+"tri": 588
+},
+{
+"name": "cable along the bottom chord",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 588
+},
+{
+"name": "cable along the bottom chord",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 588
+},
+{
+"name": "cable along the bottom chord",
+"mat": "red",
+"grade": "D",
+"n": 1,
+"tri": 588
+},
+{
+"name": "cable along the bottom chord",
+"mat": "red",
+"grade": "D",
+"n": 1,
+"tri": 588
+},
+{
+"name": "cable along the bottom chord",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 588
+},
+{
+"name": "cable along the bottom chord",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 588
+},
+{
+"name": "cable along the bottom chord",
+"mat": "plastic",
+"grade": "D",
+"n": 1,
+"tri": 588
+},
+{
+"name": "cable along the bottom chord",
+"mat": "plastic",
+"grade": "D",
+"n": 1,
+"tri": 588
+},
+{
+"name": "loose cable under the top",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 224
+},
+{
+"name": "loose cable under the top",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 224
+},
+{
+"name": "loose cable under the top",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 224
+},
+{
+"name": "loose cable under the top",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 224
+},
+{
+"name": "loose cable under the top",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 224
+},
+{
+"name": "loose cable under the top",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 224
+},
+{
+"name": "carriage hinge lug",
+"mat": "cast",
+"grade": "D",
+"n": 1,
+"tri": 156
+},
+{
+"name": "carriage hinge lug",
+"mat": "cast",
+"grade": "D",
+"n": 1,
+"tri": 156
+},
+{
+"name": "carriage hinge lug",
+"mat": "cast",
+"grade": "D",
+"n": 1,
+"tri": 156
+},
+{
+"name": "carriage hinge lug",
+"mat": "cast",
+"grade": "D",
+"n": 1,
+"tri": 156
+},
+{
+"name": "carriage hinge lug",
+"mat": "cast",
+"grade": "D",
+"n": 1,
+"tri": 156
+},
+{
+"name": "carriage hinge lug",
+"mat": "cast",
+"grade": "D",
+"n": 1,
+"tri": 156
+},
+{
+"name": "carriage hinge lug",
+"mat": "cast",
+"grade": "D",
+"n": 1,
+"tri": 156
+},
+{
+"name": "carriage hinge lug",
+"mat": "cast",
+"grade": "D",
+"n": 1,
+"tri": 156
+},
+{
+"name": "carriage girder",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage girder",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage girder",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage girder",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage girder",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage girder",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage girder",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage girder",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage girder",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage girder",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage post",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage post",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage middle post",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage middle post",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage diagonal",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage diagonal",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage diagonal",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage diagonal",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage centre diagonal",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage diagonal",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage diagonal",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage diagonal",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage diagonal",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage centre diagonal",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage diagonal",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage diagonal",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage diagonal",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage diagonal",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage centre diagonal",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage diagonal",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage diagonal",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage diagonal",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage diagonal",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage centre diagonal",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage post",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage post",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage middle post",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage middle post",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage diagonal",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage diagonal",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage diagonal",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage diagonal",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage centre diagonal",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage diagonal",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage diagonal",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage diagonal",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage diagonal",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage centre diagonal",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage diagonal",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage diagonal",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage diagonal",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage diagonal",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage centre diagonal",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage diagonal",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage diagonal",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage diagonal",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage diagonal",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage centre diagonal",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage tie beam",
+"mat": "paint_tower",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage tie beam",
+"mat": "paint_tower",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage tie beam",
+"mat": "paint_tower",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage tie beam",
+"mat": "paint_tower",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage tie beam",
+"mat": "paint_tower",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage tie beam",
+"mat": "paint_tower",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage tie beam",
+"mat": "paint_tower",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage tie beam",
+"mat": "paint_tower",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage tie beam",
+"mat": "paint_tower",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage tie beam",
+"mat": "paint_tower",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage tie beam",
+"mat": "paint_tower",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage tie beam",
+"mat": "paint_tower",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage tie beam",
+"mat": "paint_tower",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage tie beam",
+"mat": "paint_tower",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage tie beam",
+"mat": "paint_tower",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage tie beam",
+"mat": "paint_tower",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage tie beam",
+"mat": "paint_tower",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage tie beam",
+"mat": "paint_tower",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage tie beam",
+"mat": "paint_tower",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage tie beam",
+"mat": "paint_tower",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage tie beam",
+"mat": "paint_tower",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage tie beam",
+"mat": "paint_tower",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage tie beam",
+"mat": "paint_tower",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage tie beam",
+"mat": "paint_tower",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage tie beam",
+"mat": "paint_tower",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage tie beam",
+"mat": "paint_tower",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage tie beam",
+"mat": "paint_tower",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage tie beam",
+"mat": "paint_tower",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage tie beam",
+"mat": "paint_tower",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage tie beam",
+"mat": "paint_tower",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage tie beam",
+"mat": "paint_tower",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage tie beam",
+"mat": "paint_tower",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "roller bracket",
+"mat": "paint_tower",
+"grade": "D",
+"n": 1,
+"tri": 176
+},
+{
+"name": "roller bracket",
+"mat": "paint_tower",
+"grade": "D",
+"n": 1,
+"tri": 176
+},
+{
+"name": "roller bracket",
+"mat": "paint_tower",
+"grade": "D",
+"n": 1,
+"tri": 176
+},
+{
+"name": "roller bracket",
+"mat": "paint_tower",
+"grade": "D",
+"n": 1,
+"tri": 176
+},
+{
+"name": "roller bracket",
+"mat": "paint_tower",
+"grade": "D",
+"n": 1,
+"tri": 176
+},
+{
+"name": "roller bracket",
+"mat": "paint_tower",
+"grade": "D",
+"n": 1,
+"tri": 176
+},
+{
+"name": "roller bracket",
+"mat": "paint_tower",
+"grade": "D",
+"n": 1,
+"tri": 176
+},
+{
+"name": "roller bracket",
+"mat": "paint_tower",
+"grade": "D",
+"n": 1,
+"tri": 176
+},
+{
+"name": "roller bracket",
+"mat": "paint_tower",
+"grade": "D",
+"n": 1,
+"tri": 176
+},
+{
+"name": "roller bracket",
+"mat": "paint_tower",
+"grade": "D",
+"n": 1,
+"tri": 176
+},
+{
+"name": "sheave block cheek",
+"mat": "yellow",
+"grade": "D",
+"n": 1,
+"tri": 56
+},
+{
+"name": "sheave pin",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 480
+},
+{
+"name": "hoist rope",
+"mat": "wire",
+"grade": "C",
+"n": 1,
+"tri": 680
+},
+{
+"name": "sheave block hanger",
+"mat": "paint_tower",
+"grade": "D",
+"n": 1,
+"tri": 88
+},
+{
+"name": "sheave block cheek",
+"mat": "yellow",
+"grade": "D",
+"n": 1,
+"tri": 56
+},
+{
+"name": "sheave pin",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 480
+},
+{
+"name": "hoist rope",
+"mat": "wire",
+"grade": "C",
+"n": 1,
+"tri": 680
+},
+{
+"name": "sheave block hanger",
+"mat": "paint_tower",
+"grade": "D",
+"n": 1,
+"tri": 88
+},
+{
+"name": "ladder side rail",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 88
+},
+{
+"name": "ladder side rail",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 88
+},
+{
+"name": "ladder side rail",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 88
+},
+{
+"name": "ladder side rail",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 88
+},
+{
+"name": "arm swing cylinder",
+"mat": "paint_grey",
+"grade": "C",
+"n": 1,
+"tri": 1368
+},
+{
+"name": "arm swing cylinder",
+"mat": "paint_grey",
+"grade": "C",
+"n": 1,
+"tri": 1368
+},
+{
+"name": "arm swing cylinder, polished rod",
+"mat": "machined",
+"grade": "C",
+"n": 1,
+"tri": 224
+},
+{
+"name": "arm swing cylinder, polished rod",
+"mat": "machined",
+"grade": "C",
+"n": 1,
+"tri": 224
+},
+{
+"name": "arm swing cylinder, end eye",
+"mat": "cast",
+"grade": "D",
+"n": 1,
+"tri": 536
+},
+{
+"name": "arm swing cylinder, end eye",
+"mat": "cast",
+"grade": "D",
+"n": 1,
+"tri": 536
+},
+{
+"name": "arm swing cylinder, clevis pin",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 320
+},
+{
+"name": "arm swing cylinder, clevis pin",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 320
+},
+{
+"name": "arm swing cylinder, clevis",
+"mat": "cast",
+"grade": "D",
+"n": 1,
+"tri": 40
+},
+{
+"name": "arm swing cylinder, clevis",
+"mat": "cast",
+"grade": "D",
+"n": 1,
+"tri": 40
+},
+{
+"name": "arm swing cylinder, clevis",
+"mat": "cast",
+"grade": "D",
+"n": 1,
+"tri": 40
+},
+{
+"name": "arm swing cylinder, clevis",
+"mat": "cast",
+"grade": "D",
+"n": 1,
+"tri": 40
+},
+{
+"name": "arm swing cylinder, oil pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 224
+},
+{
+"name": "arm swing cylinder, oil pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 224
+},
+{
+"name": "cylinder trunnion block",
+"mat": "paint_tower",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "cylinder trunnion block",
+"mat": "paint_tower",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "cylinder lug under the beam",
+"mat": "paint_black",
+"grade": "D",
+"n": 1,
+"tri": 100
+},
+{
+"name": "cylinder lug under the beam",
+"mat": "paint_black",
+"grade": "D",
+"n": 1,
+"tri": 100
+},
+{
+"name": "lower swing cylinder",
+"mat": "paint_grey",
+"grade": "C",
+"n": 1,
+"tri": 1368
+},
+{
+"name": "lower swing cylinder",
+"mat": "paint_grey",
+"grade": "C",
+"n": 1,
+"tri": 1368
+},
+{
+"name": "lower swing cylinder, polished rod",
+"mat": "machined",
+"grade": "C",
+"n": 1,
+"tri": 224
+},
+{
+"name": "lower swing cylinder, polished rod",
+"mat": "machined",
+"grade": "C",
+"n": 1,
+"tri": 224
+},
+{
+"name": "lower swing cylinder, end eye",
+"mat": "cast",
+"grade": "D",
+"n": 1,
+"tri": 536
+},
+{
+"name": "lower swing cylinder, end eye",
+"mat": "cast",
+"grade": "D",
+"n": 1,
+"tri": 536
+},
+{
+"name": "lower swing cylinder, clevis pin",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 320
+},
+{
+"name": "lower swing cylinder, clevis pin",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 320
+},
+{
+"name": "lower swing cylinder, clevis",
+"mat": "cast",
+"grade": "D",
+"n": 1,
+"tri": 40
+},
+{
+"name": "lower swing cylinder, clevis",
+"mat": "cast",
+"grade": "D",
+"n": 1,
+"tri": 40
+},
+{
+"name": "lower swing cylinder, clevis",
+"mat": "cast",
+"grade": "D",
+"n": 1,
+"tri": 40
+},
+{
+"name": "lower swing cylinder, clevis",
+"mat": "cast",
+"grade": "D",
+"n": 1,
+"tri": 40
+},
+{
+"name": "lower swing cylinder, oil pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 224
+},
+{
+"name": "lower swing cylinder, oil pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 224
+},
+{
+"name": "cylinder trunnion block",
+"mat": "paint_tower",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "cylinder trunnion block",
+"mat": "paint_tower",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "cable chain end bracket",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 88
+},
+{
+"name": "cable chain end bracket",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 88
+},
+{
+"name": "cable chain end bracket",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 88
+},
+{
+"name": "cable chain end bracket",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 88
+},
+{
+"name": "cable chain end bracket",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 88
+},
+{
+"name": "cable chain end bracket",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 88
+},
+{
+"name": "cable chain end bracket",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 88
+},
+{
+"name": "cable chain end bracket",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 88
+},
+{
+"name": "hose bulkhead",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "hose bulkhead",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "hose bulkhead",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "hose bulkhead",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "drooping hose",
+"mat": "rubber",
+"grade": "D",
+"n": 1,
+"tri": 360
+},
+{
+"name": "drooping hose",
+"mat": "rubber",
+"grade": "D",
+"n": 1,
+"tri": 360
+},
+{
+"name": "drooping hose",
+"mat": "rubber",
+"grade": "D",
+"n": 1,
+"tri": 360
+},
+{
+"name": "drooping hose",
+"mat": "rubber",
+"grade": "D",
+"n": 1,
+"tri": 360
+},
+{
+"name": "drooping hose",
+"mat": "braid",
+"grade": "D",
+"n": 1,
+"tri": 360
+},
+{
+"name": "drooping hose",
+"mat": "braid",
+"grade": "D",
+"n": 1,
+"tri": 360
+},
+{
+"name": "drooping hose",
+"mat": "rubber",
+"grade": "D",
+"n": 1,
+"tri": 360
+},
+{
+"name": "drooping hose",
+"mat": "rubber",
+"grade": "D",
+"n": 1,
+"tri": 360
+},
+{
+"name": "drooping hose",
+"mat": "rubber",
+"grade": "D",
+"n": 1,
+"tri": 360
+},
+{
+"name": "drooping hose",
+"mat": "rubber",
+"grade": "D",
+"n": 1,
+"tri": 360
+},
+{
+"name": "drooping hose",
+"mat": "braid",
+"grade": "D",
+"n": 1,
+"tri": 360
+},
+{
+"name": "drooping hose",
+"mat": "braid",
+"grade": "D",
+"n": 1,
+"tri": 360
+},
+{
+"name": "drooping hose",
+"mat": "rubber",
+"grade": "D",
+"n": 1,
+"tri": 360
+},
+{
+"name": "drooping hose",
+"mat": "rubber",
+"grade": "D",
+"n": 1,
+"tri": 360
+},
+{
+"name": "drooping hose",
+"mat": "rubber",
+"grade": "D",
+"n": 1,
+"tri": 360
+},
+{
+"name": "drooping hose",
+"mat": "rubber",
+"grade": "D",
+"n": 1,
+"tri": 360
+},
+{
+"name": "drooping hose",
+"mat": "braid",
+"grade": "D",
+"n": 1,
+"tri": 360
+},
+{
+"name": "drooping hose",
+"mat": "braid",
+"grade": "D",
+"n": 1,
+"tri": 360
+},
+{
+"name": "oil pipe on the deck",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 448
+},
+{
+"name": "oil pipe on the deck",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 448
+},
+{
+"name": "oil pipe on the deck",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 448
+},
+{
+"name": "oil pipe on the deck",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 448
+},
+{
+"name": "pipe up the carriage post",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 32
+},
+{
+"name": "pipe up the carriage post",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 32
+},
+{
+"name": "pipe up the carriage post",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 32
+},
+{
+"name": "pipe up the carriage post",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 32
+},
+{
+"name": "pipe up the carriage post",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 32
+},
+{
+"name": "pipe up the carriage post",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 32
+},
+{
+"name": "pipe up the carriage post",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 32
+},
+{
+"name": "pipe up the carriage post",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 32
+},
+{
+"name": "pipe up the carriage post",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 32
+},
+{
+"name": "pipe up the carriage post",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 32
+},
+{
+"name": "pipe up the carriage post",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 32
+},
+{
+"name": "pipe up the carriage post",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 32
+},
+{
+"name": "pipe up the carriage post",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 32
+},
+{
+"name": "pipe up the carriage post",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 32
+},
+{
+"name": "pipe up the carriage post",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 32
+},
+{
+"name": "pipe up the carriage post",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 32
+},
+{
+"name": "pipe up the carriage post",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 32
+},
+{
+"name": "pipe up the carriage post",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 32
+},
+{
+"name": "pipe up the carriage post",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 32
+},
+{
+"name": "pipe up the carriage post",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 32
+},
+{
+"name": "cable down the carriage",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable down the carriage",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable down the carriage",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable down the carriage",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable down the carriage",
+"mat": "rubber",
+"grade": "D",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable down the carriage",
+"mat": "rubber",
+"grade": "D",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable down the carriage",
+"mat": "red",
+"grade": "D",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable down the carriage",
+"mat": "red",
+"grade": "D",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable down the carriage",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable down the carriage",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable down the carriage",
+"mat": "plastic",
+"grade": "D",
+"n": 1,
+"tri": 280
+},
+{
+"name": "cable down the carriage",
+"mat": "plastic",
+"grade": "D",
+"n": 1,
+"tri": 280
+},
+{
+"name": "gangway bracket beam",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 220
+},
+{
+"name": "gangway bracket beam",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 220
+},
+{
+"name": "gangway cage bracing",
+"mat": "paint_tower",
+"grade": "B",
+"n": 1,
+"tri": 352
+},
+{
+"name": "gangway cage bracing",
+"mat": "paint_tower",
+"grade": "B",
+"n": 1,
+"tri": 352
+},
+{
+"name": "gangway bracket beam",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 220
+},
+{
+"name": "gangway bracket beam",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 220
+},
+{
+"name": "gangway cage bracing",
+"mat": "paint_tower",
+"grade": "B",
+"n": 1,
+"tri": 352
+},
+{
+"name": "gangway cage bracing",
+"mat": "paint_tower",
+"grade": "B",
+"n": 1,
+"tri": 352
+},
+{
+"name": "foot stop beam",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 88
+},
+{
+"name": "foot stop beam",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 88
+},
+{
+"name": "carriage side lattice",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 88
+},
+{
+"name": "carriage side lattice",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 88
+},
+{
+"name": "carriage side lattice",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 88
+},
+{
+"name": "carriage side lattice",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 88
+},
+{
+"name": "carriage side strut",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage side strut",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage side lattice",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 88
+},
+{
+"name": "carriage side lattice",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 88
+},
+{
+"name": "carriage side lattice",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 88
+},
+{
+"name": "carriage side lattice",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 88
+},
+{
+"name": "carriage side strut",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage side strut",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "plan bracing",
+"mat": "paint_tower",
+"grade": "D",
+"n": 1,
+"tri": 132
+},
+{
+"name": "plan bracing",
+"mat": "paint_tower",
+"grade": "D",
+"n": 1,
+"tri": 132
+},
+{
+"name": "carriage side lattice",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 88
+},
+{
+"name": "carriage side lattice",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 88
+},
+{
+"name": "carriage side lattice",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 88
+},
+{
+"name": "carriage side lattice",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 88
+},
+{
+"name": "carriage side strut",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage side strut",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage side lattice",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 88
+},
+{
+"name": "carriage side lattice",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 88
+},
+{
+"name": "carriage side lattice",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 88
+},
+{
+"name": "carriage side lattice",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 88
+},
+{
+"name": "carriage side strut",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage side strut",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "plan bracing",
+"mat": "paint_tower",
+"grade": "D",
+"n": 1,
+"tri": 132
+},
+{
+"name": "plan bracing",
+"mat": "paint_tower",
+"grade": "D",
+"n": 1,
+"tri": 132
+},
+{
+"name": "carriage side lattice",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 88
+},
+{
+"name": "carriage side lattice",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 88
+},
+{
+"name": "carriage side lattice",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 88
+},
+{
+"name": "carriage side lattice",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 88
+},
+{
+"name": "carriage side strut",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage side strut",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage side lattice",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 88
+},
+{
+"name": "carriage side lattice",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 88
+},
+{
+"name": "carriage side lattice",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 88
+},
+{
+"name": "carriage side lattice",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 88
+},
+{
+"name": "carriage side strut",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage side strut",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "plan bracing",
+"mat": "paint_tower",
+"grade": "D",
+"n": 1,
+"tri": 132
+},
+{
+"name": "plan bracing",
+"mat": "paint_tower",
+"grade": "D",
+"n": 1,
+"tri": 132
+},
+{
+"name": "carriage side lattice",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 88
+},
+{
+"name": "carriage side lattice",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 88
+},
+{
+"name": "carriage side lattice",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 88
+},
+{
+"name": "carriage side lattice",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 88
+},
+{
+"name": "carriage side strut",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage side strut",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage side lattice",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 88
+},
+{
+"name": "carriage side lattice",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 88
+},
+{
+"name": "carriage side lattice",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 88
+},
+{
+"name": "carriage side lattice",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 88
+},
+{
+"name": "carriage side strut",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "carriage side strut",
+"mat": "paint_tower",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "plan bracing",
+"mat": "paint_tower",
+"grade": "D",
+"n": 1,
+"tri": 132
+},
+{
+"name": "plan bracing",
+"mat": "paint_tower",
+"grade": "D",
+"n": 1,
+"tri": 132
+},
+{
+"name": "bottle manifold pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 320
+},
+{
+"name": "bottle manifold pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 320
+},
+{
+"name": "bottle manifold pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 320
+},
+{
+"name": "bottle manifold pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 320
+},
+{
+"name": "bottle manifold pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 320
+},
+{
+"name": "bottle manifold pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 320
+},
+{
+"name": "cable ladder side",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 88
+},
+{
+"name": "cable ladder side",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 88
+},
+{
+"name": "cable on the carriage ladder",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 476
+},
+{
+"name": "cable on the carriage ladder",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 476
+},
+{
+"name": "cable on the carriage ladder",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 476
+},
+{
+"name": "cable on the carriage ladder",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 476
+},
+{
+"name": "cable on the carriage ladder",
+"mat": "rubber",
+"grade": "D",
+"n": 1,
+"tri": 476
+},
+{
+"name": "cable on the carriage ladder",
+"mat": "rubber",
+"grade": "D",
+"n": 1,
+"tri": 476
+},
+{
+"name": "cable on the carriage ladder",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 476
+},
+{
+"name": "cable on the carriage ladder",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 476
+},
+{
+"name": "cable on the carriage ladder",
+"mat": "red",
+"grade": "D",
+"n": 1,
+"tri": 476
+},
+{
+"name": "cable on the carriage ladder",
+"mat": "red",
+"grade": "D",
+"n": 1,
+"tri": 476
+},
+{
+"name": "cable on the carriage ladder",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 476
+},
+{
+"name": "cable on the carriage ladder",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 476
+},
+{
+"name": "cable on the carriage ladder",
+"mat": "plastic",
+"grade": "D",
+"n": 1,
+"tri": 476
+},
+{
+"name": "cable on the carriage ladder",
+"mat": "plastic",
+"grade": "D",
+"n": 1,
+"tri": 476
+},
+{
+"name": "cable on the carriage ladder",
+"mat": "paint_grey",
+"grade": "D",
+"n": 1,
+"tri": 476
+},
+{
+"name": "cable on the carriage ladder",
+"mat": "paint_grey",
+"grade": "D",
+"n": 1,
+"tri": 476
+},
+{
+"name": "cable ladder side",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 86
+},
+{
+"name": "cable ladder side",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 86
+},
+{
+"name": "cable on the carriage ladder",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 476
+},
+{
+"name": "cable on the carriage ladder",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 476
+},
+{
+"name": "cable on the carriage ladder",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 476
+},
+{
+"name": "cable on the carriage ladder",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 476
+},
+{
+"name": "cable on the carriage ladder",
+"mat": "rubber",
+"grade": "D",
+"n": 1,
+"tri": 476
+},
+{
+"name": "cable on the carriage ladder",
+"mat": "rubber",
+"grade": "D",
+"n": 1,
+"tri": 476
+},
+{
+"name": "cable on the carriage ladder",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 476
+},
+{
+"name": "cable on the carriage ladder",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 476
+},
+{
+"name": "cable on the carriage ladder",
+"mat": "red",
+"grade": "D",
+"n": 1,
+"tri": 476
+},
+{
+"name": "cable on the carriage ladder",
+"mat": "red",
+"grade": "D",
+"n": 1,
+"tri": 476
+},
+{
+"name": "cable on the carriage ladder",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 476
+},
+{
+"name": "cable on the carriage ladder",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 476
+},
+{
+"name": "cable on the carriage ladder",
+"mat": "plastic",
+"grade": "D",
+"n": 1,
+"tri": 476
+},
+{
+"name": "cable on the carriage ladder",
+"mat": "plastic",
+"grade": "D",
+"n": 1,
+"tri": 476
+},
+{
+"name": "cable on the carriage ladder",
+"mat": "paint_grey",
+"grade": "D",
+"n": 1,
+"tri": 476
+},
+{
+"name": "cable on the carriage ladder",
+"mat": "paint_grey",
+"grade": "D",
+"n": 1,
+"tri": 476
+},
+{
+"name": "cable festoon",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 352
+},
+{
+"name": "cable festoon",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 352
+},
+{
+"name": "cable festoon",
+"mat": "rubber",
+"grade": "C",
+"n": 1,
+"tri": 352
+},
+{
+"name": "cable festoon",
+"mat": "rubber",
+"grade": "C",
+"n": 1,
+"tri": 352
+},
+{
+"name": "cable festoon",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 352
+},
+{
+"name": "cable festoon",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 352
+},
+{
+"name": "cable festoon",
+"mat": "braid",
+"grade": "C",
+"n": 1,
+"tri": 352
+},
+{
+"name": "cable festoon",
+"mat": "braid",
+"grade": "C",
+"n": 1,
+"tri": 352
+},
+{
+"name": "cable festoon",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 352
+},
+{
+"name": "cable festoon",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 352
+},
+{
+"name": "cable festoon",
+"mat": "rubber",
+"grade": "C",
+"n": 1,
+"tri": 352
+},
+{
+"name": "cable festoon",
+"mat": "rubber",
+"grade": "C",
+"n": 1,
+"tri": 352
+},
+{
+"name": "cable festoon",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 352
+},
+{
+"name": "cable festoon",
+"mat": "cable",
+"grade": "C",
+"n": 1,
+"tri": 352
+},
+{
+"name": "hanging supply hose",
+"mat": "rubber",
+"grade": "D",
+"n": 1,
+"tri": 360
+},
+{
+"name": "hanging supply hose",
+"mat": "rubber",
+"grade": "D",
+"n": 1,
+"tri": 360
+},
+{
+"name": "hanging supply hose",
+"mat": "braid",
+"grade": "D",
+"n": 1,
+"tri": 360
+},
+{
+"name": "hanging supply hose",
+"mat": "braid",
+"grade": "D",
+"n": 1,
+"tri": 360
+},
+{
+"name": "hanging supply hose",
+"mat": "rubber",
+"grade": "D",
+"n": 1,
+"tri": 360
+},
+{
+"name": "hanging supply hose",
+"mat": "rubber",
+"grade": "D",
+"n": 1,
+"tri": 360
+},
+{
+"name": "hanging supply hose",
+"mat": "braid",
+"grade": "D",
+"n": 1,
+"tri": 360
+},
+{
+"name": "hanging supply hose",
+"mat": "braid",
+"grade": "D",
+"n": 1,
+"tri": 360
+},
+{
+"name": "hanging supply hose",
+"mat": "rubber",
+"grade": "D",
+"n": 1,
+"tri": 360
+},
+{
+"name": "hanging supply hose",
+"mat": "rubber",
+"grade": "D",
+"n": 1,
+"tri": 360
+},
+{
+"name": "supply hose header",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 176
+},
+{
+"name": "supply hose header",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 176
+},
+{
+"name": "ship arm chord",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm chord",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm chord",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm chord",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm chord",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm chord",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm chord",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm chord",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm upright",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm upright",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm upright",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm upright",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm upright",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm upright",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm upright",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm upright",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm upright",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm upright",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm upright",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm diagonal",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm diagonal",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm diagonal",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm diagonal",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm diagonal",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm diagonal",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm diagonal",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm diagonal",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm diagonal",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm diagonal",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm upright",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm upright",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm upright",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm upright",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm upright",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm upright",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm upright",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm upright",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm upright",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm upright",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm upright",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm diagonal",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm diagonal",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm diagonal",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm diagonal",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm diagonal",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm diagonal",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm diagonal",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm diagonal",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm diagonal",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm diagonal",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm cross beam",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm cross beam",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm cross beam",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm cross beam",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm cross beam",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm cross beam",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm cross beam",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm cross beam",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm cross beam",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm cross beam",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm cross beam",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "light cross brace",
+"mat": "galv",
+"grade": "B",
+"n": 1,
+"tri": 88
+},
+{
+"name": "light cross brace",
+"mat": "galv",
+"grade": "B",
+"n": 1,
+"tri": 88
+},
+{
+"name": "light cross brace",
+"mat": "galv",
+"grade": "B",
+"n": 1,
+"tri": 88
+},
+{
+"name": "light cross brace",
+"mat": "galv",
+"grade": "B",
+"n": 1,
+"tri": 88
+},
+{
+"name": "light cross brace",
+"mat": "galv",
+"grade": "B",
+"n": 1,
+"tri": 88
+},
+{
+"name": "light cross brace",
+"mat": "galv",
+"grade": "B",
+"n": 1,
+"tri": 88
+},
+{
+"name": "light cross brace",
+"mat": "galv",
+"grade": "B",
+"n": 1,
+"tri": 88
+},
+{
+"name": "light cross brace",
+"mat": "galv",
+"grade": "B",
+"n": 1,
+"tri": 88
+},
+{
+"name": "light cross brace",
+"mat": "galv",
+"grade": "B",
+"n": 1,
+"tri": 88
+},
+{
+"name": "light cross brace",
+"mat": "galv",
+"grade": "B",
+"n": 1,
+"tri": 88
+},
+{
+"name": "ship arm cross beam",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm cross beam",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm cross beam",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm cross beam",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm cross beam",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm cross beam",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm cross beam",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm cross beam",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm cross beam",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm cross beam",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "ship arm cross beam",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "light cross brace",
+"mat": "galv",
+"grade": "B",
+"n": 1,
+"tri": 88
+},
+{
+"name": "light cross brace",
+"mat": "galv",
+"grade": "B",
+"n": 1,
+"tri": 88
+},
+{
+"name": "light cross brace",
+"mat": "galv",
+"grade": "B",
+"n": 1,
+"tri": 88
+},
+{
+"name": "light cross brace",
+"mat": "galv",
+"grade": "B",
+"n": 1,
+"tri": 88
+},
+{
+"name": "light cross brace",
+"mat": "galv",
+"grade": "B",
+"n": 1,
+"tri": 88
+},
+{
+"name": "light cross brace",
+"mat": "galv",
+"grade": "B",
+"n": 1,
+"tri": 88
+},
+{
+"name": "light cross brace",
+"mat": "galv",
+"grade": "B",
+"n": 1,
+"tri": 88
+},
+{
+"name": "light cross brace",
+"mat": "galv",
+"grade": "B",
+"n": 1,
+"tri": 88
+},
+{
+"name": "light cross brace",
+"mat": "galv",
+"grade": "B",
+"n": 1,
+"tri": 88
+},
+{
+"name": "light cross brace",
+"mat": "galv",
+"grade": "B",
+"n": 1,
+"tri": 88
+},
+{
+"name": "lagged service pipe",
+"mat": "paint_white",
+"grade": "D",
+"n": 1,
+"tri": 384
+},
+{
+"name": "lagged service pipe",
+"mat": "paint_white",
+"grade": "D",
+"n": 1,
+"tri": 384
+},
+{
+"name": "lagged service pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 384
+},
+{
+"name": "service pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 160
+},
+{
+"name": "service pipe",
+"mat": "paint_grey",
+"grade": "D",
+"n": 1,
+"tri": 160
+},
+{
+"name": "service pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 160
+},
+{
+"name": "service pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 160
+},
+{
+"name": "service pipe",
+"mat": "brass",
+"grade": "D",
+"n": 1,
+"tri": 160
+},
+{
+"name": "service pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 160
+},
+{
+"name": "service pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 160
+},
+{
+"name": "cable tray",
+"mat": "galv",
+"grade": "C",
+"n": 1,
+"tri": 64
+},
+{
+"name": "cable in the tray",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 196
+},
+{
+"name": "cable in the tray",
+"mat": "rubber",
+"grade": "D",
+"n": 1,
+"tri": 196
+},
+{
+"name": "cable in the tray",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 196
+},
+{
+"name": "cable in the tray",
+"mat": "red",
+"grade": "D",
+"n": 1,
+"tri": 196
+},
+{
+"name": "cable in the tray",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 196
+},
+{
+"name": "cable in the tray",
+"mat": "plastic",
+"grade": "D",
+"n": 1,
+"tri": 196
+},
+{
+"name": "cable in the tray",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 196
+},
+{
+"name": "cable in the tray",
+"mat": "paint_grey",
+"grade": "D",
+"n": 1,
+"tri": 196
+},
+{
+"name": "cable in the tray",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 196
+},
+{
+"name": "braided hose along the ship arm",
+"mat": "braid",
+"grade": "D",
+"n": 1,
+"tri": 1512
+},
+{
+"name": "braided hose along the ship arm",
+"mat": "rubber",
+"grade": "D",
+"n": 1,
+"tri": 1512
+},
+{
+"name": "braided hose along the ship arm",
+"mat": "braid",
+"grade": "D",
+"n": 1,
+"tri": 1512
+},
+{
+"name": "braided hose along the ship arm",
+"mat": "rubber",
+"grade": "D",
+"n": 1,
+"tri": 1512
+},
+{
+"name": "braided hose along the ship arm",
+"mat": "braid",
+"grade": "D",
+"n": 1,
+"tri": 1512
+},
+{
+"name": "braided hose along the ship arm",
+"mat": "rubber",
+"grade": "D",
+"n": 1,
+"tri": 1512
+},
+{
+"name": "head post",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "head post",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "head beam",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "head beam",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "head beam",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "head beam",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 44
+},
+{
+"name": "head side shroud",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 32
+},
+{
+"name": "head roof plate",
+"mat": "rust",
+"grade": "C",
+"n": 1,
+"tri": 88
+},
+{
+"name": "service header",
+"mat": "steel",
+"grade": "C",
+"n": 1,
+"tri": 2264
+},
+{
+"name": "small hose header",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 132
+},
+{
+"name": "braided service hose",
+"mat": "braid",
+"grade": "D",
+"n": 1,
+"tri": 1080
+},
+{
+"name": "braided service hose",
+"mat": "braid",
+"grade": "D",
+"n": 1,
+"tri": 1080
+},
+{
+"name": "braided service hose",
+"mat": "braid",
+"grade": "D",
+"n": 1,
+"tri": 1080
+},
+{
+"name": "small service hose",
+"mat": "rubber",
+"grade": "D",
+"n": 1,
+"tri": 440
+},
+{
+"name": "small service hose",
+"mat": "braid",
+"grade": "D",
+"n": 1,
+"tri": 440
+},
+{
+"name": "small service hose",
+"mat": "rubber",
+"grade": "D",
+"n": 1,
+"tri": 440
+},
+{
+"name": "small service hose",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 440
+},
+{
+"name": "small service hose",
+"mat": "braid",
+"grade": "D",
+"n": 1,
+"tri": 440
+},
+{
+"name": "plate push rod",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 416
+},
+{
+"name": "plate push rod",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 416
+},
+{
+"name": "braided service hose",
+"mat": "braid",
+"grade": "D",
+"n": 1,
+"tri": 1080
+},
+{
+"name": "braided service hose",
+"mat": "braid",
+"grade": "D",
+"n": 1,
+"tri": 1080
+},
+{
+"name": "braided service hose",
+"mat": "braid",
+"grade": "D",
+"n": 1,
+"tri": 1080
+},
+{
+"name": "small service hose",
+"mat": "rubber",
+"grade": "D",
+"n": 1,
+"tri": 440
+},
+{
+"name": "small service hose",
+"mat": "braid",
+"grade": "D",
+"n": 1,
+"tri": 440
+},
+{
+"name": "small service hose",
+"mat": "rubber",
+"grade": "D",
+"n": 1,
+"tri": 440
+},
+{
+"name": "small service hose",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 440
+},
+{
+"name": "small service hose",
+"mat": "braid",
+"grade": "D",
+"n": 1,
+"tri": 440
+},
+{
+"name": "plate push rod",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 416
+},
+{
+"name": "plate push rod",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 416
+},
+{
+"name": "ship arm hinge post",
+"mat": "machined",
+"grade": "C",
+"n": 1,
+"tri": 768
+},
+{
+"name": "ship arm hinge collar",
+"mat": "cast",
+"grade": "C",
+"n": 1,
+"tri": 288
+},
+{
+"name": "ship arm root plate",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 112
+},
+{
+"name": "ship arm hinge collar",
+"mat": "cast",
+"grade": "C",
+"n": 1,
+"tri": 288
+},
+{
+"name": "ship arm root plate",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 112
+},
+{
+"name": "ship arm post bearing",
+"mat": "cast",
+"grade": "D",
+"n": 1,
+"tri": 288
+},
+{
+"name": "ship arm tower bracket",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 120
+},
+{
+"name": "bracket foot on the column",
+"mat": "paint_black",
+"grade": "D",
+"n": 1,
+"tri": 88
+},
+{
+"name": "bracket foot on the column",
+"mat": "paint_black",
+"grade": "D",
+"n": 1,
+"tri": 88
+},
+{
+"name": "side bracket round the tower's corner",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 132
+},
+{
+"name": "ship arm post bearing",
+"mat": "cast",
+"grade": "D",
+"n": 1,
+"tri": 288
+},
+{
+"name": "ship arm tower bracket",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 120
+},
+{
+"name": "bracket foot on the column",
+"mat": "paint_black",
+"grade": "D",
+"n": 1,
+"tri": 88
+},
+{
+"name": "bracket foot on the column",
+"mat": "paint_black",
+"grade": "D",
+"n": 1,
+"tri": 88
+},
+{
+"name": "side bracket round the tower's corner",
+"mat": "paint_black",
+"grade": "B",
+"n": 1,
+"tri": 132
+},
+{
+"name": "bracket knee brace",
+"mat": "paint_black",
+"grade": "C",
+"n": 1,
+"tri": 88
+},
+{
+"name": "ship arm swing cylinder",
+"mat": "paint_grey",
+"grade": "C",
+"n": 1,
+"tri": 1368
+},
+{
+"name": "ship arm swing cylinder, polished rod",
+"mat": "machined",
+"grade": "C",
+"n": 1,
+"tri": 224
+},
+{
+"name": "ship arm swing cylinder, end eye",
+"mat": "cast",
+"grade": "D",
+"n": 1,
+"tri": 536
+},
+{
+"name": "ship arm swing cylinder, clevis pin",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 320
+},
+{
+"name": "ship arm swing cylinder, clevis",
+"mat": "cast",
+"grade": "D",
+"n": 1,
+"tri": 40
+},
+{
+"name": "ship arm swing cylinder, clevis",
+"mat": "cast",
+"grade": "D",
+"n": 1,
+"tri": 40
+},
+{
+"name": "ship arm swing cylinder, oil pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 224
+},
+{
+"name": "cylinder lug",
+"mat": "cast",
+"grade": "D",
+"n": 1,
+"tri": 88
+},
+{
+"name": "ladder side rail",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 88
+},
+{
+"name": "hose loop at the hinge",
+"mat": "rubber",
+"grade": "D",
+"n": 1,
+"tri": 320
+},
+{
+"name": "hose loop at the hinge",
+"mat": "braid",
+"grade": "D",
+"n": 1,
+"tri": 320
+},
+{
+"name": "hose loop at the hinge",
+"mat": "rubber",
+"grade": "D",
+"n": 1,
+"tri": 320
+},
+{
+"name": "hose loop at the hinge",
+"mat": "rubber",
+"grade": "D",
+"n": 1,
+"tri": 320
+},
+{
+"name": "hose loop at the hinge",
+"mat": "braid",
+"grade": "D",
+"n": 1,
+"tri": 320
+},
+{
+"name": "hose loop at the hinge",
+"mat": "rubber",
+"grade": "D",
+"n": 1,
+"tri": 320
+},
+{
+"name": "hose loop at the hinge",
+"mat": "rubber",
+"grade": "D",
+"n": 1,
+"tri": 320
+},
+{
+"name": "hose loop at the hinge",
+"mat": "braid",
+"grade": "D",
+"n": 1,
+"tri": 320
+},
+{
+"name": "hose bulkhead at the hinge",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 132
+},
+{
+"name": "tube splice weld",
+"mat": "weld",
+"grade": "D",
+"n": 26,
+"tri": 360
+},
+{
+"name": "half-round joint strap",
+"mat": "paint_black",
+"grade": "B",
+"n": 16,
+"tri": 100
+},
+{
+"name": "rail beam rib",
+"mat": "paint_black",
+"grade": "C",
+"n": 72,
+"tri": 24
+},
+{
+"name": "rail beam rib",
+"mat": "paint_black",
+"grade": "C",
+"n": 72,
+"tri": 24
+},
+{
+"name": "rail beam diaphragm",
+"mat": "paint_black",
+"grade": "D",
+"n": 8,
+"tri": 96
+},
+{
+"name": "gusset bolt",
+"mat": "galv",
+"grade": "D",
+"n": 1844,
+"tri": 228
+},
+{
+"name": "access cover with screws",
+"mat": "paint_black",
+"grade": "D",
+"n": 18,
+"tri": 1396
+},
+{
+"name": "catch rail length",
+"mat": "steel",
+"grade": "B",
+"n": 34,
+"tri": 44
+},
+{
+"name": "catch rail side bar",
+"mat": "machined",
+"grade": "D",
+"n": 68,
+"tri": 44
+},
+{
+"name": "small bolt",
+"mat": "galv",
+"grade": "D",
+"n": 1172,
+"tri": 228
+},
+{
+"name": "rail carrier",
+"mat": "cast",
+"grade": "D",
+"n": 68,
+"tri": 176
+},
+{
+"name": "damper pad stack",
+"mat": "rubber",
+"grade": "D",
+"n": 68,
+"tri": 220
+},
+{
+"name": "damper steel plate",
+"mat": "steel",
+"grade": "D",
+"n": 68,
+"tri": 176
+},
+{
+"name": "drive screw bearing block",
+"mat": "cast",
+"grade": "D",
+"n": 24,
+"tri": 232
+},
+{
+"name": "drive screw bracket",
+"mat": "paint_black",
+"grade": "D",
+"n": 12,
+"tri": 12
+},
+{
+"name": "drive screw bracket",
+"mat": "paint_black",
+"grade": "D",
+"n": 12,
+"tri": 12
+},
+{
+"name": "bumper pad",
+"mat": "rubber",
+"grade": "C",
+"n": 8,
+"tri": 308
+},
+{
+"name": "bumper pad",
+"mat": "rubber",
+"grade": "C",
+"n": 8,
+"tri": 308
+},
+{
+"name": "bumper back frame",
+"mat": "paint_black",
+"grade": "C",
+"n": 8,
+"tri": 580
+},
+{
+"name": "bumper back frame",
+"mat": "paint_black",
+"grade": "C",
+"n": 8,
+"tri": 580
+},
+{
+"name": "brace seat plate",
+"mat": "paint_black",
+"grade": "D",
+"n": 10,
+"tri": 28
+},
+{
+"name": "tube splice weld",
+"mat": "weld",
+"grade": "D",
+"n": 40,
+"tri": 360
+},
+{
+"name": "tube splice weld",
+"mat": "weld",
+"grade": "D",
+"n": 32,
+"tri": 360
+},
+{
+"name": "main joint bolt",
+"mat": "machined",
+"grade": "D",
+"n": 88,
+"tri": 228
+},
+{
+"name": "saw-tooth grating step",
+"mat": "galv",
+"grade": "B",
+"n": 100,
+"tri": 132
+},
+{
+"name": "lifeline post",
+"mat": "galv",
+"grade": "C",
+"n": 22,
+"tri": 324
+},
+{
+"name": "walkway grating panel",
+"mat": "galv",
+"grade": "D",
+"n": 99,
+"tri": 444
+},
+{
+"name": "handrail with kick plate",
+"mat": "galv",
+"grade": "B",
+"n": 52,
+"tri": 152
+},
+{
+"name": "walkway bracket",
+"mat": "paint_black",
+"grade": "D",
+"n": 18,
+"tri": 12
+},
+{
+"name": "pipe ladder bracket",
+"mat": "galv",
+"grade": "B",
+"n": 42,
+"tri": 632
+},
+{
+"name": "pipe saddle",
+"mat": "galv",
+"grade": "D",
+"n": 84,
+"tri": 736
+},
+{
+"name": "pipe saddle",
+"mat": "galv",
+"grade": "D",
+"n": 32,
+"tri": 736
+},
+{
+"name": "pipe saddle",
+"mat": "galv",
+"grade": "D",
+"n": 32,
+"tri": 736
+},
+{
+"name": "cable tray hanger",
+"mat": "galv",
+"grade": "D",
+"n": 34,
+"tri": 68
+},
+{
+"name": "junction box",
+"mat": "paint_grey",
+"grade": "D",
+"n": 48,
+"tri": 1364
+},
+{
+"name": "equipment backing plate",
+"mat": "galv",
+"grade": "D",
+"n": 18,
+"tri": 44
+},
+{
+"name": "data plate",
+"mat": "plate",
+"grade": "D",
+"n": 18,
+"tri": 12
+},
+{
+"name": "valve block with solenoids",
+"mat": "machined",
+"grade": "D",
+"n": 18,
+"tri": 1428
+},
+{
+"name": "warning plate",
+"mat": "yellow",
+"grade": "D",
+"n": 14,
+"tri": 12
+},
+{
+"name": "floodlight",
+"mat": "paint_grey",
+"grade": "D",
+"n": 45,
+"tri": 160
+},
+{
+"name": "floodlight glass",
+"mat": "lamp",
+"grade": "D",
+"n": 45,
+"tri": 44
+},
+{
+"name": "camera in its housing",
+"mat": "paint_white",
+"grade": "B",
+"n": 16,
+"tri": 280
+},
+{
+"name": "camera window",
+"mat": "glass",
+"grade": "D",
+"n": 16,
+"tri": 128
+},
+{
+"name": "hose end fitting",
+"mat": "steel",
+"grade": "D",
+"n": 120,
+"tri": 340
+},
+{
+"name": "lifting lug",
+"mat": "paint_black",
+"grade": "D",
+"n": 6,
+"tri": 72
+},
+{
+"name": "beam splice plate with bolts",
+"mat": "paint_black",
+"grade": "C",
+"n": 10,
+"tri": 6412
+},
+{
+"name": "tie end plate",
+"mat": "paint_black",
+"grade": "C",
+"n": 24,
+"tri": 1560
+},
+{
+"name": "cable tie",
+"mat": "cable",
+"grade": "D",
+"n": 196,
+"tri": 140
+},
+{
+"name": "girder stiffener",
+"mat": "paint_tower",
+"grade": "C",
+"n": 260,
+"tri": 44
+},
+{
+"name": "carriage gusset plate",
+"mat": "paint_tower",
+"grade": "D",
+"n": 64,
+"tri": 28
+},
+{
+"name": "guide roller",
+"mat": "machined",
+"grade": "D",
+"n": 20,
+"tri": 336
+},
+{
+"name": "roller pin",
+"mat": "steel",
+"grade": "D",
+"n": 20,
+"tri": 320
+},
+{
+"name": "roller side plate",
+"mat": "cast",
+"grade": "D",
+"n": 20,
+"tri": 148
+},
+{
+"name": "rope sheave",
+"mat": "cast",
+"grade": "C",
+"n": 2,
+"tri": 1408
+},
+{
+"name": "ladder rung",
+"mat": "galv",
+"grade": "D",
+"n": 75,
+"tri": 32
+},
+{
+"name": "ladder safety hoop",
+"mat": "galv",
+"grade": "D",
+"n": 19,
+"tri": 224
+},
+{
+"name": "cable chain link",
+"mat": "plastic",
+"grade": "D",
+"n": 218,
+"tri": 272
+},
+{
+"name": "oil tank with cooler",
+"mat": "paint_grey",
+"grade": "D",
+"n": 4,
+"tri": 700
+},
+{
+"name": "pump and motor",
+"mat": "paint_grey",
+"grade": "D",
+"n": 8,
+"tri": 2168
+},
+{
+"name": "pipe saddle",
+"mat": "galv",
+"grade": "D",
+"n": 56,
+"tri": 736
+},
+{
+"name": "cable cleat",
+"mat": "galv",
+"grade": "D",
+"n": 40,
+"tri": 44
+},
+{
+"name": "gangway cage frame",
+"mat": "paint_tower",
+"grade": "B",
+"n": 16,
+"tri": 176
+},
+{
+"name": "gusset plate",
+"mat": "paint_black",
+"grade": "D",
+"n": 76,
+"tri": 28
+},
+{
+"name": "oil pressure bottle",
+"mat": "paint_grey",
+"grade": "D",
+"n": 36,
+"tri": 816
+},
+{
+"name": "bottle rack",
+"mat": "paint_tower",
+"grade": "D",
+"n": 6,
+"tri": 220
+},
+{
+"name": "cable ladder rung",
+"mat": "galv",
+"grade": "D",
+"n": 192,
+"tri": 44
+},
+{
+"name": "festoon saddle",
+"mat": "galv",
+"grade": "D",
+"n": 4,
+"tri": 216
+},
+{
+"name": "white handrail with kick plate",
+"mat": "paint_white",
+"grade": "B",
+"n": 18,
+"tri": 152
+},
+{
+"name": "walkway bearer",
+"mat": "paint_white",
+"grade": "D",
+"n": 20,
+"tri": 44
+},
+{
+"name": "pipe saddle",
+"mat": "galv",
+"grade": "D",
+"n": 18,
+"tri": 736
+},
+{
+"name": "pipe flange pair",
+"mat": "steel",
+"grade": "D",
+"n": 6,
+"tri": 768
+},
+{
+"name": "flange bolts",
+"mat": "galv",
+"grade": "D",
+"n": 6,
+"tri": 4560
+},
+{
+"name": "red pipe band",
+"mat": "red",
+"grade": "C",
+"n": 6,
+"tri": 224
+},
+{
+"name": "pipe saddle",
+"mat": "galv",
+"grade": "D",
+"n": 8,
+"tri": 736
+},
+{
+"name": "pipe flange pair",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 768
+},
+{
+"name": "flange bolts",
+"mat": "galv",
+"grade": "D",
+"n": 3,
+"tri": 4560
+},
+{
+"name": "pipe saddle",
+"mat": "galv",
+"grade": "D",
+"n": 17,
+"tri": 736
+},
+{
+"name": "pipe flange pair",
+"mat": "steel",
+"grade": "D",
+"n": 6,
+"tri": 768
+},
+{
+"name": "flange bolts",
+"mat": "galv",
+"grade": "D",
+"n": 6,
+"tri": 4560
+},
+{
+"name": "pipe saddle",
+"mat": "galv",
+"grade": "D",
+"n": 25,
+"tri": 736
+},
+{
+"name": "pipe shelf across the arm",
+"mat": "paint_white",
+"grade": "C",
+"n": 8,
+"tri": 220
+},
+{
+"name": "white valve frame",
+"mat": "paint_white",
+"grade": "B",
+"n": 20,
+"tri": 220
+},
+{
+"name": "small pipes and valves",
+"mat": "steel",
+"grade": "C",
+"n": 20,
+"tri": 1560
+},
+{
+"name": "gauge board",
+"mat": "machined",
+"grade": "D",
+"n": 10,
+"tri": 764
+},
+{
+"name": "hose hook",
+"mat": "galv",
+"grade": "C",
+"n": 30,
+"tri": 176
+},
+{
+"name": "quick-disconnect plate",
+"mat": "cast",
+"grade": "C",
+"n": 2,
+"tri": 188
+},
+{
+"name": "plate edge seal",
+"mat": "rubber",
+"grade": "D",
+"n": 2,
+"tri": 64
+},
+{
+"name": "coupling body",
+"mat": "steel",
+"grade": "C",
+"n": 6,
+"tri": 3176
+},
+{
+"name": "small coupling",
+"mat": "brass",
+"grade": "C",
+"n": 10,
+"tri": 292
+},
+{
+"name": "plate latch",
+"mat": "machined",
+"grade": "D",
+"n": 8,
+"tri": 200
+},
+{
+"name": "guide pin housing",
+"mat": "machined",
+"grade": "D",
+"n": 6,
+"tri": 400
+},
+{
+"name": "hose guard ring",
+"mat": "steel",
+"grade": "D",
+"n": 97,
+"tri": 240
+}
+]

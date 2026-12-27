@@ -1,0 +1,59 @@
+{
+"rows": [
+{
+"depth": 1.0,
+"bar": 0,
+"spacing_m": null,
+"strength": 0.39734,
+"waves_round": 18.5,
+"phase": 0.0,
+"shape": "half width"
+},
+{
+"depth": 1.0,
+"bar": 6,
+"spacing_m": null,
+"strength": 0.96,
+"waves_round": 9.7,
+"phase": 0.0,
+"shape": "half width"
+},
+{
+"depth": 1.0,
+"bar": 0,
+"spacing_m": null,
+"strength": 0.33668,
+"waves_round": 20.6,
+"phase": 0.0,
+"shape": "double width"
+},
+{
+"depth": 1.0,
+"bar": 6,
+"spacing_m": null,
+"strength": 0.99401,
+"waves_round": 10.4,
+"phase": 0.0,
+"shape": "double width"
+},
+{
+"depth": 1.0,
+"bar": 0,
+"spacing_m": null,
+"strength": 0.31196,
+"waves_round": 18.9,
+"phase": 0.0,
+"shape": "bell"
+},
+{
+"depth": 1.0,
+"bar": 6,
+"spacing_m": null,
+"strength": 0.95716,
+"waves_round": 9.7,
+"phase": 0.0,
+"shape": "bell"
+}
+],
+"solves": 2713
+}

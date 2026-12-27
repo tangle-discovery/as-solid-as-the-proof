@@ -1,0 +1,1772 @@
+{
+ "id": "saturn-v",
+ "name": "Saturn V",
+ "tagline": "Apollo 11, 16 July 1969. Vehicle SA-506.",
+ "disclaimer": "Made by AI agents from public NASA documents. NASA has no part in this.",
+ "height_m": 110.6424,
+ "start": "1969-01-08",
+ "launch": "1969-07-16T13:32:00Z",
+ "launch_words": "16 July 1969, 9:32 am in Florida",
+ "launch_url": "https://www.nasa.gov/wp-content/uploads/2023/04/sp-4029.pdf",
+ "steps": [
+  {"id": "arr.lma", "name": "Lunar module ascent stage arrives at Kennedy", "start": "1969-01-08", "end": "1969-01-08", "grade": "A", "guessed": false, "source": "Apollo by the Numbers, NASA SP-4029, spacecraft history", "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_11c_Spacecraft_History.htm"},
+  {"id": "arr.sla", "name": "Lunar module adapter arrives", "start": "1969-01-10", "end": "1969-01-10", "grade": "A", "guessed": false, "source": "Apollo by the Numbers, NASA SP-4029, spacecraft history", "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_11c_Spacecraft_History.htm"},
+  {"id": "arr.lmd", "name": "Lunar module descent stage arrives", "start": "1969-01-12", "end": "1969-01-12", "grade": "A", "guessed": false, "source": "Apollo by the Numbers, NASA SP-4029, spacecraft history", "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_11c_Spacecraft_History.htm"},
+  {"id": "arr.sivb", "name": "Third stage arrives", "start": "1969-01-18", "end": "1969-01-19", "grade": "A", "guessed": false, "source": "Apollo by the Numbers, NASA SP-4029, spacecraft history", "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_11c_Spacecraft_History.htm"},
+  {"id": "arr.csm", "name": "Command and service modules arrive", "start": "1969-01-23", "end": "1969-01-23", "grade": "A", "guessed": false, "source": "Apollo by the Numbers, NASA SP-4029, spacecraft history", "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_11c_Spacecraft_History.htm"},
+  {"id": "mate.csm", "name": "Command and service modules joined", "start": "1969-01-29", "end": "1969-01-29", "grade": "A", "guessed": false, "source": "Apollo by the Numbers, NASA SP-4029, spacecraft history", "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_11c_Spacecraft_History.htm"},
+  {"id": "arr.sii", "name": "Second stage arrives", "start": "1969-02-06", "end": "1969-02-06", "grade": "A", "guessed": false, "source": "Apollo by the Numbers, NASA SP-4029, spacecraft history", "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_11c_Spacecraft_History.htm"},
+  {"id": "mate.lm", "name": "Lunar module stages joined", "start": "1969-02-14", "end": "1969-02-14", "grade": "A", "guessed": false, "source": "Apollo by the Numbers, NASA SP-4029, spacecraft history", "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_11c_Spacecraft_History.htm"},
+  {"id": "arr.sic", "name": "First stage arrives", "start": "1969-02-20", "end": "1969-02-20", "grade": "A", "guessed": false, "source": "Apollo by the Numbers, NASA SP-4029, spacecraft history", "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_11c_Spacecraft_History.htm"},
+  {"id": "erect.sic", "name": "First stage stood on the mobile launcher", "start": "1969-02-21", "end": "1969-02-21", "grade": "A", "guessed": false, "source": "Apollo by the Numbers, NASA SP-4029, spacecraft history", "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_11c_Spacecraft_History.htm"},
+  {"id": "arr.iu", "name": "Instrument unit arrives", "start": "1969-02-27", "end": "1969-02-27", "grade": "A", "guessed": false, "source": "Apollo by the Numbers, NASA SP-4029, spacecraft history", "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_11c_Spacecraft_History.htm"},
+  {"id": "erect.sii", "name": "Second stage stacked", "start": "1969-03-04", "end": "1969-03-04", "grade": "A", "guessed": false, "source": "Apollo by the Numbers, NASA SP-4029, spacecraft history", "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_11c_Spacecraft_History.htm"},
+  {"id": "erect.sivb", "name": "Third stage stacked", "start": "1969-03-05", "end": "1969-03-05", "grade": "A", "guessed": false, "source": "Apollo by the Numbers, NASA SP-4029, spacecraft history", "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_11c_Spacecraft_History.htm"},
+  {"id": "erect.iu", "name": "Instrument unit stacked", "start": "1969-03-05", "end": "1969-03-05", "grade": "A", "guessed": false, "source": "Apollo by the Numbers, NASA SP-4029, spacecraft history", "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_11c_Spacecraft_History.htm"},
+  {"id": "erect.sc", "name": "Spacecraft moved to the assembly building and stacked", "start": "1969-04-14", "end": "1969-04-14", "grade": "A", "guessed": false, "source": "Apollo by the Numbers, NASA SP-4029, spacecraft history", "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_11c_Spacecraft_History.htm"},
+  {"id": "rollout", "name": "Rolled out to Pad 39A", "start": "1969-05-20", "end": "1969-05-20", "grade": "A", "guessed": false, "source": "Apollo by the Numbers, NASA SP-4029, spacecraft history", "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_11c_Spacecraft_History.htm"},
+  {"id": "mss", "name": "Service structure moved to the pad", "start": "1969-05-22", "end": "1969-05-22", "grade": "A", "guessed": false, "source": "Apollo by the Numbers, NASA SP-4029, spacecraft history", "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_11c_Spacecraft_History.htm"},
+  {"id": "frt", "name": "Flight readiness test", "start": "1969-06-06", "end": "1969-06-06", "grade": "A", "guessed": false, "source": "Apollo by the Numbers, NASA SP-4029, spacecraft history", "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_11c_Spacecraft_History.htm"},
+  {"id": "rp1", "name": "Kerosene loaded", "start": "1969-06-25", "end": "1969-06-25", "grade": "A", "guessed": false, "source": "Apollo by the Numbers, NASA SP-4029, spacecraft history", "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_11c_Spacecraft_History.htm"},
+  {"id": "cddt.wet", "name": "Practice countdown, with propellants", "start": "1969-07-02", "end": "1969-07-02", "grade": "A", "guessed": false, "source": "Apollo by the Numbers, NASA SP-4029, spacecraft history", "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_11c_Spacecraft_History.htm"},
+  {"id": "cddt.dry", "name": "Practice countdown, with the crew", "start": "1969-07-03", "end": "1969-07-03", "grade": "A", "guessed": false, "source": "Apollo by the Numbers, NASA SP-4029, spacecraft history", "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_11c_Spacecraft_History.htm"}
+ ],
+ "parts": [
+  {
+   "id": "sic.thrust",
+   "name": "First stage thrust structure",
+   "count": "1",
+   "why": "It carries the whole rocket on the pad and takes the push of five engines.",
+   "material": "aluminium skin; the frame is not stated",
+   "grades": {"exists": "A", "count": "A", "shape": "A", "position": "A", "material": "C"},
+   "proof": [
+    {"for": "exists", "kind": "filing", "title": "Saturn V News Reference, page 2-1", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"The thrust structure is the heaviest of first stage components, weighing 24 tons.\""},
+    {"for": "count", "kind": "filing", "title": "Saturn V News Reference, page 2-1", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"The thrust structure is the heaviest of first stage components, weighing 24 tons.\""},
+    {"for": "shape", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 8", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n8_w1400.jpg", "date": "1969", "says": "Drawn at the bottom of the stage, 233.7 in tall. The News Reference gives 33 ft across."},
+    {"for": "position", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 8", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n8_w1400.jpg", "date": "1969", "says": "Drawn at the bottom of the stage, 233.7 in tall. The News Reference gives 33 ft across."},
+    {"for": "position", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 36", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n36_w1400.jpg", "date": "1969", "says": "The hold-down arms grip the vehicle at station 113.31."},
+    {"for": "material", "kind": "filing", "title": "Saturn V News Reference, page 2-1", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "Photo caption: workmen cover the shell with aluminium skin."}
+   ],
+   "settle": "For the metal: a materials list for the S-IC thrust structure.",
+   "appears": "1969-02-21",
+   "appears_basis": "reported",
+   "step": "erect.sic",
+   "shapes": [
+    {"type": "lathe", "profile": [[5.0292, 5.799], [5.0292, 11.735]], "finish": "white", "skin": true},
+    {"type": "lathe", "profile": [[4.7792, 6.099], [5.0092, 6.099]], "finish": "dark"},
+    {"type": "lathe", "profile": [[4.7792, 11.435], [5.0092, 11.435]], "finish": "dark"}
+   ]
+  },
+  {
+   "id": "sic.heatshield",
+   "name": "First stage base heat shield",
+   "count": "1",
+   "why": "It keeps the heat of five exhausts out of the engine bay.",
+   "material": "not stated in what we read",
+   "grades": {"exists": "A", "count": "A", "shape": "C", "position": "C", "material": "D"},
+   "proof": [
+    {"for": "exists", "kind": "filing", "title": "Saturn V News Reference, page 2-2", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"A base heat shield protects internal parts from engine heat.\""},
+    {"for": "count", "kind": "filing", "title": "Saturn V News Reference, page 2-2", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"A base heat shield protects internal parts from engine heat.\""},
+    {"for": "shape", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 8", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n8_w1400.jpg", "date": "1969", "says": "Shown under the thrust structure, without a size."},
+    {"for": "position", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 8", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n8_w1400.jpg", "date": "1969", "says": "Shown under the thrust structure, without a size."}
+   ],
+   "settle": "A NASA drawing of the S-IC base heat shield with dimensions, such as the full flight manual or a stage drawing set.",
+   "alt": "It may be made of panels with openings around each engine, a little higher or lower.",
+   "appears": "1969-02-21",
+   "appears_basis": "reported",
+   "step": "erect.sic",
+   "shapes": [{"type": "lathe", "profile": [[0.0, 5.549], [4.8792, 5.549]], "finish": "dark"}]
+  },
+  {
+   "id": "sic.beam",
+   "name": "Centre engine support",
+   "count": "1",
+   "why": "It carries the fifth engine across the middle of the stage.",
+   "material": "not stated in what we read",
+   "grades": {"exists": "A", "count": "A", "shape": "C", "position": "C", "material": "D"},
+   "proof": [
+    {"for": "exists", "kind": "filing", "title": "Saturn V News Reference, page 2-2", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"...the fifth upon the center engine support assembly.\""},
+    {"for": "count", "kind": "filing", "title": "Saturn V News Reference, page 2-2", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"...the fifth upon the center engine support assembly.\""},
+    {"for": "shape", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 8", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n8_w1400.jpg", "date": "1969", "says": "Drawn as a cross of beams, without sizes."}
+   ],
+   "settle": "A NASA drawing of the centre engine support, showing the depth of the beams with dimensions, such as the full flight manual or a stage drawing set.",
+   "alt": "The cross could sit at 45 degrees to this one.",
+   "appears": "1969-02-21",
+   "appears_basis": "reported",
+   "step": "erect.sic",
+   "shapes": [
+    {"type": "box", "size": [9.4584, 0.35, 1.2], "at": [0, 0, 6.699], "rot": [0, 0, 0], "finish": "steel2"},
+    {"type": "box", "size": [0.35, 9.4584, 1.2], "at": [0, 0, 6.699], "finish": "steel2"}
+   ]
+  },
+  {
+   "id": "sic.holddown",
+   "name": "Hold-down posts",
+   "count": "4",
+   "why": "The pad grips the rocket here until all five engines are pushing.",
+   "material": "not stated in what we read",
+   "grades": {"exists": "A", "count": "A", "shape": "C", "position": "A", "material": "D"},
+   "proof": [
+    {"for": "exists", "kind": "filing", "title": "Saturn V News Reference, page 2-2", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"...four holddown posts restrain the vehicle while the engines build up power for liftoff.\""},
+    {"for": "count", "kind": "filing", "title": "Saturn V News Reference, page 2-2", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"...four holddown posts restrain the vehicle while the engines build up power for liftoff.\""},
+    {"for": "position", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 36", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n36_w1400.jpg", "date": "1969", "says": "Plan view: four arms at positions I, II, III and IV, at station 113.31."}
+   ],
+   "settle": "A NASA drawing of the hold-down posts with their height and width with dimensions, such as the full flight manual or a stage drawing set.",
+   "appears": "1969-02-21",
+   "appears_basis": "reported",
+   "step": "erect.sic",
+   "shapes": [{"type": "box", "size": [0.5, 0.7, 3.2], "at": [0, 0, 7.399], "ring": {"n": 4, "r": 4.7292, "start_deg": 0}, "finish": "steel2"}]
+  },
+  {
+   "id": "sic.fuel.wall",
+   "name": "Kerosene tank wall",
+   "count": "1",
+   "why": "It holds 203,000 gallons of kerosene, and it is also the outside of the rocket.",
+   "material": "2219 aluminium alloy",
+   "grades": {"exists": "A", "count": "A", "shape": "A", "position": "A", "material": "A"},
+   "proof": [
+    {"for": "exists", "kind": "filing", "title": "Saturn V News Reference, page 2-2", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"...the fusion-welded fuel tank assembly is 33 feet in diameter and 44 feet tall. Ends are enclosed by ellipsoidal bulkheads.\""},
+    {"for": "count", "kind": "filing", "title": "Saturn V News Reference, page 2-2", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"...the fusion-welded fuel tank assembly is 33 feet in diameter and 44 feet tall. Ends are enclosed by ellipsoidal bulkheads.\""},
+    {"for": "shape", "kind": "filing", "title": "Saturn V News Reference, page 2-2", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"...the fusion-welded fuel tank assembly is 33 feet in diameter and 44 feet tall. Ends are enclosed by ellipsoidal bulkheads.\""},
+    {"for": "shape", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 8", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n8_w1400.jpg", "date": "1969", "says": "Drawn between thrust structure and intertank, 517 in end to end."},
+    {"for": "position", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 8", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n8_w1400.jpg", "date": "1969", "says": "Drawn between thrust structure and intertank, 517 in end to end."},
+    {"for": "material", "kind": "report", "title": "Stages to Saturn, NASA SP-4206, PDF page 224", "url": "https://www.nasa.gov/wp-content/uploads/2023/06/stages-to-saturn-sp-4206.pdf", "date": "1980", "says": "\"...the aluminum used in the fuel and LOX tanks was a 2219 alloy.\""}
+   ],
+   "appears": "1969-02-21",
+   "appears_basis": "reported",
+   "step": "erect.sic",
+   "shapes": [{"type": "lathe", "profile": [[5.0292, 11.735], [5.0292, 19.395]], "finish": "white", "skin": true}]
+  },
+  {
+   "id": "sic.fuel.domes",
+   "name": "Kerosene tank domes",
+   "count": "2",
+   "why": "Curved ends hold pressure with less metal than flat ones.",
+   "material": "2219 aluminium alloy",
+   "grades": {"exists": "A", "count": "A", "shape": "B", "position": "B", "material": "A"},
+   "proof": [
+    {"for": "exists", "kind": "filing", "title": "Saturn V News Reference, page 2-2", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"Ends are enclosed by ellipsoidal bulkheads... eight pie-shaped gores mated with a polar cap.\""},
+    {"for": "count", "kind": "filing", "title": "Saturn V News Reference, page 2-2", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"Ends are enclosed by ellipsoidal bulkheads... eight pie-shaped gores mated with a polar cap.\""},
+    {"for": "shape", "kind": "measurement", "title": "Saturn V Flight Manual SA-506, extract, sheet 8", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n8_w1400.jpg", "date": "1969", "says": "Domes set so the tank is 517 in end to end. The rim-to-crown height is not printed. This one uses the S-II tank, 22 ft high and 33 ft wide."},
+    {"for": "position", "kind": "measurement", "title": "Saturn V Flight Manual SA-506, extract, sheet 8", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n8_w1400.jpg", "date": "1969", "says": "Domes set so the tank is 517 in end to end. The rim-to-crown height is not printed. This one uses the S-II tank, 22 ft high and 33 ft wide."},
+    {"for": "material", "kind": "report", "title": "Stages to Saturn, NASA SP-4206, PDF page 224", "url": "https://www.nasa.gov/wp-content/uploads/2023/06/stages-to-saturn-sp-4206.pdf", "date": "1980", "says": "\"...the aluminum used in the fuel and LOX tanks was a 2219 alloy.\""}
+   ],
+   "settle": "The S-IC bulkhead height from a stage drawing.",
+   "appears": "1969-02-21",
+   "appears_basis": "reported",
+   "step": "erect.sic",
+   "shapes": [
+    {"type": "lathe", "profile": [[0, 9.6012], [0.7836, 9.6425], [1.5479, 9.7653], [2.2741, 9.9666], [2.9443, 10.2415], [3.542, 10.5832], [4.0525, 10.9833], [4.4632, 11.4319], [4.764, 11.9179], [4.9475, 12.4295], [5.0092, 12.954]], "finish": "dome"},
+    {"type": "lathe", "profile": [[5.0092, 19.38], [4.9475, 19.9045], [4.764, 20.4161], [4.4632, 20.9021], [4.0525, 21.3507], [3.542, 21.7508], [2.9443, 22.0925], [2.2741, 22.3674], [1.5479, 22.5687], [0.7836, 22.6915], [0, 22.7328]], "finish": "dome"}
+   ]
+  },
+  {
+   "id": "sic.intertank",
+   "name": "Intertank",
+   "count": "1",
+   "why": "It joins the two tanks and gives the domes room to bulge.",
+   "material": "7075 aluminium alloy, corrugated",
+   "grades": {"exists": "A", "count": "A", "shape": "A", "position": "B", "material": "A"},
+   "proof": [
+    {"for": "exists", "kind": "filing", "title": "Saturn V News Reference, page 2-3", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"...serves as a 6-1/2-ton link between fuel and LOX tanks. Its composition is 18 corrugated skin panels.\""},
+    {"for": "count", "kind": "filing", "title": "Saturn V News Reference, page 2-3", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"...serves as a 6-1/2-ton link between fuel and LOX tanks. Its composition is 18 corrugated skin panels.\""},
+    {"for": "shape", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 8", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n8_w1400.jpg", "date": "1969", "says": "Drawn 262.4 in tall between the two tanks."},
+    {"for": "position", "kind": "measurement", "title": "Apollo 11 Press Kit, page 109", "url": "https://archive.org/download/NASA_NTRS_Archive_19690022248/page/n112_w1100.jpg", "date": "1969-07", "says": "The printed lengths leave 1.3 m of play, so its height is scaled from the drawing."},
+    {"for": "material", "kind": "report", "title": "Stages to Saturn, NASA SP-4206, PDF page 220", "url": "https://www.nasa.gov/wp-content/uploads/2023/06/stages-to-saturn-sp-4206.pdf", "date": "1980", "says": "\"...the intertank and the forward skirt, fabricated of 7075 aluminum alloy with corrugated skin.\""}
+   ],
+   "settle": "The stations of the two intertank joints.",
+   "appears": "1969-02-21",
+   "appears_basis": "reported",
+   "step": "erect.sic",
+   "shapes": [{"type": "lathe", "profile": [[5.0292, 19.395], [5.0292, 26.06]], "finish": "white", "skin": true}]
+  },
+  {
+   "id": "sic.lox.wall",
+   "name": "Liquid oxygen tank wall, first stage",
+   "count": "1",
+   "why": "It holds 331,000 gallons of oxygen at 297 degrees below zero Fahrenheit.",
+   "material": "2219 aluminium alloy",
+   "grades": {"exists": "A", "count": "A", "shape": "A", "position": "B", "material": "A"},
+   "proof": [
+    {"for": "exists", "kind": "filing", "title": "Saturn V News Reference, page 2-3", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"The 331,000-gallon liquid oxygen tank is the largest component of the first stage booster, standing more than 64 feet in height.\""},
+    {"for": "count", "kind": "filing", "title": "Saturn V News Reference, page 2-3", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"The 331,000-gallon liquid oxygen tank is the largest component of the first stage booster, standing more than 64 feet in height.\""},
+    {"for": "shape", "kind": "filing", "title": "Saturn V News Reference, page 2-3", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"The 331,000-gallon liquid oxygen tank is the largest component of the first stage booster, standing more than 64 feet in height.\""},
+    {"for": "shape", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 8", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n8_w1400.jpg", "date": "1969", "says": "The sheet prints \"69 IN\". We read it as 769 in, a digit lost: that is 64.1 ft and matches the News Reference."},
+    {"for": "position", "kind": "measurement", "title": "Apollo 11 Press Kit, page 109", "url": "https://archive.org/download/NASA_NTRS_Archive_19690022248/page/n112_w1100.jpg", "date": "1969-07", "says": "It ends at the forward skirt; the lower edge is scaled from the drawing."},
+    {"for": "material", "kind": "report", "title": "Stages to Saturn, NASA SP-4206, PDF page 224", "url": "https://www.nasa.gov/wp-content/uploads/2023/06/stages-to-saturn-sp-4206.pdf", "date": "1980", "says": "\"...the aluminum used in the fuel and LOX tanks was a 2219 alloy.\""}
+   ],
+   "settle": "The station where the tank wall meets the intertank.",
+   "appears": "1969-02-21",
+   "appears_basis": "reported",
+   "step": "erect.sic",
+   "shapes": [{"type": "lathe", "profile": [[5.0292, 26.06], [5.0292, 38.997]], "finish": "white", "skin": true}]
+  },
+  {
+   "id": "sic.lox.domes",
+   "name": "Liquid oxygen tank domes, first stage",
+   "count": "2",
+   "why": "The lower one hangs into the intertank; the upper one rises inside the forward skirt.",
+   "material": "2219 aluminium alloy",
+   "grades": {"exists": "A", "count": "A", "shape": "B", "position": "B", "material": "A"},
+   "proof": [
+    {"for": "exists", "kind": "filing", "title": "Saturn V News Reference, page 2-3", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"The lower bulkhead of the LOX tank dips into the intertank.\" The construction \"is similar to that of the fuel tank\"."},
+    {"for": "count", "kind": "filing", "title": "Saturn V News Reference, page 2-3", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"The lower bulkhead of the LOX tank dips into the intertank.\" The construction \"is similar to that of the fuel tank\"."},
+    {"for": "shape", "kind": "measurement", "title": "Saturn V Flight Manual SA-506, extract, sheet 8", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n8_w1400.jpg", "date": "1969", "says": "Domes set so the tank is 769 in end to end. The rim-to-crown height is not printed. This one uses the S-II tank, 22 ft high and 33 ft wide."},
+    {"for": "position", "kind": "measurement", "title": "Saturn V Flight Manual SA-506, extract, sheet 8", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n8_w1400.jpg", "date": "1969", "says": "Domes set so the tank is 769 in end to end. The rim-to-crown height is not printed. This one uses the S-II tank, 22 ft high and 33 ft wide."},
+    {"for": "material", "kind": "report", "title": "Stages to Saturn, NASA SP-4206, PDF page 224", "url": "https://www.nasa.gov/wp-content/uploads/2023/06/stages-to-saturn-sp-4206.pdf", "date": "1980", "says": "\"...the aluminum used in the fuel and LOX tanks was a 2219 alloy.\""}
+   ],
+   "settle": "The S-IC bulkhead height from a stage drawing.",
+   "appears": "1969-02-21",
+   "appears_basis": "reported",
+   "step": "erect.sic",
+   "shapes": [
+    {"type": "lathe", "profile": [[0, 22.8092], [0.7836, 22.8505], [1.5479, 22.9733], [2.2741, 23.1746], [2.9443, 23.4495], [3.542, 23.7912], [4.0525, 24.1913], [4.4632, 24.6399], [4.764, 25.1259], [4.9475, 25.6375], [5.0092, 26.162]], "finish": "dome"},
+    {"type": "lathe", "profile": [[5.0092, 38.989], [4.9475, 39.5135], [4.764, 40.0251], [4.4632, 40.5111], [4.0525, 40.9597], [3.542, 41.3598], [2.9443, 41.7015], [2.2741, 41.9764], [1.5479, 42.1777], [0.7836, 42.3005], [0, 42.3418]], "finish": "dome"}
+   ]
+  },
+  {
+   "id": "sic.fwdskirt",
+   "name": "First stage forward skirt",
+   "count": "1",
+   "why": "The second stage stands on it.",
+   "material": "7075 aluminium alloy, corrugated",
+   "grades": {"exists": "A", "count": "A", "shape": "A", "position": "A", "material": "A"},
+   "proof": [
+    {"for": "exists", "kind": "filing", "title": "Saturn V News Reference, page 2-4", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"The forward skirt tops the first stage and provides a connecting link for the first and second stages.\""},
+    {"for": "count", "kind": "filing", "title": "Saturn V News Reference, page 2-4", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"The forward skirt tops the first stage and provides a connecting link for the first and second stages.\""},
+    {"for": "shape", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 8", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n8_w1400.jpg", "date": "1969", "says": "Drawn 120.7 in tall at the top of the stage."},
+    {"for": "position", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 8", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n8_w1400.jpg", "date": "1969", "says": "Drawn 120.7 in tall at the top of the stage."},
+    {"for": "position", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 14", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n14_w1400.jpg", "date": "1969", "says": "The second stage starts at station 1541."},
+    {"for": "material", "kind": "report", "title": "Stages to Saturn, NASA SP-4206, PDF page 220", "url": "https://www.nasa.gov/wp-content/uploads/2023/06/stages-to-saturn-sp-4206.pdf", "date": "1980", "says": "\"...the intertank and the forward skirt, fabricated of 7075 aluminum alloy with corrugated skin.\""}
+   ],
+   "appears": "1969-02-21",
+   "appears_basis": "reported",
+   "step": "erect.sic",
+   "shapes": [{"type": "lathe", "profile": [[5.0292, 38.997], [5.0292, 42.062]], "finish": "white", "skin": true}]
+  },
+  {
+   "id": "sic.baffles",
+   "name": "Slosh baffles in the first stage tanks",
+   "count": "many",
+   "why": "Rings on the tank walls stop the liquid swinging and steering the rocket.",
+   "material": "not stated in what we read",
+   "grades": {"exists": "A", "count": "D", "shape": "C", "position": "C", "material": "D"},
+   "proof": [
+    {"for": "exists", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 8", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n8_w1400.jpg", "date": "1969", "says": "Labelled \"annular ring baffles\" in both tanks."},
+    {"for": "exists", "kind": "report", "title": "Stages to Saturn, NASA SP-4206, PDF page 224", "url": "https://www.nasa.gov/wp-content/uploads/2023/06/stages-to-saturn-sp-4206.pdf", "date": "1980", "says": "\"The tank cylinders included numerous circular slosh baffles.\""}
+   ],
+   "settle": "A count and spacing of the ring baffles from an S-IC tank drawing.",
+   "alt": "The drawing suggests more rings, closer together.",
+   "appears": "1969-02-21",
+   "appears_basis": "reported",
+   "step": "erect.sic",
+   "shapes": [
+    {"type": "lathe", "profile": [[4.2792, 13.854], [4.9892, 13.854]], "finish": "steel2"},
+    {"type": "lathe", "profile": [[4.2792, 15.354], [4.9892, 15.354]], "finish": "steel2"},
+    {"type": "lathe", "profile": [[4.2792, 16.854], [4.9892, 16.854]], "finish": "steel2"},
+    {"type": "lathe", "profile": [[4.2792, 18.354], [4.9892, 18.354]], "finish": "steel2"},
+    {"type": "lathe", "profile": [[4.2792, 27.062], [4.9892, 27.062]], "finish": "steel2"},
+    {"type": "lathe", "profile": [[4.2792, 28.712], [4.9892, 28.712]], "finish": "steel2"},
+    {"type": "lathe", "profile": [[4.2792, 30.362], [4.9892, 30.362]], "finish": "steel2"},
+    {"type": "lathe", "profile": [[4.2792, 32.012], [4.9892, 32.012]], "finish": "steel2"},
+    {"type": "lathe", "profile": [[4.2792, 33.662], [4.9892, 33.662]], "finish": "steel2"},
+    {"type": "lathe", "profile": [[4.2792, 35.312], [4.9892, 35.312]], "finish": "steel2"},
+    {"type": "lathe", "profile": [[4.2792, 36.962], [4.9892, 36.962]], "finish": "steel2"},
+    {"type": "lathe", "profile": [[4.2792, 38.612], [4.9892, 38.612]], "finish": "steel2"}
+   ]
+  },
+  {
+   "id": "sic.lox.tunnels",
+   "name": "Oxygen tunnels through the kerosene tank",
+   "count": "5",
+   "why": "They let cold oxygen pass through the fuel without freezing it.",
+   "material": "not stated in what we read",
+   "grades": {"exists": "A", "count": "A", "shape": "C", "position": "C", "material": "D"},
+   "proof": [
+    {"for": "exists", "kind": "filing", "title": "Saturn V News Reference, page 2-3", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"Five 42-foot tunnels bring liquid oxygen from the LOX tank through the fuel tank and to the engines.\""},
+    {"for": "count", "kind": "filing", "title": "Saturn V News Reference, page 2-3", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"Five 42-foot tunnels bring liquid oxygen from the LOX tank through the fuel tank and to the engines.\""},
+    {"for": "shape", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 8", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n8_w1400.jpg", "date": "1969", "says": "Drawn leaning outward toward the outer engines. The tunnel width is not given."},
+    {"for": "position", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 8", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n8_w1400.jpg", "date": "1969", "says": "Drawn leaning outward toward the outer engines. The tunnel width is not given."}
+   ],
+   "settle": "A drawing giving the tunnel diameter and where each one passes the two domes.",
+   "alt": "The outer tunnels may lean less than this.",
+   "appears": "1969-02-21",
+   "appears_basis": "reported",
+   "step": "erect.sic",
+   "shapes": [
+    {"type": "cyl", "r": 0.32, "h": 13.132, "at": [0.0, 0.0, 9.601], "rot": [-0.0, 0.0, 0], "finish": "tube"},
+    {"type": "cyl", "r": 0.32, "h": 12.063, "at": [2.4395, 2.4395, 10.516], "rot": [5.235, -5.213, 0], "finish": "tube"},
+    {"type": "cyl", "r": 0.32, "h": 12.063, "at": [-2.4395, 2.4395, 10.516], "rot": [5.235, 5.213, 0], "finish": "tube"},
+    {"type": "cyl", "r": 0.32, "h": 12.063, "at": [-2.4395, -2.4395, 10.516], "rot": [-5.235, 5.213, 0], "finish": "tube"},
+    {"type": "cyl", "r": 0.32, "h": 12.063, "at": [2.4395, -2.4395, 10.516], "rot": [-5.235, -5.213, 0], "finish": "tube"}
+   ]
+  },
+  {
+   "id": "sic.lox.lines",
+   "name": "Oxygen suction lines, first stage",
+   "count": "5",
+   "why": "Each one feeds a single engine from the tank high above it.",
+   "material": "not stated in what we read",
+   "grades": {"exists": "A", "count": "A", "shape": "A", "position": "C", "material": "D"},
+   "proof": [
+    {"for": "exists", "kind": "filing", "title": "Saturn V News Reference, page 2-10", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"LOX is delivered to the engines by five 17-inch suction lines which pass through the fuel tank in five LOX tunnels.\""},
+    {"for": "count", "kind": "filing", "title": "Saturn V News Reference, page 2-10", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"LOX is delivered to the engines by five 17-inch suction lines which pass through the fuel tank in five LOX tunnels.\""},
+    {"for": "shape", "kind": "filing", "title": "Saturn V News Reference, page 2-10", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"LOX is delivered to the engines by five 17-inch suction lines which pass through the fuel tank in five LOX tunnels.\""},
+    {"for": "position", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 8", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n8_w1400.jpg", "date": "1969", "says": "Shown running from the oxygen tank to the engines; no coordinates."}
+   ],
+   "settle": "A routing drawing of the S-IC oxygen suction ducts.",
+   "alt": "The real lines bend at gimbals near each end; these are straight.",
+   "appears": "1969-02-21",
+   "appears_basis": "reported",
+   "step": "erect.sic",
+   "shapes": [
+    {"type": "cyl", "r": 0.216, "h": 17.222, "at": [0.0, 0.0, 5.6], "rot": [-0.0, 0.0, 0], "finish": "tube"},
+    {"type": "cyl", "r": 0.216, "h": 17.8852, "at": [2.9345, 2.9345, 5.3], "rot": [5.216, -5.195, 0], "finish": "tube"},
+    {"type": "cyl", "r": 0.216, "h": 17.8852, "at": [-2.9345, 2.9345, 5.3], "rot": [5.216, 5.195, 0], "finish": "tube"},
+    {"type": "cyl", "r": 0.216, "h": 17.8852, "at": [-2.9345, -2.9345, 5.3], "rot": [-5.216, 5.195, 0], "finish": "tube"},
+    {"type": "cyl", "r": 0.216, "h": 17.8852, "at": [2.9345, -2.9345, 5.3], "rot": [-5.216, -5.195, 0], "finish": "tube"}
+   ]
+  },
+  {
+   "id": "sic.fuel.lines",
+   "name": "Kerosene suction lines",
+   "count": "10",
+   "why": "They carry kerosene from the tank to the engines, two lines to each.",
+   "material": "not stated in what we read",
+   "grades": {"exists": "A", "count": "A", "shape": "C", "position": "C", "material": "D"},
+   "proof": [
+    {"for": "exists", "kind": "filing", "title": "Saturn V News Reference, page 2-7", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"Ten fuel suction lines (two per engine) supply fuel\" to the engines."},
+    {"for": "count", "kind": "filing", "title": "Saturn V News Reference, page 2-7", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"Ten fuel suction lines (two per engine) supply fuel\" to the engines."}
+   ],
+   "settle": "A drawing of the fuel suction lines with their diameter.",
+   "appears": "1969-02-21",
+   "appears_basis": "reported",
+   "step": "erect.sic",
+   "shapes": [
+    {"type": "cyl", "r": 0.15, "h": 5.4019, "at": [3.8024, 2.7626, 5.2], "rot": [10.335, -11.146, 0], "finish": "tube"},
+    {"type": "cyl", "r": 0.15, "h": 5.4019, "at": [2.7626, 3.8024, 5.2], "rot": [11.325, -10.138, 0], "finish": "tube"},
+    {"type": "cyl", "r": 0.15, "h": 5.4019, "at": [-2.7626, 3.8024, 5.2], "rot": [11.325, 10.138, 0], "finish": "tube"},
+    {"type": "cyl", "r": 0.15, "h": 5.4019, "at": [-3.8024, 2.7626, 5.2], "rot": [10.335, 11.146, 0], "finish": "tube"},
+    {"type": "cyl", "r": 0.15, "h": 5.4019, "at": [-3.8024, -2.7626, 5.2], "rot": [-10.335, 11.146, 0], "finish": "tube"},
+    {"type": "cyl", "r": 0.15, "h": 5.4019, "at": [-2.7626, -3.8024, 5.2], "rot": [-11.325, 10.138, 0], "finish": "tube"},
+    {"type": "cyl", "r": 0.15, "h": 5.4019, "at": [2.7626, -3.8024, 5.2], "rot": [-11.325, -10.138, 0], "finish": "tube"},
+    {"type": "cyl", "r": 0.15, "h": 5.4019, "at": [3.8024, -2.7626, 5.2], "rot": [-10.335, -11.146, 0], "finish": "tube"},
+    {"type": "cyl", "r": 0.15, "h": 4.5818, "at": [0.0, -0.6, 5.2], "rot": [8.788, 0.0, 0], "finish": "tube"},
+    {"type": "cyl", "r": 0.15, "h": 4.5818, "at": [0.0, 0.6, 5.2], "rot": [-8.788, 0.0, 0], "finish": "tube"}
+   ]
+  },
+  {
+   "id": "sic.helium",
+   "name": "Helium bottles in the oxygen tank",
+   "count": "4",
+   "why": "Cold helium stored here is warmed and used to pressurise the kerosene tank.",
+   "material": "not stated in what we read",
+   "grades": {"exists": "A", "count": "A", "shape": "C", "position": "C", "material": "D"},
+   "proof": [
+    {"for": "exists", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 8", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n8_w1400.jpg", "date": "1969", "says": "Labelled \"helium cylinders (4)\" on the oxygen tank wall."},
+    {"for": "count", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 8", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n8_w1400.jpg", "date": "1969", "says": "Labelled \"helium cylinders (4)\" on the oxygen tank wall."},
+    {"for": "exists", "kind": "filing", "title": "Saturn V News Reference, page 2-9", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"Design strength of the four helium bottles... After LOX loading, when the bottles are cold, pressure is increased.\""},
+    {"for": "count", "kind": "filing", "title": "Saturn V News Reference, page 2-9", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"Design strength of the four helium bottles... After LOX loading, when the bottles are cold, pressure is increased.\""}
+   ],
+   "settle": "A drawing giving the length, width and wall position of the bottles.",
+   "alt": "The cutaway shows them side by side about half way up; which side is our choice.",
+   "appears": "1969-02-21",
+   "appears_basis": "reported",
+   "step": "erect.sic",
+   "shapes": [
+    {"type": "cyl", "r": 0.29, "h": 5.6, "at": [-3.7118, -1.351, 30.099], "finish": "tube"},
+    {"type": "cyl", "r": 0.29, "h": 5.6, "at": [-3.3498, -2.0932, 30.099], "finish": "tube"},
+    {"type": "cyl", "r": 0.29, "h": 5.6, "at": [-2.8414, -2.7439, 30.099], "finish": "tube"},
+    {"type": "cyl", "r": 0.29, "h": 5.6, "at": [-2.2088, -3.2747, 30.099], "finish": "tube"}
+   ]
+  },
+  {
+   "id": "sic.f1.centre",
+   "name": "Centre F-1 engine",
+   "count": "1",
+   "why": "One of five. It is fixed; the outer four swivel to steer.",
+   "material": "stainless steel nozzle extension; other metals on the source page",
+   "grades": {"exists": "A", "count": "A", "shape": "A", "position": "A", "material": "A"},
+   "proof": [
+    {"for": "exists", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 1", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n1_w1400.jpg", "date": "1969", "says": "Engine table: five F-1 on the S-IC."},
+    {"for": "shape", "kind": "filing", "title": "Saturn V News Reference, page 3-1", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "Length 19 ft, greatest nozzle exit diameter 11 ft 7 in, width 12 ft 4 in."},
+    {"for": "count", "kind": "filing", "title": "Apollo 11 Press Kit, page 112", "url": "https://archive.org/details/NASA_NTRS_Archive_19690022248", "date": "1969-07", "says": "\"The fifth engine is mounted rigidly in the center.\""},
+    {"for": "position", "kind": "filing", "title": "Apollo 11 Press Kit, page 112", "url": "https://archive.org/details/NASA_NTRS_Archive_19690022248", "date": "1969-07", "says": "\"The fifth engine is mounted rigidly in the center.\""},
+    {"for": "position", "kind": "measurement", "title": "Saturn V Flight Manual SA-506, extract, sheet 36", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n36_w1400.jpg", "date": "1969", "says": "Stage 138 ft tall ending at station 1541, so the nozzle exit is at station -115. The 19 ft engine then reaches station 113, where the pad grips the stage."},
+    {"for": "material", "kind": "filing", "title": "Saturn V News Reference, page 3-3", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"The nozzle extension is made of high strength stainless steel.\""}
+   ],
+   "mass": "18,500 lb at most (News Reference)",
+   "appears": "1969-02-21",
+   "appears_basis": "reported",
+   "step": "erect.sic",
+   "shapes": [
+    {"type": "lathe", "profile": [[1.7655, 0.0], [1.7374, 0.4247], [1.6709, 0.8493], [1.5731, 1.274], [1.4472, 1.6987], [1.2952, 2.1234], [1.1185, 2.548], [0.9181, 2.9727], [0.695, 3.3974], [0.45, 3.8221], [0.52, 4.05], [0.55, 4.55], [0.35, 4.75]], "finish": "bell", "at": [0.0, 0.0, 0]},
+    {"type": "cyl", "r": 0.62, "h": 1.5, "at": [0.75, 0.0, 3.55], "finish": "power"},
+    {"type": "box", "size": [0.8, 0.8, 0.45], "at": [0.0, 0.0, 5.0], "finish": "power", "rot": [0, 0, 0]},
+    {"type": "cyl", "r": 0.2, "h": 0.55, "at": [0.0, 0.0, 5.2], "finish": "power"}
+   ]
+  },
+  {
+   "id": "sic.f1.outer",
+   "name": "Outer F-1 engines",
+   "count": "4",
+   "why": "They swivel to steer the rocket.",
+   "material": "stainless steel nozzle extension; other metals on the source page",
+   "grades": {"exists": "A", "count": "A", "shape": "A", "position": "B", "material": "A"},
+   "proof": [
+    {"for": "exists", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 1", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n1_w1400.jpg", "date": "1969", "says": "Engine table: five F-1 on the S-IC."},
+    {"for": "shape", "kind": "filing", "title": "Saturn V News Reference, page 3-1", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "Length 19 ft, greatest nozzle exit diameter 11 ft 7 in, width 12 ft 4 in."},
+    {"for": "count", "kind": "filing", "title": "Apollo 11 Press Kit, page 112", "url": "https://archive.org/details/NASA_NTRS_Archive_19690022248", "date": "1969-07", "says": "\"Four of the engines are mounted on a ring, at 90 degree intervals.\""},
+    {"for": "position", "kind": "measurement", "title": "Apollo 11 Press Kit, page 109", "url": "https://archive.org/download/NASA_NTRS_Archive_19690022248/page/n112_w1100.jpg", "date": "1969-07", "says": "Scaled from the 281 ft mark on the drawing: 4.7 m from the centre line, about 0.1 m either way."},
+    {"for": "position", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 36", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n36_w1400.jpg", "date": "1969", "says": "Plan view puts engines 1 to 4 midway between positions I to IV."},
+    {"for": "material", "kind": "filing", "title": "Saturn V News Reference, page 3-3", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"The nozzle extension is made of high strength stainless steel.\""}
+   ],
+   "settle": "The printed radius of the outer engine circle.",
+   "alt": "The press kit says the exit is \"nearly 14 feet\" wide. That is wider than the whole engine in the News Reference, so we use 11 ft 7 in.",
+   "mass": "18,500 lb each at most (News Reference)",
+   "appears": "1969-02-21",
+   "appears_basis": "reported",
+   "step": "erect.sic",
+   "shapes": [
+    {"type": "lathe", "profile": [[1.7655, 0.0], [1.7374, 0.4247], [1.6709, 0.8493], [1.5731, 1.274], [1.4472, 1.6987], [1.2952, 2.1234], [1.1185, 2.548], [0.9181, 2.9727], [0.695, 3.3974], [0.45, 3.8221], [0.52, 4.05], [0.55, 4.55], [0.35, 4.75]], "finish": "bell", "at": [3.3234, 3.3234, 0]},
+    {"type": "cyl", "r": 0.62, "h": 1.5, "at": [3.8537, 3.8537, 3.55], "finish": "power"},
+    {"type": "box", "size": [0.8, 0.8, 0.45], "at": [3.3234, 3.3234, 5.0], "finish": "power", "rot": [0, 0, 45]},
+    {"type": "cyl", "r": 0.2, "h": 0.55, "at": [3.3234, 3.3234, 5.2], "finish": "power"},
+    {"type": "lathe", "profile": [[1.7655, 0.0], [1.7374, 0.4247], [1.6709, 0.8493], [1.5731, 1.274], [1.4472, 1.6987], [1.2952, 2.1234], [1.1185, 2.548], [0.9181, 2.9727], [0.695, 3.3974], [0.45, 3.8221], [0.52, 4.05], [0.55, 4.55], [0.35, 4.75]], "finish": "bell", "at": [-3.3234, 3.3234, 0]},
+    {"type": "cyl", "r": 0.62, "h": 1.5, "at": [-3.8537, 3.8537, 3.55], "finish": "power"},
+    {"type": "box", "size": [0.8, 0.8, 0.45], "at": [-3.3234, 3.3234, 5.0], "finish": "power", "rot": [0, 0, 135]},
+    {"type": "cyl", "r": 0.2, "h": 0.55, "at": [-3.3234, 3.3234, 5.2], "finish": "power"},
+    {"type": "lathe", "profile": [[1.7655, 0.0], [1.7374, 0.4247], [1.6709, 0.8493], [1.5731, 1.274], [1.4472, 1.6987], [1.2952, 2.1234], [1.1185, 2.548], [0.9181, 2.9727], [0.695, 3.3974], [0.45, 3.8221], [0.52, 4.05], [0.55, 4.55], [0.35, 4.75]], "finish": "bell", "at": [-3.3234, -3.3234, 0]},
+    {"type": "cyl", "r": 0.62, "h": 1.5, "at": [-3.8537, -3.8537, 3.55], "finish": "power"},
+    {"type": "box", "size": [0.8, 0.8, 0.45], "at": [-3.3234, -3.3234, 5.0], "finish": "power", "rot": [0, 0, 225]},
+    {"type": "cyl", "r": 0.2, "h": 0.55, "at": [-3.3234, -3.3234, 5.2], "finish": "power"},
+    {"type": "lathe", "profile": [[1.7655, 0.0], [1.7374, 0.4247], [1.6709, 0.8493], [1.5731, 1.274], [1.4472, 1.6987], [1.2952, 2.1234], [1.1185, 2.548], [0.9181, 2.9727], [0.695, 3.3974], [0.45, 3.8221], [0.52, 4.05], [0.55, 4.55], [0.35, 4.75]], "finish": "bell", "at": [3.3234, -3.3234, 0]},
+    {"type": "cyl", "r": 0.62, "h": 1.5, "at": [3.8537, -3.8537, 3.55], "finish": "power"},
+    {"type": "box", "size": [0.8, 0.8, 0.45], "at": [3.3234, -3.3234, 5.0], "finish": "power", "rot": [0, 0, 315]},
+    {"type": "cyl", "r": 0.2, "h": 0.55, "at": [3.3234, -3.3234, 5.2], "finish": "power"}
+   ]
+  },
+  {
+   "id": "sic.fairings",
+   "name": "Engine fairings",
+   "count": "4",
+   "why": "They turn the air around the outer engines and carry the fins.",
+   "material": "aluminium",
+   "grades": {"exists": "A", "count": "A", "shape": "B", "position": "B", "material": "A"},
+   "proof": [
+    {"for": "exists", "kind": "filing", "title": "Saturn V News Reference, page 2-4", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"Four fairings attach to the thrust structure and partially surround the outboard engines... shaped like cone halves.\""},
+    {"for": "count", "kind": "filing", "title": "Saturn V News Reference, page 2-4", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"Four fairings attach to the thrust structure and partially surround the outboard engines... shaped like cone halves.\""},
+    {"for": "shape", "kind": "measurement", "title": "Apollo 11 Press Kit, page 109", "url": "https://archive.org/download/NASA_NTRS_Archive_19690022248/page/n112_w1100.jpg", "date": "1969-07", "says": "Scaled from the drawing: 4.6 to 12.4 m above the nozzle exits, 5.7 m wide at the base."},
+    {"for": "position", "kind": "measurement", "title": "Apollo 11 Press Kit, page 109", "url": "https://archive.org/download/NASA_NTRS_Archive_19690022248/page/n112_w1100.jpg", "date": "1969-07", "says": "Scaled from the drawing: 4.6 to 12.4 m above the nozzle exits, 5.7 m wide at the base."},
+    {"for": "material", "kind": "filing", "title": "Saturn V News Reference, page 2-4", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"...constructed of aluminum.\""}
+   ],
+   "settle": "The printed size of an S-IC engine fairing.",
+   "alt": "Only the outer half is real. The inner half of each cone here sits inside the stage.",
+   "appears": "1969-02-21",
+   "appears_basis": "reported",
+   "step": "erect.sic",
+   "shapes": [
+    {"type": "lathe", "profile": [[2.8, 4.64], [0.42, 12.4]], "at": [3.2173, 3.2173, 0], "finish": "white", "seg": 40},
+    {"type": "lathe", "profile": [[2.8, 4.64], [0.42, 12.4]], "at": [-3.2173, 3.2173, 0], "finish": "white", "seg": 40},
+    {"type": "lathe", "profile": [[2.8, 4.64], [0.42, 12.4]], "at": [-3.2173, -3.2173, 0], "finish": "white", "seg": 40},
+    {"type": "lathe", "profile": [[2.8, 4.64], [0.42, 12.4]], "at": [3.2173, -3.2173, 0], "finish": "white", "seg": 40}
+   ]
+  },
+  {
+   "id": "sic.fins",
+   "name": "Fins A, B, C and D",
+   "count": "4",
+   "why": "They help the rocket fly straight.",
+   "material": "titanium skin",
+   "grades": {"exists": "A", "count": "A", "shape": "B", "position": "B", "material": "A"},
+   "proof": [
+    {"for": "exists", "kind": "filing", "title": "Saturn V News Reference, page 2-4", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"Fins are rigid and add to the vehicle's flight stability.\""},
+    {"for": "count", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 22", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n22_w1400.jpg", "date": "1969", "says": "Fins A, B, C and D are marked midway between positions I to IV."},
+    {"for": "shape", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 1", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n1_w1400.jpg", "date": "1969", "says": "63.0 ft across the fins."},
+    {"for": "shape", "kind": "measurement", "title": "Apollo 11 Press Kit, page 109", "url": "https://archive.org/download/NASA_NTRS_Archive_19690022248/page/n112_w1100.jpg", "date": "1969-07", "says": "Outline scaled from the drawing. The thickness is our guess."},
+    {"for": "position", "kind": "measurement", "title": "Apollo 11 Press Kit, page 109", "url": "https://archive.org/download/NASA_NTRS_Archive_19690022248/page/n112_w1100.jpg", "date": "1969-07", "says": "Outline scaled from the drawing. The thickness is our guess."},
+    {"for": "material", "kind": "filing", "title": "Saturn V News Reference, page 2-4", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"A titanium skin covers the fin.\""}
+   ],
+   "settle": "A fin drawing with chord, span and thickness.",
+   "appears": "1969-02-21",
+   "appears_basis": "reported",
+   "step": "erect.sic",
+   "shapes": [
+    {"type": "prism", "points": [[7.1, 5.4], [9.6, 5.4], [9.6, 6.95], [6.35, 9.15]], "h": 0.3, "at": [-0.1061, 0.1061, 0], "rot": [90.0, 45.0, 0.0], "finish": "steel2"},
+    {"type": "prism", "points": [[7.1, 5.4], [9.6, 5.4], [9.6, 6.95], [6.35, 9.15]], "h": 0.3, "at": [-0.1061, -0.1061, 0], "rot": [-90.0, 45.0, 180.0], "finish": "steel2"},
+    {"type": "prism", "points": [[7.1, 5.4], [9.6, 5.4], [9.6, 6.95], [6.35, 9.15]], "h": 0.3, "at": [0.1061, -0.1061, 0], "rot": [-90.0, -45.0, 180.0], "finish": "steel2"},
+    {"type": "prism", "points": [[7.1, 5.4], [9.6, 5.4], [9.6, 6.95], [6.35, 9.15]], "h": 0.3, "at": [0.1061, 0.1061, 0], "rot": [90.0, -45.0, 0.0], "finish": "steel2"}
+   ]
+  },
+  {
+   "id": "sic.retros",
+   "name": "First stage retrorockets",
+   "count": "8",
+   "why": "They push the spent stage back for under a second so the second stage can leave cleanly.",
+   "material": "not stated in what we read",
+   "grades": {"exists": "A", "count": "A", "shape": "C", "position": "C", "material": "D"},
+   "proof": [
+    {"for": "exists", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 1", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n1_w1400.jpg", "date": "1969", "says": "S-IC retrorocket, quantity 8."},
+    {"for": "count", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 1", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n1_w1400.jpg", "date": "1969", "says": "S-IC retrorocket, quantity 8."},
+    {"for": "position", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 13", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n13_w1400.jpg", "date": "1969", "says": "Two stand inside each engine fairing; no sizes."}
+   ],
+   "settle": "The length and diameter of an S-IC retrorocket, and the date they were fitted.",
+   "appears": "1969-02-21",
+   "appears_basis": "assumed",
+   "step": "erect.sic",
+   "shapes": [
+    {"type": "cyl", "r": 0.19, "h": 2.2, "at": [4.4048, 3.696, 6.2], "finish": "power"},
+    {"type": "cyl", "r": 0.19, "h": 2.2, "at": [3.696, 4.4048, 6.2], "finish": "power"},
+    {"type": "cyl", "r": 0.19, "h": 2.2, "at": [-3.696, 4.4048, 6.2], "finish": "power"},
+    {"type": "cyl", "r": 0.19, "h": 2.2, "at": [-4.4048, 3.696, 6.2], "finish": "power"},
+    {"type": "cyl", "r": 0.19, "h": 2.2, "at": [-4.4048, -3.696, 6.2], "finish": "power"},
+    {"type": "cyl", "r": 0.19, "h": 2.2, "at": [-3.696, -4.4048, 6.2], "finish": "power"},
+    {"type": "cyl", "r": 0.19, "h": 2.2, "at": [3.696, -4.4048, 6.2], "finish": "power"},
+    {"type": "cyl", "r": 0.19, "h": 2.2, "at": [4.4048, -3.696, 6.2], "finish": "power"}
+   ]
+  },
+  {
+   "id": "sic.tunnel",
+   "name": "First stage outside tunnel",
+   "count": "1",
+   "why": "Cables and pipes that cannot go through the tanks run outside them.",
+   "material": "not stated in what we read",
+   "grades": {"exists": "B", "count": "C", "shape": "B", "position": "B", "material": "D"},
+   "proof": [
+    {"for": "exists", "kind": "measurement", "title": "Apollo 11 Press Kit, page 109", "url": "https://archive.org/download/NASA_NTRS_Archive_19690022248/page/n112_w1100.jpg", "date": "1969-07", "says": "A strip about 0.46 m wide, 5.9 to 40.7 m above the nozzle exits. Which side is measured from the drawing."},
+    {"for": "shape", "kind": "measurement", "title": "Apollo 11 Press Kit, page 109", "url": "https://archive.org/download/NASA_NTRS_Archive_19690022248/page/n112_w1100.jpg", "date": "1969-07", "says": "A strip about 0.46 m wide, 5.9 to 40.7 m above the nozzle exits. Which side is measured from the drawing."},
+    {"for": "position", "kind": "measurement", "title": "Apollo 11 Press Kit, page 109", "url": "https://archive.org/download/NASA_NTRS_Archive_19690022248/page/n112_w1100.jpg", "date": "1969-07", "says": "A strip about 0.46 m wide, 5.9 to 40.7 m above the nozzle exits. Which side is measured from the drawing."},
+    {"for": "exists", "kind": "photo", "title": "NASA photo, Apollo 11 rollout", "url": "https://images-assets.nasa.gov/image/624109main_1969-05-20-2_full/624109main_1969-05-20-2_full~orig.jpg", "date": "1969-05-20", "says": "One is visible on this side."},
+    {"for": "count", "kind": "photo", "title": "NASA photo, Apollo 11 rollout", "url": "https://images-assets.nasa.gov/image/624109main_1969-05-20-2_full/624109main_1969-05-20-2_full~orig.jpg", "date": "1969-05-20", "says": "One is visible on this side."}
+   ],
+   "settle": "A photo of the far side of the stage, to count the tunnels.",
+   "alt": "There may be a second tunnel on the other side.",
+   "appears": "1969-02-21",
+   "appears_basis": "reported",
+   "step": "erect.sic",
+   "shapes": [{"type": "box", "size": [0.3, 0.46, 34.8], "at": [4.9834, -1.3353, 23.3], "rot": [0, 0, -15], "finish": "white"}]
+  },
+  {
+   "id": "sii.interstage",
+   "name": "Second stage interstage",
+   "count": "1",
+   "why": "It holds the stages apart so five engines have room to start, then falls away.",
+   "material": "not stated for the interstage; the stage is mostly aluminium alloy",
+   "grades": {"exists": "A", "count": "A", "shape": "A", "position": "A", "material": "C"},
+   "proof": [
+    {"for": "exists", "kind": "filing", "title": "Saturn V News Reference, page 4-2", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"The interstage is slightly over 18 feet in height and 33 feet in diameter.\""},
+    {"for": "count", "kind": "filing", "title": "Saturn V News Reference, page 4-2", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"The interstage is slightly over 18 feet in height and 33 feet in diameter.\""},
+    {"for": "shape", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 14", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n14_w1400.jpg", "date": "1969", "says": "18-1/4 ft tall, starting at station 1541."},
+    {"for": "position", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 14", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n14_w1400.jpg", "date": "1969", "says": "18-1/4 ft tall, starting at station 1541."},
+    {"for": "position", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 16", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n16_w1400.jpg", "date": "1969", "says": "It separates at station 1760, which is 18-1/4 ft above 1541."},
+    {"for": "material", "kind": "filing", "title": "Saturn V News Reference, page 4-1", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "The second stage is \"constructed mostly of lightweight aluminum alloys\"."}
+   ],
+   "settle": "For the metal: a materials list for the interstage.",
+   "appears": "1969-03-04",
+   "appears_basis": "reported",
+   "step": "erect.sii",
+   "shapes": [{"type": "lathe", "profile": [[5.0292, 42.062], [5.0292, 47.625]], "finish": "white", "skin": true}]
+  },
+  {
+   "id": "sii.ullage",
+   "name": "Second stage ullage motors and their fairings",
+   "count": "4",
+   "why": "A short push settles the propellants at the bottom of the tanks before the engines start.",
+   "material": "not stated in what we read",
+   "grades": {"exists": "A", "count": "A", "shape": "A", "position": "B", "material": "D"},
+   "proof": [
+    {"for": "exists", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 1", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n1_w1400.jpg", "date": "1969", "says": "S-II ullage rocket, quantity 4. The 1968 News Reference says eight; this vehicle had four."},
+    {"for": "count", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 1", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n1_w1400.jpg", "date": "1969", "says": "S-II ullage rocket, quantity 4. The 1968 News Reference says eight; this vehicle had four."},
+    {"for": "shape", "kind": "filing", "title": "Saturn V News Reference, page 4-11", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"Each ullage motor measures 12.5 inches in diameter by 89 inches long.\""},
+    {"for": "position", "kind": "measurement", "title": "Apollo 11 Press Kit, page 109", "url": "https://archive.org/download/NASA_NTRS_Archive_19690022248/page/n112_w1100.jpg", "date": "1969-07", "says": "Fairings scaled from the drawing: 42.0 to 44.7 m above the nozzle exits, a quarter turn apart."}
+   ],
+   "settle": "A drawing giving the angle of each ullage motor, and the date they were fitted.",
+   "appears": "1969-03-04",
+   "appears_basis": "assumed",
+   "step": "erect.sii",
+   "shapes": [
+    {"type": "cyl", "r": 0.159, "h": 2.261, "at": [0, 0, 42.25], "ring": {"n": 4, "r": 5.2292, "start_deg": 0}, "finish": "power"},
+    {"type": "lathe", "profile": [[0.26, 42.05], [0.26, 43.9], [0.03, 44.7]], "ring": {"n": 4, "r": 5.2292, "start_deg": 0}, "finish": "white", "seg": 16}
+   ]
+  },
+  {
+   "id": "sii.aftskirt",
+   "name": "Second stage aft skirt",
+   "count": "1",
+   "why": "It carries the thrust from the engine cone out to the tank wall.",
+   "material": "aluminium alloy",
+   "grades": {"exists": "A", "count": "A", "shape": "A", "position": "A", "material": "A"},
+   "proof": [
+    {"for": "exists", "kind": "filing", "title": "Saturn V News Reference, page 4-3", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"The aft skirt is 7 feet in height and is semimonocoque construction fabricated from aluminum alloy.\""},
+    {"for": "count", "kind": "filing", "title": "Saturn V News Reference, page 4-3", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"The aft skirt is 7 feet in height and is semimonocoque construction fabricated from aluminum alloy.\""},
+    {"for": "shape", "kind": "filing", "title": "Saturn V News Reference, page 4-3", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"The aft skirt is 7 feet in height and is semimonocoque construction fabricated from aluminum alloy.\""},
+    {"for": "material", "kind": "filing", "title": "Saturn V News Reference, page 4-3", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"The aft skirt is 7 feet in height and is semimonocoque construction fabricated from aluminum alloy.\""},
+    {"for": "position", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 14", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n14_w1400.jpg", "date": "1969", "says": "Drawn between interstage and tanks."}
+   ],
+   "appears": "1969-03-04",
+   "appears_basis": "reported",
+   "step": "erect.sii",
+   "shapes": [{"type": "lathe", "profile": [[5.0292, 47.625], [5.0292, 49.759]], "finish": "white", "skin": true}]
+  },
+  {
+   "id": "sii.thrustcone",
+   "name": "Second stage thrust cone",
+   "count": "1",
+   "why": "It gathers the push of five engines and spreads it round the stage.",
+   "material": "riveted skin and stringers; metal not stated",
+   "grades": {"exists": "A", "count": "A", "shape": "A", "position": "B", "material": "C"},
+   "proof": [
+    {"for": "exists", "kind": "filing", "title": "Saturn V News Reference, page 4-3", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"...an inverted cone decreasing in size from the 33-foot diameter of the upper ring to approximately 18 feet at the lower ring.\""},
+    {"for": "count", "kind": "filing", "title": "Saturn V News Reference, page 4-3", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"...an inverted cone decreasing in size from the 33-foot diameter of the upper ring to approximately 18 feet at the lower ring.\""},
+    {"for": "shape", "kind": "filing", "title": "Saturn V News Reference, page 4-3", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"...an inverted cone decreasing in size from the 33-foot diameter of the upper ring to approximately 18 feet at the lower ring.\""},
+    {"for": "shape", "kind": "measurement", "title": "Saturn V Flight Manual SA-506, extract, sheet 14", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n14_w1400.jpg", "date": "1969", "says": "Aft skirt and thrust structure together are 14-1/2 ft tall. The top is set at the bolting ring, 15 in above the skirt."},
+    {"for": "position", "kind": "measurement", "title": "Saturn V Flight Manual SA-506, extract, sheet 14", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n14_w1400.jpg", "date": "1969", "says": "Aft skirt and thrust structure together are 14-1/2 ft tall. The top is set at the bolting ring, 15 in above the skirt."},
+    {"for": "material", "kind": "filing", "title": "Saturn V News Reference, page 4-1", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "The second stage is \"constructed mostly of lightweight aluminum alloys\"."}
+   ],
+   "settle": "The station numbers of the two rings.",
+   "appears": "1969-03-04",
+   "appears_basis": "reported",
+   "step": "erect.sii",
+   "shapes": [{"type": "lathe", "profile": [[2.743, 45.72], [4.9992, 50.14]], "finish": "steel2"}]
+  },
+  {
+   "id": "sii.heatshield",
+   "name": "Second stage heat shield",
+   "count": "1",
+   "why": "It stops hot exhaust curling back into the engine bay.",
+   "material": "lightweight structure with an ablative coat",
+   "grades": {"exists": "A", "count": "A", "shape": "C", "position": "C", "material": "B"},
+   "proof": [
+    {"for": "exists", "kind": "filing", "title": "Saturn V News Reference, page 4-3", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"A rigid heat shield mounted around the five J-2 engines... protected by low-density ablative (heat-resistant) material.\""},
+    {"for": "count", "kind": "filing", "title": "Saturn V News Reference, page 4-3", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"A rigid heat shield mounted around the five J-2 engines... protected by low-density ablative (heat-resistant) material.\""},
+    {"for": "material", "kind": "filing", "title": "Saturn V News Reference, page 4-3", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"A rigid heat shield mounted around the five J-2 engines... protected by low-density ablative (heat-resistant) material.\""}
+   ],
+   "settle": "A NASA drawing of the S-II heat shield with dimensions, such as the full flight manual or a stage drawing set.",
+   "alt": "It is probably square-cornered with cut-outs for the engines, not round.",
+   "appears": "1969-03-04",
+   "appears_basis": "reported",
+   "step": "erect.sii",
+   "shapes": [{"type": "lathe", "profile": [[1.15, 43.866], [3.81, 43.866]], "finish": "dark"}]
+  },
+  {
+   "id": "sii.lox.aft",
+   "name": "Oxygen tank lower half, second stage",
+   "count": "1",
+   "why": "The bottom of an ellipsoidal tank holding 83,000 gallons.",
+   "material": "2014-T6 aluminium alloy",
+   "grades": {"exists": "A", "count": "A", "shape": "A", "position": "B", "material": "A"},
+   "proof": [
+    {"for": "exists", "kind": "filing", "title": "Saturn V News Reference, page 4-3", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"The liquid oxygen (LOX) tank is an ellipsoidal container 22 feet high.\""},
+    {"for": "count", "kind": "filing", "title": "Saturn V News Reference, page 4-3", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"The liquid oxygen (LOX) tank is an ellipsoidal container 22 feet high.\""},
+    {"for": "shape", "kind": "filing", "title": "Saturn V News Reference, page 4-3", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"The liquid oxygen (LOX) tank is an ellipsoidal container 22 feet high.\""},
+    {"for": "position", "kind": "measurement", "title": "Saturn V Flight Manual SA-506, extract, sheet 14", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n14_w1400.jpg", "date": "1969", "says": "Its widest ring is set at the bolting ring on top of the aft skirt."},
+    {"for": "material", "kind": "report", "title": "Stages to Saturn, NASA SP-4206, PDF page 238", "url": "https://www.nasa.gov/wp-content/uploads/2023/06/stages-to-saturn-sp-4206.pdf", "date": "1980", "says": "\"The S-II was built of an aluminum alloy known as 2014 T6.\""}
+   ],
+   "settle": "The station of the bolting ring.",
+   "appears": "1969-03-04",
+   "appears_basis": "reported",
+   "step": "erect.sii",
+   "shapes": [
+    {"type": "lathe", "profile": [[0, 46.8072], [0.7836, 46.8485], [1.5479, 46.9713], [2.2741, 47.1726], [2.9443, 47.4475], [3.542, 47.7892], [4.0525, 48.1893], [4.4632, 48.6379], [4.764, 49.1239], [4.9475, 49.6355], [5.0092, 50.16]], "finish": "dome"}
+   ]
+  },
+  {
+   "id": "sii.common",
+   "name": "Common bulkhead, second stage",
+   "count": "1",
+   "why": "One dome serves both tanks. It saved about 4 tons and more than 10 ft of length.",
+   "material": "two aluminium sheets with a phenolic honeycomb core",
+   "grades": {"exists": "A", "count": "A", "shape": "A", "position": "B", "material": "A"},
+   "proof": [
+    {"for": "exists", "kind": "filing", "title": "Saturn V News Reference, page 4-1", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"...a single structure which is both the top of the liquid oxygen tank and the bottom of the liquid hydrogen tank.\""},
+    {"for": "count", "kind": "filing", "title": "Saturn V News Reference, page 4-1", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"...a single structure which is both the top of the liquid oxygen tank and the bottom of the liquid hydrogen tank.\""},
+    {"for": "shape", "kind": "filing", "title": "Saturn V News Reference, page 4-1", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"...a single structure which is both the top of the liquid oxygen tank and the bottom of the liquid hydrogen tank.\""},
+    {"for": "material", "kind": "filing", "title": "Saturn V News Reference, page 4-1", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"...a single structure which is both the top of the liquid oxygen tank and the bottom of the liquid hydrogen tank.\""},
+    {"for": "position", "kind": "measurement", "title": "Saturn V Flight Manual SA-506, extract, sheet 14", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n14_w1400.jpg", "date": "1969", "says": "It is the upper half of the 22 ft oxygen tank, set on the bolting ring."}
+   ],
+   "settle": "The station of the bolting ring.",
+   "appears": "1969-03-04",
+   "appears_basis": "reported",
+   "step": "erect.sii",
+   "shapes": [
+    {"type": "lathe", "profile": [[5.0092, 50.19], [4.9475, 50.7145], [4.764, 51.2261], [4.4632, 51.7121], [4.0525, 52.1607], [3.542, 52.5608], [2.9443, 52.9025], [2.2741, 53.1774], [1.5479, 53.3787], [0.7836, 53.5015], [0, 53.5428]], "finish": "gold"}
+   ]
+  },
+  {
+   "id": "sii.lh2.wall",
+   "name": "Hydrogen tank wall, second stage",
+   "count": "1",
+   "why": "Six welded rings hold 260,000 gallons at 423 degrees below zero Fahrenheit.",
+   "material": "2014-T6 aluminium alloy, foam and honeycomb outside",
+   "grades": {"exists": "A", "count": "A", "shape": "A", "position": "A", "material": "A"},
+   "proof": [
+    {"for": "exists", "kind": "filing", "title": "Saturn V News Reference, page 4-5", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"Five of the cylinder walls measure slightly over 8 feet in height each, while the sixth, the No. 1 cylinder, is 27 inches high.\""},
+    {"for": "count", "kind": "filing", "title": "Saturn V News Reference, page 4-5", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"Five of the cylinder walls measure slightly over 8 feet in height each, while the sixth, the No. 1 cylinder, is 27 inches high.\""},
+    {"for": "shape", "kind": "filing", "title": "Saturn V News Reference, page 4-5", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"Five of the cylinder walls measure slightly over 8 feet in height each, while the sixth, the No. 1 cylinder, is 27 inches high.\""},
+    {"for": "position", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 14", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n14_w1400.jpg", "date": "1969", "says": "Drawn between aft skirt and forward skirt."},
+    {"for": "material", "kind": "report", "title": "Stages to Saturn, NASA SP-4206, PDF page 238", "url": "https://www.nasa.gov/wp-content/uploads/2023/06/stages-to-saturn-sp-4206.pdf", "date": "1980", "says": "\"The S-II was built of an aluminum alloy known as 2014 T6.\""}
+   ],
+   "process": "insulation about 1.5 in thick round the tank (News Reference)",
+   "appears": "1969-03-04",
+   "appears_basis": "reported",
+   "step": "erect.sii",
+   "shapes": [{"type": "lathe", "profile": [[5.0292, 49.759], [5.0292, 63.398]], "finish": "white", "skin": true}]
+  },
+  {
+   "id": "sii.lh2.fwd",
+   "name": "Hydrogen tank forward dome, second stage",
+   "count": "1",
+   "why": "It closes the top of the hydrogen tank.",
+   "material": "2014-T6 aluminium alloy",
+   "grades": {"exists": "A", "count": "A", "shape": "B", "position": "A", "material": "A"},
+   "proof": [
+    {"for": "exists", "kind": "filing", "title": "Saturn V News Reference, page 4-2", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"...a forward domed bulkhead.\""},
+    {"for": "count", "kind": "filing", "title": "Saturn V News Reference, page 4-2", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"...a forward domed bulkhead.\""},
+    {"for": "shape", "kind": "measurement", "title": "Saturn V Flight Manual SA-506, extract, sheet 14", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n14_w1400.jpg", "date": "1969", "says": "Tank drawn 56 ft tall including this dome; the crown here comes out at 55.8 ft above the skirt."},
+    {"for": "position", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 14", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n14_w1400.jpg", "date": "1969", "says": "Drawn on top of the tank wall, inside the forward skirt."},
+    {"for": "material", "kind": "report", "title": "Stages to Saturn, NASA SP-4206, PDF page 238", "url": "https://www.nasa.gov/wp-content/uploads/2023/06/stages-to-saturn-sp-4206.pdf", "date": "1980", "says": "\"The S-II was built of an aluminum alloy known as 2014 T6.\""}
+   ],
+   "settle": "The printed height of the forward bulkhead.",
+   "appears": "1969-03-04",
+   "appears_basis": "reported",
+   "step": "erect.sii",
+   "shapes": [
+    {"type": "lathe", "profile": [[5.0092, 63.398], [4.9475, 63.9225], [4.764, 64.4341], [4.4632, 64.9201], [4.0525, 65.3687], [3.542, 65.7688], [2.9443, 66.1105], [2.2741, 66.3854], [1.5479, 66.5867], [0.7836, 66.7095], [0, 66.7508]], "finish": "dome"}
+   ]
+  },
+  {
+   "id": "sii.fwdskirt",
+   "name": "Second stage forward skirt",
+   "count": "1",
+   "why": "The third stage stands on it.",
+   "material": "not stated for this skirt; the stage is mostly aluminium alloy",
+   "grades": {"exists": "A", "count": "A", "shape": "A", "position": "A", "material": "C"},
+   "proof": [
+    {"for": "exists", "kind": "filing", "title": "Saturn V News Reference, page 4-5", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"...assembled from four curved sections with a height of 11-1/2 feet.\""},
+    {"for": "count", "kind": "filing", "title": "Saturn V News Reference, page 4-5", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"...assembled from four curved sections with a height of 11-1/2 feet.\""},
+    {"for": "shape", "kind": "filing", "title": "Saturn V News Reference, page 4-5", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"...assembled from four curved sections with a height of 11-1/2 feet.\""},
+    {"for": "position", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 14", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n14_w1400.jpg", "date": "1969", "says": "Drawn at the top of the stage, ending at station 2519."},
+    {"for": "material", "kind": "filing", "title": "Saturn V News Reference, page 4-1", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "The second stage is \"constructed mostly of lightweight aluminum alloys\"."}
+   ],
+   "settle": "For the metal: a materials list for the forward skirt.",
+   "appears": "1969-03-04",
+   "appears_basis": "reported",
+   "step": "erect.sii",
+   "shapes": [{"type": "lathe", "profile": [[5.0292, 63.398], [5.0292, 66.904]], "finish": "white", "skin": true}]
+  },
+  {
+   "id": "sii.feed.lh2",
+   "name": "Hydrogen feed lines and their fairings",
+   "count": "5",
+   "why": "Hydrogen leaves the tank wall, passes outside the oxygen tank and comes back in to the engines.",
+   "material": "vacuum-jacketed pipe; metal not stated",
+   "grades": {"exists": "A", "count": "A", "shape": "A", "position": "C", "material": "D"},
+   "proof": [
+    {"for": "exists", "kind": "filing", "title": "Saturn V News Reference, page 4-9", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "Labelled \"LH2 feed ducts (5)\"."},
+    {"for": "count", "kind": "filing", "title": "Saturn V News Reference, page 4-9", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "Labelled \"LH2 feed ducts (5)\"."},
+    {"for": "shape", "kind": "filing", "title": "Saturn V News Reference, page 4-9", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"The feed lines (except the center engine liquid oxygen line) are 8 inches in diameter and are vacuum-jacketed and insulated.\""},
+    {"for": "position", "kind": "measurement", "title": "Apollo 11 Press Kit, page 109", "url": "https://archive.org/download/NASA_NTRS_Archive_19690022248/page/n112_w1100.jpg", "date": "1969-07", "says": "Fairings scaled from the drawing: 47.4 to 52.4 m up. Four are visible; the angle of the fifth is not."}
+   ],
+   "settle": "A plan view of the second stage giving the angle of all five feed lines.",
+   "alt": "The spacing round the stage is uneven in the drawing and these angles are a reading of it.",
+   "appears": "1969-03-04",
+   "appears_basis": "reported",
+   "step": "erect.sii",
+   "shapes": [
+    {"type": "lathe", "profile": [[0.05, 47.3], [0.34, 48.0], [0.34, 50.7], [0.03, 52.4]], "at": [4.9061, 1.3146, 0], "finish": "white", "seg": 16},
+    {"type": "lathe", "profile": [[0.05, 47.3], [0.34, 48.0], [0.34, 50.7], [0.03, 52.4]], "at": [1.3146, 4.9061, 0], "finish": "white", "seg": 16},
+    {"type": "lathe", "profile": [[0.05, 47.3], [0.34, 48.0], [0.34, 50.7], [0.03, 52.4]], "at": [-4.3987, 2.5396, 0], "finish": "white", "seg": 16},
+    {"type": "lathe", "profile": [[0.05, 47.3], [0.34, 48.0], [0.34, 50.7], [0.03, 52.4]], "at": [-4.3987, -2.5396, 0], "finish": "white", "seg": 16},
+    {"type": "lathe", "profile": [[0.05, 47.3], [0.34, 48.0], [0.34, 50.7], [0.03, 52.4]], "at": [1.3146, -4.9061, 0], "finish": "white", "seg": 16}
+   ]
+  },
+  {
+   "id": "sii.feed.lox",
+   "name": "Oxygen feed lines, second stage",
+   "count": "5",
+   "why": "Short pipes from the bottom of the oxygen tank to each engine.",
+   "material": "not stated in what we read",
+   "grades": {"exists": "A", "count": "A", "shape": "A", "position": "C", "material": "D"},
+   "proof": [
+    {"for": "exists", "kind": "filing", "title": "Saturn V News Reference, page 4-9", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "Labelled \"LOX feed ducts (5)\". All are 8 inches in diameter."},
+    {"for": "count", "kind": "filing", "title": "Saturn V News Reference, page 4-9", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "Labelled \"LOX feed ducts (5)\". All are 8 inches in diameter."},
+    {"for": "shape", "kind": "filing", "title": "Saturn V News Reference, page 4-9", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "Labelled \"LOX feed ducts (5)\". All are 8 inches in diameter."}
+   ],
+   "settle": "A routing drawing of the S-II oxygen feed lines.",
+   "appears": "1969-03-04",
+   "appears_basis": "reported",
+   "step": "erect.sii",
+   "shapes": [
+    {"type": "cyl", "r": 0.102, "h": 1.422, "at": [0, 0, 45.39], "rot": [-0.0, 0.0, 0], "finish": "tube"},
+    {"type": "cyl", "r": 0.102, "h": 2.3631, "at": [1.7062, 1.7062, 45.136], "rot": [33.442, -28.859, 0], "finish": "tube"},
+    {"type": "cyl", "r": 0.102, "h": 2.3631, "at": [-1.7062, 1.7062, 45.136], "rot": [33.442, 28.859, 0], "finish": "tube"},
+    {"type": "cyl", "r": 0.102, "h": 2.3631, "at": [-1.7062, -1.7062, 45.136], "rot": [-33.442, 28.859, 0], "finish": "tube"},
+    {"type": "cyl", "r": 0.102, "h": 2.3631, "at": [1.7062, -1.7062, 45.136], "rot": [-33.442, -28.859, 0], "finish": "tube"}
+   ]
+  },
+  {
+   "id": "sii.tunnel",
+   "name": "Second stage systems tunnel",
+   "count": "1",
+   "why": "All wires between the two ends of the stage run in it.",
+   "material": "not stated in what we read",
+   "grades": {"exists": "A", "count": "A", "shape": "A", "position": "B", "material": "D"},
+   "proof": [
+    {"for": "exists", "kind": "filing", "title": "Saturn V News Reference, page 4-5", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"The systems tunnel is semicircular, approximately 22 inches wide, and almost 60 feet long.\""},
+    {"for": "count", "kind": "filing", "title": "Saturn V News Reference, page 4-5", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"The systems tunnel is semicircular, approximately 22 inches wide, and almost 60 feet long.\""},
+    {"for": "shape", "kind": "filing", "title": "Saturn V News Reference, page 4-5", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"The systems tunnel is semicircular, approximately 22 inches wide, and almost 60 feet long.\""},
+    {"for": "position", "kind": "measurement", "title": "NASA photo, Apollo 11 rollout", "url": "https://images-assets.nasa.gov/image/624109main_1969-05-20-2_full/624109main_1969-05-20-2_full~orig.jpg", "date": "1969-05-20", "says": "Seen beside the words UNITED STATES. The angle is read from the photo, about 10 degrees either way."}
+   ],
+   "settle": "The printed angle of the systems tunnel.",
+   "appears": "1969-03-04",
+   "appears_basis": "reported",
+   "step": "erect.sii",
+   "shapes": [{"type": "cyl", "r": 0.279, "h": 18.1, "at": [5.0223, 0.2632, 48.387], "finish": "white"}]
+  },
+  {
+   "id": "sii.j2.centre",
+   "name": "Centre J-2 engine, second stage",
+   "count": "1",
+   "why": "It burns hydrogen and oxygen. It is fixed; the outer four swivel.",
+   "material": "stainless steel tubes brazed together (the bell)",
+   "grades": {"exists": "A", "count": "A", "shape": "A", "position": "B", "material": "A"},
+   "proof": [
+    {"for": "shape", "kind": "filing", "title": "Saturn V News Reference, page 6-1", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "Length 11 ft 1 in, nozzle exit diameter 6 ft 5 in."},
+    {"for": "exists", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 1", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n1_w1400.jpg", "date": "1969", "says": "Engine table: five J-2 on the S-II."},
+    {"for": "count", "kind": "filing", "title": "Apollo 11 Press Kit, page 112", "url": "https://archive.org/details/NASA_NTRS_Archive_19690022248", "date": "1969-07", "says": "\"...the center engine (number 5) is mounted on the stage centerline and is fixed in position.\""},
+    {"for": "position", "kind": "measurement", "title": "Saturn V Flight Manual SA-506, extract, sheet 14", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n14_w1400.jpg", "date": "1969", "says": "On the centre line. Hung from the thrust cone, it ends 0.3 m above the bottom of the stage, as the cutaway shows."},
+    {"for": "material", "kind": "filing", "title": "Saturn V News Reference, page 6-1", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"The thrust chamber is constructed of stainless steel tubes.\""}
+   ],
+   "settle": "The station of the J-2 gimbal on the S-II.",
+   "mass": "3,480 lb dry (News Reference)",
+   "appears": "1969-03-04",
+   "appears_basis": "reported",
+   "step": "erect.sii",
+   "shapes": [
+    {"type": "lathe", "profile": [[0.978, 0.0], [0.9611, 0.2177], [0.9213, 0.4354], [0.8628, 0.6531], [0.7874, 0.8708], [0.6963, 1.0885], [0.5904, 1.3062], [0.4704, 1.5239], [0.3368, 1.7415], [0.19, 1.9592], [0.24, 2.15], [0.24, 2.55], [0.12, 2.7]], "finish": "bell", "at": [0.0, 0.0, 42.342]},
+    {"type": "cyl", "r": 0.27, "h": 1.0, "at": [0.5, 0.0, 44.242], "finish": "power"},
+    {"type": "cyl", "r": 0.24, "h": 0.8, "at": [-0.48, 0.0, 44.342], "finish": "power"},
+    {"type": "cyl", "r": 0.1, "h": 0.7, "at": [0.0, 0.0, 45.012], "finish": "power"}
+   ]
+  },
+  {
+   "id": "sii.j2.outer",
+   "name": "Outer J-2 engines, second stage",
+   "count": "4",
+   "why": "They steer the second stage.",
+   "material": "stainless steel tubes brazed together (the bell)",
+   "grades": {"exists": "A", "count": "A", "shape": "A", "position": "C", "material": "A"},
+   "proof": [
+    {"for": "shape", "kind": "filing", "title": "Saturn V News Reference, page 6-1", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "Length 11 ft 1 in, nozzle exit diameter 6 ft 5 in."},
+    {"for": "exists", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 1", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n1_w1400.jpg", "date": "1969", "says": "Engine table: five J-2 on the S-II."},
+    {"for": "count", "kind": "filing", "title": "Apollo 11 Press Kit, page 112", "url": "https://archive.org/details/NASA_NTRS_Archive_19690022248", "date": "1969-07", "says": "\"The outer four engines are equally spaced on a 17.5 foot diameter circle.\" The angle round the stage is not given."},
+    {"for": "position", "kind": "filing", "title": "Apollo 11 Press Kit, page 112", "url": "https://archive.org/details/NASA_NTRS_Archive_19690022248", "date": "1969-07", "says": "\"The outer four engines are equally spaced on a 17.5 foot diameter circle.\" The angle round the stage is not given."},
+    {"for": "material", "kind": "filing", "title": "Saturn V News Reference, page 6-1", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"The thrust chamber is constructed of stainless steel tubes.\""}
+   ],
+   "settle": "A plan view of the second stage showing where engines 1 to 4 sit against positions I to IV.",
+   "alt": "They could sit at the positions, an eighth of a turn from here. We assume they follow the first stage.",
+   "mass": "3,480 lb each dry (News Reference)",
+   "appears": "1969-03-04",
+   "appears_basis": "reported",
+   "step": "erect.sii",
+   "shapes": [
+    {"type": "lathe", "profile": [[0.978, 0.0], [0.9611, 0.2177], [0.9213, 0.4354], [0.8628, 0.6531], [0.7874, 0.8708], [0.6963, 1.0885], [0.5904, 1.3062], [0.4704, 1.5239], [0.3368, 1.7415], [0.19, 1.9592], [0.24, 2.15], [0.24, 2.55], [0.12, 2.7]], "finish": "bell", "at": [1.8859, 1.8859, 42.342]},
+    {"type": "cyl", "r": 0.27, "h": 1.0, "at": [2.2394, 2.2394, 44.242], "finish": "power"},
+    {"type": "cyl", "r": 0.24, "h": 0.8, "at": [1.5464, 1.5464, 44.342], "finish": "power"},
+    {"type": "cyl", "r": 0.1, "h": 0.7, "at": [1.8859, 1.8859, 45.012], "finish": "power"},
+    {"type": "lathe", "profile": [[0.978, 0.0], [0.9611, 0.2177], [0.9213, 0.4354], [0.8628, 0.6531], [0.7874, 0.8708], [0.6963, 1.0885], [0.5904, 1.3062], [0.4704, 1.5239], [0.3368, 1.7415], [0.19, 1.9592], [0.24, 2.15], [0.24, 2.55], [0.12, 2.7]], "finish": "bell", "at": [-1.8859, 1.8859, 42.342]},
+    {"type": "cyl", "r": 0.27, "h": 1.0, "at": [-2.2394, 2.2394, 44.242], "finish": "power"},
+    {"type": "cyl", "r": 0.24, "h": 0.8, "at": [-1.5464, 1.5464, 44.342], "finish": "power"},
+    {"type": "cyl", "r": 0.1, "h": 0.7, "at": [-1.8859, 1.8859, 45.012], "finish": "power"},
+    {"type": "lathe", "profile": [[0.978, 0.0], [0.9611, 0.2177], [0.9213, 0.4354], [0.8628, 0.6531], [0.7874, 0.8708], [0.6963, 1.0885], [0.5904, 1.3062], [0.4704, 1.5239], [0.3368, 1.7415], [0.19, 1.9592], [0.24, 2.15], [0.24, 2.55], [0.12, 2.7]], "finish": "bell", "at": [-1.8859, -1.8859, 42.342]},
+    {"type": "cyl", "r": 0.27, "h": 1.0, "at": [-2.2394, -2.2394, 44.242], "finish": "power"},
+    {"type": "cyl", "r": 0.24, "h": 0.8, "at": [-1.5464, -1.5464, 44.342], "finish": "power"},
+    {"type": "cyl", "r": 0.1, "h": 0.7, "at": [-1.8859, -1.8859, 45.012], "finish": "power"},
+    {"type": "lathe", "profile": [[0.978, 0.0], [0.9611, 0.2177], [0.9213, 0.4354], [0.8628, 0.6531], [0.7874, 0.8708], [0.6963, 1.0885], [0.5904, 1.3062], [0.4704, 1.5239], [0.3368, 1.7415], [0.19, 1.9592], [0.24, 2.15], [0.24, 2.55], [0.12, 2.7]], "finish": "bell", "at": [1.8859, -1.8859, 42.342]},
+    {"type": "cyl", "r": 0.27, "h": 1.0, "at": [2.2394, -2.2394, 44.242], "finish": "power"},
+    {"type": "cyl", "r": 0.24, "h": 0.8, "at": [1.5464, -1.5464, 44.342], "finish": "power"},
+    {"type": "cyl", "r": 0.1, "h": 0.7, "at": [1.8859, -1.8859, 45.012], "finish": "power"}
+   ]
+  },
+  {
+   "id": "sivb.interstage",
+   "name": "Third stage interstage",
+   "count": "1",
+   "why": "It narrows the rocket from 33 ft to 21.6 ft and stays with the second stage.",
+   "material": "aluminium skin and stringers",
+   "grades": {"exists": "A", "count": "A", "shape": "A", "position": "A", "material": "A"},
+   "proof": [
+    {"for": "exists", "kind": "filing", "title": "Saturn V News Reference, page 5-3", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"The aft interstage is a truncated cone-shaped structure fabricated of aluminum skin and stringers.\""},
+    {"for": "count", "kind": "filing", "title": "Saturn V News Reference, page 5-3", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"The aft interstage is a truncated cone-shaped structure fabricated of aluminum skin and stringers.\""},
+    {"for": "material", "kind": "filing", "title": "Saturn V News Reference, page 5-3", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"The aft interstage is a truncated cone-shaped structure fabricated of aluminum skin and stringers.\""},
+    {"for": "shape", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 20", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n20_w1400.jpg", "date": "1969", "says": "19 ft tall, 33.0 ft wide at the bottom."},
+    {"for": "position", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 16", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n16_w1400.jpg", "date": "1969", "says": "It separates at station 2746.5, 19 ft above station 2519."}
+   ],
+   "appears": "1969-03-05",
+   "appears_basis": "reported",
+   "step": "erect.sivb",
+   "shapes": [{"type": "lathe", "profile": [[5.0292, 66.904], [3.302, 72.682]], "finish": "white", "skin": true}]
+  },
+  {
+   "id": "sivb.retros",
+   "name": "Second stage retrorockets",
+   "count": "4",
+   "why": "They hold the second stage back so the third can leave.",
+   "material": "not stated in what we read",
+   "grades": {"exists": "A", "count": "A", "shape": "C", "position": "B", "material": "D"},
+   "proof": [
+    {"for": "exists", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 1", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n1_w1400.jpg", "date": "1969", "says": "S-II retrorocket, quantity 4."},
+    {"for": "count", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 1", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n1_w1400.jpg", "date": "1969", "says": "S-II retrorocket, quantity 4."},
+    {"for": "position", "kind": "filing", "title": "Apollo 11 Press Kit, page 115", "url": "https://archive.org/details/NASA_NTRS_Archive_19690022248", "date": "1969-07", "says": "\"Four retrorockets are located in the S-IVB aft interstage.\""},
+    {"for": "shape", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 19", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n19_w1400.jpg", "date": "1969", "says": "Drawn leaning with the interstage wall under a fairing; no sizes."},
+    {"for": "position", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 19", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n19_w1400.jpg", "date": "1969", "says": "Drawn leaning with the interstage wall under a fairing; no sizes."}
+   ],
+   "settle": "The length, width and angle of an S-II retrorocket, and the date they were fitted.",
+   "appears": "1969-03-05",
+   "appears_basis": "assumed",
+   "step": "erect.sivb",
+   "shapes": [
+    {"type": "cyl", "r": 0.16, "h": 2.4515, "at": [3.1466, 3.1466, 67.804], "rot": [8.38, -8.292, 0], "finish": "power"},
+    {"type": "cyl", "r": 0.16, "h": 2.4515, "at": [-3.1466, 3.1466, 67.804], "rot": [8.38, 8.292, 0], "finish": "power"},
+    {"type": "cyl", "r": 0.16, "h": 2.4515, "at": [-3.1466, -3.1466, 67.804], "rot": [-8.38, 8.292, 0], "finish": "power"},
+    {"type": "cyl", "r": 0.16, "h": 2.4515, "at": [3.1466, -3.1466, 67.804], "rot": [-8.38, -8.292, 0], "finish": "power"},
+    {"type": "cyl", "r": 0.27, "h": 2.7005, "at": [3.1466, 3.1466, 69.204], "rot": [11.229, -11.019, 0], "finish": "white"},
+    {"type": "cyl", "r": 0.27, "h": 2.7005, "at": [-3.1466, 3.1466, 69.204], "rot": [11.229, 11.019, 0], "finish": "white"},
+    {"type": "cyl", "r": 0.27, "h": 2.7005, "at": [-3.1466, -3.1466, 69.204], "rot": [-11.229, 11.019, 0], "finish": "white"},
+    {"type": "cyl", "r": 0.27, "h": 2.7005, "at": [3.1466, -3.1466, 69.204], "rot": [-11.229, -11.019, 0], "finish": "white"}
+   ]
+  },
+  {
+   "id": "sivb.aftskirt",
+   "name": "Third stage aft skirt",
+   "count": "1",
+   "why": "It joins the tank to the interstage and carries the small steering engines.",
+   "material": "aluminium",
+   "grades": {"exists": "A", "count": "A", "shape": "A", "position": "A", "material": "A"},
+   "proof": [
+    {"for": "exists", "kind": "filing", "title": "Saturn V News Reference, page 5-2", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"The aft skirt is a cylindrical structure fabricated of aluminum, stringer-stiffened skin panels.\""},
+    {"for": "count", "kind": "filing", "title": "Saturn V News Reference, page 5-2", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"The aft skirt is a cylindrical structure fabricated of aluminum, stringer-stiffened skin panels.\""},
+    {"for": "material", "kind": "filing", "title": "Saturn V News Reference, page 5-2", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"The aft skirt is a cylindrical structure fabricated of aluminum, stringer-stiffened skin panels.\""},
+    {"for": "shape", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 20", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n20_w1400.jpg", "date": "1969", "says": "7.0 ft tall, between interstage and tank."},
+    {"for": "position", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 20", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n20_w1400.jpg", "date": "1969", "says": "7.0 ft tall, between interstage and tank."}
+   ],
+   "appears": "1969-03-05",
+   "appears_basis": "reported",
+   "step": "erect.sivb",
+   "shapes": [{"type": "lathe", "profile": [[3.302, 72.682], [3.302, 74.828]], "finish": "white", "skin": true}]
+  },
+  {
+   "id": "sivb.thrustcone",
+   "name": "Third stage thrust cone",
+   "count": "1",
+   "why": "It spreads the push of one engine over the whole tank.",
+   "material": "7075-T6 aluminium with an A-356 casting",
+   "grades": {"exists": "A", "count": "A", "shape": "A", "position": "B", "material": "A"},
+   "proof": [
+    {"for": "exists", "kind": "filing", "title": "Saturn V News Reference, page 5-2", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"The thrust structure distributes J-2 engine thrust over the entire tank circumference.\""},
+    {"for": "count", "kind": "filing", "title": "Saturn V News Reference, page 5-2", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"The thrust structure distributes J-2 engine thrust over the entire tank circumference.\""},
+    {"for": "shape", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 20", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n20_w1400.jpg", "date": "1969", "says": "5.2 ft tall."},
+    {"for": "position", "kind": "measurement", "title": "Saturn V Flight Manual SA-506, extract, sheet 20", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n20_w1400.jpg", "date": "1969", "says": "Set against the lower dome, with the engine under it, as the cutaway shows. Widths are scaled from the drawing."},
+    {"for": "material", "kind": "filing", "title": "Saturn V News Reference, page 5-3", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "Labels on the drawing: 7075-T6 aluminum, A-356 aluminum casting. The scan prints the first as \"7075-16\"."}
+   ],
+   "settle": "The station and diameters of the thrust structure.",
+   "appears": "1969-03-05",
+   "appears_basis": "reported",
+   "step": "erect.sivb",
+   "shapes": [{"type": "lathe", "profile": [[0.55, 71.069], [2.1, 72.654]], "finish": "steel2"}]
+  },
+  {
+   "id": "sivb.lox",
+   "name": "Oxygen tank, third stage",
+   "count": "1",
+   "why": "The bottom of the single tank: 2,830 cubic feet of oxygen.",
+   "material": "aluminium alloy",
+   "grades": {"exists": "A", "count": "A", "shape": "A", "position": "A", "material": "C"},
+   "proof": [
+    {"for": "exists", "kind": "filing", "title": "Saturn V News Reference, page 5-1", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"The propellant tank assembly consists of a single tank separated by a common bulkhead.\""},
+    {"for": "count", "kind": "filing", "title": "Saturn V News Reference, page 5-1", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"The propellant tank assembly consists of a single tank separated by a common bulkhead.\""},
+    {"for": "shape", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 20", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n20_w1400.jpg", "date": "1969", "says": "The tank is 44.0 ft tall with round ends; its lower end sits inside the aft skirt."},
+    {"for": "position", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 20", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n20_w1400.jpg", "date": "1969", "says": "The tank is 44.0 ft tall with round ends; its lower end sits inside the aft skirt."},
+    {"for": "material", "kind": "filing", "title": "Saturn V News Reference, page 5-1", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "Tank segments are \"machined from aluminum alloy plate\"."}
+   ],
+   "settle": "For the metal: the alloy of the aft dome.",
+   "appears": "1969-03-05",
+   "appears_basis": "reported",
+   "step": "erect.sivb",
+   "shapes": [
+    {"type": "lathe", "profile": [[0, 71.546], [0.4284, 71.5741], [0.8494, 71.6578], [1.256, 71.7958], [1.641, 71.9857], [1.998, 72.2242], [2.3207, 72.5073], [2.6038, 72.83], [2.8423, 73.187], [3.0322, 73.572], [3.1702, 73.9786], [3.2539, 74.3996], [3.282, 74.828]], "finish": "dome"}
+   ]
+  },
+  {
+   "id": "sivb.common",
+   "name": "Common bulkhead, third stage",
+   "count": "1",
+   "why": "One insulated dome keeps liquid oxygen from being frozen by the hydrogen next to it.",
+   "material": "two 2014-T6 aluminium shells with a fibreglass honeycomb core",
+   "grades": {"exists": "A", "count": "A", "shape": "A", "position": "B", "material": "A"},
+   "proof": [
+    {"for": "exists", "kind": "filing", "title": "Saturn V News Reference, page 5-2", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"The common bulkhead... is a 180-inch-radius hemisphere consisting of two aluminum domes separated and insulated by a fiberglass honeycomb core.\""},
+    {"for": "count", "kind": "filing", "title": "Saturn V News Reference, page 5-2", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"The common bulkhead... is a 180-inch-radius hemisphere consisting of two aluminum domes separated and insulated by a fiberglass honeycomb core.\""},
+    {"for": "shape", "kind": "filing", "title": "Saturn V News Reference, page 5-2", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"The common bulkhead... is a 180-inch-radius hemisphere consisting of two aluminum domes separated and insulated by a fiberglass honeycomb core.\""},
+    {"for": "position", "kind": "measurement", "title": "Computed from the published volume, flight manual sheet 20", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n20_w1400.jpg", "date": "1969", "says": "A 180 in radius cap must meet the lower dome 0.57 m below its rim to leave the published 2,830 cubic feet of oxygen."},
+    {"for": "material", "kind": "report", "title": "Stages to Saturn, NASA SP-4206, PDF page 188", "url": "https://www.nasa.gov/wp-content/uploads/2023/06/stages-to-saturn-sp-4206.pdf", "date": "1980", "says": "\"...a pair of 2014-T6 aluminum shells on either side of a fiberglass honeycomb core.\""}
+   ],
+   "settle": "The station where the bulkhead joins the lower dome.",
+   "appears": "1969-03-05",
+   "appears_basis": "reported",
+   "step": "erect.sivb",
+   "shapes": [
+    {"type": "lathe", "profile": [[3.2232, 74.2624], [2.8912, 74.5616], [2.5315, 74.827], [2.1477, 75.056], [1.7433, 75.2464], [1.3223, 75.3965], [0.8886, 75.5047], [0.4464, 75.57], [0.0, 75.5919]], "finish": "gold"}
+   ]
+  },
+  {
+   "id": "sivb.lh2.wall",
+   "name": "Hydrogen tank wall, third stage",
+   "count": "1",
+   "why": "It is lined with insulation on the inside, unlike the second stage.",
+   "material": "aluminium alloy, waffle pattern milled inside",
+   "grades": {"exists": "A", "count": "A", "shape": "A", "position": "A", "material": "A"},
+   "proof": [
+    {"for": "exists", "kind": "filing", "title": "Saturn V News Reference, page 5-1", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"Seven segments are machined from aluminum alloy plate... A waffle pattern is then machine-milled into each segment.\""},
+    {"for": "count", "kind": "filing", "title": "Saturn V News Reference, page 5-1", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"Seven segments are machined from aluminum alloy plate... A waffle pattern is then machine-milled into each segment.\""},
+    {"for": "material", "kind": "filing", "title": "Saturn V News Reference, page 5-1", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"Seven segments are machined from aluminum alloy plate... A waffle pattern is then machine-milled into each segment.\""},
+    {"for": "shape", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 20", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n20_w1400.jpg", "date": "1969", "says": "Tank 44.0 ft tall and 21.6 ft wide with round ends, which leaves 22.3 ft of straight wall."},
+    {"for": "position", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 20", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n20_w1400.jpg", "date": "1969", "says": "Tank 44.0 ft tall and 21.6 ft wide with round ends, which leaves 22.3 ft of straight wall."}
+   ],
+   "appears": "1969-03-05",
+   "appears_basis": "reported",
+   "step": "erect.sivb",
+   "shapes": [{"type": "lathe", "profile": [[3.302, 74.828], [3.302, 81.636]], "finish": "white", "skin": true}]
+  },
+  {
+   "id": "sivb.lh2.fwd",
+   "name": "Hydrogen tank forward dome, third stage",
+   "count": "1",
+   "why": "It closes the top of the hydrogen tank.",
+   "material": "aluminium alloy",
+   "grades": {"exists": "A", "count": "A", "shape": "A", "position": "A", "material": "C"},
+   "proof": [
+    {"for": "exists", "kind": "filing", "title": "Saturn V News Reference, page 5-1", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"...common bulkhead, aft dome, and forward dome.\""},
+    {"for": "count", "kind": "filing", "title": "Saturn V News Reference, page 5-1", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"...common bulkhead, aft dome, and forward dome.\""},
+    {"for": "shape", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 20", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n20_w1400.jpg", "date": "1969", "says": "Drawn as the round top of the 44.0 ft tank, inside the forward skirt."},
+    {"for": "position", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 20", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n20_w1400.jpg", "date": "1969", "says": "Drawn as the round top of the 44.0 ft tank, inside the forward skirt."},
+    {"for": "material", "kind": "filing", "title": "Saturn V News Reference, page 5-1", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "Tank segments are \"machined from aluminum alloy plate\"."}
+   ],
+   "settle": "For the metal: the alloy of the forward dome.",
+   "appears": "1969-03-05",
+   "appears_basis": "reported",
+   "step": "erect.sivb",
+   "shapes": [
+    {"type": "lathe", "profile": [[3.282, 81.636], [3.2539, 82.0644], [3.1702, 82.4854], [3.0322, 82.892], [2.8423, 83.277], [2.6038, 83.634], [2.3207, 83.9567], [1.998, 84.2398], [1.641, 84.4783], [1.256, 84.6682], [0.8494, 84.8062], [0.4284, 84.8899], [0, 84.918]], "finish": "dome"}
+   ]
+  },
+  {
+   "id": "sivb.fwdskirt",
+   "name": "Third stage forward skirt",
+   "count": "1",
+   "why": "The instrument ring bolts to it.",
+   "material": "aluminium skin and stringers",
+   "grades": {"exists": "A", "count": "A", "shape": "A", "position": "A", "material": "A"},
+   "proof": [
+    {"for": "exists", "kind": "filing", "title": "Saturn V News Reference, page 5-1", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"The forward skirt is a cylindrical aluminum skin and stringer structure.\""},
+    {"for": "count", "kind": "filing", "title": "Saturn V News Reference, page 5-1", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"The forward skirt is a cylindrical aluminum skin and stringer structure.\""},
+    {"for": "material", "kind": "filing", "title": "Saturn V News Reference, page 5-1", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"The forward skirt is a cylindrical aluminum skin and stringer structure.\""},
+    {"for": "shape", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 20", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n20_w1400.jpg", "date": "1969", "says": "10.2 ft tall, at the top of the stage."},
+    {"for": "position", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 20", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n20_w1400.jpg", "date": "1969", "says": "10.2 ft tall, at the top of the stage."}
+   ],
+   "appears": "1969-03-05",
+   "appears_basis": "reported",
+   "step": "erect.sivb",
+   "shapes": [{"type": "lathe", "profile": [[3.302, 81.636], [3.302, 84.734]], "finish": "white", "skin": true}]
+  },
+  {
+   "id": "sivb.j2",
+   "name": "J-2 engine, third stage",
+   "count": "1",
+   "why": "It fired twice: once to reach orbit and once to leave for the Moon.",
+   "material": "stainless steel tubes brazed together (the bell)",
+   "grades": {"exists": "A", "count": "A", "shape": "A", "position": "B", "material": "A"},
+   "proof": [
+    {"for": "exists", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 1", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n1_w1400.jpg", "date": "1969", "says": "Engine table: one J-2 on the S-IVB."},
+    {"for": "count", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 1", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n1_w1400.jpg", "date": "1969", "says": "Engine table: one J-2 on the S-IVB."},
+    {"for": "shape", "kind": "filing", "title": "Saturn V News Reference, page 6-1", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "Length 11 ft 1 in, nozzle exit diameter 6 ft 5 in."},
+    {"for": "position", "kind": "measurement", "title": "Saturn V Flight Manual SA-506, extract, sheet 20", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n20_w1400.jpg", "date": "1969", "says": "On the centre line. The cutaway puts the nozzle exit about 1.1 m above the bottom of the interstage; it has not been measured any better."},
+    {"for": "material", "kind": "filing", "title": "Saturn V News Reference, page 6-1", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"The thrust chamber is constructed of stainless steel tubes.\""}
+   ],
+   "settle": "The station of the J-2 gimbal on the S-IVB.",
+   "mass": "3,480 lb dry (News Reference)",
+   "appears": "1969-03-05",
+   "appears_basis": "reported",
+   "step": "erect.sivb",
+   "shapes": [
+    {"type": "lathe", "profile": [[0.978, 0.0], [0.9611, 0.2177], [0.9213, 0.4354], [0.8628, 0.6531], [0.7874, 0.8708], [0.6963, 1.0885], [0.5904, 1.3062], [0.4704, 1.5239], [0.3368, 1.7415], [0.19, 1.9592], [0.24, 2.15], [0.24, 2.55], [0.12, 2.7]], "finish": "bell", "at": [0.0, 0.0, 67.691]},
+    {"type": "cyl", "r": 0.27, "h": 1.0, "at": [0.5, 0.0, 69.591], "finish": "power"},
+    {"type": "cyl", "r": 0.24, "h": 0.8, "at": [-0.48, 0.0, 69.691], "finish": "power"},
+    {"type": "cyl", "r": 0.1, "h": 0.7, "at": [0.0, 0.0, 70.361], "finish": "power"}
+   ]
+  },
+  {
+   "id": "sivb.aps",
+   "name": "Auxiliary propulsion modules",
+   "count": "2",
+   "why": "Small engines that turn the stage in space and stop it rolling.",
+   "material": "not stated in what we read",
+   "grades": {"exists": "A", "count": "A", "shape": "C", "position": "B", "material": "D"},
+   "proof": [
+    {"for": "exists", "kind": "filing", "title": "Saturn V News Reference, page 5-10", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"Two APS modules are mounted 180 degrees apart on the aft skirt assembly.\""},
+    {"for": "count", "kind": "filing", "title": "Saturn V News Reference, page 5-10", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"Two APS modules are mounted 180 degrees apart on the aft skirt assembly.\""},
+    {"for": "position", "kind": "filing", "title": "Saturn V News Reference, page 5-10", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"Two APS modules are mounted 180 degrees apart on the aft skirt assembly.\""},
+    {"for": "shape", "kind": "photo", "title": "NASA photo 6900846, AS-506 arriving at Pad 39A", "url": "https://images-assets.nasa.gov/image/6900846/6900846~orig.jpg", "date": "1969-05-20", "says": "Visible as a rounded bump on the aft skirt."}
+   ],
+   "settle": "The printed size and angle of an APS module, and the date they were fitted.",
+   "alt": "Position I and III are our reading of the photo.",
+   "appears": "1969-03-05",
+   "appears_basis": "assumed",
+   "step": "erect.sivb",
+   "shapes": [
+    {"type": "lathe", "profile": [[0.12, 0], [0.42, 0.35], [0.42, 1.7], [0.05, 2.35]], "at": [0, 0, 72.732], "ring": {"n": 2, "r": 3.402, "start_deg": 0}, "finish": "white", "seg": 16}
+   ]
+  },
+  {
+   "id": "sivb.ullage",
+   "name": "Third stage ullage rockets",
+   "count": "2",
+   "why": "They settle the propellants before the first start, then are thrown away.",
+   "material": "not stated in what we read",
+   "grades": {"exists": "A", "count": "A", "shape": "C", "position": "B", "material": "D"},
+   "proof": [
+    {"for": "exists", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 1", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n1_w1400.jpg", "date": "1969", "says": "S-IVB ullage rocket, quantity 2."},
+    {"for": "count", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 1", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n1_w1400.jpg", "date": "1969", "says": "S-IVB ullage rocket, quantity 2."},
+    {"for": "position", "kind": "filing", "title": "Saturn V News Reference, page 5-11", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"Two solid propellant rocket motors are mounted 180 degrees apart between the APS modules on the aft skirt assembly.\""},
+    {"for": "shape", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 20", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n20_w1400.jpg", "date": "1969", "says": "Drawn as a slanted pod low on the aft skirt; no sizes."}
+   ],
+   "settle": "The printed size of an S-IVB ullage rocket, and the date they were fitted.",
+   "appears": "1969-03-05",
+   "appears_basis": "assumed",
+   "step": "erect.sivb",
+   "shapes": [
+    {"type": "cyl", "r": 0.18, "h": 1.5788, "at": [0.0, 3.722, 72.432], "rot": [10.954, -0.0, 0], "finish": "white"},
+    {"type": "cyl", "r": 0.18, "h": 1.5788, "at": [-0.0, -3.722, 72.432], "rot": [-10.954, 0.0, 0], "finish": "white"}
+   ]
+  },
+  {
+   "id": "sivb.tunnel",
+   "name": "Third stage tunnel",
+   "count": "1",
+   "why": "Wires and pipes pass outside the tank here.",
+   "material": "not stated in what we read",
+   "grades": {"exists": "A", "count": "B", "shape": "B", "position": "B", "material": "D"},
+   "proof": [
+    {"for": "exists", "kind": "filing", "title": "Saturn V News Reference, page 5-2", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "Labelled \"auxiliary tunnel\"."},
+    {"for": "count", "kind": "measurement", "title": "Apollo 11 Press Kit, page 109", "url": "https://archive.org/download/NASA_NTRS_Archive_19690022248/page/n112_w1100.jpg", "date": "1969-07", "says": "A strip about 0.4 m wide, 73.0 to 84.3 m above the nozzle exits. Its angle is read from the drawing."},
+    {"for": "shape", "kind": "measurement", "title": "Apollo 11 Press Kit, page 109", "url": "https://archive.org/download/NASA_NTRS_Archive_19690022248/page/n112_w1100.jpg", "date": "1969-07", "says": "A strip about 0.4 m wide, 73.0 to 84.3 m above the nozzle exits. Its angle is read from the drawing."},
+    {"for": "position", "kind": "measurement", "title": "Apollo 11 Press Kit, page 109", "url": "https://archive.org/download/NASA_NTRS_Archive_19690022248/page/n112_w1100.jpg", "date": "1969-07", "says": "A strip about 0.4 m wide, 73.0 to 84.3 m above the nozzle exits. Its angle is read from the drawing."}
+   ],
+   "settle": "A printed angle and size, or a photo of the far side.",
+   "alt": "The label \"auxiliary\" suggests a main tunnel as well, on the other side.",
+   "appears": "1969-03-05",
+   "appears_basis": "reported",
+   "step": "erect.sivb",
+   "shapes": [{"type": "box", "size": [0.22, 0.4, 11.2], "at": [0.589, 3.3405, 78.6], "rot": [0, 0, 80], "finish": "white"}]
+  },
+  {
+   "id": "sivb.he.cold",
+   "name": "Cold helium spheres in the hydrogen tank",
+   "count": "9",
+   "why": "Helium stored cold takes less room; it pressurises the tanks for the second firing.",
+   "material": "not stated in what we read",
+   "grades": {"exists": "A", "count": "A", "shape": "C", "position": "C", "material": "D"},
+   "proof": [
+    {"for": "exists", "kind": "filing", "title": "Apollo 11 Press Kit, page 116", "url": "https://archive.org/details/NASA_NTRS_Archive_19690022248", "date": "1969-07", "says": "\"...nine helium storage spheres in the liquid hydrogen tank contain gaseous helium.\""},
+    {"for": "count", "kind": "filing", "title": "Apollo 11 Press Kit, page 116", "url": "https://archive.org/details/NASA_NTRS_Archive_19690022248", "date": "1969-07", "says": "\"...nine helium storage spheres in the liquid hydrogen tank contain gaseous helium.\""},
+    {"for": "position", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 20", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n20_w1400.jpg", "date": "1969", "says": "A line of spheres is drawn on the inside of the tank wall."}
+   ],
+   "settle": "A drawing giving the size and place of the nine spheres.",
+   "alt": "They may stand in one tall line instead of three short ones.",
+   "appears": "1969-03-05",
+   "appears_basis": "reported",
+   "step": "erect.sivb",
+   "shapes": [
+    {"type": "lathe", "profile": [[0.0, -0.3], [0.21, -0.21], [0.3, 0], [0.21, 0.21], [0, 0.3]], "at": [-2.4699, 1.426, 75.828], "finish": "tube", "seg": 16},
+    {"type": "lathe", "profile": [[0.0, -0.3], [0.21, -0.21], [0.3, 0], [0.21, 0.21], [0, 0.3]], "at": [-2.4699, 1.426, 76.928], "finish": "tube", "seg": 16},
+    {"type": "lathe", "profile": [[0.0, -0.3], [0.21, -0.21], [0.3, 0], [0.21, 0.21], [0, 0.3]], "at": [-2.4699, 1.426, 78.028], "finish": "tube", "seg": 16},
+    {"type": "lathe", "profile": [[0.0, -0.3], [0.21, -0.21], [0.3, 0], [0.21, 0.21], [0, 0.3]], "at": [-2.7548, 0.7382, 75.828], "finish": "tube", "seg": 16},
+    {"type": "lathe", "profile": [[0.0, -0.3], [0.21, -0.21], [0.3, 0], [0.21, 0.21], [0, 0.3]], "at": [-2.7548, 0.7382, 76.928], "finish": "tube", "seg": 16},
+    {"type": "lathe", "profile": [[0.0, -0.3], [0.21, -0.21], [0.3, 0], [0.21, 0.21], [0, 0.3]], "at": [-2.7548, 0.7382, 78.028], "finish": "tube", "seg": 16},
+    {"type": "lathe", "profile": [[0.0, -0.3], [0.21, -0.21], [0.3, 0], [0.21, 0.21], [0, 0.3]], "at": [-2.852, 0.0, 75.828], "finish": "tube", "seg": 16},
+    {"type": "lathe", "profile": [[0.0, -0.3], [0.21, -0.21], [0.3, 0], [0.21, 0.21], [0, 0.3]], "at": [-2.852, 0.0, 76.928], "finish": "tube", "seg": 16},
+    {"type": "lathe", "profile": [[0.0, -0.3], [0.21, -0.21], [0.3, 0], [0.21, 0.21], [0, 0.3]], "at": [-2.852, 0.0, 78.028], "finish": "tube", "seg": 16}
+   ]
+  },
+  {
+   "id": "sivb.he.ambient",
+   "name": "Helium spheres on the thrust cone",
+   "count": "7",
+   "why": "A backup supply for the second firing.",
+   "material": "not stated in what we read",
+   "grades": {"exists": "A", "count": "A", "shape": "C", "position": "C", "material": "D"},
+   "proof": [
+    {"for": "exists", "kind": "filing", "title": "Saturn V News Reference, page 5-7", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"Two ambient helium spheres\" for the oxygen tank and \"five ambient helium spheres\" for the fuel tank are on the thrust structure."},
+    {"for": "count", "kind": "filing", "title": "Saturn V News Reference, page 5-7", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"Two ambient helium spheres\" for the oxygen tank and \"five ambient helium spheres\" for the fuel tank are on the thrust structure."},
+    {"for": "shape", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 20", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n20_w1400.jpg", "date": "1969", "says": "Spheres are drawn hanging round the cone."},
+    {"for": "position", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 20", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n20_w1400.jpg", "date": "1969", "says": "Spheres are drawn hanging round the cone."}
+   ],
+   "settle": "A drawing giving the size and place of each sphere.",
+   "appears": "1969-03-05",
+   "appears_basis": "reported",
+   "step": "erect.sivb",
+   "shapes": [
+    {"type": "lathe", "profile": [[0.0, -0.34], [0.24, -0.24], [0.34, 0], [0.24, 0.24], [0, 0.34]], "at": [0, 0, 71.419], "ring": {"n": 7, "r": 1.75, "start_deg": 10}, "finish": "tube", "seg": 16}
+   ]
+  },
+  {
+   "id": "iu.ring",
+   "name": "Instrument unit",
+   "count": "1",
+   "why": "The brain of the rocket: its computer steers all three stages from here.",
+   "material": "aluminium honeycomb between aluminium sheets",
+   "grades": {"exists": "A", "count": "A", "shape": "A", "position": "A", "material": "A"},
+   "proof": [
+    {"for": "exists", "kind": "filing", "title": "Saturn V News Reference, page 7-1", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"The stage structure is 260 inches in diameter and 36 inches high and becomes a load-bearing part of the vehicle.\""},
+    {"for": "count", "kind": "filing", "title": "Saturn V News Reference, page 7-1", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"The stage structure is 260 inches in diameter and 36 inches high and becomes a load-bearing part of the vehicle.\""},
+    {"for": "shape", "kind": "filing", "title": "Saturn V News Reference, page 7-1", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"The stage structure is 260 inches in diameter and 36 inches high and becomes a load-bearing part of the vehicle.\""},
+    {"for": "position", "kind": "filing", "title": "Apollo 11 Press Kit, page 109", "url": "https://archive.org/download/NASA_NTRS_Archive_19690022248/page/n112_w1100.jpg", "date": "1969-07", "says": "Drawn on top of the third stage, 281 ft above the nozzle exits."},
+    {"for": "material", "kind": "filing", "title": "Saturn V News Reference, page 7-1", "url": "https://archive.org/details/saturn-v-news-reference", "date": "1968", "says": "\"...three, 120-degree segments, each consisting of thin-wall aluminum honeycomb.\""}
+   ],
+   "appears": "1969-03-05",
+   "appears_basis": "reported",
+   "step": "erect.iu",
+   "shapes": [{"type": "lathe", "profile": [[3.302, 84.734], [3.302, 85.649]], "finish": "black", "skin": true}]
+  },
+  {
+   "id": "iu.panels",
+   "name": "Equipment panels in the instrument unit",
+   "count": "24",
+   "why": "They carry the boxes and cool them.",
+   "material": "not stated in what we read",
+   "grades": {"exists": "A", "count": "A", "shape": "C", "position": "A", "material": "D"},
+   "proof": [
+    {"for": "exists", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 22", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n22_w1400.jpg", "date": "1969", "says": "Twenty-four numbered panels; number 9 is at position II and number 21 at position IV."},
+    {"for": "count", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 22", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n22_w1400.jpg", "date": "1969", "says": "Twenty-four numbered panels; number 9 is at position II and number 21 at position IV."},
+    {"for": "position", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 22", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n22_w1400.jpg", "date": "1969", "says": "Twenty-four numbered panels; number 9 is at position II and number 21 at position IV."}
+   ],
+   "settle": "The size of a cold plate, from an instrument unit drawing.",
+   "appears": "1969-03-05",
+   "appears_basis": "reported",
+   "step": "erect.iu",
+   "shapes": [{"type": "box", "size": [0.06, 0.76, 0.76], "at": [0, 0, 85.1915], "ring": {"n": 24, "r": 3.182, "start_deg": 0}, "finish": "steel2"}]
+  },
+  {
+   "id": "iu.computer",
+   "name": "Flight computer and data adapter",
+   "count": "1",
+   "why": "It worked out the steering 25 times a second.",
+   "material": "not stated in what we read",
+   "grades": {"exists": "A", "count": "A", "shape": "C", "position": "A", "material": "D"},
+   "proof": [
+    {"for": "exists", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 26", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n26_w1400.jpg", "date": "1969", "says": "\"Launch vehicle digital computer\" and \"launch vehicle data adapter\" are drawn on panel 19."},
+    {"for": "count", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 26", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n26_w1400.jpg", "date": "1969", "says": "\"Launch vehicle digital computer\" and \"launch vehicle data adapter\" are drawn on panel 19."},
+    {"for": "position", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 26", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n26_w1400.jpg", "date": "1969", "says": "\"Launch vehicle digital computer\" and \"launch vehicle data adapter\" are drawn on panel 19."}
+   ],
+   "settle": "The case size of the launch vehicle digital computer.",
+   "appears": "1969-03-05",
+   "appears_basis": "reported",
+   "step": "erect.iu",
+   "shapes": [{"type": "box", "size": [0.28, 0.62, 0.62], "at": [-1.501, -2.5998, 85.1915], "rot": [0, 0, 240], "finish": "power"}]
+  },
+  {
+   "id": "iu.platform",
+   "name": "Stabilised platform",
+   "count": "1",
+   "why": "Spinning gyroscopes tell the computer which way is up.",
+   "material": "not stated in what we read",
+   "grades": {"exists": "A", "count": "A", "shape": "C", "position": "A", "material": "D"},
+   "proof": [
+    {"for": "exists", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 26", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n26_w1400.jpg", "date": "1969", "says": "\"ST-124-M3 platform assembly\" is drawn on panel 21, at position IV."},
+    {"for": "count", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 26", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n26_w1400.jpg", "date": "1969", "says": "\"ST-124-M3 platform assembly\" is drawn on panel 21, at position IV."},
+    {"for": "position", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 26", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n26_w1400.jpg", "date": "1969", "says": "\"ST-124-M3 platform assembly\" is drawn on panel 21, at position IV."}
+   ],
+   "settle": "The case size of the ST-124-M3 platform.",
+   "appears": "1969-03-05",
+   "appears_basis": "reported",
+   "step": "erect.iu",
+   "shapes": [
+    {"type": "lathe", "profile": [[0.0, -0.3], [0.21, -0.21], [0.3, 0], [0.21, 0.21], [0, 0.3]], "at": [-0.0, -2.852, 85.1915], "finish": "gold", "seg": 16}
+   ]
+  },
+  {
+   "id": "sc.adapter",
+   "name": "Lunar module adapter",
+   "count": "1",
+   "why": "It hides the lunar module during launch and opens like petals in space.",
+   "material": "aluminium honeycomb, 1.75 in thick",
+   "grades": {"exists": "A", "count": "A", "shape": "A", "position": "A", "material": "A"},
+   "proof": [
+    {"for": "exists", "kind": "filing", "title": "Apollo 11 Press Kit, page 88", "url": "https://archive.org/download/NASA_NTRS_Archive_19690022248/page/n91_w1100.jpg", "date": "1969-07", "says": "\"...a truncated cone 28 feet long tapering from 260 inches diameter at the base to 154 inches at the forward end at the service module mating line. Aluminum honeycomb 1.75 inches thick.\""},
+    {"for": "count", "kind": "filing", "title": "Apollo 11 Press Kit, page 88", "url": "https://archive.org/download/NASA_NTRS_Archive_19690022248/page/n91_w1100.jpg", "date": "1969-07", "says": "\"...a truncated cone 28 feet long tapering from 260 inches diameter at the base to 154 inches at the forward end at the service module mating line. Aluminum honeycomb 1.75 inches thick.\""},
+    {"for": "shape", "kind": "filing", "title": "Apollo 11 Press Kit, page 88", "url": "https://archive.org/download/NASA_NTRS_Archive_19690022248/page/n91_w1100.jpg", "date": "1969-07", "says": "\"...a truncated cone 28 feet long tapering from 260 inches diameter at the base to 154 inches at the forward end at the service module mating line. Aluminum honeycomb 1.75 inches thick.\""},
+    {"for": "position", "kind": "filing", "title": "Apollo 11 Press Kit, page 88", "url": "https://archive.org/download/NASA_NTRS_Archive_19690022248/page/n91_w1100.jpg", "date": "1969-07", "says": "\"...a truncated cone 28 feet long tapering from 260 inches diameter at the base to 154 inches at the forward end at the service module mating line. Aluminum honeycomb 1.75 inches thick.\""},
+    {"for": "material", "kind": "filing", "title": "Apollo 11 Press Kit, page 88", "url": "https://archive.org/download/NASA_NTRS_Archive_19690022248/page/n91_w1100.jpg", "date": "1969-07", "says": "\"...a truncated cone 28 feet long tapering from 260 inches diameter at the base to 154 inches at the forward end at the service module mating line. Aluminum honeycomb 1.75 inches thick.\""}
+   ],
+   "appears": "1969-04-14",
+   "appears_basis": "reported",
+   "step": "erect.sc",
+   "shapes": [{"type": "lathe", "profile": [[3.302, 85.649], [1.9558, 94.1834]], "finish": "white", "skin": true}]
+  },
+  {
+   "id": "lm.descent",
+   "name": "Lunar module Eagle, descent stage",
+   "count": "1",
+   "why": "The lower half: it landed on the Moon and is still there.",
+   "material": "aluminium alloy under a foil and aluminium shield",
+   "grades": {"exists": "A", "count": "A", "shape": "B", "position": "C", "material": "A"},
+   "proof": [
+    {"for": "exists", "kind": "filing", "title": "Apollo 11 Press Kit, page 102", "url": "https://archive.org/details/NASA_NTRS_Archive_19690022248", "date": "1969-07", "says": "\"...all of conventional skin-and-stringer aluminum alloy construction.\""},
+    {"for": "count", "kind": "filing", "title": "Apollo 11 Press Kit, page 102", "url": "https://archive.org/details/NASA_NTRS_Archive_19690022248", "date": "1969-07", "says": "\"...all of conventional skin-and-stringer aluminum alloy construction.\""},
+    {"for": "material", "kind": "filing", "title": "Apollo 11 Press Kit, page 102", "url": "https://archive.org/details/NASA_NTRS_Archive_19690022248", "date": "1969-07", "says": "\"...all of conventional skin-and-stringer aluminum alloy construction.\""},
+    {"for": "shape", "kind": "measurement", "title": "Apollo 11 Press Kit, page 87", "url": "https://archive.org/download/NASA_NTRS_Archive_19690022248/page/n90_w1100.jpg", "date": "1969-07", "says": "Body 14 ft 1 in across; the box is 1.7 m deep, scaled from the drawing."},
+    {"for": "position", "kind": "filing", "title": "Apollo 11 Press Kit, page 86", "url": "https://archive.org/details/NASA_NTRS_Archive_19690022248", "date": "1969-07", "says": "The adapter serves \"as a housing for the lunar module\". The height inside is not given."}
+   ],
+   "settle": "A drawing of the lunar module folded inside the adapter, with stations.",
+   "appears": "1969-04-14",
+   "appears_basis": "reported",
+   "step": "erect.sc",
+   "shapes": [
+    {"type": "prism", "points": [[2.0729, 0.5554], [0.5554, 2.0729], [-0.5554, 2.0729], [-2.0729, 0.5554], [-2.0729, -0.5554], [-0.5554, -2.0729], [0.5554, -2.0729], [2.0729, -0.5554]], "h": 1.73, "at": [0, 0, 86.899], "finish": "gold"},
+    {"type": "lathe", "profile": [[0.75, 86.349], [0.45, 86.799], [0.3, 86.919]], "finish": "bell", "seg": 24}
+   ]
+  },
+  {
+   "id": "lm.legs",
+   "name": "Lunar module landing legs, folded",
+   "count": "4",
+   "why": "They fold to fit inside the adapter and spring open in lunar orbit.",
+   "material": "struts filled with crushable aluminium honeycomb",
+   "grades": {"exists": "A", "count": "A", "shape": "C", "position": "C", "material": "A"},
+   "proof": [
+    {"for": "exists", "kind": "filing", "title": "Apollo 11 Press Kit, page 103", "url": "https://archive.org/details/NASA_NTRS_Archive_19690022248", "date": "1969-07", "says": "\"In a retracted position until after the crew mans the LM.\" Footpads are 37 in across."},
+    {"for": "count", "kind": "filing", "title": "Apollo 11 Press Kit, page 103", "url": "https://archive.org/details/NASA_NTRS_Archive_19690022248", "date": "1969-07", "says": "\"In a retracted position until after the crew mans the LM.\" Footpads are 37 in across."},
+    {"for": "material", "kind": "filing", "title": "Apollo 11 Press Kit, page 103", "url": "https://archive.org/details/NASA_NTRS_Archive_19690022248", "date": "1969-07", "says": "\"The main struts are filled with crushable aluminum honeycomb.\""}
+   ],
+   "settle": "A drawing or photo of the folded gear in the adapter.",
+   "appears": "1969-04-14",
+   "appears_basis": "reported",
+   "step": "erect.sc",
+   "shapes": [
+    {"type": "cyl", "r": 0.07, "h": 2.1593, "at": [2.35, 0.0, 88.499], "rot": [-180.0, -5.315, 0], "finish": "gold"},
+    {"type": "cyl", "r": 0.07, "h": 2.1593, "at": [0.0, 2.35, 88.499], "rot": [174.685, -0.0, 0], "finish": "gold"},
+    {"type": "cyl", "r": 0.07, "h": 2.1593, "at": [-2.35, 0.0, 88.499], "rot": [180.0, 5.315, 0], "finish": "gold"},
+    {"type": "cyl", "r": 0.07, "h": 2.1593, "at": [-0.0, -2.35, 88.499], "rot": [-174.685, 0.0, 0], "finish": "gold"},
+    {"type": "cyl", "r": 0.47, "h": 0.12, "at": [2.15, 0.0, 86.199], "finish": "gold"},
+    {"type": "cyl", "r": 0.47, "h": 0.12, "at": [0.0, 2.15, 86.199], "finish": "gold"},
+    {"type": "cyl", "r": 0.47, "h": 0.12, "at": [-2.15, 0.0, 86.199], "finish": "gold"},
+    {"type": "cyl", "r": 0.47, "h": 0.12, "at": [-0.0, -2.15, 86.199], "finish": "gold"}
+   ]
+  },
+  {
+   "id": "lm.ascent",
+   "name": "Lunar module Eagle, ascent stage",
+   "count": "1",
+   "why": "The upper half: cabin and engine that brought two men back to orbit.",
+   "material": "aluminium alloy",
+   "grades": {"exists": "A", "count": "A", "shape": "C", "position": "C", "material": "A"},
+   "proof": [
+    {"for": "exists", "kind": "filing", "title": "Apollo 11 Press Kit, page 96", "url": "https://archive.org/details/NASA_NTRS_Archive_19690022248", "date": "1969-07", "says": "\"...a semimonocoque structure of machined longerons and fusion-welded aluminum sheet.\" The cabin is 92 in across."},
+    {"for": "count", "kind": "filing", "title": "Apollo 11 Press Kit, page 96", "url": "https://archive.org/details/NASA_NTRS_Archive_19690022248", "date": "1969-07", "says": "\"...a semimonocoque structure of machined longerons and fusion-welded aluminum sheet.\" The cabin is 92 in across."},
+    {"for": "material", "kind": "filing", "title": "Apollo 11 Press Kit, page 96", "url": "https://archive.org/details/NASA_NTRS_Archive_19690022248", "date": "1969-07", "says": "\"...a semimonocoque structure of machined longerons and fusion-welded aluminum sheet.\" The cabin is 92 in across."},
+    {"for": "shape", "kind": "filing", "title": "Apollo 11 Press Kit, page 87", "url": "https://archive.org/download/NASA_NTRS_Archive_19690022248/page/n90_w1100.jpg", "date": "1969-07", "says": "Front view with many small faces. Drawn here as a plain cabin and two side tanks."}
+   ],
+   "settle": "A dimensioned drawing of the ascent stage and its place in the adapter.",
+   "appears": "1969-04-14",
+   "appears_basis": "reported",
+   "step": "erect.sc",
+   "shapes": [
+    {"type": "cyl", "r": 1.168, "h": 2.0, "at": [1.0, 0, 89.879], "rot": [0, -90, 0], "finish": "steel2"},
+    {"type": "box", "size": [1.7, 2.5, 2.0], "at": [-0.7, 0, 89.749], "finish": "steel2"},
+    {"type": "cyl", "r": 0.68, "h": 1.3, "at": [-0.4, 1.55, 88.849], "finish": "gold"},
+    {"type": "cyl", "r": 0.55, "h": 1.1, "at": [-0.4, -1.5, 88.849], "finish": "gold"},
+    {"type": "cyl", "r": 0.41, "h": 0.35, "at": [-0.3, 0, 90.749], "finish": "steel2"}
+   ]
+  },
+  {
+   "id": "sm.body",
+   "name": "Service module",
+   "count": "1",
+   "why": "It holds the main engine, its propellants, the fuel cells, and oxygen and hydrogen for the trip.",
+   "material": "aluminium honeycomb panels, 1 in thick",
+   "grades": {"exists": "A", "count": "A", "shape": "B", "position": "A", "material": "A"},
+   "proof": [
+    {"for": "exists", "kind": "filing", "title": "Apollo 11 Press Kit, page 88", "url": "https://archive.org/download/NASA_NTRS_Archive_19690022248/page/n91_w1100.jpg", "date": "1969-07", "says": "\"The service module is a cylinder 12 feet 10 inches in diameter by 24 feet 7 inches high. Aluminum honeycomb panels one inch thick form the outer skin.\""},
+    {"for": "count", "kind": "filing", "title": "Apollo 11 Press Kit, page 88", "url": "https://archive.org/download/NASA_NTRS_Archive_19690022248/page/n91_w1100.jpg", "date": "1969-07", "says": "\"The service module is a cylinder 12 feet 10 inches in diameter by 24 feet 7 inches high. Aluminum honeycomb panels one inch thick form the outer skin.\""},
+    {"for": "material", "kind": "filing", "title": "Apollo 11 Press Kit, page 88", "url": "https://archive.org/download/NASA_NTRS_Archive_19690022248/page/n91_w1100.jpg", "date": "1969-07", "says": "\"The service module is a cylinder 12 feet 10 inches in diameter by 24 feet 7 inches high. Aluminum honeycomb panels one inch thick form the outer skin.\""},
+    {"for": "shape", "kind": "measurement", "title": "Apollo 11 Press Kit, page 87", "url": "https://archive.org/download/NASA_NTRS_Archive_19690022248/page/n90_w1100.jpg", "date": "1969-07", "says": "The 24 ft 7 in includes the engine bell. Scaled from the drawing the body alone is 4.67 m, about 0.1 m either way."},
+    {"for": "position", "kind": "filing", "title": "Apollo 11 Press Kit, page 88", "url": "https://archive.org/download/NASA_NTRS_Archive_19690022248/page/n91_w1100.jpg", "date": "1969-07", "says": "It stands on the forward end of the adapter."}
+   ],
+   "settle": "The printed length of the service module without its engine bell.",
+   "appears": "1969-04-14",
+   "appears_basis": "reported",
+   "step": "erect.sc",
+   "shapes": [
+    {"type": "lathe", "profile": [[1.9558, 94.1834], [1.9558, 98.857]], "finish": "steel", "skin": true},
+    {"type": "lathe", "profile": [[0, 94.2334], [1.9358, 94.2334]], "finish": "steel2"}
+   ]
+  },
+  {
+   "id": "sm.engine",
+   "name": "Service propulsion engine",
+   "count": "1",
+   "why": "It put Apollo into lunar orbit and brought it home.",
+   "material": "not stated in what we read",
+   "grades": {"exists": "A", "count": "A", "shape": "B", "position": "B", "material": "D"},
+   "proof": [
+    {"for": "exists", "kind": "filing", "title": "Apollo 11 Press Kit, page 88", "url": "https://archive.org/download/NASA_NTRS_Archive_19690022248/page/n91_w1100.jpg", "date": "1969-07", "says": "\"...a gimbal-mounted 20,500-pound-thrust hypergolic engine.\""},
+    {"for": "count", "kind": "filing", "title": "Apollo 11 Press Kit, page 88", "url": "https://archive.org/download/NASA_NTRS_Archive_19690022248/page/n91_w1100.jpg", "date": "1969-07", "says": "\"...a gimbal-mounted 20,500-pound-thrust hypergolic engine.\""},
+    {"for": "shape", "kind": "measurement", "title": "Apollo 11 Press Kit, page 87", "url": "https://archive.org/download/NASA_NTRS_Archive_19690022248/page/n90_w1100.jpg", "date": "1969-07", "says": "Bell scaled from the drawing: 2.7 m wide, ending 24 ft 7 in below the top of the service module."},
+    {"for": "position", "kind": "measurement", "title": "Apollo 11 Press Kit, page 87", "url": "https://archive.org/download/NASA_NTRS_Archive_19690022248/page/n90_w1100.jpg", "date": "1969-07", "says": "Bell scaled from the drawing: 2.7 m wide, ending 24 ft 7 in below the top of the service module."}
+   ],
+   "settle": "The printed nozzle exit diameter.",
+   "appears": "1969-04-14",
+   "appears_basis": "reported",
+   "step": "erect.sc",
+   "shapes": [{"type": "lathe", "profile": [[1.345, 91.364], [1.2, 92.114], [0.85, 93.014], [0.4, 93.864], [0.4, 94.1834]], "finish": "bell", "seg": 32}]
+  },
+  {
+   "id": "sm.quads",
+   "name": "Service module thruster groups",
+   "count": "4",
+   "why": "Four groups of four small thrusters turn the spacecraft.",
+   "material": "not stated in what we read",
+   "grades": {"exists": "A", "count": "A", "shape": "B", "position": "B", "material": "D"},
+   "proof": [
+    {"for": "exists", "kind": "filing", "title": "Apollo 11 Press Kit, page 93", "url": "https://archive.org/download/NASA_NTRS_Archive_19690022248/page/n96_w1100.jpg", "date": "1969-07", "says": "\"The SM RCS has four identical RCS quads mounted around the SM 90 degrees apart. Each quad has four 100 pound-thrust engines.\""},
+    {"for": "count", "kind": "filing", "title": "Apollo 11 Press Kit, page 93", "url": "https://archive.org/download/NASA_NTRS_Archive_19690022248/page/n96_w1100.jpg", "date": "1969-07", "says": "\"The SM RCS has four identical RCS quads mounted around the SM 90 degrees apart. Each quad has four 100 pound-thrust engines.\""},
+    {"for": "shape", "kind": "measurement", "title": "Apollo 11 Press Kit, page 87", "url": "https://archive.org/download/NASA_NTRS_Archive_19690022248/page/n90_w1100.jpg", "date": "1969-07", "says": "Scaled from the drawing: 1.6 m below the top of the module. The angle to the rocket is not measured."},
+    {"for": "position", "kind": "measurement", "title": "Apollo 11 Press Kit, page 87", "url": "https://archive.org/download/NASA_NTRS_Archive_19690022248/page/n90_w1100.jpg", "date": "1969-07", "says": "Scaled from the drawing: 1.6 m below the top of the module. The angle to the rocket is not measured."}
+   ],
+   "settle": "The printed angle of the quads against positions I to IV.",
+   "appears": "1969-04-14",
+   "appears_basis": "reported",
+   "step": "erect.sc",
+   "shapes": [
+    {"type": "box", "size": [0.16, 0.5, 0.5], "at": [0, 0, 97.257], "ring": {"n": 4, "r": 2.0058, "start_deg": 8}, "finish": "steel2"},
+    {"type": "lathe", "profile": [[0.13, 0], [0.05, 0.27]], "at": [0, 0, 96.707], "ring": {"n": 4, "r": 2.1558, "start_deg": 8}, "finish": "bell", "seg": 12},
+    {"type": "lathe", "profile": [[0.05, 0], [0.13, 0.27]], "at": [0, 0, 97.537], "ring": {"n": 4, "r": 2.1558, "start_deg": 8}, "finish": "bell", "seg": 12}
+   ]
+  },
+  {
+   "id": "sm.antenna",
+   "name": "High-gain antenna, folded",
+   "count": "1",
+   "why": "Four dishes that carried voice and television from the Moon.",
+   "material": "not stated in what we read",
+   "grades": {"exists": "A", "count": "A", "shape": "A", "position": "C", "material": "D"},
+   "proof": [
+    {"for": "exists", "kind": "filing", "title": "Apollo 11 Press Kit, page 89", "url": "https://archive.org/details/NASA_NTRS_Archive_19690022248", "date": "1969-07", "says": "\"...four, 31-inch-diameter parabolic dishes mounted on a folding boom at the aft end of the service module. Nested alongside the service propulsion system engine nozzle until deployment.\""},
+    {"for": "count", "kind": "filing", "title": "Apollo 11 Press Kit, page 89", "url": "https://archive.org/details/NASA_NTRS_Archive_19690022248", "date": "1969-07", "says": "\"...four, 31-inch-diameter parabolic dishes mounted on a folding boom at the aft end of the service module. Nested alongside the service propulsion system engine nozzle until deployment.\""},
+    {"for": "shape", "kind": "filing", "title": "Apollo 11 Press Kit, page 89", "url": "https://archive.org/details/NASA_NTRS_Archive_19690022248", "date": "1969-07", "says": "\"...four, 31-inch-diameter parabolic dishes mounted on a folding boom at the aft end of the service module. Nested alongside the service propulsion system engine nozzle until deployment.\""}
+   ],
+   "settle": "A photo or drawing of the antenna stowed inside the adapter.",
+   "alt": "Which side of the nozzle it sits on is our guess.",
+   "appears": "1969-04-14",
+   "appears_basis": "reported",
+   "step": "erect.sc",
+   "shapes": [
+    {"type": "lathe", "profile": [[0.05, 0], [0.394, 0.14]], "at": [1.28, -0.42, 93.5334], "finish": "white", "seg": 20},
+    {"type": "lathe", "profile": [[0.05, 0], [0.394, 0.14]], "at": [1.28, 0.42, 93.5334], "finish": "white", "seg": 20},
+    {"type": "lathe", "profile": [[0.05, 0], [0.394, 0.14]], "at": [2.12, -0.42, 93.5334], "finish": "white", "seg": 20},
+    {"type": "lathe", "profile": [[0.05, 0], [0.394, 0.14]], "at": [2.12, 0.42, 93.5334], "finish": "white", "seg": 20}
+   ]
+  },
+  {
+   "id": "cm.body",
+   "name": "Command module Columbia",
+   "count": "1",
+   "why": "The only part of the rocket that came home.",
+   "material": "brazed stainless steel honeycomb with a phenolic epoxy coat, over an aluminium cabin",
+   "grades": {"exists": "A", "count": "A", "shape": "A", "position": "A", "material": "A"},
+   "proof": [
+    {"for": "exists", "kind": "filing", "title": "Apollo 11 Press Kit, page 86", "url": "https://archive.org/download/NASA_NTRS_Archive_19690022248/page/n89_w1100.jpg", "date": "1969-07", "says": "\"...cone-shaped 11 feet 5 inches high, base diameter of 12 feet 10 inches.\" The height includes the docking probe and curved base."},
+    {"for": "count", "kind": "filing", "title": "Apollo 11 Press Kit, page 86", "url": "https://archive.org/download/NASA_NTRS_Archive_19690022248/page/n89_w1100.jpg", "date": "1969-07", "says": "\"...cone-shaped 11 feet 5 inches high, base diameter of 12 feet 10 inches.\" The height includes the docking probe and curved base."},
+    {"for": "shape", "kind": "filing", "title": "Apollo 11 Press Kit, page 86", "url": "https://archive.org/download/NASA_NTRS_Archive_19690022248/page/n89_w1100.jpg", "date": "1969-07", "says": "\"...cone-shaped 11 feet 5 inches high, base diameter of 12 feet 10 inches.\" The height includes the docking probe and curved base."},
+    {"for": "shape", "kind": "measurement", "title": "Apollo 11 Press Kit, page 87", "url": "https://archive.org/download/NASA_NTRS_Archive_19690022248/page/n90_w1100.jpg", "date": "1969-07", "says": "The bare cone is 2.1 m tall in the drawing."},
+    {"for": "position", "kind": "filing", "title": "Apollo 11 Press Kit, page 87", "url": "https://archive.org/download/NASA_NTRS_Archive_19690022248/page/n90_w1100.jpg", "date": "1969-07", "says": "Drawn on top of the service module."},
+    {"for": "material", "kind": "filing", "title": "Apollo 11 Press Kit, page 86", "url": "https://archive.org/download/NASA_NTRS_Archive_19690022248/page/n89_w1100.jpg", "date": "1969-07", "says": "\"Heat-shields around the three compartments are made of brazed stainless steel honeycomb with an outer layer of phenolic epoxy resin.\""}
+   ],
+   "appears": "1969-04-14",
+   "appears_basis": "reported",
+   "step": "erect.sc",
+   "shapes": [
+    {"type": "lathe", "profile": [[0, 98.507], [1.0, 98.587], [1.8358, 98.837], [1.8958, 98.917], [0.58, 100.8852], [0.45, 100.9452], [0, 100.9452]], "finish": "steel2"}
+   ]
+  },
+  {
+   "id": "les.cover",
+   "name": "Boost protective cover",
+   "count": "1",
+   "why": "A jacket that keeps soot and heat off the windows until the tower is thrown away.",
+   "material": "fibreglass and resin, covered with cork",
+   "grades": {"exists": "A", "count": "A", "shape": "B", "position": "A", "material": "A"},
+   "proof": [
+    {"for": "exists", "kind": "filing", "title": "Apollo 11 Press Kit, page 86", "url": "https://archive.org/download/NASA_NTRS_Archive_19690022248/page/n89_w1100.jpg", "date": "1969-07", "says": "\"Attached to the base of the launch escape tower is a boost protective cover composed of resin impregnated fiberglass covered with cork, that protects the command module.\""},
+    {"for": "count", "kind": "filing", "title": "Apollo 11 Press Kit, page 86", "url": "https://archive.org/download/NASA_NTRS_Archive_19690022248/page/n89_w1100.jpg", "date": "1969-07", "says": "\"Attached to the base of the launch escape tower is a boost protective cover composed of resin impregnated fiberglass covered with cork, that protects the command module.\""},
+    {"for": "material", "kind": "filing", "title": "Apollo 11 Press Kit, page 86", "url": "https://archive.org/download/NASA_NTRS_Archive_19690022248/page/n89_w1100.jpg", "date": "1969-07", "says": "\"Attached to the base of the launch escape tower is a boost protective cover composed of resin impregnated fiberglass covered with cork, that protects the command module.\""},
+    {"for": "position", "kind": "filing", "title": "Apollo 11 Press Kit, page 86", "url": "https://archive.org/download/NASA_NTRS_Archive_19690022248/page/n89_w1100.jpg", "date": "1969-07", "says": "\"Attached to the base of the launch escape tower is a boost protective cover composed of resin impregnated fiberglass covered with cork, that protects the command module.\""},
+    {"for": "shape", "kind": "measurement", "title": "NASA photo 6900560, the spacecraft hours before launch", "url": "https://images-assets.nasa.gov/image/6900560/6900560~medium.jpg", "date": "1969-07-16", "says": "It follows the cone of the command module closely."}
+   ],
+   "settle": "The date the escape system was stacked, and the cover thickness.",
+   "appears": "1969-04-14",
+   "appears_basis": "assumed",
+   "step": "erect.sc",
+   "shapes": [{"type": "lathe", "profile": [[1.9758, 98.917], [0.64, 100.9152], [0.45, 101.0252], [0, 101.0252]], "finish": "white", "skin": true}]
+  },
+  {
+   "id": "les.tower",
+   "name": "Launch escape tower",
+   "count": "1",
+   "why": "It holds the escape rocket clear of the crew cabin.",
+   "material": "not stated in what we read",
+   "grades": {"exists": "A", "count": "A", "shape": "B", "position": "B", "material": "D"},
+   "proof": [
+    {"for": "exists", "kind": "filing", "title": "Apollo 11 Press Kit, page 86", "url": "https://archive.org/download/NASA_NTRS_Archive_19690022248/page/n89_w1100.jpg", "date": "1969-07", "says": "\"...an open-frame tower structure, mounted to the command module by four frangible bolts.\" It is four feet across at the base."},
+    {"for": "count", "kind": "filing", "title": "Apollo 11 Press Kit, page 86", "url": "https://archive.org/download/NASA_NTRS_Archive_19690022248/page/n89_w1100.jpg", "date": "1969-07", "says": "\"...an open-frame tower structure, mounted to the command module by four frangible bolts.\" It is four feet across at the base."},
+    {"for": "shape", "kind": "measurement", "title": "Apollo 11 Press Kit, page 109", "url": "https://archive.org/download/NASA_NTRS_Archive_19690022248/page/n112_w1100.jpg", "date": "1969-07", "says": "Scaled from the drawing: about 3 m tall. The pattern of struts is simplified."},
+    {"for": "position", "kind": "measurement", "title": "Apollo 11 Press Kit, page 109", "url": "https://archive.org/download/NASA_NTRS_Archive_19690022248/page/n112_w1100.jpg", "date": "1969-07", "says": "Scaled from the drawing: about 3 m tall. The pattern of struts is simplified."}
+   ],
+   "settle": "The date the escape system was stacked, and a drawing of the tower struts.",
+   "appears": "1969-04-14",
+   "appears_basis": "assumed",
+   "step": "erect.sc",
+   "shapes": [
+    {"type": "cyl", "r": 0.045, "h": 2.549, "at": [0.61, 0.61, 100.8152], "rot": [4.287, -4.275, 0], "finish": "white"},
+    {"type": "cyl", "r": 0.045, "h": 2.549, "at": [-0.61, 0.61, 100.8152], "rot": [4.287, 4.275, 0], "finish": "white"},
+    {"type": "cyl", "r": 0.045, "h": 2.549, "at": [-0.61, -0.61, 100.8152], "rot": [-4.287, 4.275, 0], "finish": "white"},
+    {"type": "cyl", "r": 0.045, "h": 2.549, "at": [0.61, -0.61, 100.8152], "rot": [-4.287, -4.275, 0], "finish": "white"},
+    {"type": "cyl", "r": 0.028, "h": 1.4341, "at": [0.61, 0.61, 100.8152], "rot": [4.264, -53.784, 0], "finish": "white"},
+    {"type": "cyl", "r": 0.028, "h": 1.3345, "at": [0.547, 0.547, 101.6601], "rot": [4.264, -50.587, 0], "finish": "white"},
+    {"type": "cyl", "r": 0.028, "h": 1.2397, "at": [0.484, 0.484, 102.5051], "rot": [4.264, -46.887, 0], "finish": "white"},
+    {"type": "cyl", "r": 0.028, "h": 1.4341, "at": [-0.61, 0.61, 100.8152], "rot": [53.86, 2.518, 0], "finish": "white"},
+    {"type": "cyl", "r": 0.028, "h": 1.3345, "at": [-0.547, 0.547, 101.6601], "rot": [50.664, 2.706, 0], "finish": "white"},
+    {"type": "cyl", "r": 0.028, "h": 1.2397, "at": [-0.484, 0.484, 102.5051], "rot": [46.966, 2.913, 0], "finish": "white"},
+    {"type": "cyl", "r": 0.028, "h": 1.4341, "at": [-0.61, -0.61, 100.8152], "rot": [-4.264, 53.784, 0], "finish": "white"},
+    {"type": "cyl", "r": 0.028, "h": 1.3345, "at": [-0.547, -0.547, 101.6601], "rot": [-4.264, 50.587, 0], "finish": "white"},
+    {"type": "cyl", "r": 0.028, "h": 1.2397, "at": [-0.484, -0.484, 102.5051], "rot": [-4.264, 46.887, 0], "finish": "white"},
+    {"type": "cyl", "r": 0.028, "h": 1.4341, "at": [0.61, -0.61, 100.8152], "rot": [-53.86, -2.518, 0], "finish": "white"},
+    {"type": "cyl", "r": 0.028, "h": 1.3345, "at": [0.547, -0.547, 101.6601], "rot": [-50.664, -2.706, 0], "finish": "white"},
+    {"type": "cyl", "r": 0.028, "h": 1.2397, "at": [0.484, -0.484, 102.5051], "rot": [-46.966, -2.913, 0], "finish": "white"},
+    {"type": "cyl", "r": 0.028, "h": 1.094, "at": [0.547, 0.547, 101.6601], "rot": [-0.0, -90.0, 0], "finish": "white"},
+    {"type": "cyl", "r": 0.028, "h": 0.968, "at": [0.484, 0.484, 102.5051], "rot": [-0.0, -90.0, 0], "finish": "white"},
+    {"type": "cyl", "r": 0.028, "h": 1.094, "at": [-0.547, 0.547, 101.6601], "rot": [90.0, 0.0, 0], "finish": "white"},
+    {"type": "cyl", "r": 0.028, "h": 0.968, "at": [-0.484, 0.484, 102.5051], "rot": [90.0, 0.0, 0], "finish": "white"},
+    {"type": "cyl", "r": 0.028, "h": 1.094, "at": [-0.547, -0.547, 101.6601], "rot": [-0.0, 90.0, 0], "finish": "white"},
+    {"type": "cyl", "r": 0.028, "h": 0.968, "at": [-0.484, -0.484, 102.5051], "rot": [-0.0, 90.0, 0], "finish": "white"},
+    {"type": "cyl", "r": 0.028, "h": 1.094, "at": [0.547, -0.547, 101.6601], "rot": [-90.0, 0.0, 0], "finish": "white"},
+    {"type": "cyl", "r": 0.028, "h": 0.968, "at": [0.484, -0.484, 102.5051], "rot": [-90.0, 0.0, 0], "finish": "white"}
+   ]
+  },
+  {
+   "id": "les.motor",
+   "name": "Launch escape motor",
+   "count": "1",
+   "why": "In an emergency it would pull the crew away from the rocket.",
+   "material": "not stated in what we read",
+   "grades": {"exists": "A", "count": "A", "shape": "B", "position": "B", "material": "D"},
+   "proof": [
+    {"for": "exists", "kind": "filing", "title": "Apollo 11 Press Kit, page 86", "url": "https://archive.org/download/NASA_NTRS_Archive_19690022248/page/n89_w1100.jpg", "date": "1969-07", "says": "\"...a 147,000 pound-thrust launch escape system motor\" and two smaller motors above it. \"The system is 33 feet tall.\""},
+    {"for": "count", "kind": "filing", "title": "Apollo 11 Press Kit, page 86", "url": "https://archive.org/download/NASA_NTRS_Archive_19690022248/page/n89_w1100.jpg", "date": "1969-07", "says": "\"...a 147,000 pound-thrust launch escape system motor\" and two smaller motors above it. \"The system is 33 feet tall.\""},
+    {"for": "shape", "kind": "measurement", "title": "Apollo 11 Press Kit, page 109", "url": "https://archive.org/download/NASA_NTRS_Archive_19690022248/page/n112_w1100.jpg", "date": "1969-07", "says": "Scaled from the drawing: about 0.7 m wide, with a flared skirt at the bottom."},
+    {"for": "position", "kind": "measurement", "title": "Apollo 11 Press Kit, page 109", "url": "https://archive.org/download/NASA_NTRS_Archive_19690022248/page/n112_w1100.jpg", "date": "1969-07", "says": "Scaled from the drawing: about 0.7 m wide, with a flared skirt at the bottom."}
+   ],
+   "settle": "The date the escape system was stacked, and the printed motor diameter.",
+   "appears": "1969-04-14",
+   "appears_basis": "assumed",
+   "step": "erect.sc",
+   "shapes": [
+    {"type": "lathe", "profile": [[0.7, 103.3], [0.7, 103.45], [0.34, 104.05], [0.34, 109.35]], "finish": "white", "seg": 32},
+    {"type": "cyl", "r": 0.13, "h": 0.7782, "at": [0.38, 0.0, 103.75], "rot": [-180.0, 25.907, 0], "finish": "bell"},
+    {"type": "cyl", "r": 0.13, "h": 0.7782, "at": [0.0, 0.38, 103.75], "rot": [-154.093, 0.0, 0], "finish": "bell"},
+    {"type": "cyl", "r": 0.13, "h": 0.7782, "at": [-0.38, 0.0, 103.75], "rot": [-180.0, -25.907, 0], "finish": "bell"},
+    {"type": "cyl", "r": 0.13, "h": 0.7782, "at": [-0.0, -0.38, 103.75], "rot": [154.093, -0.0, 0], "finish": "bell"}
+   ]
+  },
+  {
+   "id": "les.nose",
+   "name": "Nose cone and canards",
+   "count": "1",
+   "why": "Two small wings pop out to turn the cabin blunt end first after an escape.",
+   "material": "not stated in what we read",
+   "grades": {"exists": "A", "count": "A", "shape": "B", "position": "A", "material": "D"},
+   "proof": [
+    {"for": "exists", "kind": "filing", "title": "Apollo 11 Press Kit, page 86", "url": "https://archive.org/download/NASA_NTRS_Archive_19690022248/page/n89_w1100.jpg", "date": "1969-07", "says": "\"Two canard vanes near the top deploy to turn the command module aerodynamically.\""},
+    {"for": "count", "kind": "filing", "title": "Apollo 11 Press Kit, page 86", "url": "https://archive.org/download/NASA_NTRS_Archive_19690022248/page/n89_w1100.jpg", "date": "1969-07", "says": "\"Two canard vanes near the top deploy to turn the command module aerodynamically.\""},
+    {"for": "shape", "kind": "measurement", "title": "Apollo 11 Press Kit, page 109", "url": "https://archive.org/download/NASA_NTRS_Archive_19690022248/page/n112_w1100.jpg", "date": "1969-07", "says": "Scaled from the drawing. The folded vanes are not drawn separately."},
+    {"for": "position", "kind": "filing", "title": "Saturn V Flight Manual SA-506, extract, sheet 1", "url": "https://archive.org/download/saturn-5-flight-manual-sa-506/page/n1_w1400.jpg", "date": "1969", "says": "The tip is 363 ft above the nozzle exits."}
+   ],
+   "settle": "The date the escape system was stacked, and a drawing of the canards.",
+   "appears": "1969-04-14",
+   "appears_basis": "assumed",
+   "step": "erect.sc",
+   "shapes": [{"type": "lathe", "profile": [[0.34, 109.35], [0.3, 109.75], [0.12, 110.4], [0.03, 110.6424], [0, 110.6424]], "finish": "white", "seg": 32}]
+  },
+  {
+   "id": "paint.roll",
+   "name": "Black roll panels, first and second stage",
+   "count": "4 columns",
+   "why": "Cameras used the black and white pattern to see the rocket roll.",
+   "material": "paint",
+   "grades": {"exists": "B", "count": "C", "shape": "B", "position": "B", "material": "A"},
+   "proof": [
+    {"for": "exists", "kind": "measurement", "title": "NASA photo, Apollo 11 rollout", "url": "https://images-assets.nasa.gov/image/624109main_1969-05-20-2_full/624109main_1969-05-20-2_full~orig.jpg", "date": "1969-05-20", "says": "Panel edges read against the station heights, about 0.3 m and 10 degrees either way."},
+    {"for": "count", "kind": "measurement", "title": "NASA photo, Apollo 11 rollout", "url": "https://images-assets.nasa.gov/image/624109main_1969-05-20-2_full/624109main_1969-05-20-2_full~orig.jpg", "date": "1969-05-20", "says": "Panel edges read against the station heights, about 0.3 m and 10 degrees either way."},
+    {"for": "shape", "kind": "measurement", "title": "NASA photo, Apollo 11 rollout", "url": "https://images-assets.nasa.gov/image/624109main_1969-05-20-2_full/624109main_1969-05-20-2_full~orig.jpg", "date": "1969-05-20", "says": "Panel edges read against the station heights, about 0.3 m and 10 degrees either way."},
+    {"for": "position", "kind": "measurement", "title": "NASA photo, Apollo 11 rollout", "url": "https://images-assets.nasa.gov/image/624109main_1969-05-20-2_full/624109main_1969-05-20-2_full~orig.jpg", "date": "1969-05-20", "says": "Panel edges read against the station heights, about 0.3 m and 10 degrees either way."},
+    {"for": "exists", "kind": "measurement", "title": "NASA photo 6900846, AS-506 arriving at Pad 39A", "url": "https://images-assets.nasa.gov/image/6900846/6900846~orig.jpg", "date": "1969-05-20", "says": "The same day from the other side."},
+    {"for": "shape", "kind": "measurement", "title": "NASA photo 6900846, AS-506 arriving at Pad 39A", "url": "https://images-assets.nasa.gov/image/6900846/6900846~orig.jpg", "date": "1969-05-20", "says": "The same day from the other side."},
+    {"for": "position", "kind": "measurement", "title": "NASA photo 6900846, AS-506 arriving at Pad 39A", "url": "https://images-assets.nasa.gov/image/6900846/6900846~orig.jpg", "date": "1969-05-20", "says": "The same day from the other side."},
+    {"for": "material", "kind": "photo", "title": "NASA photo, Apollo 11 rollout", "url": "https://images-assets.nasa.gov/image/624109main_1969-05-20-2_full/624109main_1969-05-20-2_full~orig.jpg", "date": "1969-05-20", "says": "Black paint on a white rocket."}
+   ],
+   "settle": "A photo of the side facing the launch tower, or the marking drawing for SA-506.",
+   "alt": "We see three of the four panels; the fourth is assumed.",
+   "appears": "1969-02-21",
+   "appears_basis": "assumed",
+   "step": "erect.sic",
+   "shapes": [
+    {"type": "box", "size": [0.03, 0.8133, 13.596], "at": [0, 0, 12.597], "ring": {"n": 4, "r": 5.0392, "start_deg": -18.4}, "finish": "black", "skin": true},
+    {"type": "box", "size": [0.03, 0.8133, 13.596], "at": [0, 0, 12.597], "ring": {"n": 4, "r": 5.0392, "start_deg": -9.2}, "finish": "black", "skin": true},
+    {"type": "box", "size": [0.03, 0.8133, 13.596], "at": [0, 0, 12.597], "ring": {"n": 4, "r": 5.0392, "start_deg": 0.0}, "finish": "black", "skin": true},
+    {"type": "box", "size": [0.03, 0.8133, 13.596], "at": [0, 0, 12.597], "ring": {"n": 4, "r": 5.0392, "start_deg": 9.2}, "finish": "black", "skin": true},
+    {"type": "box", "size": [0.03, 0.8133, 13.596], "at": [0, 0, 12.597], "ring": {"n": 4, "r": 5.0392, "start_deg": 18.4}, "finish": "black", "skin": true},
+    {"type": "box", "size": [0.03, 0.8133, 3.065], "at": [0, 0, 40.5295], "ring": {"n": 4, "r": 5.0392, "start_deg": -18.4}, "finish": "black", "skin": true},
+    {"type": "box", "size": [0.03, 0.8133, 3.065], "at": [0, 0, 40.5295], "ring": {"n": 4, "r": 5.0392, "start_deg": -9.2}, "finish": "black", "skin": true},
+    {"type": "box", "size": [0.03, 0.8133, 3.065], "at": [0, 0, 40.5295], "ring": {"n": 4, "r": 5.0392, "start_deg": 0.0}, "finish": "black", "skin": true},
+    {"type": "box", "size": [0.03, 0.8133, 3.065], "at": [0, 0, 40.5295], "ring": {"n": 4, "r": 5.0392, "start_deg": 9.2}, "finish": "black", "skin": true},
+    {"type": "box", "size": [0.03, 0.8133, 3.065], "at": [0, 0, 40.5295], "ring": {"n": 4, "r": 5.0392, "start_deg": 18.4}, "finish": "black", "skin": true},
+    {"type": "box", "size": [0.03, 0.8133, 7.138], "at": [0, 0, 45.631], "ring": {"n": 4, "r": 5.0392, "start_deg": -18.4}, "appears": "1969-03-04", "step": "erect.sii", "finish": "black", "skin": true},
+    {"type": "box", "size": [0.03, 0.8133, 7.138], "at": [0, 0, 45.631], "ring": {"n": 4, "r": 5.0392, "start_deg": -9.2}, "appears": "1969-03-04", "step": "erect.sii", "finish": "black", "skin": true},
+    {"type": "box", "size": [0.03, 0.8133, 7.138], "at": [0, 0, 45.631], "ring": {"n": 4, "r": 5.0392, "start_deg": 0.0}, "appears": "1969-03-04", "step": "erect.sii", "finish": "black", "skin": true},
+    {"type": "box", "size": [0.03, 0.8133, 7.138], "at": [0, 0, 45.631], "ring": {"n": 4, "r": 5.0392, "start_deg": 9.2}, "appears": "1969-03-04", "step": "erect.sii", "finish": "black", "skin": true},
+    {"type": "box", "size": [0.03, 0.8133, 7.138], "at": [0, 0, 45.631], "ring": {"n": 4, "r": 5.0392, "start_deg": 18.4}, "appears": "1969-03-04", "step": "erect.sii", "finish": "black", "skin": true},
+    {"type": "lathe", "profile": [[5.0442, 49.2], [5.0442, 50.5]], "appears": "1969-03-04", "step": "erect.sii", "finish": "black", "skin": true}
+   ]
+  },
+  {
+   "id": "paint.upper",
+   "name": "Black bands on the third stage",
+   "count": "several",
+   "why": "They mark the narrow upper part of the rocket.",
+   "material": "paint",
+   "grades": {"exists": "B", "count": "C", "shape": "B", "position": "B", "material": "A"},
+   "proof": [
+    {"for": "exists", "kind": "measurement", "title": "NASA photo, Apollo 11 rollout", "url": "https://images-assets.nasa.gov/image/624109main_1969-05-20-2_full/624109main_1969-05-20-2_full~orig.jpg", "date": "1969-05-20", "says": "Panel edges read against the station heights, about 0.3 m and 10 degrees either way."},
+    {"for": "count", "kind": "measurement", "title": "NASA photo, Apollo 11 rollout", "url": "https://images-assets.nasa.gov/image/624109main_1969-05-20-2_full/624109main_1969-05-20-2_full~orig.jpg", "date": "1969-05-20", "says": "Panel edges read against the station heights, about 0.3 m and 10 degrees either way."},
+    {"for": "shape", "kind": "measurement", "title": "NASA photo, Apollo 11 rollout", "url": "https://images-assets.nasa.gov/image/624109main_1969-05-20-2_full/624109main_1969-05-20-2_full~orig.jpg", "date": "1969-05-20", "says": "Panel edges read against the station heights, about 0.3 m and 10 degrees either way."},
+    {"for": "position", "kind": "measurement", "title": "NASA photo, Apollo 11 rollout", "url": "https://images-assets.nasa.gov/image/624109main_1969-05-20-2_full/624109main_1969-05-20-2_full~orig.jpg", "date": "1969-05-20", "says": "Panel edges read against the station heights, about 0.3 m and 10 degrees either way."},
+    {"for": "exists", "kind": "measurement", "title": "NASA photo 6900846, AS-506 arriving at Pad 39A", "url": "https://images-assets.nasa.gov/image/6900846/6900846~orig.jpg", "date": "1969-05-20", "says": "The same day from the other side."},
+    {"for": "shape", "kind": "measurement", "title": "NASA photo 6900846, AS-506 arriving at Pad 39A", "url": "https://images-assets.nasa.gov/image/6900846/6900846~orig.jpg", "date": "1969-05-20", "says": "The same day from the other side."},
+    {"for": "position", "kind": "measurement", "title": "NASA photo 6900846, AS-506 arriving at Pad 39A", "url": "https://images-assets.nasa.gov/image/6900846/6900846~orig.jpg", "date": "1969-05-20", "says": "The same day from the other side."},
+    {"for": "material", "kind": "photo", "title": "NASA photo, Apollo 11 rollout", "url": "https://images-assets.nasa.gov/image/624109main_1969-05-20-2_full/624109main_1969-05-20-2_full~orig.jpg", "date": "1969-05-20", "says": "Black paint on a white rocket."}
+   ],
+   "settle": "Photos of all four sides of the interstage.",
+   "alt": "The fourth side of the interstage is not visible in the two photos, so it is left white.",
+   "appears": "1969-03-05",
+   "appears_basis": "assumed",
+   "step": "erect.sivb",
+   "shapes": [
+    {"type": "lathe", "profile": [[3.314, 82.984], [3.314, 84.734]], "finish": "black", "skin": true},
+    {"type": "lathe", "profile": [[3.314, 74.478], [3.314, 75.178]], "finish": "black", "skin": true},
+    {"type": "prism", "points": [[-0.4413, 0], [0.4413, 0], [0.2902, 6.0306], [-0.2902, 6.0306]], "h": 0.03, "at": [4.74, -1.7252, 66.904], "rot": [48.846, 64.201, 38.199], "finish": "black", "skin": true},
+    {"type": "prism", "points": [[-0.4413, 0], [0.4413, 0], [0.2902, 6.0306], [-0.2902, 6.0306]], "h": 0.03, "at": [4.9676, -0.8759, 66.904], "rot": [30.153, 70.657, 58.381], "finish": "black", "skin": true},
+    {"type": "prism", "points": [[-0.4413, 0], [0.4413, 0], [0.2902, 6.0306], [-0.2902, 6.0306]], "h": 0.03, "at": [5.0442, 0.0, 66.904], "rot": [-0.0, 73.357, 90.0], "finish": "black", "skin": true},
+    {"type": "prism", "points": [[-0.4413, 0], [0.4413, 0], [0.2902, 6.0306], [-0.2902, 6.0306]], "h": 0.03, "at": [4.9676, 0.8759, 66.904], "rot": [-30.153, 70.657, 121.619], "finish": "black", "skin": true},
+    {"type": "prism", "points": [[-0.4413, 0], [0.4413, 0], [0.2902, 6.0306], [-0.2902, 6.0306]], "h": 0.03, "at": [4.74, 1.7252, 66.904], "rot": [-48.846, 64.201, 141.801], "finish": "black", "skin": true},
+    {"type": "prism", "points": [[-0.4413, 0], [0.4413, 0], [0.2902, 6.0306], [-0.2902, 6.0306]], "h": 0.03, "at": [4.3684, 2.5221, 66.904], "rot": [-59.127, 56.073, 153.615], "finish": "black", "skin": true},
+    {"type": "prism", "points": [[-0.4413, 0], [0.4413, 0], [0.2902, 6.0306], [-0.2902, 6.0306]], "h": 0.03, "at": [3.8641, 3.2423, 66.904], "rot": [-65.059, 47.219, 161.154], "finish": "black", "skin": true},
+    {"type": "prism", "points": [[-0.4413, 0], [0.4413, 0], [0.3537, 3.4978], [-0.3537, 3.4978]], "h": 0.03, "at": [-4.74, 1.7252, 66.904], "rot": [-48.846, -64.201, -141.801], "finish": "black", "skin": true},
+    {"type": "prism", "points": [[-0.4413, 0], [0.4413, 0], [0.3537, 3.4978], [-0.3537, 3.4978]], "h": 0.03, "at": [-4.9676, 0.8759, 66.904], "rot": [-30.153, -70.657, -121.619], "finish": "black", "skin": true},
+    {"type": "prism", "points": [[-0.4413, 0], [0.4413, 0], [0.3537, 3.4978], [-0.3537, 3.4978]], "h": 0.03, "at": [-5.0442, 0.0, 66.904], "rot": [-0.0, -73.357, -90.0], "finish": "black", "skin": true},
+    {"type": "prism", "points": [[-0.4413, 0], [0.4413, 0], [0.3537, 3.4978], [-0.3537, 3.4978]], "h": 0.03, "at": [-4.9676, -0.8759, 66.904], "rot": [30.153, -70.657, -58.381], "finish": "black", "skin": true},
+    {"type": "prism", "points": [[-0.4413, 0], [0.4413, 0], [0.3537, 3.4978], [-0.3537, 3.4978]], "h": 0.03, "at": [-4.74, -1.7252, 66.904], "rot": [48.846, -64.201, -38.199], "finish": "black", "skin": true},
+    {"type": "prism", "points": [[-0.4413, 0], [0.4413, 0], [0.3537, 3.4978], [-0.3537, 3.4978]], "h": 0.03, "at": [-4.3684, -2.5221, 66.904], "rot": [59.127, -56.073, -26.385], "finish": "black", "skin": true},
+    {"type": "prism", "points": [[-0.4413, 0], [0.4413, 0], [0.3537, 3.4978], [-0.3537, 3.4978]], "h": 0.03, "at": [-3.8641, -3.2423, 66.904], "rot": [65.059, -47.219, -18.846], "finish": "black", "skin": true},
+    {"type": "prism", "points": [[-0.4413, 0], [0.4413, 0], [0.3537, 3.4978], [-0.3537, 3.4978]], "h": 0.03, "at": [-3.2423, -3.8641, 66.904], "rot": [68.683, -38.014, -13.513], "finish": "black", "skin": true},
+    {"type": "prism", "points": [[-0.4413, 0], [0.4413, 0], [0.3537, 3.4978], [-0.3537, 3.4978]], "h": 0.03, "at": [-2.5221, -4.3684, 66.904], "rot": [70.957, -28.624, -9.389], "finish": "black", "skin": true},
+    {"type": "prism", "points": [[-0.4413, 0], [0.4413, 0], [0.3537, 3.4978], [-0.3537, 3.4978]], "h": 0.03, "at": [-1.7252, -4.74, 66.904], "rot": [72.354, -19.129, -5.951], "finish": "black", "skin": true},
+    {"type": "prism", "points": [[-0.3537, 0], [0.3537, 0], [0.2902, 2.5329], [-0.2902, 2.5329]], "h": 0.03, "at": [-0.702, 3.981, 70.2552], "rot": [-73.115, -9.577, -177.109], "finish": "black", "skin": true},
+    {"type": "prism", "points": [[-0.3537, 0], [0.3537, 0], [0.2902, 2.5329], [-0.2902, 2.5329]], "h": 0.03, "at": [-1.3826, 3.7986, 70.2552], "rot": [-72.354, -19.129, -174.049], "finish": "black", "skin": true},
+    {"type": "prism", "points": [[-0.3537, 0], [0.3537, 0], [0.2902, 2.5329], [-0.2902, 2.5329]], "h": 0.03, "at": [-2.0212, 3.5008, 70.2552], "rot": [-70.957, -28.624, -170.611], "finish": "black", "skin": true},
+    {"type": "prism", "points": [[-0.3537, 0], [0.3537, 0], [0.2902, 2.5329], [-0.2902, 2.5329]], "h": 0.03, "at": [-2.5984, 3.0967, 70.2552], "rot": [-68.683, -38.014, -166.487], "finish": "black", "skin": true},
+    {"type": "prism", "points": [[-0.3537, 0], [0.3537, 0], [0.2902, 2.5329], [-0.2902, 2.5329]], "h": 0.03, "at": [-3.0967, 2.5984, 70.2552], "rot": [-65.059, -47.219, -161.154], "finish": "black", "skin": true},
+    {"type": "prism", "points": [[-0.3537, 0], [0.3537, 0], [0.2902, 2.5329], [-0.2902, 2.5329]], "h": 0.03, "at": [-3.5008, 2.0212, 70.2552], "rot": [-59.127, -56.073, -153.615], "finish": "black", "skin": true}
+   ]
+  }
+ ],
+ "flight": null,
+ "numbers": [
+  {
+   "title": "Tank volumes: this drawing against NASA",
+   "text": "We worked out each tank from the shapes in this file, without walls, baffles or pipes, and compared it with the published figure. A tank should come out larger than its propellant load, because some space is left for gas. The third stage oxygen tank is not a test: its bulkhead was placed to match.",
+   "columns": ["Tank", "This file, cubic metres", "Published, cubic metres", "Gap", "Published by"],
+   "rows": [
+    ["First stage kerosene (Apollo 11 load)", "866", "806", "+7.5%", "Press Kit 109"],
+    ["First stage oxygen (Apollo 11 load)", "1,374", "1,311", "+4.8%", "Press Kit 109"],
+    ["Second stage oxygen (tank)", "355", "361", "-1.6%", "Flight Manual sheet 14"],
+    ["Second stage hydrogen (tank)", "1,052", "1,069", "-1.6%", "Flight Manual sheet 14"],
+    ["Third stage hydrogen (tank)", "304", "295", "+3.0%", "Flight Manual sheet 20"]
+   ]
+  },
+  {
+   "title": "Do the published lengths add up?",
+   "text": "NASA gives lengths for the pieces and, separately, stations for some joints. A station is a height in inches along the rocket. The pieces should meet where the stations say.",
+   "columns": ["Joint", "Adding up the pieces", "Published", "Gap, metres"],
+   "rows": [
+    ["First stage nozzle exit to top", "station 1541 less 138 ft = -115", "engine 19 ft long reaches 113; pad grips at 113.31", "0.01"],
+    [
+     "Second stage, bottom to top",
+     "18-1/4 + 7 + 41 to 45 + 11-1/2 ft",
+     "81-1/2 ft, stations 1541 to 2519",
+     "the hydrogen wall takes what is left: 44.75 ft"
+    ],
+    ["Interstage separation", "1541 + 18-1/4 ft = 1760", "station 1760", "0.00"],
+    ["Third stage separation", "2519 + 19 ft = 2747", "station 2746.5", "0.01"],
+    [
+     "Third stage top",
+     "2519 + 19 + 7 + 22.3 + 10.2 ft = 3221",
+     "station 2519 plus 58 ft 4 in to 59.3 ft = 3219 to 3231",
+     "0.05 or less at the low end"
+    ],
+    ["Top of the instrument unit", "3221 + 36 in = 3257", "281 ft above the nozzle exits = 3257", "0.00"]
+   ]
+  },
+  {
+   "title": "Where the sources disagree",
+   "text": "We list these instead of choosing quietly.",
+   "columns": ["What", "One source", "Another", "Used here"],
+   "rows": [
+    [
+     "F-1 nozzle exit",
+     "11 ft 7 in, News Reference 3-1",
+     "nearly 14 ft, Press Kit 115",
+     "11 ft 7 in; the same page gives the whole engine as 12 ft 4 in wide"
+    ],
+    ["Third stage length", "59.3 and 59.0 ft, Flight Manual", "58 ft 7 in, News Reference; 58 ft 4 in, Press Kit", "58.5 ft, the sum of its pieces"],
+    ["Second stage ullage motors", "8, News Reference 1968", "4, Flight Manual and Press Kit", "4"],
+    [
+     "First stage oxygen tank height",
+     "69 in, Flight Manual sheet 8",
+     "more than 64 ft, News Reference",
+     "769 in, or 64.1 ft: the manual seems to have lost a digit, and the tank then holds the Apollo 11 load with 5% to spare"
+    ],
+    ["Second stage dry weight", "92,600 lb, Flight Manual", "79,918 lb without interstages, Press Kit", "not used"]
+   ]
+  },
+  {
+   "title": "How this file is graded",
+   "text": "A: NASA printed it and we opened the page. B: we scaled it from a NASA drawing or photo. C: inferred. D: we do not know. A shape is A when its main sizes are printed, not when every detail is. We opened a 46-sheet extract of the flight manual, not the whole book, so some C and D grades mean \"not in what we could open\", not \"nobody knows\".",
+   "columns": ["Not opened", "Why"],
+   "rows": [
+    ["Saturn V Flight Manual SA-503 and SA-507, NASA history site", "The links gave 404 on the day"],
+    ["Apollo Flight Journal, Apollo 11 pages", "The links gave 404 on the day"],
+    ["NASA technical reports server PDFs", "They come from a host our network does not allow"]
+   ]
+  }
+ ]
+}

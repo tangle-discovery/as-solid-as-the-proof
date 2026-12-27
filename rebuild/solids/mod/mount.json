@@ -1,0 +1,13204 @@
+[
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "upright cleat marks on a panel",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 96
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "upright cleat marks on a panel",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 96
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 28
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 28
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "upright cleat marks on a panel",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 156
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "upright cleat marks on a panel",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 84
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "upright cleat marks on a panel",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 144
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "upright cleat marks on a panel",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 84
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "upright cleat marks on a panel",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 156
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "upright cleat marks on a panel",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 156
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "upright cleat marks on a panel",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 144
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "upright cleat marks on a panel",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 132
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "upright cleat marks on a panel",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 144
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "upright cleat marks on a panel",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 84
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "upright cleat marks on a panel",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 84
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "upright cleat marks on a panel",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 132
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "upright cleat marks on a panel",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 84
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "upright cleat marks on a panel",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 72
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "upright cleat marks on a panel",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 132
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "upright cleat marks on a panel",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 144
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "upright cleat marks on a panel",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 72
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "upright cleat marks on a panel",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 132
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "upright cleat marks on a panel",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 144
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, front",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "upright cleat marks on a panel",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 108
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "upright cleat marks on a panel",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "upright cleat marks on a panel",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "upright cleat marks on a panel",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "upright cleat marks on a panel",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "upright cleat marks on a panel",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 72
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "upright cleat marks on a panel",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "upright cleat marks on a panel",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "upright cleat marks on a panel",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 180
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "upright cleat marks on a panel",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 180
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "upright cleat marks on a panel",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 180
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, tunnel side",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "upright cleat marks on a panel",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 120
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "upright cleat marks on a panel",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 120
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "upright cleat marks on a panel",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 84
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "upright cleat marks on a panel",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 60
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "upright cleat marks on a panel",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 120
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "upright cleat marks on a panel",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 120
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "upright cleat marks on a panel",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 36
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "upright cleat marks on a panel",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 120
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 14
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 26
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 26
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 14
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "upright cleat marks on a panel",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 96
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "upright cleat marks on a panel",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 120
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "upright cleat marks on a panel",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 120
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "upright cleat marks on a panel",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 120
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 26
+},
+{
+"name": "upright cleat marks on a panel",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 120
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 14
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 14
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 26
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 14
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 24
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "upright cleat marks on a panel",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 120
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "upright cleat marks on a panel",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 84
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "upright cleat marks on a panel",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 120
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "upright cleat marks on a panel",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 84
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "upright cleat marks on a panel",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 120
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "upright cleat marks on a panel",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 120
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 14
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 26
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "upright cleat marks on a panel",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 120
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 26
+},
+{
+"name": "upright cleat marks on a panel",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 120
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 14
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "upright cleat marks on a panel",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 120
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "upright cleat marks on a panel",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 36
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "upright cleat marks on a panel",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 120
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "upright cleat marks on a panel",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "upright cleat marks on a panel",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 120
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 14
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 26
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 26
+},
+{
+"name": "upright cleat marks on a panel",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 108
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 14
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "cladding panel, wing",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 14
+},
+{
+"name": "dark seal in a level joint",
+"mat": "rubber",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "purlin behind the cladding",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 20
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "upright rib over a joint",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 24
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter flange",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rafter web",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "rib fixing",
+"mat": "rust",
+"grade": "C",
+"n": 2480,
+"tri": 108
+},
+{
+"name": "panel clip",
+"mat": "galv",
+"grade": "C",
+"n": 656,
+"tri": 88
+},
+{
+"name": "panel clip bolt",
+"mat": "rust",
+"grade": "C",
+"n": 656,
+"tri": 108
+},
+{
+"name": "stain run below a joint",
+"mat": "rust",
+"grade": "B",
+"n": 2,
+"tri": 4848
+},
+{
+"name": "dark stain run below a joint",
+"mat": "soil",
+"grade": "B",
+"n": 2,
+"tri": 12480
+},
+{
+"name": "ragged dirt line under a joint",
+"mat": "soil",
+"grade": "B",
+"n": 2,
+"tri": 22584
+},
+{
+"name": "corner angle over a fold",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 24
+},
+{
+"name": "corner angle over a fold",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 24
+},
+{
+"name": "corner angle over a fold",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 24
+},
+{
+"name": "corner angle over a fold",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 24
+},
+{
+"name": "corner angle over a fold",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 24
+},
+{
+"name": "corner angle over a fold",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 24
+},
+{
+"name": "corner angle over a fold",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 24
+},
+{
+"name": "corner angle over a fold",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 24
+},
+{
+"name": "corner angle over a fold",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 24
+},
+{
+"name": "corner angle over a fold",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 24
+},
+{
+"name": "corner angle over a fold",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 24
+},
+{
+"name": "corner angle over a fold",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 24
+},
+{
+"name": "corner angle over a fold",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 24
+},
+{
+"name": "corner angle over a fold",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 24
+},
+{
+"name": "corner angle over a fold",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 24
+},
+{
+"name": "corner angle over a fold",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 24
+},
+{
+"name": "corner angle over a fold",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 24
+},
+{
+"name": "corner angle over a fold",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 24
+},
+{
+"name": "corner angle over a fold",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 24
+},
+{
+"name": "corner angle over a fold",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 24
+},
+{
+"name": "corner angle over a fold",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 24
+},
+{
+"name": "corner angle over a fold",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 24
+},
+{
+"name": "corner angle over a fold",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 24
+},
+{
+"name": "corner angle over a fold",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 24
+},
+{
+"name": "corner angle over a fold",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 24
+},
+{
+"name": "corner angle over a fold",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 24
+},
+{
+"name": "corner angle over a fold",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 24
+},
+{
+"name": "corner angle over a fold",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 24
+},
+{
+"name": "corner angle over a fold",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 24
+},
+{
+"name": "corner angle over a fold",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 24
+},
+{
+"name": "corner angle over a fold",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 24
+},
+{
+"name": "corner angle over a fold",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 2,
+"tri": 24
+},
+{
+"name": "corner angle bolt",
+"mat": "rust",
+"grade": "C",
+"n": 896,
+"tri": 108
+},
+{
+"name": "kerb at the foot of the cladding",
+"mat": "concrete_clad",
+"grade": "C",
+"n": 2,
+"tri": 44
+},
+{
+"name": "kerb at the foot of the cladding",
+"mat": "concrete_clad",
+"grade": "C",
+"n": 2,
+"tri": 44
+},
+{
+"name": "kerb at the foot of the cladding",
+"mat": "concrete_clad",
+"grade": "C",
+"n": 2,
+"tri": 44
+},
+{
+"name": "kerb at the foot of the cladding",
+"mat": "concrete_clad",
+"grade": "C",
+"n": 2,
+"tri": 44
+},
+{
+"name": "kerb at the foot of the cladding",
+"mat": "concrete_clad",
+"grade": "C",
+"n": 2,
+"tri": 44
+},
+{
+"name": "kerb at the foot of the cladding",
+"mat": "concrete_clad",
+"grade": "C",
+"n": 2,
+"tri": 44
+},
+{
+"name": "kerb at the foot of the cladding",
+"mat": "concrete_clad",
+"grade": "C",
+"n": 2,
+"tri": 44
+},
+{
+"name": "kerb at the foot of the cladding",
+"mat": "concrete_clad",
+"grade": "C",
+"n": 2,
+"tri": 44
+},
+{
+"name": "kerb at the foot of the cladding",
+"mat": "concrete_clad",
+"grade": "C",
+"n": 2,
+"tri": 44
+},
+{
+"name": "kerb at the foot of the cladding",
+"mat": "concrete_clad",
+"grade": "C",
+"n": 2,
+"tri": 44
+},
+{
+"name": "kerb at the foot of the cladding",
+"mat": "concrete_clad",
+"grade": "C",
+"n": 2,
+"tri": 44
+},
+{
+"name": "ring table, top plate segment",
+"mat": "steel",
+"grade": "D",
+"n": 20,
+"tri": 52
+},
+{
+"name": "ring table, bottom plate segment",
+"mat": "paint_grey",
+"grade": "D",
+"n": 20,
+"tri": 52
+},
+{
+"name": "ring table, outer web with inspection holes",
+"mat": "paint_grey",
+"grade": "D",
+"n": 20,
+"tri": 284
+},
+{
+"name": "ring table, inner web",
+"mat": "steel",
+"grade": "D",
+"n": 20,
+"tri": 52
+},
+{
+"name": "inspection hole rim",
+"mat": "steel",
+"grade": "D",
+"n": 40,
+"tri": 192
+},
+{
+"name": "inspection hole cover",
+"mat": "galv",
+"grade": "D",
+"n": 14,
+"tri": 384
+},
+{
+"name": "cover bolt",
+"mat": "galv",
+"grade": "D",
+"n": 84,
+"tri": 84
+},
+{
+"name": "ring table stiffener",
+"mat": "paint_grey",
+"grade": "D",
+"n": 20,
+"tri": 28
+},
+{
+"name": "ring table short stiffener",
+"mat": "paint_grey",
+"grade": "D",
+"n": 80,
+"tri": 16
+},
+{
+"name": "inner web stiffener",
+"mat": "steel",
+"grade": "D",
+"n": 80,
+"tri": 12
+},
+{
+"name": "ring table diaphragm",
+"mat": "paint_grey",
+"grade": "D",
+"n": 20,
+"tri": 128
+},
+{
+"name": "splice plate",
+"mat": "paint_grey",
+"grade": "D",
+"n": 20,
+"tri": 44
+},
+{
+"name": "splice bolt",
+"mat": "galv",
+"grade": "D",
+"n": 720,
+"tri": 108
+},
+{
+"name": "ring table weld bead",
+"mat": "weld",
+"grade": "D",
+"n": 2,
+"tri": 2240
+},
+{
+"name": "scorch plate inside the ring",
+"mat": "bell_hot",
+"grade": "D",
+"n": 40,
+"tri": 52
+},
+{
+"name": "scorch plate bolt",
+"mat": "forged",
+"grade": "D",
+"n": 320,
+"tri": 84
+},
+{
+"name": "leg, box column",
+"mat": "paint_grey",
+"grade": "D",
+"n": 8,
+"tri": 32
+},
+{
+"name": "leg base plate",
+"mat": "steel",
+"grade": "D",
+"n": 8,
+"tri": 44
+},
+{
+"name": "leg footing block",
+"mat": "concrete",
+"grade": "D",
+"n": 8,
+"tri": 44
+},
+{
+"name": "anchor bolt",
+"mat": "galv",
+"grade": "D",
+"n": 64,
+"tri": 84
+},
+{
+"name": "leg foot gusset",
+"mat": "paint_grey",
+"grade": "D",
+"n": 96,
+"tri": 16
+},
+{
+"name": "leg stiffener band",
+"mat": "paint_grey",
+"grade": "D",
+"n": 80,
+"tri": 64
+},
+{
+"name": "wear plate on a leg",
+"mat": "bell_hot",
+"grade": "D",
+"n": 72,
+"tri": 44
+},
+{
+"name": "wear plate bolt",
+"mat": "forged",
+"grade": "D",
+"n": 432,
+"tri": 84
+},
+{
+"name": "head beam over the legs",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 176
+},
+{
+"name": "head beam across the tunnel",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 176
+},
+{
+"name": "head beam stiffener",
+"mat": "paint_grey",
+"grade": "D",
+"n": 68,
+"tri": 88
+},
+{
+"name": "head beam end plate",
+"mat": "steel",
+"grade": "D",
+"n": 4,
+"tri": 44
+},
+{
+"name": "end plate bolt",
+"mat": "galv",
+"grade": "D",
+"n": 40,
+"tri": 84
+},
+{
+"name": "cross brace, tube with flat ends",
+"mat": "paint_grey",
+"grade": "D",
+"n": 24,
+"tri": 184
+},
+{
+"name": "cross brace, tube with flat ends",
+"mat": "paint_grey",
+"grade": "D",
+"n": 12,
+"tri": 184
+},
+{
+"name": "brace bolt",
+"mat": "galv",
+"grade": "D",
+"n": 288,
+"tri": 84
+},
+{
+"name": "brace gusset plate",
+"mat": "paint_grey",
+"grade": "D",
+"n": 72,
+"tri": 44
+},
+{
+"name": "hold-down base block",
+"mat": "cast",
+"grade": "D",
+"n": 20,
+"tri": 84
+},
+{
+"name": "hold-down base bolt",
+"mat": "galv",
+"grade": "D",
+"n": 120,
+"tri": 84
+},
+{
+"name": "hold-down cheek plate",
+"mat": "forged",
+"grade": "D",
+"n": 40,
+"tri": 156
+},
+{
+"name": "cheek plate gusset",
+"mat": "forged",
+"grade": "D",
+"n": 80,
+"tri": 44
+},
+{
+"name": "hold-down pivot pin",
+"mat": "machined",
+"grade": "D",
+"n": 20,
+"tri": 432
+},
+{
+"name": "pivot pin keeper",
+"mat": "steel",
+"grade": "D",
+"n": 40,
+"tri": 44
+},
+{
+"name": "keeper screw",
+"mat": "galv",
+"grade": "D",
+"n": 40,
+"tri": 84
+},
+{
+"name": "hold-down arm",
+"mat": "cast",
+"grade": "D",
+"n": 20,
+"tri": 200
+},
+{
+"name": "hold-down pad",
+"mat": "machined",
+"grade": "D",
+"n": 20,
+"tri": 44
+},
+{
+"name": "pad screw",
+"mat": "steel",
+"grade": "D",
+"n": 80,
+"tri": 84
+},
+{
+"name": "hold-down cylinder",
+"mat": "paint_grey",
+"grade": "D",
+"n": 20,
+"tri": 480
+},
+{
+"name": "cylinder rod",
+"mat": "machined",
+"grade": "D",
+"n": 20,
+"tri": 156
+},
+{
+"name": "cylinder tie bolt",
+"mat": "steel",
+"grade": "D",
+"n": 80,
+"tri": 84
+},
+{
+"name": "hold-down hose",
+"mat": "braid",
+"grade": "D",
+"n": 20,
+"tri": 224
+},
+{
+"name": "hose end nut",
+"mat": "brass",
+"grade": "D",
+"n": 40,
+"tri": 48
+},
+{
+"name": "hold-down hose",
+"mat": "rubber",
+"grade": "D",
+"n": 20,
+"tri": 224
+},
+{
+"name": "hose end nut",
+"mat": "brass",
+"grade": "D",
+"n": 40,
+"tri": 48
+},
+{
+"name": "position switch box",
+"mat": "plate",
+"grade": "D",
+"n": 20,
+"tri": 120
+},
+{
+"name": "switch cable",
+"mat": "cable",
+"grade": "D",
+"n": 20,
+"tri": 96
+},
+{
+"name": "arm return spring",
+"mat": "steel",
+"grade": "D",
+"n": 40,
+"tri": 700
+},
+{
+"name": "leaning tray, back sheet",
+"mat": "paint_black",
+"grade": "B",
+"n": 20,
+"tri": 44
+},
+{
+"name": "leaning tray rim, upright",
+"mat": "galv",
+"grade": "B",
+"n": 40,
+"tri": 44
+},
+{
+"name": "leaning tray rim, level",
+"mat": "galv",
+"grade": "B",
+"n": 40,
+"tri": 44
+},
+{
+"name": "leaning tray rib",
+"mat": "paint_black",
+"grade": "B",
+"n": 120,
+"tri": 44
+},
+{
+"name": "leaning tray cross bar",
+"mat": "paint_black",
+"grade": "C",
+"n": 40,
+"tri": 44
+},
+{
+"name": "leaning tray screw",
+"mat": "galv",
+"grade": "C",
+"n": 160,
+"tri": 84
+},
+{
+"name": "leaning tray hinge",
+"mat": "forged",
+"grade": "D",
+"n": 40,
+"tri": 124
+},
+{
+"name": "leaning tray stay",
+"mat": "steel",
+"grade": "D",
+"n": 40,
+"tri": 64
+},
+{
+"name": "scorched finger plate between the arms",
+"mat": "bell_hot",
+"grade": "D",
+"n": 20,
+"tri": 28
+},
+{
+"name": "finger plate screw",
+"mat": "forged",
+"grade": "D",
+"n": 120,
+"tri": 84
+},
+{
+"name": "deck plate with small holes",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 4,
+"tri": 676
+},
+{
+"name": "deck weld line",
+"mat": "weld",
+"grade": "B",
+"n": 4,
+"tri": 12
+},
+{
+"name": "deck plate with small holes",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 4,
+"tri": 964
+},
+{
+"name": "deck weld line",
+"mat": "weld",
+"grade": "B",
+"n": 4,
+"tri": 12
+},
+{
+"name": "deck plate with small holes",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 4,
+"tri": 1756
+},
+{
+"name": "deck weld line",
+"mat": "weld",
+"grade": "B",
+"n": 4,
+"tri": 12
+},
+{
+"name": "deck plate with small holes",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 4,
+"tri": 1756
+},
+{
+"name": "deck weld line",
+"mat": "weld",
+"grade": "B",
+"n": 4,
+"tri": 12
+},
+{
+"name": "deck plate with small holes",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 4,
+"tri": 964
+},
+{
+"name": "deck weld line",
+"mat": "weld",
+"grade": "B",
+"n": 4,
+"tri": 12
+},
+{
+"name": "deck plate with small holes",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 4,
+"tri": 676
+},
+{
+"name": "deck weld line",
+"mat": "weld",
+"grade": "B",
+"n": 4,
+"tri": 12
+},
+{
+"name": "deck joist",
+"mat": "paint_grey",
+"grade": "D",
+"n": 60,
+"tri": 44
+},
+{
+"name": "deck corner post",
+"mat": "paint_grey",
+"grade": "D",
+"n": 12,
+"tri": 32
+},
+{
+"name": "deck edge beam",
+"mat": "paint_grey",
+"grade": "D",
+"n": 4,
+"tri": 28
+},
+{
+"name": "deck edge kerb",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 16,
+"tri": 44
+},
+{
+"name": "kerb bolt",
+"mat": "galv",
+"grade": "C",
+"n": 48,
+"tri": 84
+},
+{
+"name": "hand rail post",
+"mat": "galv",
+"grade": "C",
+"n": 16,
+"tri": 244
+},
+{
+"name": "hand rail",
+"mat": "galv",
+"grade": "C",
+"n": 8,
+"tri": 40
+},
+{
+"name": "kick plate",
+"mat": "galv",
+"grade": "C",
+"n": 4,
+"tri": 44
+},
+{
+"name": "rail post bolt",
+"mat": "galv",
+"grade": "C",
+"n": 64,
+"tri": 84
+},
+{
+"name": "housing, long flush plate",
+"mat": "paint_grey",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "housing side return",
+"mat": "paint_grey",
+"grade": "B",
+"n": 2,
+"tri": 44
+},
+{
+"name": "housing foot closer",
+"mat": "paint_grey",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "housing stiffener behind the plate",
+"mat": "galv",
+"grade": "D",
+"n": 9,
+"tri": 28
+},
+{
+"name": "housing plate screw",
+"mat": "galv",
+"grade": "C",
+"n": 56,
+"tri": 84
+},
+{
+"name": "housing edge angle",
+"mat": "galv",
+"grade": "C",
+"n": 2,
+"tri": 20
+},
+{
+"name": "bare patch where paint has peeled",
+"mat": "rust",
+"grade": "B",
+"n": 1,
+"tri": 1336
+},
+{
+"name": "bare patch where paint has peeled",
+"mat": "galv",
+"grade": "B",
+"n": 1,
+"tri": 1048
+},
+{
+"name": "stain run on a housing",
+"mat": "rust",
+"grade": "B",
+"n": 1,
+"tri": 416
+},
+{
+"name": "stain run on a housing",
+"mat": "soil",
+"grade": "B",
+"n": 1,
+"tri": 288
+},
+{
+"name": "upright return bend beside the flush plate",
+"mat": "paint_grey",
+"grade": "C",
+"n": 2,
+"tri": 44
+},
+{
+"name": "housing door leaf",
+"mat": "paint_grey",
+"grade": "B",
+"n": 1,
+"tri": 12
+},
+{
+"name": "housing upper sloping plate",
+"mat": "galv",
+"grade": "B",
+"n": 1,
+"tri": 12
+},
+{
+"name": "housing side plate",
+"mat": "paint_grey",
+"grade": "B",
+"n": 1,
+"tri": 20
+},
+{
+"name": "housing upper side plate",
+"mat": "paint_grey",
+"grade": "B",
+"n": 1,
+"tri": 12
+},
+{
+"name": "stain run on a housing",
+"mat": "rust",
+"grade": "B",
+"n": 1,
+"tri": 352
+},
+{
+"name": "bare patch where paint has peeled",
+"mat": "rust",
+"grade": "B",
+"n": 1,
+"tri": 540
+},
+{
+"name": "housing door leaf",
+"mat": "paint_grey",
+"grade": "B",
+"n": 1,
+"tri": 12
+},
+{
+"name": "housing upper sloping plate",
+"mat": "galv",
+"grade": "B",
+"n": 1,
+"tri": 12
+},
+{
+"name": "housing side plate",
+"mat": "paint_grey",
+"grade": "B",
+"n": 1,
+"tri": 20
+},
+{
+"name": "housing upper side plate",
+"mat": "paint_grey",
+"grade": "B",
+"n": 1,
+"tri": 12
+},
+{
+"name": "stain run on a housing",
+"mat": "rust",
+"grade": "B",
+"n": 1,
+"tri": 352
+},
+{
+"name": "bare patch where paint has peeled",
+"mat": "rust",
+"grade": "B",
+"n": 1,
+"tri": 568
+},
+{
+"name": "housing roof plate",
+"mat": "rust",
+"grade": "B",
+"n": 1,
+"tri": 12
+},
+{
+"name": "housing centre seam strip",
+"mat": "galv",
+"grade": "B",
+"n": 1,
+"tri": 44
+},
+{
+"name": "housing round fitting",
+"mat": "steel",
+"grade": "B",
+"n": 1,
+"tri": 288
+},
+{
+"name": "door hinge",
+"mat": "forged",
+"grade": "C",
+"n": 6,
+"tri": 124
+},
+{
+"name": "housing leaf screw",
+"mat": "galv",
+"grade": "C",
+"n": 16,
+"tri": 84
+},
+{
+"name": "housing roof rib",
+"mat": "rust",
+"grade": "C",
+"n": 5,
+"tri": 44
+},
+{
+"name": "roof lifting eye",
+"mat": "forged",
+"grade": "C",
+"n": 4,
+"tri": 212
+},
+{
+"name": "housing frame post",
+"mat": "galv",
+"grade": "D",
+"n": 4,
+"tri": 32
+},
+{
+"name": "housing frame rail",
+"mat": "galv",
+"grade": "D",
+"n": 8,
+"tri": 32
+},
+{
+"name": "white bracket with round holes toward the hull",
+"mat": "paint_white",
+"grade": "B",
+"n": 2,
+"tri": 248
+},
+{
+"name": "pipe inside the housing",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 392
+},
+{
+"name": "housing pipe flange",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 768
+},
+{
+"name": "housing pipe flange bolts",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 3648
+},
+{
+"name": "housing pipe clamp",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 736
+},
+{
+"name": "pipe inside the housing",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 392
+},
+{
+"name": "housing pipe flange",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 768
+},
+{
+"name": "housing pipe flange bolts",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 3648
+},
+{
+"name": "housing pipe clamp",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 736
+},
+{
+"name": "pipe inside the housing",
+"mat": "insul",
+"grade": "D",
+"n": 1,
+"tri": 392
+},
+{
+"name": "housing pipe flange",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 768
+},
+{
+"name": "housing pipe flange bolts",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 3648
+},
+{
+"name": "housing pipe clamp",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 736
+},
+{
+"name": "pipe inside the housing",
+"mat": "copper",
+"grade": "D",
+"n": 1,
+"tri": 392
+},
+{
+"name": "housing pipe flange",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 768
+},
+{
+"name": "housing pipe flange bolts",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 3648
+},
+{
+"name": "housing pipe clamp",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 736
+},
+{
+"name": "pipe inside the housing",
+"mat": "braid",
+"grade": "D",
+"n": 1,
+"tri": 392
+},
+{
+"name": "housing pipe flange",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 768
+},
+{
+"name": "housing pipe flange bolts",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 3648
+},
+{
+"name": "housing pipe clamp",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 736
+},
+{
+"name": "slotted hood, sloping cover",
+"mat": "paint_grey",
+"grade": "B",
+"n": 6,
+"tri": 88
+},
+{
+"name": "slotted hood divider",
+"mat": "paint_grey",
+"grade": "B",
+"n": 30,
+"tri": 44
+},
+{
+"name": "slotted hood grille bar",
+"mat": "paint_grey",
+"grade": "B",
+"n": 18,
+"tri": 44
+},
+{
+"name": "slotted hood dark back",
+"mat": "paint_black",
+"grade": "B",
+"n": 6,
+"tri": 44
+},
+{
+"name": "slotted hood fixing flange",
+"mat": "galv",
+"grade": "C",
+"n": 6,
+"tri": 132
+},
+{
+"name": "slotted hood bolt",
+"mat": "galv",
+"grade": "C",
+"n": 120,
+"tri": 84
+},
+{
+"name": "bare patch where paint has peeled",
+"mat": "rust",
+"grade": "B",
+"n": 6,
+"tri": 884
+},
+{
+"name": "stain run on a housing",
+"mat": "rust",
+"grade": "B",
+"n": 6,
+"tri": 384
+},
+{
+"name": "slotted hood sheet joint",
+"mat": "paint_grey",
+"grade": "C",
+"n": 12,
+"tri": 44
+},
+{
+"name": "horn hood at the deck edge",
+"mat": "paint_grey",
+"grade": "B",
+"n": 2,
+"tri": 36
+},
+{
+"name": "horn hood back plate",
+"mat": "paint_black",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "horn hood slat",
+"mat": "galv",
+"grade": "C",
+"n": 10,
+"tri": 44
+},
+{
+"name": "horn hood flange",
+"mat": "galv",
+"grade": "C",
+"n": 2,
+"tri": 44
+},
+{
+"name": "horn hood bolt",
+"mat": "galv",
+"grade": "C",
+"n": 10,
+"tri": 84
+},
+{
+"name": "foot door leaf",
+"mat": "paint_grey",
+"grade": "B",
+"n": 4,
+"tri": 44
+},
+{
+"name": "foot door frame",
+"mat": "galv",
+"grade": "B",
+"n": 4,
+"tri": 132
+},
+{
+"name": "foot door sill",
+"mat": "concrete",
+"grade": "C",
+"n": 4,
+"tri": 44
+},
+{
+"name": "door recess cheek",
+"mat": "concrete_clad",
+"grade": "B",
+"n": 4,
+"tri": 24
+},
+{
+"name": "door recess soffit",
+"mat": "paint_black",
+"grade": "C",
+"n": 4,
+"tri": 44
+},
+{
+"name": "dark lintel over a door",
+"mat": "paint_black",
+"grade": "B",
+"n": 4,
+"tri": 44
+},
+{
+"name": "lintel bolt",
+"mat": "rust",
+"grade": "C",
+"n": 36,
+"tri": 84
+},
+{
+"name": "foot door hinge",
+"mat": "forged",
+"grade": "B",
+"n": 12,
+"tri": 140
+},
+{
+"name": "foot door lever handle",
+"mat": "steel",
+"grade": "B",
+"n": 4,
+"tri": 172
+},
+{
+"name": "foot door latch rod",
+"mat": "galv",
+"grade": "C",
+"n": 4,
+"tri": 164
+},
+{
+"name": "foot door stiffener",
+"mat": "paint_grey",
+"grade": "C",
+"n": 8,
+"tri": 44
+},
+{
+"name": "foot door screw",
+"mat": "galv",
+"grade": "C",
+"n": 72,
+"tri": 84
+},
+{
+"name": "lamp over a door",
+"mat": "paint_grey",
+"grade": "B",
+"n": 4,
+"tri": 172
+},
+{
+"name": "lamp glass",
+"mat": "lamp",
+"grade": "B",
+"n": 4,
+"tri": 128
+},
+{
+"name": "bare patch where paint has peeled",
+"mat": "rust",
+"grade": "B",
+"n": 4,
+"tri": 740
+},
+{
+"name": "stain run on a housing",
+"mat": "soil",
+"grade": "B",
+"n": 4,
+"tri": 256
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "rust",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "rust",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "rust",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "rust",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "rust",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "rust",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "rust",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "rust",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "rust",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "rust",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "rust",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "rust",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "rust",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "rust",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "rust",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "rust",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "rust",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "rust",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "rust",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "rust",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "rust",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "rust",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "rust",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "rust",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "rust",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "rust",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "rust",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "rust",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall post",
+"mat": "paint_grey",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall post",
+"mat": "paint_grey",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall post",
+"mat": "paint_grey",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall post",
+"mat": "paint_grey",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall post",
+"mat": "paint_grey",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall post",
+"mat": "paint_grey",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall post",
+"mat": "paint_grey",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall post",
+"mat": "paint_grey",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall post",
+"mat": "paint_grey",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall post",
+"mat": "paint_grey",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "bell_hot",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "rust",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "rust",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "rust",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "rust",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "rust",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "rust",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "rust",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "rust",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "rust",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "rust",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "rust",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "rust",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "rust",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "rust",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "rust",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "rust",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "rust",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "rust",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "rust",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "rust",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "rust",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "rust",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "rust",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "rust",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "rust",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "rust",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "rust",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall panel, steel-faced",
+"mat": "rust",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall post",
+"mat": "paint_grey",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall post",
+"mat": "paint_grey",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall post",
+"mat": "paint_grey",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall post",
+"mat": "paint_grey",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall post",
+"mat": "paint_grey",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall post",
+"mat": "paint_grey",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall post",
+"mat": "paint_grey",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall post",
+"mat": "paint_grey",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall post",
+"mat": "paint_grey",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall post",
+"mat": "paint_grey",
+"grade": "D",
+"n": 1,
+"tri": 44
+},
+{
+"name": "tunnel wall bolt",
+"mat": "forged",
+"grade": "D",
+"n": 1344,
+"tri": 84
+},
+{
+"name": "tunnel lintel beam",
+"mat": "paint_grey",
+"grade": "D",
+"n": 8,
+"tri": 44
+},
+{
+"name": "lintel beam stiffener",
+"mat": "paint_grey",
+"grade": "D",
+"n": 80,
+"tri": 44
+},
+{
+"name": "tunnel roof plate",
+"mat": "bell_hot",
+"grade": "D",
+"n": 14,
+"tri": 44
+},
+{
+"name": "roof plate bolt",
+"mat": "forged",
+"grade": "D",
+"n": 112,
+"tri": 84
+},
+{
+"name": "tunnel mouth frame, head",
+"mat": "galv",
+"grade": "C",
+"n": 12,
+"tri": 44
+},
+{
+"name": "tunnel mouth frame, jamb",
+"mat": "galv",
+"grade": "C",
+"n": 24,
+"tri": 44
+},
+{
+"name": "mouth frame bolt",
+"mat": "rust",
+"grade": "C",
+"n": 288,
+"tri": 84
+},
+{
+"name": "deflector face plate",
+"mat": "bell_hot",
+"grade": "D",
+"n": 16,
+"tri": 36
+},
+{
+"name": "deflector seam bead",
+"mat": "weld",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "deflector face plate",
+"mat": "bell_hot",
+"grade": "D",
+"n": 16,
+"tri": 36
+},
+{
+"name": "deflector seam bead",
+"mat": "weld",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "deflector face plate",
+"mat": "bell_hot",
+"grade": "D",
+"n": 16,
+"tri": 36
+},
+{
+"name": "deflector seam bead",
+"mat": "weld",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "deflector face plate",
+"mat": "bell_hot",
+"grade": "D",
+"n": 16,
+"tri": 36
+},
+{
+"name": "deflector seam bead",
+"mat": "weld",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "deflector face plate",
+"mat": "bell_hot",
+"grade": "D",
+"n": 16,
+"tri": 36
+},
+{
+"name": "deflector seam bead",
+"mat": "weld",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "deflector face plate",
+"mat": "bell_hot",
+"grade": "D",
+"n": 16,
+"tri": 36
+},
+{
+"name": "deflector seam bead",
+"mat": "weld",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "deflector face plate",
+"mat": "bell_hot",
+"grade": "D",
+"n": 16,
+"tri": 36
+},
+{
+"name": "deflector seam bead",
+"mat": "weld",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "deflector face plate",
+"mat": "bell_hot",
+"grade": "D",
+"n": 16,
+"tri": 36
+},
+{
+"name": "deflector seam bead",
+"mat": "weld",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "deflector face plate",
+"mat": "bell_hot",
+"grade": "D",
+"n": 16,
+"tri": 36
+},
+{
+"name": "deflector seam bead",
+"mat": "weld",
+"grade": "D",
+"n": 2,
+"tri": 12
+},
+{
+"name": "deflector plate bolt",
+"mat": "forged",
+"grade": "D",
+"n": 864,
+"tri": 84
+},
+{
+"name": "deflector ridge cap",
+"mat": "cast",
+"grade": "D",
+"n": 8,
+"tri": 20
+},
+{
+"name": "ridge cap bolt",
+"mat": "forged",
+"grade": "D",
+"n": 24,
+"tri": 84
+},
+{
+"name": "deflector frame web with holes",
+"mat": "paint_grey",
+"grade": "D",
+"n": 18,
+"tri": 480
+},
+{
+"name": "deflector cross tube",
+"mat": "galv",
+"grade": "D",
+"n": 16,
+"tri": 96
+},
+{
+"name": "tunnel floor slab",
+"mat": "concrete",
+"grade": "D",
+"n": 24,
+"tri": 44
+},
+{
+"name": "water ring header",
+"mat": "galv",
+"grade": "D",
+"n": 12,
+"tri": 248
+},
+{
+"name": "ring header flange",
+"mat": "machined",
+"grade": "D",
+"n": 12,
+"tri": 768
+},
+{
+"name": "ring header flange bolts",
+"mat": "galv",
+"grade": "D",
+"n": 12,
+"tri": 4560
+},
+{
+"name": "ring header clamp",
+"mat": "galv",
+"grade": "D",
+"n": 24,
+"tri": 736
+},
+{
+"name": "ring header hanger",
+"mat": "galv",
+"grade": "D",
+"n": 16,
+"tri": 172
+},
+{
+"name": "short hanger from a head beam",
+"mat": "galv",
+"grade": "D",
+"n": 8,
+"tri": 124
+},
+{
+"name": "spray pipe",
+"mat": "galv",
+"grade": "D",
+"n": 36,
+"tri": 140
+},
+{
+"name": "spray nozzle",
+"mat": "brass",
+"grade": "D",
+"n": 36,
+"tri": 208
+},
+{
+"name": "water main",
+"mat": "paint_grey",
+"grade": "D",
+"n": 1,
+"tri": 192
+},
+{
+"name": "water main flange",
+"mat": "machined",
+"grade": "D",
+"n": 5,
+"tri": 768
+},
+{
+"name": "water main flange bolts",
+"mat": "galv",
+"grade": "D",
+"n": 5,
+"tri": 5472
+},
+{
+"name": "water main cradle",
+"mat": "paint_grey",
+"grade": "D",
+"n": 6,
+"tri": 280
+},
+{
+"name": "water riser",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 832
+},
+{
+"name": "riser flange",
+"mat": "machined",
+"grade": "D",
+"n": 4,
+"tri": 768
+},
+{
+"name": "riser flange bolts",
+"mat": "galv",
+"grade": "D",
+"n": 4,
+"tri": 3648
+},
+{
+"name": "riser valve",
+"mat": "red",
+"grade": "D",
+"n": 1,
+"tri": 612
+},
+{
+"name": "valve handwheel",
+"mat": "red",
+"grade": "D",
+"n": 1,
+"tri": 504
+},
+{
+"name": "riser clamp",
+"mat": "galv",
+"grade": "D",
+"n": 4,
+"tri": 736
+},
+{
+"name": "water riser",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 832
+},
+{
+"name": "riser flange",
+"mat": "machined",
+"grade": "D",
+"n": 4,
+"tri": 768
+},
+{
+"name": "riser flange bolts",
+"mat": "galv",
+"grade": "D",
+"n": 4,
+"tri": 3648
+},
+{
+"name": "riser valve",
+"mat": "red",
+"grade": "D",
+"n": 1,
+"tri": 612
+},
+{
+"name": "valve handwheel",
+"mat": "red",
+"grade": "D",
+"n": 1,
+"tri": 504
+},
+{
+"name": "riser clamp",
+"mat": "galv",
+"grade": "D",
+"n": 4,
+"tri": 736
+},
+{
+"name": "deflector spray branch",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 288
+},
+{
+"name": "spray branch nozzle",
+"mat": "brass",
+"grade": "D",
+"n": 1,
+"tri": 128
+},
+{
+"name": "deflector spray branch",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 288
+},
+{
+"name": "spray branch nozzle",
+"mat": "brass",
+"grade": "D",
+"n": 1,
+"tri": 128
+},
+{
+"name": "deflector spray branch",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 288
+},
+{
+"name": "spray branch nozzle",
+"mat": "brass",
+"grade": "D",
+"n": 1,
+"tri": 128
+},
+{
+"name": "water main",
+"mat": "paint_grey",
+"grade": "D",
+"n": 1,
+"tri": 192
+},
+{
+"name": "water main flange",
+"mat": "machined",
+"grade": "D",
+"n": 5,
+"tri": 768
+},
+{
+"name": "water main flange bolts",
+"mat": "galv",
+"grade": "D",
+"n": 5,
+"tri": 5472
+},
+{
+"name": "water main cradle",
+"mat": "paint_grey",
+"grade": "D",
+"n": 6,
+"tri": 280
+},
+{
+"name": "water riser",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 832
+},
+{
+"name": "riser flange",
+"mat": "machined",
+"grade": "D",
+"n": 4,
+"tri": 768
+},
+{
+"name": "riser flange bolts",
+"mat": "galv",
+"grade": "D",
+"n": 4,
+"tri": 3648
+},
+{
+"name": "riser valve",
+"mat": "red",
+"grade": "D",
+"n": 1,
+"tri": 612
+},
+{
+"name": "valve handwheel",
+"mat": "red",
+"grade": "D",
+"n": 1,
+"tri": 504
+},
+{
+"name": "riser clamp",
+"mat": "galv",
+"grade": "D",
+"n": 4,
+"tri": 736
+},
+{
+"name": "water riser",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 832
+},
+{
+"name": "riser flange",
+"mat": "machined",
+"grade": "D",
+"n": 4,
+"tri": 768
+},
+{
+"name": "riser flange bolts",
+"mat": "galv",
+"grade": "D",
+"n": 4,
+"tri": 3648
+},
+{
+"name": "riser valve",
+"mat": "red",
+"grade": "D",
+"n": 1,
+"tri": 612
+},
+{
+"name": "valve handwheel",
+"mat": "red",
+"grade": "D",
+"n": 1,
+"tri": 504
+},
+{
+"name": "riser clamp",
+"mat": "galv",
+"grade": "D",
+"n": 4,
+"tri": 736
+},
+{
+"name": "deflector spray branch",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 288
+},
+{
+"name": "spray branch nozzle",
+"mat": "brass",
+"grade": "D",
+"n": 1,
+"tri": 128
+},
+{
+"name": "deflector spray branch",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 288
+},
+{
+"name": "spray branch nozzle",
+"mat": "brass",
+"grade": "D",
+"n": 1,
+"tri": 128
+},
+{
+"name": "deflector spray branch",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 288
+},
+{
+"name": "spray branch nozzle",
+"mat": "brass",
+"grade": "D",
+"n": 1,
+"tri": 128
+},
+{
+"name": "cable tray",
+"mat": "galv",
+"grade": "D",
+"n": 24,
+"tri": 528
+},
+{
+"name": "cable in a tray",
+"mat": "cable",
+"grade": "D",
+"n": 24,
+"tri": 120
+},
+{
+"name": "cable in a tray",
+"mat": "cable",
+"grade": "D",
+"n": 24,
+"tri": 108
+},
+{
+"name": "cable in a tray",
+"mat": "rubber",
+"grade": "D",
+"n": 24,
+"tri": 120
+},
+{
+"name": "cable in a tray",
+"mat": "red",
+"grade": "D",
+"n": 24,
+"tri": 108
+},
+{
+"name": "cable in a tray",
+"mat": "cable",
+"grade": "D",
+"n": 24,
+"tri": 108
+},
+{
+"name": "cable in a tray",
+"mat": "wire",
+"grade": "D",
+"n": 24,
+"tri": 84
+},
+{
+"name": "cable tie",
+"mat": "plastic",
+"grade": "D",
+"n": 72,
+"tri": 44
+},
+{
+"name": "tray bracket",
+"mat": "galv",
+"grade": "D",
+"n": 48,
+"tri": 88
+},
+{
+"name": "side room column",
+"mat": "paint_grey",
+"grade": "D",
+"n": 4,
+"tri": 44
+},
+{
+"name": "side room column foot",
+"mat": "steel",
+"grade": "D",
+"n": 4,
+"tri": 44
+},
+{
+"name": "column foot bolt",
+"mat": "galv",
+"grade": "D",
+"n": 16,
+"tri": 84
+},
+{
+"name": "side room cross beam",
+"mat": "paint_grey",
+"grade": "D",
+"n": 3,
+"tri": 44
+},
+{
+"name": "side room column",
+"mat": "paint_grey",
+"grade": "D",
+"n": 3,
+"tri": 44
+},
+{
+"name": "side room column foot",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 44
+},
+{
+"name": "column foot bolt",
+"mat": "galv",
+"grade": "D",
+"n": 12,
+"tri": 84
+},
+{
+"name": "side room cross beam",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 44
+},
+{
+"name": "side room joist",
+"mat": "paint_grey",
+"grade": "D",
+"n": 12,
+"tri": 44
+},
+{
+"name": "side room floor grating",
+"mat": "galv",
+"grade": "D",
+"n": 16,
+"tri": 360
+},
+{
+"name": "instrument cabinet",
+"mat": "paint_grey",
+"grade": "D",
+"n": 4,
+"tri": 352
+},
+{
+"name": "side room column",
+"mat": "paint_grey",
+"grade": "D",
+"n": 4,
+"tri": 44
+},
+{
+"name": "side room column foot",
+"mat": "steel",
+"grade": "D",
+"n": 4,
+"tri": 44
+},
+{
+"name": "column foot bolt",
+"mat": "galv",
+"grade": "D",
+"n": 16,
+"tri": 84
+},
+{
+"name": "side room cross beam",
+"mat": "paint_grey",
+"grade": "D",
+"n": 3,
+"tri": 44
+},
+{
+"name": "side room column",
+"mat": "paint_grey",
+"grade": "D",
+"n": 3,
+"tri": 44
+},
+{
+"name": "side room column foot",
+"mat": "steel",
+"grade": "D",
+"n": 3,
+"tri": 44
+},
+{
+"name": "column foot bolt",
+"mat": "galv",
+"grade": "D",
+"n": 12,
+"tri": 84
+},
+{
+"name": "side room cross beam",
+"mat": "paint_grey",
+"grade": "D",
+"n": 2,
+"tri": 44
+},
+{
+"name": "side room joist",
+"mat": "paint_grey",
+"grade": "D",
+"n": 12,
+"tri": 44
+},
+{
+"name": "side room floor grating",
+"mat": "galv",
+"grade": "D",
+"n": 16,
+"tri": 360
+},
+{
+"name": "instrument cabinet",
+"mat": "paint_grey",
+"grade": "D",
+"n": 4,
+"tri": 352
+},
+{
+"name": "ladder",
+"mat": "yellow",
+"grade": "D",
+"n": 3,
+"tri": 1080
+},
+{
+"name": "ladder hoop",
+"mat": "yellow",
+"grade": "D",
+"n": 30,
+"tri": 164
+},
+{
+"name": "ladder hoop strap",
+"mat": "yellow",
+"grade": "D",
+"n": 15,
+"tri": 44
+},
+{
+"name": "ladder bracket",
+"mat": "yellow",
+"grade": "D",
+"n": 30,
+"tri": 44
+},
+{
+"name": "junction box",
+"mat": "plate",
+"grade": "D",
+"n": 16,
+"tri": 88
+},
+{
+"name": "junction box screw",
+"mat": "steel",
+"grade": "D",
+"n": 64,
+"tri": 84
+},
+{
+"name": "conduit from a junction box",
+"mat": "galv",
+"grade": "D",
+"n": 48,
+"tri": 128
+},
+{
+"name": "conduit strap",
+"mat": "galv",
+"grade": "D",
+"n": 32,
+"tri": 44
+},
+{
+"name": "lamp on the cladding",
+"mat": "paint_grey",
+"grade": "B",
+"n": 6,
+"tri": 242
+},
+{
+"name": "lamp lens on the cladding",
+"mat": "lamp",
+"grade": "B",
+"n": 6,
+"tri": 44
+},
+{
+"name": "warning plate",
+"mat": "paint_white",
+"grade": "B",
+"n": 8,
+"tri": 44
+},
+{
+"name": "warning plate stripe",
+"mat": "paint_black",
+"grade": "C",
+"n": 16,
+"tri": 12
+},
+{
+"name": "warning plate sign",
+"mat": "red",
+"grade": "C",
+"n": 8,
+"tri": 8
+},
+{
+"name": "warning plate screw",
+"mat": "steel",
+"grade": "C",
+"n": 32,
+"tri": 84
+},
+{
+"name": "chain post",
+"mat": "galv",
+"grade": "B",
+"n": 32,
+"tri": 400
+},
+{
+"name": "chain post cap",
+"mat": "steel",
+"grade": "B",
+"n": 32,
+"tri": 160
+},
+{
+"name": "chain post foot plate",
+"mat": "galv",
+"grade": "C",
+"n": 32,
+"tri": 44
+},
+{
+"name": "chain post anchor bolt",
+"mat": "galv",
+"grade": "C",
+"n": 128,
+"tri": 84
+},
+{
+"name": "chain eye",
+"mat": "galv",
+"grade": "B",
+"n": 64,
+"tri": 144
+},
+{
+"name": "white tape band on a post",
+"mat": "paint_white",
+"grade": "B",
+"n": 11,
+"tri": 160
+},
+{
+"name": "chain link",
+"mat": "rust",
+"grade": "B",
+"n": 896,
+"tri": 160
+},
+{
+"name": "loose cable on the ground",
+"mat": "cable",
+"grade": "B",
+"n": 1,
+"tri": 456
+},
+{
+"name": "loose cable on the ground",
+"mat": "cable",
+"grade": "B",
+"n": 1,
+"tri": 456
+},
+{
+"name": "loose cable on the ground",
+"mat": "cable",
+"grade": "B",
+"n": 1,
+"tri": 456
+},
+{
+"name": "loose cable on the ground",
+"mat": "cable",
+"grade": "B",
+"n": 1,
+"tri": 432
+},
+{
+"name": "drain channel",
+"mat": "concrete_new",
+"grade": "D",
+"n": 30,
+"tri": 28
+},
+{
+"name": "drain grating",
+"mat": "forged",
+"grade": "D",
+"n": 30,
+"tri": 360
+},
+{
+"name": "connection hood side plate",
+"mat": "steel",
+"grade": "B",
+"n": 4,
+"tri": 24
+},
+{
+"name": "connection hood back plate",
+"mat": "steel",
+"grade": "B",
+"n": 2,
+"tri": 44
+},
+{
+"name": "connection hood sloping plate",
+"mat": "galv",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "connection hood roof",
+"mat": "rust",
+"grade": "B",
+"n": 2,
+"tri": 44
+},
+{
+"name": "connection hood roof lip",
+"mat": "rust",
+"grade": "B",
+"n": 2,
+"tri": 44
+},
+{
+"name": "bare patch where paint has peeled",
+"mat": "rust",
+"grade": "B",
+"n": 2,
+"tri": 876
+},
+{
+"name": "stain run on a housing",
+"mat": "rust",
+"grade": "B",
+"n": 2,
+"tri": 480
+},
+{
+"name": "hood roof rail post",
+"mat": "galv",
+"grade": "B",
+"n": 16,
+"tri": 76
+},
+{
+"name": "hood roof rail",
+"mat": "galv",
+"grade": "B",
+"n": 8,
+"tri": 32
+},
+{
+"name": "connection hood door",
+"mat": "paint_grey",
+"grade": "B",
+"n": 2,
+"tri": 44
+},
+{
+"name": "connection hood door hinge",
+"mat": "forged",
+"grade": "C",
+"n": 6,
+"tri": 108
+},
+{
+"name": "connection hood screw",
+"mat": "galv",
+"grade": "C",
+"n": 52,
+"tri": 84
+},
+{
+"name": "connection plate carrier",
+"mat": "paint_white",
+"grade": "C",
+"n": 2,
+"tri": 296
+},
+{
+"name": "connection pipe",
+"mat": "insul",
+"grade": "D",
+"n": 2,
+"tri": 576
+},
+{
+"name": "connection pipe flange",
+"mat": "machined",
+"grade": "D",
+"n": 2,
+"tri": 768
+},
+{
+"name": "connection pipe flange bolts",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 4560
+},
+{
+"name": "connection hose",
+"mat": "braid",
+"grade": "D",
+"n": 2,
+"tri": 480
+},
+{
+"name": "connection hose clamp",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 736
+},
+{
+"name": "connection hose",
+"mat": "braid",
+"grade": "D",
+"n": 2,
+"tri": 480
+},
+{
+"name": "connection hose clamp",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 736
+},
+{
+"name": "carrier slide rail",
+"mat": "machined",
+"grade": "D",
+"n": 4,
+"tri": 44
+},
+{
+"name": "carrier push cylinder",
+"mat": "paint_grey",
+"grade": "D",
+"n": 4,
+"tri": 304
+},
+{
+"name": "hood frame post",
+"mat": "galv",
+"grade": "D",
+"n": 8,
+"tri": 32
+},
+{
+"name": "hood frame rail",
+"mat": "galv",
+"grade": "D",
+"n": 12,
+"tri": 32
+},
+{
+"name": "sloping cover below the hood",
+"mat": "paint_white",
+"grade": "B",
+"n": 2,
+"tri": 12
+},
+{
+"name": "sloping cover cheek",
+"mat": "paint_white",
+"grade": "B",
+"n": 4,
+"tri": 12
+},
+{
+"name": "sloping cover rib",
+"mat": "paint_white",
+"grade": "C",
+"n": 6,
+"tri": 12
+},
+{
+"name": "bare patch where paint has peeled",
+"mat": "rust",
+"grade": "B",
+"n": 2,
+"tri": 1480
+}
+]

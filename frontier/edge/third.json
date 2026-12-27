@@ -1,0 +1,86 @@
+{
+"what": "third method, third.py: finite elements along the hull, Sanders shell, pressure that follows the wall; elastic",
+"label": "computed",
+"rows": [
+{
+"dent_walls": 1.0,
+"bar": 0.0,
+"seams": 0.2494,
+"waves": 19,
+"alone": 0.3052,
+"neighbours_pct": -18.3,
+"stress_beside_seam_MPa": 66,
+"hoop_pull_MPa": 0
+},
+{
+"dent_walls": 1.0,
+"bar": 1.0,
+"seams": 0.7705,
+"waves": 11,
+"alone": 0.8055,
+"neighbours_pct": -4.4,
+"stress_beside_seam_MPa": 403,
+"hoop_pull_MPa": 113
+},
+{
+"dent_walls": 1.0,
+"bar": 2.0,
+"seams": 0.8737,
+"waves": 8,
+"alone": 0.8837,
+"neighbours_pct": -1.1,
+"stress_beside_seam_MPa": 704,
+"hoop_pull_MPa": 227
+},
+{
+"dent_walls": 1.0,
+"bar": 6.0,
+"seams": 0.9693,
+"waves": 9,
+"alone": 0.978,
+"neighbours_pct": -0.9,
+"stress_beside_seam_MPa": 1645,
+"hoop_pull_MPa": 680
+},
+{
+"dent_walls": 2.0,
+"bar": 0.0,
+"seams": 0.1532,
+"waves": 15,
+"alone": 0.2361,
+"neighbours_pct": -35.1,
+"stress_beside_seam_MPa": 64,
+"hoop_pull_MPa": 0
+},
+{
+"dent_walls": 2.0,
+"bar": 1.0,
+"seams": 0.6323,
+"waves": 10,
+"alone": 0.7556,
+"neighbours_pct": -16.3,
+"stress_beside_seam_MPa": 423,
+"hoop_pull_MPa": 113
+},
+{
+"dent_walls": 2.0,
+"bar": 2.0,
+"seams": 0.7679,
+"waves": 7,
+"alone": 0.8256,
+"neighbours_pct": -7.0,
+"stress_beside_seam_MPa": 721,
+"hoop_pull_MPa": 227
+},
+{
+"dent_walls": 2.0,
+"bar": 3.0,
+"seams": 0.8309,
+"waves": 6,
+"alone": 0.8661,
+"neighbours_pct": -4.1,
+"stress_beside_seam_MPa": 1003,
+"hoop_pull_MPa": 340
+}
+]
+}

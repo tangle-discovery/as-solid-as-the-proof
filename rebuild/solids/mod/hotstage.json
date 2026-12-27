@@ -1,0 +1,2466 @@
+[
+{
+"name": "strut barrel, round tube",
+"mat": "steel",
+"grade": "B",
+"n": 40,
+"tri": 224
+},
+{
+"name": "strut lower cone, drawn long",
+"mat": "steel",
+"grade": "B",
+"n": 40,
+"tri": 336
+},
+{
+"name": "strut upper cone",
+"mat": "steel",
+"grade": "B",
+"n": 40,
+"tri": 224
+},
+{
+"name": "strut weld ring",
+"mat": "weld",
+"grade": "B",
+"n": 80,
+"tri": 560
+},
+{
+"name": "heat-stained band beside a strut weld",
+"mat": "bell",
+"grade": "B",
+"n": 40,
+"tri": 224
+},
+{
+"name": "heat-stained band beside a strut weld",
+"mat": "bell",
+"grade": "B",
+"n": 40,
+"tri": 224
+},
+{
+"name": "heat-stained band at the strut tip",
+"mat": "bell_hot",
+"grade": "B",
+"n": 40,
+"tri": 224
+},
+{
+"name": "heat-stained band at the strut tip",
+"mat": "bell_hot",
+"grade": "B",
+"n": 40,
+"tri": 224
+},
+{
+"name": "strut lengthwise seam",
+"mat": "weld",
+"grade": "C",
+"n": 40,
+"tri": 112
+},
+{
+"name": "strut drain plug",
+"mat": "forged",
+"grade": "B",
+"n": 120,
+"tri": 60
+},
+{
+"name": "strut socket, lower",
+"mat": "machined",
+"grade": "C",
+"n": 40,
+"tri": 288
+},
+{
+"name": "weld bead at the strut foot",
+"mat": "weld",
+"grade": "B",
+"n": 40,
+"tri": 392
+},
+{
+"name": "strut socket, upper",
+"mat": "machined",
+"grade": "C",
+"n": 40,
+"tri": 288
+},
+{
+"name": "weld bead at the strut head",
+"mat": "weld",
+"grade": "B",
+"n": 40,
+"tri": 392
+},
+{
+"name": "strut serial plate",
+"mat": "plate",
+"grade": "D",
+"n": 20,
+"tri": 80
+},
+{
+"name": "scrap of red tape",
+"mat": "red",
+"grade": "B",
+"n": 3,
+"tri": 68
+},
+{
+"name": "foot prong on the hull, slotted black casting",
+"mat": "paint_black",
+"grade": "B",
+"n": 40,
+"tri": 214
+},
+{
+"name": "foot head, pocketed casting",
+"mat": "paint_black",
+"grade": "B",
+"n": 20,
+"tri": 376
+},
+{
+"name": "foot cross bar",
+"mat": "paint_black",
+"grade": "B",
+"n": 20,
+"tri": 104
+},
+{
+"name": "foot back web, slotted",
+"mat": "paint_black",
+"grade": "C",
+"n": 20,
+"tri": 196
+},
+{
+"name": "foot middle rib",
+"mat": "paint_black",
+"grade": "C",
+"n": 20,
+"tri": 36
+},
+{
+"name": "fork lug at the strut tip",
+"mat": "forged",
+"grade": "C",
+"n": 80,
+"tri": 104
+},
+{
+"name": "fork pin",
+"mat": "machined",
+"grade": "C",
+"n": 40,
+"tri": 160
+},
+{
+"name": "fork pin nut",
+"mat": "machined",
+"grade": "C",
+"n": 40,
+"tri": 100
+},
+{
+"name": "lifting lug on the foot head",
+"mat": "forged",
+"grade": "C",
+"n": 40,
+"tri": 88
+},
+{
+"name": "foot bolt",
+"mat": "forged",
+"grade": "C",
+"n": 160,
+"tri": 228
+},
+{
+"name": "prong bolt",
+"mat": "forged",
+"grade": "C",
+"n": 400,
+"tri": 228
+},
+{
+"name": "cross bar bolt",
+"mat": "forged",
+"grade": "C",
+"n": 60,
+"tri": 228
+},
+{
+"name": "prong root doubler, stitched to the hull",
+"mat": "steel",
+"grade": "C",
+"n": 20,
+"tri": 88
+},
+{
+"name": "doubler weld stitch",
+"mat": "rust",
+"grade": "B",
+"n": 880,
+"tri": 12
+},
+{
+"name": "grey box between prongs",
+"mat": "galv",
+"grade": "B",
+"n": 8,
+"tri": 52
+},
+{
+"name": "grey box hull bracket",
+"mat": "galv",
+"grade": "C",
+"n": 8,
+"tri": 44
+},
+{
+"name": "grey box corner strip",
+"mat": "galv",
+"grade": "B",
+"n": 16,
+"tri": 44
+},
+{
+"name": "grey box screw",
+"mat": "machined",
+"grade": "B",
+"n": 160,
+"tri": 60
+},
+{
+"name": "tan block in the grey box",
+"mat": "insul",
+"grade": "B",
+"n": 8,
+"tri": 44
+},
+{
+"name": "grey box label",
+"mat": "paint_white",
+"grade": "B",
+"n": 8,
+"tri": 44
+},
+{
+"name": "top band, turned outer face",
+"mat": "steel",
+"grade": "B",
+"n": 10,
+"tri": 1996
+},
+{
+"name": "top band bottom lip",
+"mat": "machined",
+"grade": "B",
+"n": 10,
+"tri": 196
+},
+{
+"name": "top band seat flange",
+"mat": "machined",
+"grade": "C",
+"n": 10,
+"tri": 196
+},
+{
+"name": "top band inner angle",
+"mat": "steel",
+"grade": "C",
+"n": 10,
+"tri": 196
+},
+{
+"name": "top band inner angle",
+"mat": "steel",
+"grade": "C",
+"n": 10,
+"tri": 196
+},
+{
+"name": "top band butt weld",
+"mat": "weld",
+"grade": "C",
+"n": 10,
+"tri": 88
+},
+{
+"name": "top band ladder rib",
+"mat": "steel",
+"grade": "B",
+"n": 120,
+"tri": 180
+},
+{
+"name": "top band zigzag web",
+"mat": "steel",
+"grade": "B",
+"n": 60,
+"tri": 44
+},
+{
+"name": "top band zigzag web",
+"mat": "steel",
+"grade": "B",
+"n": 60,
+"tri": 44
+},
+{
+"name": "zigzag web rivet",
+"mat": "forged",
+"grade": "D",
+"n": 240,
+"tri": 60
+},
+{
+"name": "rivet of the triangle patch",
+"mat": "forged",
+"grade": "B",
+"n": 360,
+"tri": 60
+},
+{
+"name": "triangle patch backing plate",
+"mat": "machined",
+"grade": "D",
+"n": 20,
+"tri": 44
+},
+{
+"name": "splice strip under the lip",
+"mat": "steel",
+"grade": "B",
+"n": 20,
+"tri": 68
+},
+{
+"name": "lip bolt",
+"mat": "forged",
+"grade": "B",
+"n": 480,
+"tri": 228
+},
+{
+"name": "upper node block",
+"mat": "machined",
+"grade": "C",
+"n": 20,
+"tri": 100
+},
+{
+"name": "node block bolt",
+"mat": "forged",
+"grade": "B",
+"n": 140,
+"tri": 228
+},
+{
+"name": "node gusset plate inside the band",
+"mat": "steel",
+"grade": "D",
+"n": 40,
+"tri": 104
+},
+{
+"name": "node tie plate, inner",
+"mat": "steel",
+"grade": "D",
+"n": 20,
+"tri": 248
+},
+{
+"name": "node tie plate bolt",
+"mat": "forged",
+"grade": "D",
+"n": 160,
+"tri": 228
+},
+{
+"name": "ship seat pad",
+"mat": "brass",
+"grade": "D",
+"n": 40,
+"tri": 44
+},
+{
+"name": "seat pad screw",
+"mat": "machined",
+"grade": "D",
+"n": 160,
+"tri": 60
+},
+{
+"name": "guide cone",
+"mat": "machined",
+"grade": "D",
+"n": 8,
+"tri": 192
+},
+{
+"name": "guide cone bracket",
+"mat": "steel",
+"grade": "D",
+"n": 8,
+"tri": 116
+},
+{
+"name": "guide cone bolt",
+"mat": "forged",
+"grade": "D",
+"n": 48,
+"tri": 228
+},
+{
+"name": "latch housing",
+"mat": "paint_grey",
+"grade": "D",
+"n": 8,
+"tri": 128
+},
+{
+"name": "latch hook",
+"mat": "forged",
+"grade": "D",
+"n": 8,
+"tri": 228
+},
+{
+"name": "latch cover plate",
+"mat": "galv",
+"grade": "D",
+"n": 8,
+"tri": 44
+},
+{
+"name": "latch cover screw",
+"mat": "machined",
+"grade": "D",
+"n": 48,
+"tri": 60
+},
+{
+"name": "latch lead",
+"mat": "cable",
+"grade": "D",
+"n": 8,
+"tri": 160
+},
+{
+"name": "push-off housing",
+"mat": "paint_white",
+"grade": "D",
+"n": 4,
+"tri": 504
+},
+{
+"name": "push-off rod and foot",
+"mat": "machined",
+"grade": "D",
+"n": 4,
+"tri": 240
+},
+{
+"name": "push-off strap",
+"mat": "steel",
+"grade": "D",
+"n": 8,
+"tri": 284
+},
+{
+"name": "push-off strap bolt",
+"mat": "forged",
+"grade": "D",
+"n": 16,
+"tri": 228
+},
+{
+"name": "push-off carrier plate",
+"mat": "steel",
+"grade": "D",
+"n": 4,
+"tri": 44
+},
+{
+"name": "bent tube outside the band",
+"mat": "steel",
+"grade": "B",
+"n": 4,
+"tri": 336
+},
+{
+"name": "bent tube end cap",
+"mat": "machined",
+"grade": "B",
+"n": 4,
+"tri": 128
+},
+{
+"name": "bent tube saddle",
+"mat": "machined",
+"grade": "C",
+"n": 4,
+"tri": 228
+},
+{
+"name": "bent tube foot on the strut cone",
+"mat": "machined",
+"grade": "C",
+"n": 4,
+"tri": 44
+},
+{
+"name": "flat latch plate on the band",
+"mat": "steel",
+"grade": "B",
+"n": 3,
+"tri": 192
+},
+{
+"name": "latch plate bolt",
+"mat": "forged",
+"grade": "B",
+"n": 27,
+"tri": 228
+},
+{
+"name": "bottom ring, open box section",
+"mat": "steel",
+"grade": "D",
+"n": 10,
+"tri": 396
+},
+{
+"name": "bottom ring stiffener",
+"mat": "steel",
+"grade": "D",
+"n": 160,
+"tri": 104
+},
+{
+"name": "bottom ring lid",
+"mat": "galv",
+"grade": "D",
+"n": 20,
+"tri": 68
+},
+{
+"name": "ring lid screw",
+"mat": "machined",
+"grade": "D",
+"n": 400,
+"tri": 60
+},
+{
+"name": "hull edge weld",
+"mat": "weld",
+"grade": "B",
+"n": 1,
+"tri": 3080
+},
+{
+"name": "dome foot gusset",
+"mat": "steel",
+"grade": "D",
+"n": 80,
+"tri": 36
+},
+{
+"name": "dome gore panel, lower",
+"mat": "galv",
+"grade": "B",
+"n": 10,
+"tri": 444
+},
+{
+"name": "dome gore panel, upper",
+"mat": "galv",
+"grade": "C",
+"n": 5,
+"tri": 1036
+},
+{
+"name": "dome gore panel, lower",
+"mat": "plate",
+"grade": "B",
+"n": 10,
+"tri": 444
+},
+{
+"name": "dome gore panel, upper",
+"mat": "plate",
+"grade": "C",
+"n": 5,
+"tri": 1036
+},
+{
+"name": "dome crown plate",
+"mat": "plate",
+"grade": "C",
+"n": 1,
+"tri": 2048
+},
+{
+"name": "dome radial weld seam, zigzag",
+"mat": "rust",
+"grade": "B",
+"n": 20,
+"tri": 470
+},
+{
+"name": "dome radial weld seam, upper",
+"mat": "rust",
+"grade": "B",
+"n": 10,
+"tri": 610
+},
+{
+"name": "dome circular weld seam",
+"mat": "weld",
+"grade": "C",
+"n": 1,
+"tri": 2800
+},
+{
+"name": "dome seam stitch row",
+"mat": "rust",
+"grade": "B",
+"n": 226,
+"tri": 12
+},
+{
+"name": "dome seam stitch row",
+"mat": "rust",
+"grade": "B",
+"n": 226,
+"tri": 12
+},
+{
+"name": "dome circular weld seam",
+"mat": "weld",
+"grade": "C",
+"n": 1,
+"tri": 2800
+},
+{
+"name": "dome seam stitch row",
+"mat": "rust",
+"grade": "B",
+"n": 86,
+"tri": 12
+},
+{
+"name": "dome seam stitch row",
+"mat": "rust",
+"grade": "B",
+"n": 86,
+"tri": 12
+},
+{
+"name": "dome stitch mark",
+"mat": "rust",
+"grade": "B",
+"n": 900,
+"tri": 12
+},
+{
+"name": "dome foot weld bead",
+"mat": "weld",
+"grade": "B",
+"n": 1,
+"tri": 2800
+},
+{
+"name": "protective steel petal, outer",
+"mat": "plate",
+"grade": "C",
+"n": 5,
+"tri": 680
+},
+{
+"name": "protective steel petal, outer",
+"mat": "steel",
+"grade": "C",
+"n": 5,
+"tri": 680
+},
+{
+"name": "heat-stained edge strip",
+"mat": "bell",
+"grade": "C",
+"n": 10,
+"tri": 300
+},
+{
+"name": "petal fastener",
+"mat": "machined",
+"grade": "C",
+"n": 200,
+"tri": 100
+},
+{
+"name": "petal stitch dash",
+"mat": "rust",
+"grade": "B",
+"n": 540,
+"tri": 12
+},
+{
+"name": "petal spacer block",
+"mat": "machined",
+"grade": "D",
+"n": 40,
+"tri": 44
+},
+{
+"name": "protective steel petal, inner",
+"mat": "plate",
+"grade": "C",
+"n": 4,
+"tri": 680
+},
+{
+"name": "protective steel petal, inner",
+"mat": "steel",
+"grade": "C",
+"n": 4,
+"tri": 680
+},
+{
+"name": "heat-stained edge strip",
+"mat": "bell_hot",
+"grade": "C",
+"n": 8,
+"tri": 300
+},
+{
+"name": "petal fastener",
+"mat": "machined",
+"grade": "C",
+"n": 160,
+"tri": 100
+},
+{
+"name": "petal stitch dash",
+"mat": "rust",
+"grade": "B",
+"n": 432,
+"tri": 12
+},
+{
+"name": "petal spacer block",
+"mat": "machined",
+"grade": "D",
+"n": 32,
+"tri": 44
+},
+{
+"name": "dome cap plate",
+"mat": "machined",
+"grade": "C",
+"n": 1,
+"tri": 768
+},
+{
+"name": "dome cap bolt",
+"mat": "forged",
+"grade": "C",
+"n": 28,
+"tri": 228
+},
+{
+"name": "dome cap inner bolt",
+"mat": "forged",
+"grade": "D",
+"n": 12,
+"tri": 228
+},
+{
+"name": "dome cap lifting eye",
+"mat": "forged",
+"grade": "D",
+"n": 3,
+"tri": 542
+},
+{
+"name": "access hatch pad ring",
+"mat": "steel",
+"grade": "D",
+"n": 2,
+"tri": 576
+},
+{
+"name": "access hatch cover",
+"mat": "machined",
+"grade": "D",
+"n": 2,
+"tri": 576
+},
+{
+"name": "access hatch bolt",
+"mat": "forged",
+"grade": "D",
+"n": 48,
+"tri": 228
+},
+{
+"name": "access hatch hinge",
+"mat": "steel",
+"grade": "D",
+"n": 2,
+"tri": 384
+},
+{
+"name": "access hatch handle",
+"mat": "steel",
+"grade": "D",
+"n": 2,
+"tri": 200
+},
+{
+"name": "hatch data plate",
+"mat": "plate",
+"grade": "D",
+"n": 2,
+"tri": 44
+},
+{
+"name": "hatch weld bead",
+"mat": "weld",
+"grade": "D",
+"n": 2,
+"tri": 840
+},
+{
+"name": "ring pipe at the dome foot",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 3200
+},
+{
+"name": "ring pipe clamp",
+"mat": "machined",
+"grade": "D",
+"n": 40,
+"tri": 244
+},
+{
+"name": "ring pipe flange pair",
+"mat": "machined",
+"grade": "D",
+"n": 5,
+"tri": 768
+},
+{
+"name": "ring pipe flange bolts",
+"mat": "forged",
+"grade": "D",
+"n": 5,
+"tri": 2736
+},
+{
+"name": "small ring pipe",
+"mat": "galv",
+"grade": "D",
+"n": 1,
+"tri": 3200
+},
+{
+"name": "ring pipe clamp",
+"mat": "machined",
+"grade": "D",
+"n": 40,
+"tri": 244
+},
+{
+"name": "ring pipe flange pair",
+"mat": "machined",
+"grade": "D",
+"n": 5,
+"tri": 768
+},
+{
+"name": "ring pipe flange bolts",
+"mat": "forged",
+"grade": "D",
+"n": 5,
+"tri": 2736
+},
+{
+"name": "dome cable tray, ring",
+"mat": "galv",
+"grade": "D",
+"n": 20,
+"tri": 204
+},
+{
+"name": "tray bracket",
+"mat": "steel",
+"grade": "D",
+"n": 40,
+"tri": 88
+},
+{
+"name": "cable in the ring tray",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 1694
+},
+{
+"name": "cable in the ring tray",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 1694
+},
+{
+"name": "cable in the ring tray",
+"mat": "braid",
+"grade": "D",
+"n": 1,
+"tri": 1694
+},
+{
+"name": "cable in the ring tray",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 1694
+},
+{
+"name": "cable in the ring tray",
+"mat": "copper",
+"grade": "D",
+"n": 1,
+"tri": 1694
+},
+{
+"name": "cable in the ring tray",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 1694
+},
+{
+"name": "cable in the ring tray",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 1694
+},
+{
+"name": "cable in the ring tray",
+"mat": "braid",
+"grade": "D",
+"n": 1,
+"tri": 1694
+},
+{
+"name": "cable tie",
+"mat": "plastic",
+"grade": "D",
+"n": 120,
+"tri": 208
+},
+{
+"name": "climbing tray side rail",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 44
+},
+{
+"name": "climbing tray rung",
+"mat": "galv",
+"grade": "D",
+"n": 17,
+"tri": 44
+},
+{
+"name": "cable in the climbing tray",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 384
+},
+{
+"name": "cable in the climbing tray",
+"mat": "braid",
+"grade": "D",
+"n": 1,
+"tri": 384
+},
+{
+"name": "cable in the climbing tray",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 384
+},
+{
+"name": "cable in the climbing tray",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 384
+},
+{
+"name": "cable in the climbing tray",
+"mat": "braid",
+"grade": "D",
+"n": 1,
+"tri": 384
+},
+{
+"name": "cable in the climbing tray",
+"mat": "copper",
+"grade": "D",
+"n": 1,
+"tri": 384
+},
+{
+"name": "climbing tray tie",
+"mat": "plastic",
+"grade": "D",
+"n": 17,
+"tri": 92
+},
+{
+"name": "climbing tray foot bracket",
+"mat": "steel",
+"grade": "D",
+"n": 2,
+"tri": 64
+},
+{
+"name": "stage connector panel",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 92
+},
+{
+"name": "stage connector shell",
+"mat": "brass",
+"grade": "D",
+"n": 10,
+"tri": 216
+},
+{
+"name": "connector tail",
+"mat": "cable",
+"grade": "D",
+"n": 5,
+"tri": 160
+},
+{
+"name": "connector panel screw",
+"mat": "forged",
+"grade": "D",
+"n": 6,
+"tri": 60
+},
+{
+"name": "climbing tray side rail",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 44
+},
+{
+"name": "climbing tray rung",
+"mat": "galv",
+"grade": "D",
+"n": 17,
+"tri": 44
+},
+{
+"name": "cable in the climbing tray",
+"mat": "braid",
+"grade": "D",
+"n": 1,
+"tri": 384
+},
+{
+"name": "cable in the climbing tray",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 384
+},
+{
+"name": "cable in the climbing tray",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 384
+},
+{
+"name": "cable in the climbing tray",
+"mat": "braid",
+"grade": "D",
+"n": 1,
+"tri": 384
+},
+{
+"name": "cable in the climbing tray",
+"mat": "copper",
+"grade": "D",
+"n": 1,
+"tri": 384
+},
+{
+"name": "cable in the climbing tray",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 384
+},
+{
+"name": "climbing tray tie",
+"mat": "plastic",
+"grade": "D",
+"n": 17,
+"tri": 92
+},
+{
+"name": "climbing tray foot bracket",
+"mat": "steel",
+"grade": "D",
+"n": 2,
+"tri": 64
+},
+{
+"name": "stage connector panel",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 92
+},
+{
+"name": "stage connector shell",
+"mat": "brass",
+"grade": "D",
+"n": 10,
+"tri": 216
+},
+{
+"name": "connector tail",
+"mat": "cable",
+"grade": "D",
+"n": 5,
+"tri": 160
+},
+{
+"name": "connector panel screw",
+"mat": "forged",
+"grade": "D",
+"n": 6,
+"tri": 60
+},
+{
+"name": "climbing tray side rail",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 44
+},
+{
+"name": "climbing tray rung",
+"mat": "galv",
+"grade": "D",
+"n": 17,
+"tri": 44
+},
+{
+"name": "cable in the climbing tray",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 384
+},
+{
+"name": "cable in the climbing tray",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 384
+},
+{
+"name": "cable in the climbing tray",
+"mat": "braid",
+"grade": "D",
+"n": 1,
+"tri": 384
+},
+{
+"name": "cable in the climbing tray",
+"mat": "copper",
+"grade": "D",
+"n": 1,
+"tri": 384
+},
+{
+"name": "cable in the climbing tray",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 384
+},
+{
+"name": "cable in the climbing tray",
+"mat": "braid",
+"grade": "D",
+"n": 1,
+"tri": 384
+},
+{
+"name": "climbing tray tie",
+"mat": "plastic",
+"grade": "D",
+"n": 17,
+"tri": 92
+},
+{
+"name": "climbing tray foot bracket",
+"mat": "steel",
+"grade": "D",
+"n": 2,
+"tri": 64
+},
+{
+"name": "stage connector panel",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 92
+},
+{
+"name": "stage connector shell",
+"mat": "brass",
+"grade": "D",
+"n": 10,
+"tri": 216
+},
+{
+"name": "connector tail",
+"mat": "cable",
+"grade": "D",
+"n": 5,
+"tri": 160
+},
+{
+"name": "connector panel screw",
+"mat": "forged",
+"grade": "D",
+"n": 6,
+"tri": 60
+},
+{
+"name": "climbing tray side rail",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 44
+},
+{
+"name": "climbing tray rung",
+"mat": "galv",
+"grade": "D",
+"n": 17,
+"tri": 44
+},
+{
+"name": "cable in the climbing tray",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 384
+},
+{
+"name": "cable in the climbing tray",
+"mat": "braid",
+"grade": "D",
+"n": 1,
+"tri": 384
+},
+{
+"name": "cable in the climbing tray",
+"mat": "copper",
+"grade": "D",
+"n": 1,
+"tri": 384
+},
+{
+"name": "cable in the climbing tray",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 384
+},
+{
+"name": "cable in the climbing tray",
+"mat": "braid",
+"grade": "D",
+"n": 1,
+"tri": 384
+},
+{
+"name": "cable in the climbing tray",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 384
+},
+{
+"name": "climbing tray tie",
+"mat": "plastic",
+"grade": "D",
+"n": 17,
+"tri": 92
+},
+{
+"name": "climbing tray foot bracket",
+"mat": "steel",
+"grade": "D",
+"n": 2,
+"tri": 64
+},
+{
+"name": "stage connector panel",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 92
+},
+{
+"name": "stage connector shell",
+"mat": "brass",
+"grade": "D",
+"n": 10,
+"tri": 216
+},
+{
+"name": "connector tail",
+"mat": "cable",
+"grade": "D",
+"n": 5,
+"tri": 160
+},
+{
+"name": "connector panel screw",
+"mat": "forged",
+"grade": "D",
+"n": 6,
+"tri": 60
+},
+{
+"name": "climbing tray side rail",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 44
+},
+{
+"name": "climbing tray rung",
+"mat": "galv",
+"grade": "D",
+"n": 17,
+"tri": 44
+},
+{
+"name": "cable in the climbing tray",
+"mat": "braid",
+"grade": "D",
+"n": 1,
+"tri": 384
+},
+{
+"name": "cable in the climbing tray",
+"mat": "copper",
+"grade": "D",
+"n": 1,
+"tri": 384
+},
+{
+"name": "cable in the climbing tray",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 384
+},
+{
+"name": "cable in the climbing tray",
+"mat": "braid",
+"grade": "D",
+"n": 1,
+"tri": 384
+},
+{
+"name": "cable in the climbing tray",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 384
+},
+{
+"name": "cable in the climbing tray",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 384
+},
+{
+"name": "climbing tray tie",
+"mat": "plastic",
+"grade": "D",
+"n": 17,
+"tri": 92
+},
+{
+"name": "climbing tray foot bracket",
+"mat": "steel",
+"grade": "D",
+"n": 2,
+"tri": 64
+},
+{
+"name": "stage connector panel",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 92
+},
+{
+"name": "stage connector shell",
+"mat": "brass",
+"grade": "D",
+"n": 10,
+"tri": 216
+},
+{
+"name": "connector tail",
+"mat": "cable",
+"grade": "D",
+"n": 5,
+"tri": 160
+},
+{
+"name": "connector panel screw",
+"mat": "forged",
+"grade": "D",
+"n": 6,
+"tri": 60
+},
+{
+"name": "climbing tray side rail",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 44
+},
+{
+"name": "climbing tray rung",
+"mat": "galv",
+"grade": "D",
+"n": 17,
+"tri": 44
+},
+{
+"name": "cable in the climbing tray",
+"mat": "copper",
+"grade": "D",
+"n": 1,
+"tri": 384
+},
+{
+"name": "cable in the climbing tray",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 384
+},
+{
+"name": "cable in the climbing tray",
+"mat": "braid",
+"grade": "D",
+"n": 1,
+"tri": 384
+},
+{
+"name": "cable in the climbing tray",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 384
+},
+{
+"name": "cable in the climbing tray",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 384
+},
+{
+"name": "cable in the climbing tray",
+"mat": "braid",
+"grade": "D",
+"n": 1,
+"tri": 384
+},
+{
+"name": "climbing tray tie",
+"mat": "plastic",
+"grade": "D",
+"n": 17,
+"tri": 92
+},
+{
+"name": "climbing tray foot bracket",
+"mat": "steel",
+"grade": "D",
+"n": 2,
+"tri": 64
+},
+{
+"name": "stage connector panel",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 92
+},
+{
+"name": "stage connector shell",
+"mat": "brass",
+"grade": "D",
+"n": 10,
+"tri": 216
+},
+{
+"name": "connector tail",
+"mat": "cable",
+"grade": "D",
+"n": 5,
+"tri": 160
+},
+{
+"name": "connector panel screw",
+"mat": "forged",
+"grade": "D",
+"n": 6,
+"tri": 60
+},
+{
+"name": "climbing tray side rail",
+"mat": "galv",
+"grade": "D",
+"n": 2,
+"tri": 44
+},
+{
+"name": "climbing tray rung",
+"mat": "galv",
+"grade": "D",
+"n": 17,
+"tri": 44
+},
+{
+"name": "cable in the climbing tray",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 384
+},
+{
+"name": "cable in the climbing tray",
+"mat": "braid",
+"grade": "D",
+"n": 1,
+"tri": 384
+},
+{
+"name": "cable in the climbing tray",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 384
+},
+{
+"name": "cable in the climbing tray",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 384
+},
+{
+"name": "cable in the climbing tray",
+"mat": "braid",
+"grade": "D",
+"n": 1,
+"tri": 384
+},
+{
+"name": "cable in the climbing tray",
+"mat": "copper",
+"grade": "D",
+"n": 1,
+"tri": 384
+},
+{
+"name": "climbing tray tie",
+"mat": "plastic",
+"grade": "D",
+"n": 17,
+"tri": 92
+},
+{
+"name": "climbing tray foot bracket",
+"mat": "steel",
+"grade": "D",
+"n": 2,
+"tri": 64
+},
+{
+"name": "stage connector panel",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 92
+},
+{
+"name": "stage connector shell",
+"mat": "brass",
+"grade": "D",
+"n": 10,
+"tri": 216
+},
+{
+"name": "connector tail",
+"mat": "cable",
+"grade": "D",
+"n": 5,
+"tri": 160
+},
+{
+"name": "connector panel screw",
+"mat": "forged",
+"grade": "D",
+"n": 6,
+"tri": 60
+},
+{
+"name": "vent pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 828
+},
+{
+"name": "vent pipe pad on the dome",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 336
+},
+{
+"name": "vent pipe flange pair",
+"mat": "machined",
+"grade": "D",
+"n": 2,
+"tri": 768
+},
+{
+"name": "vent pipe flange bolts",
+"mat": "forged",
+"grade": "D",
+"n": 2,
+"tri": 4560
+},
+{
+"name": "vent pipe bellows",
+"mat": "braid",
+"grade": "D",
+"n": 1,
+"tri": 672
+},
+{
+"name": "vent pipe outlet cup",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 392
+},
+{
+"name": "vent pipe strap",
+"mat": "steel",
+"grade": "D",
+"n": 2,
+"tri": 252
+},
+{
+"name": "vent pipe hanger",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 84
+},
+{
+"name": "vent pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 828
+},
+{
+"name": "vent pipe pad on the dome",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 336
+},
+{
+"name": "vent pipe flange pair",
+"mat": "machined",
+"grade": "D",
+"n": 2,
+"tri": 768
+},
+{
+"name": "vent pipe flange bolts",
+"mat": "forged",
+"grade": "D",
+"n": 2,
+"tri": 4560
+},
+{
+"name": "vent pipe bellows",
+"mat": "braid",
+"grade": "D",
+"n": 1,
+"tri": 672
+},
+{
+"name": "vent pipe outlet cup",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 392
+},
+{
+"name": "vent pipe strap",
+"mat": "steel",
+"grade": "D",
+"n": 2,
+"tri": 260
+},
+{
+"name": "vent pipe hanger",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 84
+},
+{
+"name": "vent pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 828
+},
+{
+"name": "vent pipe pad on the dome",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 336
+},
+{
+"name": "vent pipe flange pair",
+"mat": "machined",
+"grade": "D",
+"n": 2,
+"tri": 768
+},
+{
+"name": "vent pipe flange bolts",
+"mat": "forged",
+"grade": "D",
+"n": 2,
+"tri": 4560
+},
+{
+"name": "vent pipe bellows",
+"mat": "braid",
+"grade": "D",
+"n": 1,
+"tri": 672
+},
+{
+"name": "vent pipe outlet cup",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 392
+},
+{
+"name": "vent pipe strap",
+"mat": "steel",
+"grade": "D",
+"n": 2,
+"tri": 252
+},
+{
+"name": "vent pipe hanger",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 84
+},
+{
+"name": "vent pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 828
+},
+{
+"name": "vent pipe pad on the dome",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 336
+},
+{
+"name": "vent pipe flange pair",
+"mat": "machined",
+"grade": "D",
+"n": 2,
+"tri": 768
+},
+{
+"name": "vent pipe flange bolts",
+"mat": "forged",
+"grade": "D",
+"n": 2,
+"tri": 4560
+},
+{
+"name": "vent pipe bellows",
+"mat": "braid",
+"grade": "D",
+"n": 1,
+"tri": 672
+},
+{
+"name": "vent pipe outlet cup",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 392
+},
+{
+"name": "vent pipe strap",
+"mat": "steel",
+"grade": "D",
+"n": 2,
+"tri": 260
+},
+{
+"name": "vent pipe hanger",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 84
+},
+{
+"name": "vent pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 828
+},
+{
+"name": "vent pipe pad on the dome",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 336
+},
+{
+"name": "vent pipe flange pair",
+"mat": "machined",
+"grade": "D",
+"n": 2,
+"tri": 768
+},
+{
+"name": "vent pipe flange bolts",
+"mat": "forged",
+"grade": "D",
+"n": 2,
+"tri": 4560
+},
+{
+"name": "vent pipe bellows",
+"mat": "braid",
+"grade": "D",
+"n": 1,
+"tri": 672
+},
+{
+"name": "vent pipe outlet cup",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 392
+},
+{
+"name": "vent pipe strap",
+"mat": "steel",
+"grade": "D",
+"n": 2,
+"tri": 252
+},
+{
+"name": "vent pipe hanger",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 84
+},
+{
+"name": "vent pipe",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 828
+},
+{
+"name": "vent pipe pad on the dome",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 336
+},
+{
+"name": "vent pipe flange pair",
+"mat": "machined",
+"grade": "D",
+"n": 2,
+"tri": 768
+},
+{
+"name": "vent pipe flange bolts",
+"mat": "forged",
+"grade": "D",
+"n": 2,
+"tri": 4560
+},
+{
+"name": "vent pipe bellows",
+"mat": "braid",
+"grade": "D",
+"n": 1,
+"tri": 672
+},
+{
+"name": "vent pipe outlet cup",
+"mat": "machined",
+"grade": "D",
+"n": 1,
+"tri": 392
+},
+{
+"name": "vent pipe strap",
+"mat": "steel",
+"grade": "D",
+"n": 2,
+"tri": 260
+},
+{
+"name": "vent pipe hanger",
+"mat": "steel",
+"grade": "D",
+"n": 1,
+"tri": 84
+},
+{
+"name": "conduit along a strut",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 352
+},
+{
+"name": "strut band clamp",
+"mat": "machined",
+"grade": "D",
+"n": 6,
+"tri": 356
+},
+{
+"name": "strut sensor",
+"mat": "paint_white",
+"grade": "D",
+"n": 1,
+"tri": 124
+},
+{
+"name": "strut sensor band",
+"mat": "machined",
+"grade": "D",
+"n": 2,
+"tri": 224
+},
+{
+"name": "strut sensor lead",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 168
+},
+{
+"name": "conduit along a strut",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 352
+},
+{
+"name": "strut band clamp",
+"mat": "machined",
+"grade": "D",
+"n": 6,
+"tri": 356
+},
+{
+"name": "conduit along a strut",
+"mat": "copper",
+"grade": "D",
+"n": 1,
+"tri": 352
+},
+{
+"name": "strut band clamp",
+"mat": "machined",
+"grade": "D",
+"n": 6,
+"tri": 356
+},
+{
+"name": "strut sensor",
+"mat": "paint_white",
+"grade": "D",
+"n": 1,
+"tri": 124
+},
+{
+"name": "strut sensor band",
+"mat": "machined",
+"grade": "D",
+"n": 2,
+"tri": 224
+},
+{
+"name": "strut sensor lead",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 168
+},
+{
+"name": "conduit along a strut",
+"mat": "copper",
+"grade": "D",
+"n": 1,
+"tri": 352
+},
+{
+"name": "strut band clamp",
+"mat": "machined",
+"grade": "D",
+"n": 6,
+"tri": 356
+},
+{
+"name": "conduit along a strut",
+"mat": "braid",
+"grade": "D",
+"n": 1,
+"tri": 352
+},
+{
+"name": "strut band clamp",
+"mat": "machined",
+"grade": "D",
+"n": 6,
+"tri": 356
+},
+{
+"name": "strut sensor",
+"mat": "paint_white",
+"grade": "D",
+"n": 1,
+"tri": 124
+},
+{
+"name": "strut sensor band",
+"mat": "machined",
+"grade": "D",
+"n": 2,
+"tri": 224
+},
+{
+"name": "strut sensor lead",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 168
+},
+{
+"name": "conduit along a strut",
+"mat": "braid",
+"grade": "D",
+"n": 1,
+"tri": 352
+},
+{
+"name": "strut band clamp",
+"mat": "machined",
+"grade": "D",
+"n": 6,
+"tri": 356
+},
+{
+"name": "conduit along a strut",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 352
+},
+{
+"name": "strut band clamp",
+"mat": "machined",
+"grade": "D",
+"n": 6,
+"tri": 356
+},
+{
+"name": "strut sensor",
+"mat": "paint_white",
+"grade": "D",
+"n": 1,
+"tri": 124
+},
+{
+"name": "strut sensor band",
+"mat": "machined",
+"grade": "D",
+"n": 2,
+"tri": 224
+},
+{
+"name": "strut sensor lead",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 168
+},
+{
+"name": "conduit along a strut",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 352
+},
+{
+"name": "strut band clamp",
+"mat": "machined",
+"grade": "D",
+"n": 6,
+"tri": 356
+},
+{
+"name": "conduit along a strut",
+"mat": "copper",
+"grade": "D",
+"n": 1,
+"tri": 352
+},
+{
+"name": "strut band clamp",
+"mat": "machined",
+"grade": "D",
+"n": 6,
+"tri": 356
+},
+{
+"name": "strut sensor",
+"mat": "paint_white",
+"grade": "D",
+"n": 1,
+"tri": 124
+},
+{
+"name": "strut sensor band",
+"mat": "machined",
+"grade": "D",
+"n": 2,
+"tri": 224
+},
+{
+"name": "strut sensor lead",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 168
+},
+{
+"name": "conduit along a strut",
+"mat": "copper",
+"grade": "D",
+"n": 1,
+"tri": 352
+},
+{
+"name": "strut band clamp",
+"mat": "machined",
+"grade": "D",
+"n": 6,
+"tri": 356
+},
+{
+"name": "conduit along a strut",
+"mat": "braid",
+"grade": "D",
+"n": 1,
+"tri": 352
+},
+{
+"name": "strut band clamp",
+"mat": "machined",
+"grade": "D",
+"n": 6,
+"tri": 356
+},
+{
+"name": "strut sensor",
+"mat": "paint_white",
+"grade": "D",
+"n": 1,
+"tri": 124
+},
+{
+"name": "strut sensor band",
+"mat": "machined",
+"grade": "D",
+"n": 2,
+"tri": 224
+},
+{
+"name": "strut sensor lead",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 168
+},
+{
+"name": "conduit along a strut",
+"mat": "braid",
+"grade": "D",
+"n": 1,
+"tri": 352
+},
+{
+"name": "strut band clamp",
+"mat": "machined",
+"grade": "D",
+"n": 6,
+"tri": 356
+},
+{
+"name": "conduit along a strut",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 352
+},
+{
+"name": "strut band clamp",
+"mat": "machined",
+"grade": "D",
+"n": 6,
+"tri": 356
+},
+{
+"name": "strut sensor",
+"mat": "paint_white",
+"grade": "D",
+"n": 1,
+"tri": 124
+},
+{
+"name": "strut sensor band",
+"mat": "machined",
+"grade": "D",
+"n": 2,
+"tri": 224
+},
+{
+"name": "strut sensor lead",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 168
+},
+{
+"name": "conduit along a strut",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 352
+},
+{
+"name": "strut band clamp",
+"mat": "machined",
+"grade": "D",
+"n": 6,
+"tri": 356
+},
+{
+"name": "conduit along a strut",
+"mat": "copper",
+"grade": "D",
+"n": 1,
+"tri": 352
+},
+{
+"name": "strut band clamp",
+"mat": "machined",
+"grade": "D",
+"n": 6,
+"tri": 356
+},
+{
+"name": "strut sensor",
+"mat": "paint_white",
+"grade": "D",
+"n": 1,
+"tri": 124
+},
+{
+"name": "strut sensor band",
+"mat": "machined",
+"grade": "D",
+"n": 2,
+"tri": 224
+},
+{
+"name": "strut sensor lead",
+"mat": "cable",
+"grade": "D",
+"n": 1,
+"tri": 168
+},
+{
+"name": "conduit along a strut",
+"mat": "copper",
+"grade": "D",
+"n": 1,
+"tri": 352
+},
+{
+"name": "strut band clamp",
+"mat": "machined",
+"grade": "D",
+"n": 6,
+"tri": 356
+},
+{
+"name": "earthing strap",
+"mat": "braid",
+"grade": "D",
+"n": 20,
+"tri": 96
+},
+{
+"name": "earthing strap lug",
+"mat": "copper",
+"grade": "D",
+"n": 40,
+"tri": 192
+},
+{
+"name": "camera housing",
+"mat": "paint_white",
+"grade": "D",
+"n": 6,
+"tri": 284
+},
+{
+"name": "camera window",
+"mat": "glass",
+"grade": "D",
+"n": 6,
+"tri": 160
+},
+{
+"name": "camera sun hood",
+"mat": "machined",
+"grade": "D",
+"n": 6,
+"tri": 44
+},
+{
+"name": "camera screw",
+"mat": "forged",
+"grade": "D",
+"n": 48,
+"tri": 60
+},
+{
+"name": "camera bracket",
+"mat": "steel",
+"grade": "D",
+"n": 6,
+"tri": 64
+},
+{
+"name": "dome sensor",
+"mat": "machined",
+"grade": "D",
+"n": 15,
+"tri": 104
+},
+{
+"name": "dome sensor lead",
+"mat": "cable",
+"grade": "D",
+"n": 15,
+"tri": 132
+},
+{
+"name": "small square cover plate",
+"mat": "steel",
+"grade": "C",
+"n": 48,
+"tri": 84
+},
+{
+"name": "cover plate screw",
+"mat": "forged",
+"grade": "C",
+"n": 384,
+"tri": 60
+}
+]

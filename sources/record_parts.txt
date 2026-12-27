@@ -1,0 +1,196 @@
+# id|name|count|material|process|mass|why it exists|located by|held by|access      (blank = unknown)
+stack.vehicle|Whole stack: Ship 39 on Booster 19|1|stainless steel, mostly|two stages built apart, stacked by the tower arms|about 5,533 t fuelled (SpaceX prospectus)|One rocket in two reusable halves: the booster does the heavy push through thick air, then hands over to a ship light enough to reach space.|Ship skirt sits on the ring at the top of the booster truss|Clamps between the stages|
+ship.structure.airframe|Ship airframe, whole length|1|stainless steel, mostly|ring sections stacked and welded nose first||The steel shell is both the outside of the ship and the wall of its fuel tanks, so no weight is spent on having two walls.|Skirt bottom on the booster ring|Welded throughout|
+ship.structure.barrel|Ship cylindrical body|1|stainless steel|21 rings welded edge to edge||The straight part of the ship holds nearly all the propellant; a plain cylinder is the lightest easy shape for a pressurised tank.|Ring edges|Circular welds|
+ship.structure.ring|Hull ring (ship)|21|stainless steel (301 on older vehicles)|coil unrolled, cut, welded into a hoop|about 1.6 t each (older vehicles)|Steel comes in rolls 1.83 m wide. One turn of roll makes one hoop, so the rocket is as easy to stretch as adding a hoop.|Edge of the ring below|Robot-welded circular seam|From outside, all round
+ship.structure.section-pl|Payload bay section (PL, 3 rings)|1|stainless steel|3 rings welded, then the nosecone set on top||The room under the nose where satellites ride. Three rings is short, because the rack also reaches up into the nosecone.|Ring edges|Circular welds|Access hatch
+ship.structure.section-fx|Forward dome section (FX, 4 rings)|1|stainless steel|4 rings welded, dome welded inside||Carries the dome that closes the top of the methane tank and makes the floor of the payload bay.|Ring edges|Circular welds|
+ship.structure.section-cx|Common dome section (CX, 3 rings)|1|stainless steel|3 rings welded, dome welded inside||Carries the single dome that keeps methane above and oxygen below apart. One shared dome saves a whole second one.|Ring edges|Circular welds|
+ship.structure.section-a2|Oxygen tank barrel A2 (3 rings)|1|stainless steel|3 rings welded||A plain length of oxygen tank. Its only job is more volume.|Ring edges|Circular welds|
+ship.structure.section-a3|Oxygen tank barrel A3 (4 rings)|1|stainless steel|4 rings welded||More oxygen tank, and the strip of hull where the top hinges of the aft flaps attach.|Ring edges|Circular welds|
+ship.structure.section-ax|Aft section (AX, 4 rings)|1|stainless steel|4 rings welded, dome welded inside||The lowest section: it holds the dome the engines push on and the open skirt around them.|Ring edges|Circular welds|From below, between the engines
+ship.structure.section-joints|Section-to-section weld seams (ship)|6||robot welding||The six places where finished sections were joined.|Square ring edges|They are the joint|From outside
+ship.structure.nosecone|Nosecone|1|stainless steel|two rows of stretch-formed panels plus a cap, welded (Block 2)||Parts the air on the way up, takes heat on the way down, and holds the landing tanks and front flap machinery.|Top edge of the payload section|Circular weld|
+ship.structure.nosecone-stringers|Nosecone internal stringers||steel|U-shaped strips welded inside||Thin curved steel buckles easily; strips welded lengthways inside stop it.|Nosecone inner wall|Welds|
+ship.structure.payload-bay-stringers|Payload bay stringers|about 120 (Block 2)||strips welded inside||The payload bay is not held stiff by tank pressure, so it needs these ribs to carry the nose and satellites.|Payload bay inner wall|Welds|
+ship.structure.payload-bay-hoops|Payload bay hoop stiffener|1 (Block 2)||hoop fixed inside||A hoop that stops the bay wall going oval.|Payload bay inner wall||
+ship.structure.ext-stringers-fwd|Outside ribs over the forward dome weld (ship)|about 215 (Block 2)||||Where a dome meets the wall, the load turns a corner. Short ribs outside carry it past the weld.|Hull at the forward dome weld|Welds|From outside
+ship.structure.ext-stringers-common|Outside ribs over the common dome weld (ship)|about 106 (Block 2)||||The same job at the shared dome: they show as a ring of short teeth in frost on fuelling day.|Hull at the common dome weld|Welds|From outside
+ship.structure.ext-stringers-aft|Outside ribs over the aft dome weld (ship)|about 231 (Block 2)||||Engine thrust enters the hull here, so this band is ribbed most closely.|Hull at the aft dome weld|Welds|From outside
+ship.structure.skirt-stringers|Skirt inside ribs|about 156 (Block 2)||perforated strips fixed inside||The skirt has no pressure to keep it stiff, yet carries the whole fuelled ship while it stands on the booster.|Skirt inner wall||
+ship.structure.lift-sockets|Lift and catch fittings on the ship's sides|2||||Two hard points just below the front flaps, where the tower arms pick the ship up and where SpaceX plans to catch later ships.|Payload section wall||From outside
+ship.structure.stabiliser-sockets|Lower steadying sockets|2 (Block 2)||||Pins from the tower arms press in here so the hanging ship cannot swing.|Hull near the common dome||From outside
+ship.structure.tank-hatches|Tank access hatches|||||People must be able to get inside a tank to weld and inspect, then close the hole so it holds pressure.|Tank wall||From outside
+ship.structure.livery|Name and logo markings|||applied on the nosecone||An X and S39 on the nose. Not structural; it tells you which ship you are looking at.|Nosecone skin||
+ship.tanks.main-set|Main propellant tanks, both together (ship)|2|stainless steel|domes welded into ring sections|holds 1,600 t of propellant|Most of the ship is these two tanks. Reaching space is mainly a matter of carrying propellant.|Hull|Welds|Tank hatches
+ship.tanks.ch4-main|Main methane tank (ship)|1|stainless steel|dome, rings, dome||Holds the fuel, above the oxygen.|Between forward and common domes|Welds|Tank hatch
+ship.tanks.lox-main|Main liquid oxygen tank (ship)|1|stainless steel|dome, rings, dome||Holds the oxygen the fuel burns with. By weight it is most of the load, so it sits low by the engines.|Between common and aft domes|Welds|Tank hatch
+ship.tanks.forward-dome|Forward dome (ship)|1|stainless steel|18 stretch-formed panels and a cap (Block 2)||The lid of the methane tank and the floor of the payload bay. A dome holds pressure with far less steel than a flat lid.|Near the top ring of section FX|Circular weld|From the payload bay
+ship.tanks.common-dome|Common dome (ship)|1|stainless steel|18 stretch-formed panels (Block 2)||One wall doing two jobs: bottom of the methane tank, top of the oxygen tank.|Middle ring of section CX|Circular weld|
+ship.tanks.aft-dome|Aft dome (ship)|1|stainless steel|panels welded (older ships)||Bottom of the oxygen tank and the plate the engines push against.|Top ring of section AX|Circular weld|From the engine bay
+ship.tanks.lox-header|Oxygen header tank (ship)|1|||holds landing oxygen|A small full tank for landing. When the ship flips, liquid in the nearly empty main tanks sloshes away from the outlet; here it cannot.|Tip of the nosecone|Welded to the nose wall (Block 2)|
+ship.tanks.ch4-header|Methane header tank (ship)|1|||holds landing fuel|The matching small tank of landing fuel. Up in the nose, its weight also helps balance the heavy engines.|Below the oxygen header tank|Cone welded to the nose wall (Block 2)|
+ship.tanks.ch4-header-cone|Cone that carries the methane header tank|1 (Block 2)||||Hangs a heavy ball of liquid methane from the nose wall and spreads its load all the way round.|Nosecone wall|Weld|Hatches in the cone
+ship.tanks.header-struts|Methane header tank struts (older ships)|none expected on V3||||Older ships hung this tank on six pairs of rods. From Ship 33 a cone replaced them, so they are kept here only as a record.|||
+ship.tanks.header-sump|Header tank sumps|2 (Block 2)||||A funnel at the lowest point, so the pipe drinks liquid to the last drop and not gas.|Lowest point of each header tank||
+ship.tanks.ch4-baffles|Slosh baffles in the ship methane tank|3 (Block 2)||||Shelves round the wall that stop tonnes of liquid from swinging and steering the ship.|Tank wall||
+ship.tanks.lox-baffles|Slosh baffles in the ship oxygen tank|3 (Block 2)||||The same shelves in the lower half of the oxygen tank, where the last liquid would slosh.|Tank wall||
+ship.tanks.fuel-diffuser|Gas diffuser on top of the methane tank|||||Spreads the hot gas that keeps the tank pressed up. Its failure is what lost the ship on Flight 9.|Forward dome, payload bay side||From the payload bay
+booster.structure.airframe|Booster airframe, whole length|1|steel|two tanks built apart, then joined||A tall steel tube of propellant with engines at one end. It lifts the ship to the edge of space and is meant to come back.|Stands on the launch mount|Hold-down arms until launch|
+booster.structure.barrel|Booster cylindrical body|1|stainless steel|35 rings welded edge to edge||The wall of both booster tanks, and the column that carries the whole ship.|Ring edges|Circular welds|
+booster.structure.ring|Hull ring (booster)|35|stainless steel|coil unrolled, cut, welded into a hoop|about 1.6 t each (older vehicles)|The same hoop as the ship, 35 times. Making one part many times is how you build rockets quickly.|Edge of the ring below|Robot-welded circular seam|From outside
+booster.structure.section-cx|Common dome section (CX, 3 rings, booster)|1|stainless steel|3 rings welded, dome inside||The first piece stacked. It holds the dome that divides fuel from oxygen.|Ring edges|Circular welds|
+booster.structure.section-lox|Oxygen tank barrels A2 to A6 (4 rings each)|5|stainless steel|4 rings welded||Twenty rings of oxygen tank. Stacking hung from the top: each new barrel went on underneath.|Ring edges|Circular welds|
+booster.structure.section-ax|Aft section (AX, 2 rings, booster)|1|stainless steel|2 rings welded, dome inside||The short bottom section that 33 engines push on.|Ring edges|Circular welds|From below
+booster.structure.section-ch4|Methane tank barrels F2 and F3 (4 rings each)|2|stainless steel|4 rings welded||Eight rings of fuel tank.|Ring edges|Circular welds|
+booster.structure.section-fx|Forward section (FX, 3 rings, booster)|1|stainless steel|3 rings welded, dome inside||Holds the top dome, the sockets for the three grid fins and the feet of the open truss.|Ring edges|Circular welds|
+booster.structure.section-joints|Section-to-section weld seams (booster)|9||robot welding||Ten sections need nine joints. The last one married the fuel tank to the oxygen tank on 23 December 2025.|Square ring edges|They are the joint|
+booster.structure.stringers|Tank wall stringers (booster)|about 74 per tank (older figure)||strips welded inside||Ribs that stop the tall thin tube crumpling under the ship. Their weld marks show as dotted lines down the hull.|Tank inner wall|Welds|From inside
+booster.structure.external-stringers|Outside ribs on the booster hull|||strips welded outside||Bands of close ribs where domes meet the wall and at the bottom, where the push of the engines enters the skin.|Hull outside|Welds|From outside
+booster.structure.seam-doublers|Zigzag-welded patches over upright seams|||||Each hoop closes with one upright weld. A strip over it takes load off that weld.|Upright seam of each ring|Zigzag weld|From outside
+booster.structure.chines|Chines|4||covers added after stacking||Long fairings on the lower hull. On earlier boosters they covered gas bottles and batteries that will not fit inside a tank.|Hull outside, lower half||
+booster.structure.aft-paint|Black paint on the booster's bottom section|1|paint|painted, and touched up before flight||The black band is a livery, not a heat shield. It flakes off in test firings and is repainted before flight.|Aft section, around chines and connectors|Sticks to the hull|From outside
+booster.structure.closeout|The dark metre and a half between the last ring and the engines|1||||Something dark fills most of this space in flight. It could be engine tops, shielding, or a short last ring painted black.|Below the last ring we can count||
+booster.tanks.main-set|Main propellant tanks, both together (booster)|2|stainless steel|domes welded into ring sections|holds 3,650 t of propellant|Two thirds of the weight of the whole rocket at launch is the liquid in these two tanks.|Hull|Welds|Tank hatches
+booster.tanks.ch4-main|Main methane tank (booster)|1|stainless steel|dome, rings, dome|about 790 t of methane (Wikipedia)|Holds the booster's fuel. On V3 its top dome is bare to the ship's engines, and its walls house the fin machinery.|Between forward and common domes|Welds|
+booster.tanks.lox-main|Main liquid oxygen tank (booster)|1|stainless steel|dome, rings, dome|about 2,860 t of oxygen (Wikipedia)|Holds the oxygen, by far the heavier of the two liquids.|Between common and aft domes|Welds|
+booster.tanks.forward-dome|Forward dome (booster)|1|steel|formed panels welded, plated over the crown||Lid of the fuel tank, and now a blast shield: the ship lights its engines a few metres above it.|Top edge of section FX|Circular weld|From above, through the truss
+booster.tanks.common-dome|Common dome (booster)|1|stainless steel|||Keeps fuel above and oxygen below apart with one wall.|Inside section CX|Circular weld|
+booster.tanks.aft-dome|Aft dome (booster)|1|stainless steel|||Bottom of the oxygen tank. Every engine feed pipe goes through it.|Inside section AX|Circular weld|From below
+booster.tanks.lox-header|Oxygen landing tank (booster)|1||||A small tank kept full for the landing burn, so the engines are not starved when the last oxygen sloshes about.|In the aft of the oxygen tank||
+booster.tanks.ch4-landing|Methane landing tank (booster)|1||||The fuel half of the landing reserve. The build log shows one going into Booster 19.|||
+ship.hs.tile-hex|Heat-shield tile held by pins (the common kind)|about 18,000 to 18,500 (older ship)|silica ceramic|made at SpaceX's Florida tile plant, the Bakery||Air ahead of a ship at 25 times the speed of sound glows hot. Each tile stops that heat a few centimetres from the steel.|Pins on the hull|Pins, with small gaps for expansion|One at a time, from outside
+ship.hs.tile-pin|Tile attachment pin|||welded to the hull by robot (Block 2)||A small stud. Thousands of them hold brittle tiles to a hull that shrinks with cold and grows with heat.|Hull|Weld|After removing the tile
+ship.hs.tile-tiny|Small tiles over the outside ribs|||||Full-size tiles cannot sit on ribs. These are small enough to fit between them.|Between outside ribs|Pins (Block 2)|From outside
+ship.hs.tile-nosetip|Tiles at the tip of the nose|||||The curve is too tight there for normal hexagons.|Nose tip||
+ship.hs.tile-aftflap|Tiles on the aft flaps|||||Flap edges stick out into the hot flow and need their own shapes of tile.|Aft flap windward face||
+ship.hs.tile-metal|Metal test tiles|unknown on Ship 39|metal|||Tried on Flight 10. Metal cannot crack like ceramic, but it rusted orange and coloured the ship.|||
+ship.hs.tile-white|White-painted target tiles|||||Marked tiles would give the camera satellites something to aim at.|||
+ship.hs.leeward-patches|Black tile patches on the bare steel side|at least 4||||Dark tiled rectangles in two rows on the cold side, visible on fuelling day. SpaceX has not said what they are for.|Leeward tank wall||From outside
+ship.hs.edge-band|Smooth black band along the tile edge|||||Fills the step where tiles stop, after an earlier ship wrinkled along that line.|Edge of the tiled area||From outside
+ship.hs.gap-filler|Filler in the gaps between tiles||felt|||Stops hot gas from slipping down the gaps between tiles.|Tile gaps||From outside
+ship.hs.ablative|Backup burn-away layer under the tiles|||applied in small sheets (Block 2)||A second chance. If a tile falls off, this layer chars away slowly instead of the hull melting.|Under the tiles, over the hull|Trapped by tile pins|After removing tiles
+ship.hs.felt|Soft layer under the tiles||silica matting|||A blanket between hard tile and hard steel: insulation, and room to move.|Under the tiles||After removing tiles
+ship.hs.adhesive|Adhesive for glued tiles||adhesive|||Holds tiles where pins do not fit, such as flap edges.|||
+ship.flaps.fwd|Forward flap|2||framework inside a steel skin (Block 2)||Falling belly-first, the ship steers like a skydiver: folding a front flap drops the nose.|Hinges on the nosecone|Three hinges|From outside
+ship.flaps.aft|Aft flap|2||framework inside a steel skin (Block 2)||The big rear pair of skydiver's arms. Folding them raises or rolls the ship during the fall.|Hinges on the hull|Four hinges|From outside
+ship.flaps.aft-actuator|Aft flap actuator (one per flap)|2||||Moves a flap against the force of the fall. V3 went from two per flap to one, with three motors inside.|Inside the skirt, at the main hinge||
+ship.flaps.aft-motor|Motor in the aft flap actuator|6||||Three motors share each flap, most likely so one can fail and the flap still moves.|In the actuator||
+ship.flaps.fwd-actuator|Forward flap actuator|||||Turns the front flaps.|Nosecone, near the middle hinge||
+ship.flaps.hinge-fwd|Forward flap hinge|3 per flap||||Three points in a line make a door hinge for a wing-sized flap.|Nosecone wall||
+ship.flaps.hinge-aft|Aft flap hinge|4 per flap||||Four hinges spread the flap's pull over 11 metres of thin hull.|Hull wall||
+ship.flaps.fwd-aero|Forward flap cover|||||A fixed fairing over the hinge line. Hot gas burned through here on early flights.|Nosecone wall||
+ship.flaps.aft-aero|Aft flap cover|||||A fixed fairing that shields the hinge from the hot flow.|Hull wall||
+ship.flaps.aft-holes|Open holes at the foot of each aft flap|19 per flap||||The lowest strip of each flap has rows of open round holes. SpaceX has not said why; less weight is one guess.|Lower edge of the flap||
+ship.flaps.body-gap-fill|Seal between flap and body|||||Closes the moving gap so hot gas cannot jet through to the hinge.|Hinge line||
+booster.gridfins.fin|Grid fin (V3)|3|dark metal; steel on earlier boosters|||Falling tail first, the booster steers with these. Air rushes through the grid, so a small fin gets a lot of grip.|Shaft through the hull|Shaft|
+booster.gridfins.shaft|Grid fin shaft|3||||Turns the fin, and on two fins also carries the booster's weight in a catch. It now runs inside the fuel tank for shelter.|Round socket in the tank wall||
+booster.gridfins.actuator|Grid fin actuator|3||||Twists the shaft. Moved inside the fuel tank to hide it from the ship's exhaust.|Inside the methane tank||
+booster.gridfins.fixed-structure|Grid fin fixed structure|3||||The solid part in the tank that the shaft turns in.|Methane tank wall||
+booster.catch.fin-catch-point|Catch and lift point on the grid fin|2||||The tower now holds the booster by its fins, so the separate catch pins of older boosters are gone.|On two of the three fins||
+booster.staging.integrated-hot-stage|Integrated hot stage|1|steel|||The ship lights its engines before letting go. An open truss lets that fire escape sideways, and it now flies home with the booster.|Top of the booster hull|Forked feet on the hull|
+booster.staging.truss-struts|Hot-stage truss struts|40 (20 V pairs)|steel|||Slanted tubes in V pairs carry a ship holding 1,600 tonnes of propellant while leaving most of the ring open to exhaust.|Feet on the hull, tips under the top ring||
+booster.staging.truss-ring|Ring at the top of the truss|1||||A flat, stiff ring for the ship to stand on. It spreads the load of 20 V-shaped legs evenly.|Tips of the struts||
+booster.staging.truss-feet|Dark forked feet of the truss|20||||Each one takes two struts and spreads their push down the hull in two long prongs.|Top edge of the hull||From outside
+booster.staging.dome-steel-layer|Protective steel layer on the forward dome|1|steel|plates welded in rows of short slots||A sacrificial skin that takes the blast of six engines, so the tank wall under it does not.|Crown of the forward dome|Slot welds|From above
+booster.staging.interstage-actuators|Interstage actuators|||||They hold ship and booster together, then pull back out of the fire once the two part.|At the top ring||
+ship.catch.catch-point|Ship catch pins|2||||Where the arms take the ship's weight in a catch. Ship 39 was squeezed in tests for this, but splashed down.|Just below the forward flaps||From outside
+ship.staging.clamp-points|Clamp points in the ship's skirt|6 (Block 2)||||Hooks from the booster or a stand grab here. Three are used in flight.|Bottom edge of the skirt||
+booster.engines.raptor3-center|Centre Raptor 3 engines (steerable)|13|||1,525 kg each|The inner 13 swivel to steer. Only they light for landing, because all 33 would throw a light, empty booster back up.|Middle of the aft dome||From below
+booster.engines.raptor3-outer|Outer-ring Raptor 3 engines|20|||1,525 kg each|Twenty fixed engines round the edge give most of the push. They do not swivel, which saves the swivel gear.|Around the edge of the aft end||From below
+ship.engines.raptor3-sl|Sea-level Raptor 3 engines on the ship|3|||1,525 kg each|Short nozzles that work in thick air, and they swivel. They steer the climb and do the landing.|Centre of the engine bay||From below
+ship.engines.raptor3-vac|Vacuum Raptor 3 engines (RVac)|3||||Wide nozzles let the exhaust expand further in space and squeeze more push from the same fuel.|Around the three centre engines||From below
+stack.raptor3.ox-turbopump|Oxygen turbopump|39||||A pump spun by hot gas that forces oxygen into the engine against enormous pressure. One per engine.|In the engine||
+stack.raptor3.fuel-turbopump|Methane turbopump|39||||The fuel twin of the oxygen pump. Giving each liquid its own pump keeps the two from meeting early.|In the engine||
+stack.raptor3.preburners|Preburners (one oxygen-rich, one fuel-rich)|78||||Small burners that make the gas to spin the pumps. All of it goes on to the main chamber, so nothing is wasted.|In the engine||
+stack.raptor3.main-chamber|Main combustion chamber|39||||Where the two hot gas streams meet and burn.|In the engine||
+stack.raptor3.nozzle|Engine nozzle (bell)|39||||Turns hot pressure into speed. Widen the exit and the gas leaves faster, if the air outside is thin enough.|Bottom of the engine||From below
+stack.raptor3.controllers|Built-in engine sensors and controllers|||||The engine's own nerves. Building them in, under its heat protection, made separate shrouds unnecessary.|Inside the engine||
+booster.engines.thrust-plate|Booster thrust plate|1||||The plate in the bottom dome that the 13 middle engines push against.|Middle of the aft dome||From below
+booster.engines.aft-shielding|Shielding between the engines|||||With shrouds gone, this floor between the nozzles keeps heat out of the pipework on the way down.|Between the engines||From below
+booster.engines.tvc-hardware|Steering hardware on the inner 13 engines|||||Pushes each middle engine a few degrees sideways to steer the rocket.|Inner 13 engines||
+booster.engines.tvc-shielding|Shielding around the steering hardware|||||Steering arms must stick out to move, so they get heat covers of their own.|Around the steering hardware||
+booster.engines.valve-inlet-covers|Local protection at main valves and inlets|||||Would guard the places where pipes enter each engine. Not confirmed in the public record.|||
+ship.engines.attic|Engine bay attic|1||||The empty space above the engines where leaks could gather and burn, as on Flight 7. V3 was designed to shrink it.|Between aft dome and engine floor||
+ship.engines.thrust-puck|Ship thrust puck|1||||The solid middle of the bottom dome, where three engines push.|Middle of the aft dome||From below
+ship.engines.tvc-hardware|Ship engine steering hardware|3 engines steer||||Swivels the three middle engines to steer the climb, the flip and the landing.|Three centre engines||
+ship.engines.skirt-vents|Openings in the ship's skirt wall|10 (Block 2)||||Holes that let trapped gas out of the engine bay, most likely so leaks cannot build up and burn.|Skirt wall||From outside
+booster.plumbing.transfer-tube|Fuel transfer tube|1|bright metal, probably stainless steel|made whole, lowered in by crane||Fuel sits above the oxygen but the engines are below it, so a pipe as big as a Falcon 9 stage runs down through the oxygen tank. SpaceX thinks the older kind broke on Flight 9, in a steep fall it was not built for.|Centre line, from the common dome down||
+booster.plumbing.methane-manifold|Methane distribution manifold|1||||Splits one river of fuel into 33 streams, one per engine.|Bottom of the transfer tube||
+booster.plumbing.aft-lines|External aft service lines|||||Would carry gas and power around the engine bay from outside.|||
+booster.plumbing.pressurisation-manifolds|Tank pressurisation manifolds|||||As liquid drains, something must fill the space or the tank would crumple. Gas from the engines does it.|||
+booster.plumbing.press-line|Pipe up the outside of the booster|1||||A long pipe on stand-offs running up to an elbow near the top. It probably carries pressurising gas to the fuel tank.|Hull outside, beside the raceway|Brackets|From outside
+booster.plumbing.forward-ports|Round reinforced openings near the top of the hull|at least 4||||Round holes with thick collars above the fins. Probably vents, which would also nudge the booster round in space.|Hull just below the truss|Welded collar|From outside
+booster.plumbing.qd-lox|Oxygen quick-disconnect port on the booster|1||||Where the pad pumps in oxygen. V3 split one connector into two, well apart, so each is smaller and simpler.|Booster base||From outside
+booster.plumbing.qd-methane|Methane quick-disconnect port on the booster|1||||Where the pad pumps in fuel, kept apart from the oxygen.|Booster base||From outside
+booster.plumbing.copvs|Booster high-pressure gas bottles (COPVs)||fibre-wrapped metal|||Bottles of gas at very high pressure. One bursting inside a chine is what destroyed Booster 18.|In the chines, on Booster 18||
+booster.plumbing.methane-vents|Booster methane tank vents|||||Safety valves for a tank whose contents keep trying to boil.|||
+ship.plumbing.qd-plates|Ship propellant loading connection|2 small plates||||Where the tower's arm plugs in to fill the ship. On V3 the same place is meant for ship-to-ship refuelling.|Skirt wall, leeward side||From outside
+ship.plumbing.transfer-connections|Ship-to-ship propellant feed connections|||||The point of V3: one ship can top up another in orbit, which a trip to the Moon needs.|Leeward side||From outside
+ship.plumbing.header-feed|Header feed system (vacuum jacketed)|||||Pipes from nose to engines, wrapped in a vacuum like a flask, so landing propellant stays cold for hours.|||
+ship.plumbing.lox-header-line|Oxygen pipe from the nose to the engines|1 (Block 2)||||Forty-odd metres of pipe down the belly, bringing landing oxygen from the nose to the engines.|Windward side, inside the tanks||
+ship.plumbing.ch4-header-line|Methane pipe from the nose to the common dome|1 (Block 2)||||Carries landing fuel from the nose to the main fuel pipe, and borrows that pipe for the rest of the way.|Through the methane tank||
+ship.plumbing.recirculation|Cryogenic recirculation system|||||Keeps liquid moving through waiting engines so they stay cold and ready during a long coast.|||
+ship.plumbing.gas-isolation-valves|High-pressure gas isolation valves|||||Shut off gas bottles in space, so a slow leak does not empty them over days.|||
+ship.plumbing.coast-propellant-system|Engine coast propellant management system|||||Looks after the liquid near the engines while the ship drifts, when nothing settles to the bottom.|||
+ship.plumbing.copvs|Ship high-pressure gas bottles (COPVs)||fibre-wrapped metal|||Gas for purging and starting. A damaged bottle blew up Ship 36 on its test stand, and SpaceX lowered the pressure afterwards.|Payload bay and nosecone (older ships)||
+ship.plumbing.methane-downcomer|Main methane pipe through the oxygen tank (ship)|1||||Brings fuel from the upper tank to the middle three engines.|Centre line, common dome to aft dome||
+ship.plumbing.rvac-downcomers|Methane pipes to the vacuum engines|3 (Block 2)||||Each vacuum engine gets its own fuel pipe instead of a branch off the main one.|Common dome to aft dome, angled outward||
+ship.plumbing.lox-manifold|Ship oxygen manifold|1||||Shares landing oxygen between the three middle engines.|Round the methane pipe, above the thrust puck||
+ship.plumbing.ch4-vents|Methane tank vents (ship)|4 (Block 2)||||Let boiled-off gas out before the tank gets too full of pressure. In space, a puff also turns the ship.|Hull below the forward dome||From outside
+ship.plumbing.lox-vents|Oxygen tank vents (ship)|2 (Block 2)||||The same for oxygen: the plumes seen beside the ship while it is being filled.|Oxygen tank wall||From outside
+ship.plumbing.nose-vents|Vents on the nosecone|||||They let gas out of the header tanks and help point the nose.|Nosecone wall||From outside
+ship.plumbing.chill-vents|Engine chill outlets|||||Engines are cooled with cold liquid before starting. What boils off leaves here.|Behind the aft flap covers (Block 2)||
+stack.avionics-units|Integrated avionics units|about 60||||Each box holds battery, inverter and switchgear together, so one failure takes out one box and not the rocket.|||
+stack.batteries|Batteries (inside the avionics units)|||||Power flaps, fins, valves and engine steering: up to about 9 megawatts at peak.|In the avionics units||
+stack.power-electronics|Inverters and high-voltage distribution|||||Turn battery power into the kind that drives big motors, and cut off a faulty branch.|In the avionics units||
+stack.nav-sensors|Multi-sensor navigation system|||||Works out where the vehicle is and which way it points, several ways at once, well enough to meet a pair of arms.|||
+stack.cameras|Onboard cameras|about 50 views||||They let engineers watch flaps, tanks and tiles for themselves in flight.|||
+ship.avionics.prop-level-sensors|Radio-frequency propellant level sensors|||||Without weight, liquid floats about and a float gauge is useless. Radio waves can still tell how much is there.|In the tanks||
+ship.avionics.starlink-antennas|Starlink antennas on the ship|||||Send live video and data up to satellites, even during re-entry when hot gas blocks the view of the ground.|||
+booster.avionics.starlink-antennas|Starlink antennas on the booster|||||The booster's own link to the satellites overhead.|On the chines (older boosters)||
+stack.sband-uplink|Receivers for the ground-to-vehicle radio link|||||Let controllers send commands without relying on Starlink.|||
+ship.avionics.sband-downlink|S-band radio link on the ship|||||A plain backup radio to the ground. The request we know of is for a later flight.|||
+ship.avionics.rcs|Attitude-control thrusters on the ship|||||Small jets of gas that point the ship in space, where flaps have no air to push on.|||
+ship.avionics.raceway|Raceways on the ship|2||||Two long covered channels up the bare steel side. Pipes and wires need a way past the tanks, and going outside beats going through.|Leeward hull||From outside
+ship.avionics.fts-box|Flight termination enclosure on the ship|||||Houses the safety system that ends a flight that strays. Shown only as a closed box.|Methane tank wall (Block 2)||
+booster.avionics.raceway|Raceway on the booster|1||||A covered channel for wires and pipes past the tanks, from near the top to between the tall chines.|Hull outside||From outside
+booster.avionics.chine-units|Avionics and batteries in the booster chines|||||Chines are the handy cupboard on a hull that is otherwise all tank.|In the chines (older boosters)||
+stack.flight-termination|Flight termination system|||||Every rocket near people must be able to end its own flight if it strays. No detail is given here.|||
+ship.payload.bay|Payload bay|1||||A hollow nose for satellites. On Flight 12 it carried 20 dummies and two working camera satellites.|Above the forward dome||Access hatch
+ship.payload.door|Payload door and slot|1||||A letterbox. A thin slot weakens the hull far less than the big clamshell doors in early drawings.|Leeward side of the payload bay||
+ship.payload.dispenser|Satellite dispenser ("PEZ dispenser")|1||||Pushes flat satellites out of the slot, two stacks at a time, like sweets from a dispenser.|Floor of the payload bay||
+ship.payload.dispenser.lifts|Dispenser lifting mechanisms|4 (Block 2)||||Hold up the pile while the bottom satellite leaves, then lower the next one.|Corners of the dispenser||
+ship.payload.dispenser.drives|Dispenser chain drives|2 (Block 2)||||Two chains rolled the lowest satellites towards the door.|Both sides of the dispenser base||
+ship.payload.dispenser.retainer|Dispenser retention frame|||||Stops satellites floating up out of the rack when weight disappears.|On top of the stack||
+ship.payload.dispenser.columns|Dispenser corner columns with tracks|4 or more||||Rails that keep a tall pile of satellites straight as it moves.|Corners of each stack||
+ship.payload.dispenser-camera|Camera watching the dispenser and door|||||Someone has to see if a satellite jams.|||
+ship.payload.simulators|Starlink simulators carried on Flight 12|20||||Dummy satellites. If they jam or tumble, nothing valuable is lost.|In the dispenser|Dispenser|
+ship.payload.inspector-sats|Modified Starlink satellites that imaged the ship|2||||Let out like the dummies, then turned to photograph the ship's heat shield from outside.|In the dispenser|Dispenser|
+ship.payload.drogues|Docking drogues|4||||Cups that another ship's probes will slide into, so two ships can hold together and pass propellant.|Leeward side||From outside
+ship.payload.access-hatch|Payload bay access hatch|||||A way in for people before launch.|Payload section (Block 2)||From outside
+ground.pad.mount|Launch mount (Pad 2)|1||||The table the rocket stands on. It must hold 5,500 tonnes still, then let go all at once.|Over the flame trench||
+ground.pad.mount-deck|Launch mount top deck|1|steel|water-cooled plate||A floor cooled by water, so the exhaust does not eat it. Pad 1 lost its floor on the first flight.|Top of the mount||
+ground.pad.mount-columns|Launch mount support structure|||||Takes the rocket's weight to the ground, leaving a tunnel for the flame.|||
+ground.pad.support-arms|Hold-down clamp arms|20 on the old pad||||Hold the booster while the engines come up to power, then swing clear.|Around the opening of the mount||
+ground.pad.arm-doors|Protective doors over the hold-down arms|||||Would close over the arms as the rocket leaves, to keep fire off them.|||
+ground.pad.bqd-methane|Booster quick disconnect, methane|1||||The pad's half of the fuel connector. It must let go cleanly at liftoff.|Side of the mount||
+ground.pad.bqd-oxygen|Booster quick disconnect, oxygen|1||||The pad's half of the oxygen connector, on its own so the two liquids never share a housing.|Side of the mount||
+ground.pad.service-bunker|Hardened bunker for valves and filters|1||||Puts the filling valves close to the rocket yet behind thick walls, with oxygen and methane in separate rooms.|Side of the mount||
+ground.pad.sqd-arm|Ship quick disconnect arm|1||||A swinging bridge that brings propellant to the ship, about 76 metres above the booster's engine exits, then gets well out of the way.|Launch tower|Hinge on the tower|Walkway along the top
+ground.pad.sqd-extension|Ship quick disconnect arm extension|||||The outer part that reaches the last metres to the ship.|End of the arm||
+ground.pad.sqd-plate|Ship quick disconnect plate|1||||The plug itself: many pipes and wires joined in one push.|End of the arm||
+ground.pad.tower|Launch tower (Pad 2)|1|steel|stacked from prefabricated sections||Crane, service tower and landing gear in one. Because it catches, the rocket need not carry legs.|Beside the mount||Stairs and platforms inside
+ground.pad.chopsticks|Chopstick arms|2||||They lift the booster and ship into place and are meant to catch them. Shorter arms swing faster.|Carriage on the tower||Walkways on the arms
+ground.pad.catch-rails|Landing rails along the arms|2||||The long top edges that a booster's fins or a ship's pins come down on.|Top inner edge of each arm||
+ground.pad.chopstick-actuators|Chopstick main actuators|||||Swing the arms open and shut. Now electric, because oil pressure was slower and had more to go wrong.|Between carriage and arms||
+ground.pad.chopstick-carriage|Chopstick carriage|1||||Slides up and down the tower with both arms on it.|Rails on the tower columns||
+ground.pad.tower-cables|Lifting cables|||||Hoist the carriage, the arms and a stage hanging from them.|Tower top to carriage||
+ground.pad.chopstick-skate|Chopstick skate|||||Would guide the carriage along its rail.|||
+ground.pad.flame-diverter|Flame diverter|1||water-cooled||Splits the fire of 33 engines and turns it out both ends of the trench. Water saves it from being worn away each launch.|Under the mount||
+ground.pad.deck-deflector|Top-deck flame deflector|||||As the rocket climbs away, its flame spreads over the deck. This turns it aside.|Top of the mount||
+ground.pad.flame-trench|Flame trench|1||||A channel for the exhaust. Without one, sound and debris bounce back at the rocket.|Below the mount||
+ground.pad.service-structure|Mount service structure|||||Would give people and pipes a way to the engines before launch.|||
+ground.pad.booster-transport-stand|Booster transport stand|||||Carries the booster upright from factory to pad.|Under the booster||
+booster.skin.ring|Booster hull skin, ring by ring|35|stainless steel|||The steel you see is a pile of hoops. Counting the seams down from the top is how anyone can check the height of a tank.|Edge of the ring below|Circular weld|From outside
+ship.skin.ring|Ship hull skin, ring by ring|21|stainless steel|||The same hoops as the booster. Frost hides the seams on one side and tiles hide them on the other.|Edge of the ring below|Circular weld|From outside

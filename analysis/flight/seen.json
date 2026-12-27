@@ -1,0 +1,547 @@
+{
+ "flight": "Starship Flight 12, 22 May 2026",
+ "clock": "seconds after lift-off, read from the clock SpaceX put on its own broadcast",
+ "start_s": -10,
+ "separation_s": 154,
+ "separation_error_s": 2,
+ "splash_s": 3985,
+ "splash_error_s": 5,
+ "grades": {
+  "A": "The broadcast clock can be read in the picture.",
+  "B": "Part of the clock is covered; the figures that show, with neighbouring pictures or the map on screen, leave one reading to within 5 seconds.",
+  "C": "Part of the clock is covered and several readings fit; the interval spans them all, though only one moment inside it was seen."
+ },
+ "intervals": [
+  {
+   "from_s": -6,
+   "to_s": 24,
+   "what": "both",
+   "grade": "A",
+   "camera": "ground and drone cameras",
+   "says": "The full stack on its mount, the engines lighting, and the climb away from the pad. Pictures from several channels, never more than 5 seconds apart.",
+   "title": "BBC News replaying the SpaceX broadcast, 23 May 2026",
+   "url": "https://archive.org/details/BBCNEWS_20260523_040000_BBC_News/start/960/end/1020",
+   "quote": "",
+   "image": "https://archive.org/download/BBCNEWS_20260523_040000_BBC_News/BBCNEWS_20260523_040000_BBC_News.thumbs/BBCNEWS_20260523_040000_BBC_News_000990.jpg",
+   "frames": [
+    {
+     "clock_s": -6,
+     "image": "https://archive.org/download/DR1_20260604_190000/DR1_20260604_190000.thumbs/DR1_20260604_190000_000940.jpg"
+    },
+    {
+     "clock_s": -1,
+     "image": "https://archive.org/download/DR1_20260604_190000/DR1_20260604_190000.thumbs/DR1_20260604_190000_000945.jpg"
+    },
+    {
+     "clock_s": 1,
+     "image": "https://archive.org/download/BBCNEWS_20260523_040000_BBC_News/BBCNEWS_20260523_040000_BBC_News.thumbs/BBCNEWS_20260523_040000_BBC_News_000975.jpg"
+    },
+    {
+     "clock_s": 3,
+     "image": "https://archive.org/download/BBCNEWS_20260523_050000_Breakfast/BBCNEWS_20260523_050000_Breakfast.thumbs/BBCNEWS_20260523_050000_Breakfast_000855.jpg",
+     "speed_kmh": 8,
+     "alt_km": 0.1
+    },
+    {
+     "clock_s": 5,
+     "image": "https://archive.org/download/RUSSIA24_20260523_020000_Vesti/RUSSIA24_20260523_020000_Vesti.thumbs/RUSSIA24_20260523_020000_Vesti_000630.jpg",
+     "speed_kmh": 47,
+     "alt_km": 0.1
+    },
+    {
+     "clock_s": 7,
+     "image": "https://archive.org/download/BBCNEWS_20260523_040000_BBC_News/BBCNEWS_20260523_040000_BBC_News.thumbs/BBCNEWS_20260523_040000_BBC_News_000980.jpg",
+     "speed_kmh": 65,
+     "alt_km": 0.1
+    },
+    {
+     "clock_s": 8,
+     "image": "https://archive.org/download/BBCNEWS_20260523_050000_Breakfast/BBCNEWS_20260523_050000_Breakfast.thumbs/BBCNEWS_20260523_050000_Breakfast_000860.jpg",
+     "speed_kmh": 83,
+     "alt_km": 0.1
+    },
+    {
+     "clock_s": 11,
+     "image": "https://archive.org/download/RUSSIA24_20260523_020000_Vesti/RUSSIA24_20260523_020000_Vesti.thumbs/RUSSIA24_20260523_020000_Vesti_000635.jpg",
+     "speed_kmh": 133,
+     "alt_km": 0.2
+    },
+    {
+     "clock_s": 12,
+     "image": "https://archive.org/download/BBCNEWS_20260523_040000_BBC_News/BBCNEWS_20260523_040000_BBC_News.thumbs/BBCNEWS_20260523_040000_BBC_News_000985.jpg",
+     "speed_kmh": 153,
+     "alt_km": 0.2
+    },
+    {
+     "clock_s": 13,
+     "image": "https://archive.org/download/BBCNEWS_20260523_050000_Breakfast/BBCNEWS_20260523_050000_Breakfast.thumbs/BBCNEWS_20260523_050000_Breakfast_000865.jpg",
+     "speed_kmh": 174,
+     "alt_km": 0.3
+    },
+    {
+     "clock_s": 16,
+     "image": "https://archive.org/download/RUSSIA24_20260523_020000_Vesti/RUSSIA24_20260523_020000_Vesti.thumbs/RUSSIA24_20260523_020000_Vesti_000640.jpg",
+     "speed_kmh": 225,
+     "alt_km": 0.4
+    },
+    {
+     "clock_s": 18,
+     "image": "https://archive.org/download/BBCNEWS_20260523_050000_Breakfast/BBCNEWS_20260523_050000_Breakfast.thumbs/BBCNEWS_20260523_050000_Breakfast_000870.jpg",
+     "speed_kmh": 271,
+     "alt_km": 0.5
+    },
+    {
+     "clock_s": 21,
+     "image": "https://archive.org/download/RUSSIA24_20260523_020000_Vesti/RUSSIA24_20260523_020000_Vesti.thumbs/RUSSIA24_20260523_020000_Vesti_000645.jpg",
+     "speed_kmh": 323,
+     "alt_km": 0.7
+    },
+    {
+     "clock_s": 22,
+     "image": "https://archive.org/download/BBCNEWS_20260523_040000_BBC_News/BBCNEWS_20260523_040000_BBC_News.thumbs/BBCNEWS_20260523_040000_BBC_News_000995.jpg",
+     "speed_kmh": 350,
+     "alt_km": 0.8
+    },
+    {
+     "clock_s": 23,
+     "image": "https://archive.org/download/TTV_20260523_083000/TTV_20260523_083000.thumbs/TTV_20260523_083000_001660.jpg",
+     "speed_kmh": 361,
+     "alt_km": 0.9
+    },
+    {
+     "clock_s": 24,
+     "image": "https://archive.org/download/CNBC_20260526_130000_Squawk_on_the_Street/CNBC_20260526_130000_Squawk_on_the_Street.thumbs/CNBC_20260526_130000_Squawk_on_the_Street_005695.jpg",
+     "speed_kmh": 400,
+     "alt_km": 1.0
+    }
+   ]
+  },
+  {
+   "from_s": 24,
+   "to_s": 43,
+   "what": "ship",
+   "grade": "A",
+   "camera": "camera on the ship, looking aft",
+   "says": "The ship's hull and flap, with the engine glow and smoke trail behind and the Texas coast falling away. The booster body itself is not in the picture, only its plume.",
+   "title": "TTV News (Taiwan) replaying the SpaceX broadcast, 23 May 2026",
+   "url": "https://archive.org/details/TTV_20260523_083000/start/1620/end/1680",
+   "quote": "",
+   "image": "https://archive.org/download/TTV_20260523_083000/TTV_20260523_083000.thumbs/TTV_20260523_083000_001670.jpg",
+   "frames": [
+    {
+     "clock_s": 26,
+     "image": "https://archive.org/download/BBCNEWS_20260523_033000_The_Media_Show/BBCNEWS_20260523_033000_The_Media_Show.thumbs/BBCNEWS_20260523_033000_The_Media_Show_001835.jpg",
+     "speed_kmh": 434,
+     "alt_km": 1.2
+    },
+    {
+     "clock_s": 28,
+     "image": "https://archive.org/download/TTV_20260523_083000/TTV_20260523_083000.thumbs/TTV_20260523_083000_001665.jpg",
+     "speed_kmh": 471,
+     "alt_km": 1.4
+    },
+    {
+     "clock_s": 33,
+     "image": "https://archive.org/download/TTV_20260523_083000/TTV_20260523_083000.thumbs/TTV_20260523_083000_001670.jpg",
+     "speed_kmh": 591,
+     "alt_km": 2.0
+    },
+    {
+     "clock_s": 38,
+     "image": "https://archive.org/download/TTV_20260523_083000/TTV_20260523_083000.thumbs/TTV_20260523_083000_001675.jpg",
+     "speed_kmh": 721,
+     "alt_km": 2.8
+    },
+    {
+     "clock_s": 43,
+     "image": "https://archive.org/download/TTV_20260523_083000/TTV_20260523_083000.thumbs/TTV_20260523_083000_001680.jpg",
+     "speed_kmh": 863,
+     "alt_km": 3.8
+    }
+   ]
+  },
+  {
+   "from_s": 62,
+   "to_s": 64,
+   "what": "both",
+   "grade": "A",
+   "camera": "long-range ground camera",
+   "says": "The whole vehicle small against a dark sky, engines lit in a ring, plume spreading behind. One picture.",
+   "title": "ERT1 (Greece) replaying the SpaceX broadcast, 23 May 2026",
+   "url": "https://archive.org/details/ERT1_20260523_153000/start/1200/end/1260",
+   "quote": "",
+   "image": "https://archive.org/download/ERT1_20260523_153000/ERT1_20260523_153000.thumbs/ERT1_20260523_153000_001200.jpg",
+   "frames": [
+    {
+     "clock_s": 63,
+     "image": "https://archive.org/download/ERT1_20260523_153000/ERT1_20260523_153000.thumbs/ERT1_20260523_153000_001200.jpg",
+     "speed_kmh": 1275,
+     "alt_km": 9.2
+    }
+   ]
+  },
+  {
+   "from_s": 152,
+   "to_s": 155,
+   "what": "ship",
+   "grade": "A",
+   "camera": "camera on the ship, looking aft",
+   "says": "The ship lights its engines and flame wraps its tail. The booster is hidden in the fire.",
+   "title": "Russia 24 replaying the SpaceX broadcast, 23 May 2026",
+   "url": "https://archive.org/details/RUSSIA24_20260523_040500_Vesti._Dezhurnaya_chast/start/120/end/180",
+   "quote": "",
+   "image": "https://archive.org/download/RUSSIA24_20260523_040500_Vesti._Dezhurnaya_chast/RUSSIA24_20260523_040500_Vesti._Dezhurnaya_chast.thumbs/RUSSIA24_20260523_040500_Vesti._Dezhurnaya_chast_000165.jpg",
+   "frames": [
+    {
+     "clock_s": 153,
+     "image": "https://archive.org/download/RUSSIA24_20260523_040500_Vesti._Dezhurnaya_chast/RUSSIA24_20260523_040500_Vesti._Dezhurnaya_chast.thumbs/RUSSIA24_20260523_040500_Vesti._Dezhurnaya_chast_000165.jpg",
+     "speed_kmh": 5812,
+     "alt_km": null
+    },
+    {
+     "clock_s": 153,
+     "image": "https://archive.org/download/ALJAZ_20260527_140000/ALJAZ_20260527_140000.thumbs/ALJAZ_20260527_140000_001650.jpg",
+     "speed_kmh": 5812,
+     "alt_km": null
+    }
+   ]
+  },
+  {
+   "from_s": 155,
+   "to_s": 159,
+   "what": "both",
+   "grade": "A",
+   "camera": "camera on the ship, looking aft",
+   "says": "The booster has let go and is falling behind the ship, seen past the flap.",
+   "title": "CNN replaying the SpaceX broadcast, 23 May 2026",
+   "url": "https://archive.org/details/CNNW_20260523_050000_The_Story_Is_With_Elex_Michaelson/start/3300/end/3360",
+   "quote": "",
+   "image": "https://archive.org/download/CNNW_20260523_050000_The_Story_Is_With_Elex_Michaelson/CNNW_20260523_050000_The_Story_Is_With_Elex_Michaelson.thumbs/CNNW_20260523_050000_The_Story_Is_With_Elex_Michaelson_003355.jpg",
+   "frames": [
+    {
+     "clock_s": 155,
+     "image": "https://archive.org/download/CNNW_20260523_050000_The_Story_Is_With_Elex_Michaelson/CNNW_20260523_050000_The_Story_Is_With_Elex_Michaelson.thumbs/CNNW_20260523_050000_The_Story_Is_With_Elex_Michaelson_003355.jpg"
+    },
+    {
+     "clock_s": 158,
+     "image": "https://archive.org/download/SKAITV_20260523_173000/SKAITV_20260523_173000.thumbs/SKAITV_20260523_173000_000760.jpg",
+     "speed_kmh": 5909,
+     "alt_km": null
+    }
+   ]
+  },
+  {
+   "from_s": 159,
+   "to_s": 171,
+   "what": "ship",
+   "grade": "A",
+   "camera": "camera on the ship, looking aft",
+   "says": "The ship alone, climbing on all six engines. Three pictures 5 seconds apart and one between.",
+   "title": "Telemundo Ahora replaying the SpaceX broadcast, 28 May 2026",
+   "url": "https://archive.org/details/KSTS_20260528_140000_Noticias_Telemundo_AHORA/start/2400/end/2460",
+   "quote": "",
+   "image": "https://archive.org/download/KSTS_20260528_140000_Noticias_Telemundo_AHORA/KSTS_20260528_140000_Noticias_Telemundo_AHORA.thumbs/KSTS_20260528_140000_Noticias_Telemundo_AHORA_002445.jpg",
+   "frames": [
+    {
+     "clock_s": 160,
+     "image": "https://archive.org/download/KSTS_20260528_140000_Noticias_Telemundo_AHORA/KSTS_20260528_140000_Noticias_Telemundo_AHORA.thumbs/KSTS_20260528_140000_Noticias_Telemundo_AHORA_002440.jpg",
+     "speed_kmh": 5949,
+     "alt_km": null
+    },
+    {
+     "clock_s": 165,
+     "image": "https://archive.org/download/KSTS_20260528_140000_Noticias_Telemundo_AHORA/KSTS_20260528_140000_Noticias_Telemundo_AHORA.thumbs/KSTS_20260528_140000_Noticias_Telemundo_AHORA_002445.jpg",
+     "speed_kmh": 6043,
+     "alt_km": null
+    },
+    {
+     "clock_s": 167,
+     "image": "https://archive.org/download/FRANCE24_20260523_210000/FRANCE24_20260523_210000.thumbs/FRANCE24_20260523_210000_001250.jpg",
+     "speed_kmh": 6083,
+     "alt_km": null
+    },
+    {
+     "clock_s": 170,
+     "image": "https://archive.org/download/KSTS_20260528_140000_Noticias_Telemundo_AHORA/KSTS_20260528_140000_Noticias_Telemundo_AHORA.thumbs/KSTS_20260528_140000_Noticias_Telemundo_AHORA_002450.jpg",
+     "speed_kmh": 6140,
+     "alt_km": null
+    }
+   ]
+  },
+  {
+   "from_s": 369,
+   "to_s": 371,
+   "what": "booster",
+   "grade": "A",
+   "camera": "camera on the booster, looking down past a grid fin",
+   "says": "The booster falling engines first, 1.5 km above the Gulf, two grid fins in view and cloud below. One picture, a few seconds before it hits.",
+   "title": "Russia 24 replaying the SpaceX broadcast, 23 May 2026",
+   "url": "https://archive.org/details/RUSSIA24_20260523_040500_Vesti._Dezhurnaya_chast/start/120/end/180",
+   "quote": "",
+   "image": "https://archive.org/download/RUSSIA24_20260523_040500_Vesti._Dezhurnaya_chast/RUSSIA24_20260523_040500_Vesti._Dezhurnaya_chast.thumbs/RUSSIA24_20260523_040500_Vesti._Dezhurnaya_chast_000170.jpg",
+   "frames": [
+    {
+     "clock_s": 370,
+     "image": "https://archive.org/download/RUSSIA24_20260523_040500_Vesti._Dezhurnaya_chast/RUSSIA24_20260523_040500_Vesti._Dezhurnaya_chast.thumbs/RUSSIA24_20260523_040500_Vesti._Dezhurnaya_chast_000170.jpg",
+     "speed_kmh": 1576,
+     "alt_km": 1.5
+    }
+   ]
+  },
+  {
+   "from_s": 389,
+   "to_s": 391,
+   "what": "ship",
+   "grade": "A",
+   "camera": "camera on the ship, looking aft",
+   "says": "The ship above the edge of the Earth, engines burning. The overlay beside it shows the booster at height zero. One picture.",
+   "title": "Russia 24 replaying the SpaceX broadcast, 23 May 2026",
+   "url": "https://archive.org/details/RUSSIA24_20260523_040500_Vesti._Dezhurnaya_chast/start/120/end/180",
+   "quote": "",
+   "image": "https://archive.org/download/RUSSIA24_20260523_040500_Vesti._Dezhurnaya_chast/RUSSIA24_20260523_040500_Vesti._Dezhurnaya_chast.thumbs/RUSSIA24_20260523_040500_Vesti._Dezhurnaya_chast_000175.jpg",
+   "frames": [
+    {
+     "clock_s": 390,
+     "image": "https://archive.org/download/RUSSIA24_20260523_040500_Vesti._Dezhurnaya_chast/RUSSIA24_20260523_040500_Vesti._Dezhurnaya_chast.thumbs/RUSSIA24_20260523_040500_Vesti._Dezhurnaya_chast_000175.jpg",
+     "speed_kmh": 12044,
+     "alt_km": null
+    }
+   ]
+  },
+  {
+   "from_s": 587,
+   "to_s": 589,
+   "what": "ship",
+   "grade": "A",
+   "camera": "camera on the ship",
+   "says": "A flap edge over blue ocean and cloud, with the engines already off. One picture.",
+   "title": "France 24 replaying the SpaceX broadcast, 23 May 2026",
+   "url": "https://archive.org/details/FRANCE24_20260523_210000/start/1200/end/1260",
+   "quote": "",
+   "image": "https://archive.org/download/FRANCE24_20260523_210000/FRANCE24_20260523_210000.thumbs/FRANCE24_20260523_210000_001255.jpg",
+   "frames": [
+    {
+     "clock_s": 588,
+     "image": "https://archive.org/download/FRANCE24_20260523_210000/FRANCE24_20260523_210000.thumbs/FRANCE24_20260523_210000_001255.jpg",
+     "speed_kmh": 26495,
+     "alt_km": 149
+    }
+   ]
+  },
+  {
+   "from_s": 727,
+   "to_s": 757,
+   "what": "ship",
+   "grade": "C",
+   "camera": "camera on the ship, looking aft",
+   "says": "The ship's tail and flap above cloud, engines off. One picture. The clock is half covered: it can read 12:07 or 12:37, and both fit.",
+   "title": "ABC World News Tonight replaying the SpaceX broadcast, 23 May 2026",
+   "url": "https://archive.org/details/KGO_20260523_223000_ABC_World_News_Tonight_With_David_Muir/start/900/end/960",
+   "quote": "",
+   "image": "https://archive.org/download/KGO_20260523_223000_ABC_World_News_Tonight_With_David_Muir/KGO_20260523_223000_ABC_World_News_Tonight_With_David_Muir.thumbs/KGO_20260523_223000_ABC_World_News_Tonight_With_David_Muir_000930.jpg",
+   "frames": [
+    {
+     "clock_s": 742,
+     "image": "https://archive.org/download/KGO_20260523_223000_ABC_World_News_Tonight_With_David_Muir/KGO_20260523_223000_ABC_World_News_Tonight_With_David_Muir.thumbs/KGO_20260523_223000_ABC_World_News_Tonight_With_David_Muir_000930.jpg"
+    }
+   ],
+   "best_s": 742,
+   "error_s": 15
+  },
+  {
+   "from_s": 2147,
+   "to_s": 2157,
+   "what": "ship",
+   "grade": "B",
+   "camera": "camera on the ship, looking aft",
+   "says": "The ship's tail lit against a dim pink and violet haze, off the coast of south-west Africa. Three pictures 5 seconds apart. This is the coast, not entry: the altitude still has three figures.",
+   "title": "ABC World News Tonight replaying the SpaceX broadcast, 23 May 2026",
+   "url": "https://archive.org/details/KGO_20260523_223000_ABC_World_News_Tonight_With_David_Muir/start/900/end/960",
+   "quote": "",
+   "image": "https://archive.org/download/KGO_20260523_223000_ABC_World_News_Tonight_With_David_Muir/KGO_20260523_223000_ABC_World_News_Tonight_With_David_Muir.thumbs/KGO_20260523_223000_ABC_World_News_Tonight_With_David_Muir_000945.jpg",
+   "frames": [
+    {
+     "clock_s": 2147,
+     "image": "https://archive.org/download/KGO_20260523_223000_ABC_World_News_Tonight_With_David_Muir/KGO_20260523_223000_ABC_World_News_Tonight_With_David_Muir.thumbs/KGO_20260523_223000_ABC_World_News_Tonight_With_David_Muir_000940.jpg"
+    },
+    {
+     "clock_s": 2152,
+     "image": "https://archive.org/download/KGO_20260523_223000_ABC_World_News_Tonight_With_David_Muir/KGO_20260523_223000_ABC_World_News_Tonight_With_David_Muir.thumbs/KGO_20260523_223000_ABC_World_News_Tonight_With_David_Muir_000945.jpg"
+    },
+    {
+     "clock_s": 2157,
+     "image": "https://archive.org/download/KGO_20260523_223000_ABC_World_News_Tonight_With_David_Muir/KGO_20260523_223000_ABC_World_News_Tonight_With_David_Muir.thumbs/KGO_20260523_223000_ABC_World_News_Tonight_With_David_Muir_000950.jpg"
+    }
+   ]
+  },
+  {
+   "from_s": 3799,
+   "to_s": 3801,
+   "what": "ship",
+   "grade": "A",
+   "camera": "camera on the ship",
+   "says": "The burnt underside of the tail and a flap, with the curved edge of the Earth behind. One picture.",
+   "title": "ERT1 (Greece) replaying the SpaceX broadcast, 23 May 2026",
+   "url": "https://archive.org/details/ERT1_20260523_153000/start/1200/end/1260",
+   "quote": "",
+   "image": "https://archive.org/download/ERT1_20260523_153000/ERT1_20260523_153000.thumbs/ERT1_20260523_153000_001205.jpg",
+   "frames": [
+    {
+     "clock_s": 3800,
+     "image": "https://archive.org/download/ERT1_20260523_153000/ERT1_20260523_153000.thumbs/ERT1_20260523_153000_001205.jpg"
+    }
+   ]
+  },
+  {
+   "from_s": 3940,
+   "to_s": 3949,
+   "what": "ship",
+   "grade": "B",
+   "camera": "camera on the ship",
+   "says": "The burnt tail and flap, now with cloud close below. One picture; the last figure of the clock is covered.",
+   "title": "LRT (Lithuania) replaying the SpaceX broadcast, 23 May 2026",
+   "url": "https://archive.org/details/LRT_20260523_153000/start/1380/end/1440",
+   "quote": "",
+   "image": "https://archive.org/download/LRT_20260523_153000/LRT_20260523_153000.thumbs/LRT_20260523_153000_001395.jpg",
+   "frames": [
+    {
+     "clock_s": 3945,
+     "image": "https://archive.org/download/LRT_20260523_153000/LRT_20260523_153000.thumbs/LRT_20260523_153000_001395.jpg"
+    }
+   ],
+   "best_s": 3945,
+   "error_s": 5
+  },
+  {
+   "from_s": 3957,
+   "to_s": 3966,
+   "what": "ship",
+   "grade": "B",
+   "camera": "camera on the ship",
+   "says": "The ship falling belly first through the last cloud. Pictures 5 seconds apart; the first clock is clear, the second is half covered but fits its neighbours.",
+   "title": "TVRI (Indonesia) replaying the SpaceX broadcast, 23 May 2026",
+   "url": "https://archive.org/details/TVRIN_20260523_140000/start/1620/end/1680",
+   "quote": "",
+   "image": "https://archive.org/download/TVRIN_20260523_140000/TVRIN_20260523_140000.thumbs/TVRIN_20260523_140000_001625.jpg",
+   "frames": [
+    {
+     "clock_s": 3958,
+     "image": "https://archive.org/download/GLOBOVISION_20260530_190000_Vista_mundo/GLOBOVISION_20260530_190000_Vista_mundo.thumbs/GLOBOVISION_20260530_190000_Vista_mundo_000515.jpg",
+     "speed_kmh": 400,
+     "alt_km": 1.9
+    },
+    {
+     "clock_s": 3963,
+     "image": "https://archive.org/download/TVRIN_20260523_140000/TVRIN_20260523_140000.thumbs/TVRIN_20260523_140000_001625.jpg"
+    }
+   ]
+  },
+  {
+   "from_s": 3966,
+   "to_s": 3985,
+   "what": "ship",
+   "grade": "A",
+   "camera": "cameras on the ship, in the air and on the water",
+   "says": "The ship drops toward the sea, lights its engines, turns upright and meets the water in its own steam. The steam hides it for a second or two near the end.",
+   "title": "BBC News replaying the SpaceX broadcast, 23 May 2026",
+   "url": "https://archive.org/details/BBCNEWS_20260523_080000_BBC_News/start/3300/end/3360",
+   "quote": "",
+   "image": "https://archive.org/download/BBCNEWS_20260523_080000_BBC_News/BBCNEWS_20260523_080000_BBC_News.thumbs/BBCNEWS_20260523_080000_BBC_News_003310.jpg",
+   "frames": [
+    {
+     "clock_s": 3966,
+     "image": "https://archive.org/download/ALJAZ_20260527_140000/ALJAZ_20260527_140000.thumbs/ALJAZ_20260527_140000_001655.jpg",
+     "speed_kmh": 367,
+     "alt_km": 1.1
+    },
+    {
+     "clock_s": 3968,
+     "image": "https://archive.org/download/METROTV_20260523_213000_Top_News/METROTV_20260523_213000_Top_News.thumbs/METROTV_20260523_213000_Top_News_001605.jpg",
+     "speed_kmh": null,
+     "alt_km": 0.9
+    },
+    {
+     "clock_s": 3970,
+     "image": "https://archive.org/download/BBCNEWS_20260523_080000_BBC_News/BBCNEWS_20260523_080000_BBC_News.thumbs/BBCNEWS_20260523_080000_BBC_News_003310.jpg",
+     "speed_kmh": 356,
+     "alt_km": 0.7
+    },
+    {
+     "clock_s": 3971,
+     "image": "https://archive.org/download/RUSSIA24_20260523_020000_Vesti/RUSSIA24_20260523_020000_Vesti.thumbs/RUSSIA24_20260523_020000_Vesti_000650.jpg",
+     "speed_kmh": 355,
+     "alt_km": 0.7
+    },
+    {
+     "clock_s": 3974,
+     "image": "https://archive.org/download/BBCNEWS_20260523_040000_BBC_News/BBCNEWS_20260523_040000_BBC_News.thumbs/BBCNEWS_20260523_040000_BBC_News_001000.jpg",
+     "speed_kmh": 260,
+     "alt_km": 0.4
+    },
+    {
+     "clock_s": 3975,
+     "image": "https://archive.org/download/BBCNEWS_20260523_080000_BBC_News/BBCNEWS_20260523_080000_BBC_News.thumbs/BBCNEWS_20260523_080000_BBC_News_003315.jpg",
+     "speed_kmh": 185,
+     "alt_km": 0.3
+    },
+    {
+     "clock_s": 3979,
+     "image": "https://archive.org/download/BBCNEWS_20260523_040000_BBC_News/BBCNEWS_20260523_040000_BBC_News.thumbs/BBCNEWS_20260523_040000_BBC_News_001005.jpg",
+     "speed_kmh": 67,
+     "alt_km": 0.1
+    },
+    {
+     "clock_s": 3980,
+     "image": "https://archive.org/download/BBCNEWS_20260523_080000_BBC_News/BBCNEWS_20260523_080000_BBC_News.thumbs/BBCNEWS_20260523_080000_BBC_News_003320.jpg",
+     "speed_kmh": 46,
+     "alt_km": 0.1
+    },
+    {
+     "clock_s": 3984,
+     "image": "https://archive.org/download/BBCNEWS_20260523_040000_BBC_News/BBCNEWS_20260523_040000_BBC_News.thumbs/BBCNEWS_20260523_040000_BBC_News_001010.jpg",
+     "speed_kmh": 18,
+     "alt_km": 0.0
+    },
+    {
+     "clock_s": 3985,
+     "image": "https://archive.org/download/BBCNEWS_20260523_080000_BBC_News/BBCNEWS_20260523_080000_BBC_News.thumbs/BBCNEWS_20260523_080000_BBC_News_003325.jpg",
+     "speed_kmh": 17,
+     "alt_km": 0.0
+    }
+   ]
+  }
+ ],
+ "unplaced": [
+  {
+   "what": "A flap edge over blue ocean and cloud, seen from a camera on the ship.",
+   "why": "The clock is half covered: the minute could be 10, 13, 15, 16, 18 or 19. The speed hints at about 10:04, but the height does not agree.",
+   "url": "https://archive.org/details/KGO_20260523_223000_ABC_World_News_Tonight_With_David_Muir/start/900/end/960",
+   "image": "https://archive.org/download/KGO_20260523_223000_ABC_World_News_Tonight_With_David_Muir/KGO_20260523_223000_ABC_World_News_Tonight_With_David_Muir.thumbs/KGO_20260523_223000_ABC_World_News_Tonight_With_David_Muir_000935.jpg"
+  },
+  {
+   "what": "Phone film from Trinidad and Tobago of the vehicle as a bright moving point.",
+   "why": "No clock. From that island the ship could be in view for several minutes around T+15 min.",
+   "url": "https://archive.org/details/FOXNEWSW_20260523_100000_Fox__Friends_Weekend/start/2700/end/2760",
+   "image": "https://archive.org/download/FOXNEWSW_20260523_100000_Fox__Friends_Weekend/FOXNEWSW_20260523_100000_Fox__Friends_Weekend.thumbs/FOXNEWSW_20260523_100000_Fox__Friends_Weekend_002700.jpg"
+  },
+  {
+   "what": "The inside of the payload bay with the satellite rack.",
+   "why": "No clock, and it shows the inside only. SpaceX planned the release from 1057 to 1635 s.",
+   "url": "https://archive.org/details/CTV_20260524_063000/start/840/end/900",
+   "image": "https://archive.org/download/CTV_20260524_063000/CTV_20260524_063000.thumbs/CTV_20260524_063000_000880.jpg"
+  },
+  {
+   "what": "A long-range view of the climbing vehicle with a wide white plume.",
+   "why": "No clock on the picture.",
+   "url": "https://archive.org/details/KSTS_20260523_063500_Noticias_Telemundo_en_la_noche/start/1260/end/1320",
+   "image": "https://archive.org/download/KSTS_20260523_063500_Noticias_Telemundo_en_la_noche/KSTS_20260523_063500_Noticias_Telemundo_en_la_noche.thumbs/KSTS_20260523_063500_Noticias_Telemundo_en_la_noche_001290.jpg"
+  },
+  {
+   "what": "Pictures of the ship in space taken by two satellites it had released.",
+   "why": "SpaceX says they were taken but not when, and we found no copy with a time.",
+   "url": "https://www.spacex.com/launches/starship-flight-12",
+   "quote": "two modified Starlink satellites that imaged Starship in space"
+  }
+ ],
+ "notes": "These are the seconds for which we opened a picture, not everything the broadcast showed. We could not open the webcast. The pictures are public thumbnails, one every 5 seconds, of news channels replaying it, in the Internet Archive's TV News Archive. A gap means we found no picture, not that no camera was looking. We found one of the booster after it left the ship, at 370 s, none of deployment with a clock, and none of the ship in the heat of entry. Splashdown: the clock reads 1:06:20 with the ship at 0.1 km and 1:06:24 with 0.0 km, so about 3980 to 3985 s. The planned time was 3926 s, and any drawing that ends there must be stretched before these seconds are laid on it. Speeds and heights in frames are read off the broadcast and are rounded as shown there."
+}
